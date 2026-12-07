@@ -57,6 +57,7 @@ def danish(n: int, leading: bool = True) -> str:
 
 CLOCK_FIELDS = ("start", "end", "hour", "last_hour")
 TIME = re.compile(r"\d{1,2}:\d\d")
+FRAC_VALUE = re.compile(r"\d+/\d+")
 
 OPERATORS = {"+": "word_plus", "-": "word_minus", "=": "word_equals",
              "×": "word_times", "÷": "word_divided_by", "x": "word_x",
@@ -117,6 +118,8 @@ class MathSpeech:
 
     def write(self, value, field: str) -> Optional[str]:
         """How a value is written on the board."""
+        if isinstance(value, str) and FRAC_VALUE.fullmatch(value):
+            return value
         if isinstance(value, str) and TIME.fullmatch(value):
             return value.replace(":", self.line("sign_time"))
         if isinstance(value, bool):
@@ -149,6 +152,8 @@ class MathSpeech:
     def say(self, value, field: str) -> Optional[str]:
         if isinstance(value, bool):
             return None
+        if isinstance(value, str) and FRAC_VALUE.fullmatch(value):    # "3/4" -> "tre fjerdedele"
+            return self.line("frac_" + value.replace("/", "_"))
         if isinstance(value, str) and TIME.fullmatch(value) and field not in CLOCK_FIELDS:   # on the clock face: "kvart over tre"
             return self.clock_words(value)
         if field in ("h", "next_h") and value == 1:      # hours on the clock: Danish "klokken et"
@@ -206,6 +211,8 @@ def parse_answer(utterance: str, problem, lang: str, phrases):
     from ovos_teacher_core.skill import default_parse
     if problem is not None and problem.question == "clock_reading":
         return clock_in(utterance, lang)
+    if problem is not None and problem.question == "fraction_shape":
+        return fraction_in(utterance, lang, phrases)
     if problem is not None and problem.kind == ORDER:
         nums = numbers_in(utterance, lang)
         return nums or None
@@ -249,8 +256,8 @@ def _as_digits(text: str, lang: str) -> str:
     """Every number word as digits: "kvart over tre" -> "kvart over 3"."""
     from ovos_teacher_core.skill import default_parse
     words = []
-    for word in re.findall(r"[\w']+|[.:]", text.lower().replace("'", "")):
-        n = None if word.isdigit() or word in ".:" else default_parse(word, None, lang)
+    for word in re.findall(r"[\w']+|[.:/]", text.lower().replace("'", "")):
+        n = None if word.isdigit() or word in ".:/" else default_parse(word, None, lang)
         words.append(str(int(n)) if isinstance(n, (int, float)) and float(n).is_integer() and n >= 0 else word)
     merged = []                                    # English "twenty four" -> 24
     for w in words:
@@ -288,3 +295,24 @@ def clock_in(utterance: str, lang: str) -> Optional[str]:
         return None
     h = h % 12 or 12
     return f"{h}:{mins:02d}"
+
+
+FRACTION_TEXT = re.compile(r"(\d+)\s*(?:/|ud af|out of|over)\s*(\d+)")
+
+
+def fraction_in(utterance: str, lang: str, phrases) -> Optional[str]:
+    """The fraction said, as "3/4": "tre fjerdedele", "en halv", "3/4",
+    "three quarters", "tre ud af fire". ``phrases("frac_3_4")`` gives the
+    ways of saying 3/4 in the language."""
+    low = f" {(utterance or '').lower()} "
+    best, best_len = None, 0
+    for d in (2, 3, 4, 5, 6, 8, 10, 12):
+        for n in range(1, d):
+            for phrase in phrases(f"frac_{n}_{d}") or []:
+                ph = phrase.lower().strip()
+                if ph and re.search(rf"(?<!\w){re.escape(ph)}(?!\w)", low) and len(ph) > best_len:
+                    best, best_len = f"{n}/{d}", len(ph)
+    if best:
+        return best
+    m = FRACTION_TEXT.search(_as_digits(utterance or "", lang))
+    return f"{int(m.group(1))}/{int(m.group(2))}" if m else None

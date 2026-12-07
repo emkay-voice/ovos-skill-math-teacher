@@ -107,7 +107,7 @@ def test_the_demo_of_one_topic(skill, monkeypatch):
 
 
 @pytest.mark.parametrize("lang_, said, eid", [
-    ("da-DK", "lær mig procent", "percentages"), ("da-DK", "lær mig brøker", "fractions_of_amounts"),
+    ("da-DK", "lær mig procent", "percentages"), ("da-DK", "lær mig brøkdele af tal", "fractions_of_amounts"), ("da-DK", "lær mig brøker som figurer", "fraction_shapes"),
     ("da-DK", "lær mig måleenheder", "units"), ("da-DK", "lær mig negative tal", "negatives"),
     ("da-DK", "lær mig manglende tal", "missing_numbers"), ("da-DK", "lær mig tekststykker", "word_problems"),
     ("da-DK", "lær mig byttepenge", "money"), ("da-DK", "lær mig klokken", "clock_reading"), ("da-DK", "lær mig tidsregning", "clock_time"),

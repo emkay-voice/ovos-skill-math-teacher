@@ -1,0 +1,15 @@
+- id: halves_and_quarters
+  grade: g1
+  params: {dens: [2, 4], unit_only: true, shapes: [circle, bar]}
+- id: unit_fractions
+  grade: g2
+  params: {dens: [2, 3, 4, 5, 6], unit_only: true, shapes: [circle, bar]}
+- id: several_parts
+  grade: g2
+  params: {dens: [3, 4, 5], unit_only: false, shapes: [circle, bar]}
+- id: up_to_tenths
+  grade: g3
+  params: {dens: [4, 5, 6, 8, 10], unit_only: false, shapes: [circle, bar]}
+- id: same_amount_other_names
+  grade: g4
+  params: {dens: [4, 6, 8, 10], unit_only: false, shapes: [circle, bar]}

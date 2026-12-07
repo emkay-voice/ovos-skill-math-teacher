@@ -65,6 +65,8 @@ g1:
     practise: [number_line/twos_and_fives]
   - goal: whole_and_half_hours
     practise: [clock_reading/whole_hours, clock_reading/half_hours]
+  - goal: halves_and_quarters_of_shapes
+    practise: [fraction_shapes/halves_and_quarters]
 g2:
   - goal: comparing_to_1000
     practise: [comparing/within_1000, ordering/four_within_1000, odd_even/within_1000]
@@ -107,6 +109,8 @@ g2:
     practise: [estimating/plus_to_tens]
   - goal: quarters_and_five_minutes
     practise: [clock_reading/quarters, clock_reading/five_minutes]
+  - goal: fractions_of_shapes
+    practise: [fraction_shapes/unit_fractions, fraction_shapes/several_parts]
 g3:
   - goal: rounding_to_ten
     practise: [rounding/two_digits_to_ten, rounding/three_digits_to_ten]
@@ -146,6 +150,8 @@ g3:
     practise: [clock_reading/any_minute]
   - goal: times_set_out
     practise: [long_multiplication/two_digits_no_carry, long_multiplication/two_digits]
+  - goal: fractions_up_to_tenths
+    practise: [fraction_shapes/up_to_tenths]
 g4:
   - goal: rounding_to_hundred
     practise: [rounding/to_hundred, rounding/to_ten_or_hundred]
@@ -185,6 +191,8 @@ g4:
     practise: [estimating/hundreds, estimating/times_one_digit]
   - goal: times_set_out_three_digits
     practise: [long_multiplication/three_digits]
+  - goal: the_same_fraction_other_names
+    practise: [fraction_shapes/same_amount_other_names]
 g5:
   - goal: rounding_to_thousand
     practise: [rounding/to_thousand]

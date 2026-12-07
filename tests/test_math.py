@@ -89,6 +89,8 @@ def said_answer(lang):
             return ", ".join(str(n) for n in a)
         if isinstance(a, str) and ":" in a:          # a time, said in words: "kvart over tre"
             return speech(lang).clock_words(a)
+        if isinstance(a, str) and "/" in a:          # a fraction, said in words: "tre fjerdedele"
+            return phrases(lang, "frac_" + a.replace("/", "_"))[0]
         if isinstance(a, str):
             return phrases(lang, f"choice_{a}")[0]
         return str(a)
@@ -287,3 +289,22 @@ def test_reading_the_clock_draws_one_big_face(tmp_path):
     turn = Lesson(t, t.progress.add("sofie", "g2"), "clock_reading").start()
     svg = draw(turn.boards[-1], {})
     assert ">12</text>" in svg and svg.count("<line") > 60
+
+
+
+@pytest.mark.parametrize("lang, said, frac", [
+    ("da-DK", "tre fjerdedele", "3/4"), ("da-DK", "det er en fjerdedel", "1/4"), ("da-DK", "halvdelen", "1/2"),
+    ("da-DK", "to tredjedele", "2/3"), ("da-DK", "3/4", "3/4"), ("da-DK", "tre ud af fire", "3/4"),
+    ("en-US", "three quarters", "3/4"), ("en-US", "a half", "1/2"), ("en-US", "two fifths", "2/5"),
+])
+def test_fractions_are_heard(lang, said, frac):
+    from ovos_skill_math_teacher.speech import fraction_in
+    assert fraction_in(said, lang, lambda n: phrases(lang, n)) == frac
+
+
+def test_a_fraction_shape_is_drawn_and_its_fraction_built(tmp_path):
+    from ovos_skill_math_teacher.drawing import draw
+    t = teacher(tmp_path, "da-DK", count=1)
+    turn = Lesson(t, t.progress.add("sofie", "g2"), "fraction_shapes").start()
+    svgs = [draw(b, {}) for b in turn.boards]
+    assert any(">?</text>" in s for s in svgs) and "<path" in svgs[-1] or "<rect" in svgs[-1]

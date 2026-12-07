@@ -23,6 +23,7 @@ the shared library behind Emkay's teachers.
 - "Explain column addition to me again" – shown and done together again, whatever level you are on; "… from the start" begins with the easiest
 - "Teach me the times tables"
 - "Teach me to tell the time", "lær mig klokken"
+- "Teach me fractions" – as shapes, or a fraction of a number? The teacher asks (or picks by grade)
 - "Teach me word problems", "teach me money", "teach me time", "teach me the order of operations"
 - "Teach me percentages", "teach me fractions", "teach me units", "negative numbers", "missing numbers"
 - "Is it odd or even?" – "Teach me odd and even", "teach me rounding", "number patterns", "which is bigger"
@@ -89,6 +90,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Multiplication set out | 347 × 6 written as by hand – each digit times, from the ones, the carry written small above the next column | 3 – 5 |
 | Division | from the times tables: 2, 5, 10 → 3, 4 → 6 to 9 → 11, 12 | 3 – 5 |
 | Times tables | 2, 5, 10 → 3, 4 → 6, 9 → 7, 8 → all → the missing factor → 11, 12 | 2 – 5 |
+| Fractions of shapes | a circle or a bar cut into equal parts, some coloured – how much is coloured? The fraction is built beside it as on paper: all the parts under the line, the coloured ones over it. "Tre fjerdedele", "3/4" or "three out of four" are all heard | 1 – 4 |
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |
 | Units | m and cm, cm and mm, km and m, kg and g, l, dl and ml, hours and minutes – how many small in one big, then times or divide; two units together | 2 – 6 |
 | Below zero | temperatures that rise and fall, sums across zero – to zero first, then the rest | 4 – 6 |

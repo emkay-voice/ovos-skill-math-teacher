@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") == "columns" and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -403,6 +403,55 @@ def clock1_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+def fraction_shape_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """A circle or a bar cut into equal parts, some coloured, and the fraction
+    beside it written as on paper – the parts under the line as soon as they
+    are counted, the coloured ones over it."""
+    d = board["drawing"]
+    n, k = d["n"], d["k"]
+    states = d.get("states") or []
+    ask, at = board.get("ask_step"), board.get("step", -1)
+    idx = ask - 1 if ask is not None else at              # while asking, not yet what is asked
+    show = states[idx].get("show") if 0 <= idx < len(states) else ("both" if idx >= len(states) else None)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    fill = lambda i: plain.AMBER if i < k else "#f7f4ec"
+    if d.get("shape") == "circle":
+        cx, cy, r = 300, 290, 200
+        for i in range(n):
+            a0, a1 = math.radians(i * 360 / n - 90), math.radians((i + 1) * 360 / n - 90)
+            big = 1 if 360 / n > 180 else 0
+            out.append(f'<path d="M {cx} {cy} L {cx + r * math.cos(a0):.1f} {cy + r * math.sin(a0):.1f} '
+                       f'A {r} {r} 0 {big} 1 {cx + r * math.cos(a1):.1f} {cy + r * math.sin(a1):.1f} Z" '
+                       f'fill="{fill(i)}" stroke="#1b2430" stroke-width="5" stroke-linejoin="round"/>')
+    else:
+        x0, y0, w, h = 60, 200, 480, 180
+        for i in range(n):
+            out.append(f'<rect x="{x0 + i * w / n:.1f}" y="{y0}" width="{w / n:.1f}" height="{h}" '
+                       f'fill="{fill(i)}" stroke="#1b2430" stroke-width="5"/>')
+    # the fraction, built as it is worked out
+    fx, bar_y, fs = 740, 250, 110
+    num = str(k) if show == "both" else "?"
+    den = str(n) if show in ("den", "both") else "?"
+    out.append(f'<text x="{fx}" y="{bar_y - 22}" {FONT} font-size="{fs}" font-weight="bold" '
+               f'fill="{plain.AMBER if num != "?" else plain.DIM}" text-anchor="middle">{num}</text>')
+    out.append(f'<line x1="{fx - 90}" y1="{bar_y}" x2="{fx + 90}" y2="{bar_y}" stroke="{plain.TEXT}" '
+               f'stroke-width="8" stroke-linecap="round"/>')
+    out.append(f'<text x="{fx}" y="{bar_y + fs * 0.92:.0f}" {FONT} font-size="{fs}" font-weight="bold" '
+               f'fill="{plain.TEXT if den != "?" else plain.DIM}" text-anchor="middle">{den}</text>')
+    current = board.get("current") or ((board.get("lines") or [""])[-1])
+    colour = plain.AMBER if board.get("asking") else plain.ACCENT
+    y = 470
+    for part in wrap(current or "", 24)[:3]:
+        out.append(f'<text x="{fx}" y="{y}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{colour}" '
+                   f'text-anchor="middle">{escape(part)}</text>')
+        y += 40
+    out.append("</svg>")
+    return "".join(out)
+
+
 # ---- the number line ---------------------------------------------------
 
 def numberline_svg(board: dict, width: int = 960, height: int = 600) -> str:
@@ -475,4 +524,6 @@ def draw(board: dict, labels: dict = None) -> str:
         return numberline_svg(board)
     if kind == "clock1":
         return clock1_svg(board)
+    if kind == "fraction_shape":
+        return fraction_shape_svg(board)
     return columns_svg(board, labels)
