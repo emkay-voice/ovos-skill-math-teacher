@@ -24,7 +24,9 @@ jobs:
           python-version: "3.12"
       - name: Tests
         run: |
-          pip install -q -e ".[test]"
+          # a new ovos-teacher-core can take a few minutes to reach every
+          # PyPI mirror: try again before giving up
+          for i in 1 2 3 4 5; do pip install -q -e ".[test]" && break; sleep 60; done
           pytest -q tests
       - name: Build
         run: |
