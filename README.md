@@ -22,6 +22,7 @@ the shared library behind Emkay's teachers.
 - "Teach me ones, tens and hundreds"
 - "Explain column addition to me again" – shown and done together again, whatever level you are on; "… from the start" begins with the easiest
 - "Teach me the times tables"
+- "Teach me word problems", "teach me money", "teach me time", "teach me the order of operations"
 - "Teach me percentages", "teach me fractions", "teach me units", "negative numbers", "missing numbers"
 - "Is it odd or even?" – "Teach me odd and even", "teach me rounding", "number patterns", "which is bigger"
 - "I want to practise equations"
@@ -74,6 +75,9 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Taking away in your head | within 5, 10, 20 (down through ten), 100 (tens first) – always on a line | pre-school – 2 |
 | Doubles and halves | to 5, 10, 20, 100 | kindergarten – 3 |
 | Missing numbers | ? + 5 = 12, 12 − ? = 7, ? × 4 = 20 – turn the sum around, then check | kindergarten – 4 |
+| Word problems | stories with plus and minus, then groups and sharing – what happens in the story decides the sum | 1 – 5 |
+| Money | change from 20, 50, 100 … 1000 – count up from the price like a shopkeeper | 1 – 5 |
+| How long | from one time to another in minutes – to the whole hour, whole hours, the rest | 2 – 5 |
 | Column addition | 2 to 5 digits, carrying never / mixed / always – always set out, ones first | 1 – 5 |
 | Column subtraction | 2 to 5 digits, borrowing never / mixed / always – the lending digit crossed out, one less above it, a small 1 in front of the digit that borrowed | 1 – 5 |
 | Division | from the times tables: 2, 5, 10 → 3, 4 → 6 to 9 → 11, 12 | 3 – 5 |
@@ -81,6 +85,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |
 | Units | m and cm, cm and mm, km and m, kg and g, l, dl and ml, hours and minutes – how many small in one big, then times or divide; two units together | 2 – 6 |
 | Below zero | temperatures that rise and fall, sums across zero – to zero first, then the rest | 4 – 6 |
+| Order of operations | times before plus, divide too, two products, brackets | 4 – 7 |
 | Percentages | 50 % and 10 %, quarters, tens and fives, then any percent through 1 % | 5 – 8 |
 | Equations | one step, two steps, with negatives, x on both sides | 6 – 9 |
 

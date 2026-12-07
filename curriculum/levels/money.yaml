@@ -1,0 +1,18 @@
+- id: change_from_20
+  grade: g1
+  params: {notes: [10, 20], round_prices: false}
+- id: change_from_50
+  grade: g2
+  params: {notes: [50], round_prices: false}
+- id: change_from_100
+  grade: g2
+  params: {notes: [100], round_prices: false}
+- id: round_prices_big_notes
+  grade: g3
+  params: {notes: [200, 500], round_prices: true}
+- id: change_from_500
+  grade: g4
+  params: {notes: [200, 500], round_prices: false}
+- id: change_from_1000
+  grade: g5
+  params: {notes: [1000], round_prices: false}

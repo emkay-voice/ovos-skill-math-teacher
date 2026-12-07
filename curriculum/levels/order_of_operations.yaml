@@ -1,0 +1,15 @@
+- id: times_before_plus
+  grade: g4
+  params: {forms: [plus_times], max: 10}
+- id: times_and_divide_first
+  grade: g5
+  params: {forms: [plus_times, minus_times, plus_divide], max: 10}
+- id: two_products
+  grade: g5
+  params: {forms: [two_products], max: 10}
+- id: brackets
+  grade: g6
+  params: {forms: [brackets, plus_times], max: 12}
+- id: all_forms
+  grade: g7
+  params: {forms: [plus_times, minus_times, plus_divide, two_products, brackets], max: 20}

@@ -1,0 +1,18 @@
+- id: plus_minus_within_10
+  grade: g1
+  params: {ops: [add, sub], max: 10}
+- id: plus_minus_within_20
+  grade: g1
+  params: {ops: [add, sub], max: 20}
+- id: plus_minus_within_100
+  grade: g2
+  params: {ops: [add, sub], max: 100}
+- id: groups_and_sharing
+  grade: g3
+  params: {ops: [mult, div], max: 100}
+- id: all_four
+  grade: g4
+  params: {ops: [add, sub, mult, div], max: 100}
+- id: all_four_big
+  grade: g5
+  params: {ops: [add, sub, mult, div], max: 1000}

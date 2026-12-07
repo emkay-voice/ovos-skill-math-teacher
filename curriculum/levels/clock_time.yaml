@@ -1,0 +1,15 @@
+- id: whole_hours
+  grade: g2
+  params: {minutes: whole_hours, max_minutes: 180}
+- id: half_hours
+  grade: g2
+  params: {minutes: half_hours, max_minutes: 90}
+- id: five_minutes
+  grade: g3
+  params: {minutes: fives, max_minutes: 60}
+- id: across_the_hour
+  grade: g4
+  params: {minutes: fives, max_minutes: 120}
+- id: any_minute
+  grade: g5
+  params: {minutes: any, max_minutes: 180}

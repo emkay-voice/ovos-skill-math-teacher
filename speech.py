@@ -54,8 +54,11 @@ def danish(n: int, leading: bool = True) -> str:
     return str(n)
 
 
+CLOCK_FIELDS = ("start", "end", "hour", "last_hour")
+
 OPERATORS = {"+": "word_plus", "-": "word_minus", "=": "word_equals",
-             "×": "word_times", "÷": "word_divided_by", "x": "word_x"}
+             "×": "word_times", "÷": "word_divided_by", "x": "word_x",
+             "(": "word_open_bracket", ")": "word_close_bracket"}
 
 
 class MathSpeech:
@@ -78,6 +81,14 @@ class MathSpeech:
         if self.lang.lower().startswith("da") and n < 10 ** 9:
             return danish(n)
         return pronounce_number(n, self.lang)
+
+    def clock(self, text: str) -> str:
+        """14:35 -> "fjorten femogtredive", 9:00 -> "ni", 9:05 -> "ni nul fem"."""
+        h, m = (int(x) for x in text.split(":"))
+        if not m:
+            return self.number(h) + self.line("clock_whole")   # dialog "{h} o'clock"; "{h}" in Danish
+        zero = self.line("clock_zero") + " " if m < 10 else ""
+        return f"{self.number(h)} {zero}{self.number(m)}"
 
     def expression(self, tokens) -> str:
         return " ".join(self.number(t) if isinstance(t, (int, float)) else
@@ -104,6 +115,10 @@ class MathSpeech:
             return self.line(f"choice_{value}")
         if field == "frac":
             return value
+        if field in CLOCK_FIELDS:                # 14:35 -> 14.35 in Danish
+            return value.replace(":", self.line("sign_time"))
+        if field == "kid":
+            return self.line(f"name_{value}")
         if field in ("big", "small", "big1"):
             return self.line(f"symbol_{value}")
         return None
@@ -124,6 +139,10 @@ class MathSpeech:
             return self.line(f"choice_{value}")
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")
+        if field in CLOCK_FIELDS and isinstance(value, str):
+            return self.clock(value)
+        if field == "kid":                      # "n3" -> "Emma"
+            return self.line(f"name_{value}")
         if field == "frac":                      # "3/4" -> "tre fjerdedele"
             return self.line("frac_" + value.replace("/", "_"))
         if field in ("big", "small"):            # "cm" -> "centimeter"

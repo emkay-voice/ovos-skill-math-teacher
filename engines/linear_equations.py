@@ -34,12 +34,18 @@ def written(tokens, divide="÷"):
         prev = tokens[i - 1] if i else None
         if t == "x" and isinstance(prev, int):
             parts[-1] += "x"
-        elif t == "-" and prev in (None, "="):
+        elif t == "(":
+            parts.append("(")
+            glue = True
+            continue
+        elif t == ")":
+            parts[-1] += ")"
+        elif t == "-" and prev in (None, "=", "("):
             parts.append("−")           # a leading minus sticks to what follows
             glue = True
             continue
         elif glue:
-            parts[-1] += str(t)
+            parts[-1] += str(t).replace("-", "−")
         else:
             parts.append({"-": "−", "÷": divide}.get(t, str(t)).replace("-", "−"))
         glue = False
