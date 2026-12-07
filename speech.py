@@ -80,7 +80,9 @@ class MathSpeech:
             if len(decimals) == 2 and decimals[0] != "0" and self.line("decimals_as_number").strip() == "1":
                 digits = self.number(int(decimals))        # Danish "nul komma femogtyve"
             else:
-                digits = " ".join(self.number(int(d)) for d in decimals)
+                # Danish counts the digits after the comma with "et": "nul komma et"
+                one = "et" if self.lang.lower().startswith("da") and self.words else None
+                digits = " ".join(one if d == "1" and one else self.number(int(d)) for d in decimals)
             return f'{self.number(int(whole))} {self.line("word_comma")} {digits}'
         if not self.words:
             return str(n)
@@ -251,8 +253,10 @@ def parse_answer(utterance: str, problem, lang: str, phrases):
     from ovos_teacher_core.skill import default_parse
     if problem is not None and problem.question == "clock_reading":
         return clock_in(utterance, lang)
-    if problem is not None and problem.question in ("fraction_shape", "fraction_simplify", "fraction_add",
-                                                    "fraction_sub", "fraction_add_related"):
+    if problem is not None and (problem.question in ("fraction_shape", "fraction_simplify", "fraction_add",
+                                                     "fraction_sub", "fraction_add_related")
+                                or problem.question.startswith("fraction_") and "/" in str(problem.answer)
+                                or problem.question == "pct_to_frac"):
         return fraction_in(utterance, lang, phrases)
     if problem is not None and problem.kind == ORDER:
         nums = numbers_in(utterance, lang)
@@ -358,4 +362,11 @@ def fraction_in(utterance: str, lang: str, phrases) -> Optional[str]:
     if best:
         return best
     m = FRACTION_TEXT.search(_as_digits(utterance or "", lang))
-    return f"{int(m.group(1))}/{int(m.group(2))}" if m else None
+    if m:
+        return f"{int(m.group(1))}/{int(m.group(2))}"
+    from .homework_read import read                # "ni tolvtedele", "seven twentieths"
+    for tok in read(utterance or "", lang, phrases) or []:
+        if isinstance(tok, tuple) and tok[0] == "frac":
+            return f"{tok[1]}/{tok[2]}"
+    whole = [t for t in read(utterance or "", lang, phrases) or [] if isinstance(t, int)]
+    return str(whole[0]) if len(whole) == 1 else None     # "1": a whole one

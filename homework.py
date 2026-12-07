@@ -161,6 +161,7 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
     "rund 347 af til nærmeste ti", "arealet af et rektangel på 8 gange 5"."""
     # "et rektangel", "a triangle": an article is not the number 1
     plain = re.sub(r"(?<!\w)(en|et|a|an|one)(?!\w)", " ", (text or "").lower())
+    plain = re.sub(r"(\d),(\d)", r"\1.\2", plain)            # 0,35 -> 0.35
     nums = [n for n in numbers_in(_as_digits(plain, lang), lang) if isinstance(n, (int, float))]
     ints = [n for n in nums if isinstance(n, int)]
     for what in ("mean", "median", "mode", "range"):
@@ -175,6 +176,24 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
         if n > to and n % to:
             p = build(engines["rounding"], {"digits": len(str(n)), "to": [to]}, [to, n])
             return _done(engines, "rounding", p, lambda q: to in q["to"] and q["digits"] >= len(str(n)))
+    if _has(text, "hw_percent_of", phrases) and "percent_conversions" in engines:
+        e = engines["percent_conversions"]
+        from .homework_read import read
+        fracs = [t for t in read(text, lang, phrases) or [] if isinstance(t, tuple)]
+        if fracs and 100 % fracs[0][2] == 0 and fracs[0][1] < fracs[0][2]:
+            _, n, d = fracs[0]
+            return _done(engines, "percent_conversions", e.build("frac_to_pct", n, d),
+                         lambda q: "frac_to_pct" in q["forms"] and d in q["dens"])
+        floats = [x for x in nums if isinstance(x, float)]
+        if floats and 0 < floats[0] < 1 and round(floats[0] * 100) == floats[0] * 100:
+            pct = round(floats[0] * 100)
+            g = __import__("math").gcd(pct, 100)
+            return _done(engines, "percent_conversions", e.build("dec_to_pct", pct // g, 100 // g),
+                         lambda q: "dec_to_pct" in q["forms"])
+        if len(ints) >= 2:
+            part, whole = ints[0], ints[1]
+            return _done(engines, "percent_conversions", e.what_percent(part, whole),
+                         lambda q: "what_percent" in q["forms"])
     found = _units(text, lang, ints, engines, phrases)
     if found:
         return found

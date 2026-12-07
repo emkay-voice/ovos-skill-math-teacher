@@ -30,6 +30,7 @@ from .number_line import NumberLine
 from .number_patterns import NumberPatterns
 from .odd_even import OddEven
 from .order_of_operations import OrderOfOperations
+from .percent_conversions import PercentConversions
 from .percentages import Percentages
 from .powers_roots import PowersRoots
 from .primes import Primes
@@ -47,4 +48,4 @@ def all_engines():
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
             WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), Units(), Negatives(),
-            OrderOfOperations(), Percentages(), Charts(), Averages(), Primes(), PowersRoots(), Angles(), AreaPerimeter(), LinearEquations()]
+            OrderOfOperations(), Percentages(), PercentConversions(), Charts(), Averages(), Primes(), PowersRoots(), Angles(), AreaPerimeter(), LinearEquations()]

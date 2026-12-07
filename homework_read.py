@@ -16,7 +16,7 @@ from .speech import DECIMAL_SAID, _as_digits
 
 OPS = {"plus": "+", "minus": "-", "times": "×", "divide": "÷", "equals": "=", "x": "x",
        "open": "(", "close": ")", "of": "of"}
-DENS = range(2, 13)
+DENS = list(range(2, 13)) + [15, 16, 20, 24, 25, 50, 100]
 
 
 def _placeholder(name):

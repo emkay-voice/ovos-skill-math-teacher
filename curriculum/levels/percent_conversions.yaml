@@ -1,0 +1,15 @@
+- id: halves_quarters_tenths
+  grade: g5
+  params: {forms: [frac_to_pct, pct_to_frac], dens: [2, 4, 10]}
+- id: decimals_and_percent
+  grade: g5
+  params: {forms: [dec_to_pct, pct_to_dec, frac_to_dec], dens: [2, 4, 10]}
+- id: all_three_ways
+  grade: g6
+  params: {forms: [frac_to_pct, pct_to_frac, dec_to_pct, pct_to_dec, frac_to_dec], dens: [2, 4, 5, 10, 20, 25]}
+- id: what_percent
+  grade: g6
+  params: {forms: [what_percent], dens: [2, 4, 5, 10]}
+- id: everything
+  grade: g7
+  params: {forms: [frac_to_pct, pct_to_frac, dec_to_pct, pct_to_dec, frac_to_dec, what_percent], dens: [2, 4, 5, 10, 20, 25, 50]}
