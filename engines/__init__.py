@@ -5,16 +5,21 @@ levels in ``curriculum/levels/<id>.yaml`` and its dialogs in ``locale/``.
 """
 from .addition_facts import AdditionFacts
 from .column_addition import ColumnAddition
+from .comparing import Comparing, Ordering
 from .column_subtraction import ColumnSubtraction
 from .division_facts import DivisionFacts
 from .doubles_halves import DoublesHalves
 from .linear_equations import LinearEquations
 from .number_bonds import NumberBonds
+from .number_patterns import NumberPatterns
+from .odd_even import OddEven
 from .place_value import PlaceValue
+from .rounding import Rounding
 from .subtraction_facts import SubtractionFacts
 from .times_tables import TimesTables
 
 
 def all_engines():
-    return [PlaceValue(), AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(),
+    return [PlaceValue(), Comparing(), Ordering(), NumberPatterns(), OddEven(), Rounding(),
+            AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), DivisionFacts(), LinearEquations()]

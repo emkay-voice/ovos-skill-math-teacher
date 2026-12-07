@@ -14,7 +14,7 @@ from ovos_utils import classproperty
 
 from .drawing import PLACES, draw
 from .engines import all_engines
-from .speech import MathSpeech
+from .speech import MathSpeech, parse_answer
 
 
 class MathTeacherSkill(TeacherSkill):
@@ -48,6 +48,10 @@ class MathTeacherSkill(TeacherSkill):
         line = self._word_line(self.lang)
         labels = {p: line(f"label_{p}") for p in PLACES}
         return draw(board, labels)
+
+    def parse_answer(self, utterance, problem, lang):
+        # numbers, a list of numbers (ordering), or a choice (odd or even)
+        return parse_answer(utterance, problem, lang, lambda name: self.voc_list(name, lang=lang))
 
     def write_value(self, value, field, lang):
         return MathSpeech(lang, self._word_line(lang)).write(value, field)

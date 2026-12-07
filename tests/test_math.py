@@ -1,4 +1,5 @@
 """The maths teacher: engines, texts, curriculum – and lessons played through."""
+import os
 import random
 from os.path import dirname, join
 
@@ -12,7 +13,7 @@ from ovos_teacher_core.speech import AnswerReader, Renderer
 from ovos_teacher_core.testing import check_curriculum, check_dialogs, check_engine, check_locale
 
 from ovos_skill_math_teacher.engines import all_engines
-from ovos_skill_math_teacher.speech import MathSpeech
+from ovos_skill_math_teacher.speech import MathSpeech, parse_answer
 
 ROOT = dirname(dirname(__file__))
 LOCALE, CURRICULUM = join(ROOT, "locale"), join(ROOT, "curriculum")
@@ -75,11 +76,29 @@ def test_danish_answers(said, heard):
     assert default_parse(said, None, "da-DK") == heard
 
 
+def phrases(lang, name):
+    path = os.path.join(LOCALE, lang, name + ".voc")
+    return [l.strip() for l in open(path) if l.strip()] if os.path.exists(path) else []
+
+
+def said_answer(lang):
+    """The right answer, said as a child would."""
+    def say(lesson):
+        a = lesson.last_problem.answer
+        if isinstance(a, list):
+            return ", ".join(str(n) for n in a)
+        if isinstance(a, str):
+            return phrases(lang, f"choice_{a}")[0]
+        return str(a)
+    return say
+
+
 def teacher(tmp_path, lang="da-DK", count=4):
     words = Renderer(lang, [LOCALE])
     say = lambda v, f, l: MathSpeech(l, words.line).say(v, f)
-    return Teacher("math", {e.id: e for e in engines()}, Renderer(lang, [LOCALE], say, random.Random(2)),
-                   AnswerReader(lang, default_parse, [LOCALE]), Progress(str(tmp_path / "l.json")),
+    write = lambda v, f, l: MathSpeech(l, words.line).write(v, f)
+    return Teacher("math", {e.id: e for e in engines()}, Renderer(lang, [LOCALE], say, random.Random(2), write),
+                   AnswerReader(lang, lambda u, p, l: parse_answer(u, p, l, lambda n: phrases(l, n)), [LOCALE]), Progress(str(tmp_path / "l.json")),
                    practice_count=count)
 
 
@@ -99,7 +118,7 @@ def test_a_whole_lesson_in_each_language(tmp_path, engine, lang):
     t = teacher(tmp_path, lang)
     learner = t.progress.add("sofie", "g3")
     lesson = Lesson(t, learner, engine)
-    play(lesson, lambda l: str(l.last_problem.answer))
+    play(lesson, said_answer(lang))
     assert lesson.total == 4 and lesson.right == 4
 
 
@@ -157,3 +176,35 @@ def test_carries_go_above_the_next_column():
             if carry:
                 carried.append(i + 1)
         assert p.drawing["states"][-1]["carries"] == carried
+
+
+def test_patterns_choices_and_lists_are_said():
+    da, en = speech("da-DK"), speech("en-US")
+    assert da.say([5, 10, None, 20], "seq") == "fem, ti, hvad, tyve"
+    assert da.write([5, 10, None, 20], "seq") == "5, 10, __, 20"
+    assert en.say("even", "kind") == "even" and da.say("odd", "answer") == "ulige"
+    assert da.say(100, "to") == "hundrede"
+
+
+@pytest.mark.parametrize("said, heard", [("17, 35, 42", [17, 35, 42]), ("sytten femogtredive toogfyrre", [17, 35, 42]),
+                                         ("467 638 668", [467, 638, 668])])
+def test_orders_are_heard(said, heard):
+    from ovos_teacher_core.engine import ORDER, Problem
+    p = Problem(question="ord", data={}, answer=heard, kind=ORDER)
+    assert parse_answer(said, p, "da-DK", lambda n: phrases("da-DK", n)) == heard
+
+
+@pytest.mark.parametrize("lang, said, heard", [("da-DK", "det er ulige", "odd"), ("da-DK", "lige", "even"),
+                                               ("en-US", "it's odd", "odd"), ("en-US", "even", "even")])
+def test_choices_are_heard(lang, said, heard):
+    from ovos_teacher_core.engine import CHOICE, Problem
+    p = Problem(question="oe", data={}, answer="odd", kind=CHOICE, choices=["even", "odd"])
+    assert parse_answer(said, p, lang, lambda n: phrases(lang, n)) == heard
+
+
+def test_a_pattern_is_written_with_a_gap(tmp_path):
+    t = teacher(tmp_path, "da-DK", count=1)
+    turn = Lesson(t, t.progress.add("sofie", "g2"), "number_patterns").start()
+    board = turn.boards[-1]
+    assert "__" in board["title"]
+    assert not any("None" in line for line in [board["title"], *board["lines"]])

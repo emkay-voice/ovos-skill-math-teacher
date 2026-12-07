@@ -1,0 +1,1 @@
+Rounding means finding the nearest whole ten, hundred or thousand. We find the two it lies between, and look at the digit just after: five or more goes up, less goes down.

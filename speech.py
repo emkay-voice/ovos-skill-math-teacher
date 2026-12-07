@@ -20,6 +20,40 @@ from typing import Callable, Optional
 
 from ovos_number_parser import pronounce_number
 
+ONES_DA = ["nul", "en", "to", "tre", "fire", "fem", "seks", "syv", "otte", "ni", "ti", "elleve", "tolv",
+           "tretten", "fjorten", "femten", "seksten", "sytten", "atten", "nitten"]
+TENS_DA = ["", "", "tyve", "tredive", "fyrre", "halvtreds", "tres", "halvfjerds", "firs", "halvfems"]
+
+
+def danish(n: int, leading: bool = True) -> str:
+    """A whole number the way a Danish teacher says it: 1145 "tusind et
+    hundrede og femogfyrre", 5077 "fem tusind og syvoghalvfjerds", 101
+    "hundrede og en". ovos-number-parser drops the "et" and the "og" there."""
+    if n < 20:
+        return ONES_DA[n]
+    if n < 100:
+        t, o = divmod(n, 10)
+        return (ONES_DA[o] + "og" if o else "") + TENS_DA[t]
+    if n < 1000:
+        h, r = divmod(n, 100)
+        head = "hundrede" if h == 1 and leading else ("et" if h == 1 else ONES_DA[h]) + " hundrede"
+        return head + (" og " + danish(r) if r else "")
+    for size, one, many in ((10 ** 6, "en million", "millioner"), (1000, "tusind", "tusind")):
+        if n >= size:
+            top, rest = divmod(n, size)
+            if top == 1:
+                head = one if leading or size > 1000 else "et " + one
+            else:
+                words = danish(top, leading)
+                if words.endswith(" en") or words == "en":
+                    words = words[:-2] + "et"
+                head = f"{words} {many}"
+            if not rest:
+                return head
+            return head + (" og " + danish(rest) if rest < 100 else " " + danish(rest, leading=False))
+    return str(n)
+
+
 OPERATORS = {"+": "word_plus", "-": "word_minus", "=": "word_equals",
              "×": "word_times", "÷": "word_divided_by", "x": "word_x"}
 
@@ -41,6 +75,8 @@ class MathSpeech:
             return f'{self.number(int(whole))} {self.line("word_comma")} {digits}'
         if not self.words:
             return str(n)
+        if self.lang.lower().startswith("da") and n < 10 ** 9:
+            return danish(n)
         return pronounce_number(n, self.lang)
 
     def expression(self, tokens) -> str:
@@ -58,23 +94,67 @@ class MathSpeech:
         if isinstance(value, float):
             return f"{value:.10g}".replace("-", "−").replace(".", self.line("sign_decimal"))
         if isinstance(value, list):
-            if value and all(isinstance(v, int) for v in value):
-                return ", ".join(self.write(v, field) for v in value)
+            if value and all(isinstance(v, int) or v is None for v in value):
+                return ", ".join("__" if v is None else self.write(v, field) for v in value)
             from .engines.linear_equations import written
             return written(value, divide=self.line("sign_divide"))
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")
+        if isinstance(value, str) and field in ("kind", "answer"):
+            return self.line(f"choice_{value}")
         return None
 
     def say(self, value, field: str) -> Optional[str]:
         if isinstance(value, bool):
             return None
+        if field == "to":                       # round to the nearest "ten", "hundred"
+            return self.line(f"unit_{value}")
         if isinstance(value, (int, float)):
             return self.number(value)
         if isinstance(value, list):
-            if value and all(isinstance(v, int) for v in value):
-                return ", ".join(self.number(v) for v in value)
+            if value and all(isinstance(v, int) or v is None for v in value):
+                # a count, or a pattern with a gap: "five, ten, what, twenty"
+                return ", ".join(self.line("word_blank") if v is None else self.number(v) for v in value)
             return self.expression(value)
+        if isinstance(value, str) and field in ("kind", "answer"):
+            return self.line(f"choice_{value}")
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")
         return None
+
+
+def numbers_in(utterance: str, lang: str) -> list:
+    """Every number said: "17, 35, 42", "sytten femogtredive toogfyrre".
+    Commas or digits when the speech-to-text gives them; else one number a
+    word, as Danish and English say most numbers up to a hundred."""
+    import re
+    from ovos_teacher_core.skill import default_parse
+    text = (utterance or "").replace("−", "-")
+    if "," in text:
+        found = [default_parse(part, None, lang) for part in text.split(",")]
+        return [n for n in found if n is not None]
+    digits = re.findall(r"-?\d+(?:[.,]\d+)?", text)
+    if digits:
+        return [int(d) if d.lstrip("-").isdigit() else float(d.replace(",", ".")) for d in digits]
+    found = [default_parse(word, None, lang) for word in text.split()]
+    return [n for n in found if n is not None]
+
+
+def parse_answer(utterance: str, problem, lang: str, phrases):
+    """The answer in what was said. ``phrases(name)`` gives a vocab's phrases
+    (choice_even.voc …) in the language."""
+    import re
+    from ovos_teacher_core.engine import CHOICE, ORDER
+    from ovos_teacher_core.skill import default_parse
+    if problem is not None and problem.kind == ORDER:
+        nums = numbers_in(utterance, lang)
+        return nums or None
+    if problem is not None and problem.kind == CHOICE:
+        text = f" {(utterance or '').lower()} "
+        best, best_len = None, 0
+        for choice in problem.choices:
+            for phrase in phrases(f"choice_{choice}") or []:
+                if re.search(rf"\b{re.escape(phrase.lower())}\b", text) and len(phrase) > best_len:
+                    best, best_len = choice, len(phrase)
+        return best
+    return default_parse(utterance, problem, lang)

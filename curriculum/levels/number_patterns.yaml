@@ -1,0 +1,18 @@
+- id: counting_on
+  grade: k
+  params: {steps: [1], max_start: 15, down: false}
+- id: twos_fives_tens
+  grade: g1
+  params: {steps: [2, 5, 10], max_start: 20, down: false}
+- id: back_and_forth
+  grade: g2
+  params: {steps: [1, 2, 5, 10], max_start: 50, down: true}
+- id: threes_and_fours
+  grade: g2
+  params: {steps: [3, 4], max_start: 30, down: true}
+- id: big_steps
+  grade: g3
+  params: {steps: [25, 50, 100], max_start: 500, down: true}
+- id: any_table
+  grade: g4
+  params: {steps: [6, 7, 8, 9, 11, 12], max_start: 100, down: true, length: 5}

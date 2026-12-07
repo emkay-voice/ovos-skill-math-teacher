@@ -22,6 +22,7 @@ the shared library behind Emkay's teachers.
 - "Teach me ones, tens and hundreds"
 - "Explain column addition to me again" – shown and done together again, whatever level you are on; "… from the start" begins with the easiest
 - "Teach me the times tables"
+- "Is it odd or even?" – "Teach me odd and even", "teach me rounding", "number patterns", "which is bigger"
 - "I want to practise equations"
 - "Give me 10 plus sums"
 - "It's Sofie's turn"
@@ -61,6 +62,11 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 
 | Topic | Levels | Grades |
 |---|---|---|
+| Which is bigger | two numbers, from within 10 to millions – more digits wins, else compare from the left | kindergarten – 4 |
+| Numbers in order | three to five numbers, smallest or biggest first – say them in a row | 1 – 4 |
+| Number patterns | counting on, twos, fives and tens, back and forth, threes and fours, big steps – find the step, fill the gap | kindergarten – 4 |
+| Odd and even | within 20 to big numbers – only the last digit decides | 1 – 3 |
+| Rounding | to the nearest ten, hundred or thousand – between which two, then the five rule | 3 – 6 |
 | Ones, tens and hundreds | what a digit is worth, which digit is where, building a number from its parts – 2 to 6 digits | 1 – 5 |
 | Adding in your head | within 5, within 10, the teens, making ten, within 100 (tens first) – always on a line | pre-school – 2 |
 | Number bonds | to 5, 10, 20, 100 | pre-school – 2 |

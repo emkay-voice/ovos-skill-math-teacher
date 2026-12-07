@@ -1,0 +1,15 @@
+- id: three_within_20
+  grade: g1
+  params: {max: 20, count: 3, order: smallest_first}
+- id: three_within_100
+  grade: g1
+  params: {max: 100, count: 3, order: smallest_first}
+- id: four_within_1000
+  grade: g2
+  params: {max: 1000, count: 4, order: mixed}
+- id: four_within_10000
+  grade: g3
+  params: {max: 10000, count: 4, order: mixed}
+- id: five_big_numbers
+  grade: g4
+  params: {max: 999999, count: 5, order: mixed}

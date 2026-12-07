@@ -1,0 +1,12 @@
+- id: within_20
+  grade: g1
+  params: {max: 20}
+- id: within_100
+  grade: g1
+  params: {max: 100}
+- id: within_1000
+  grade: g2
+  params: {max: 1000}
+- id: big_numbers
+  grade: g3
+  params: {max: 999999}

@@ -1,0 +1,18 @@
+- id: within_10
+  grade: k
+  params: {max: 10, ask: biggest}
+- id: within_20
+  grade: g1
+  params: {max: 20, ask: mixed}
+- id: within_100
+  grade: g1
+  params: {max: 100, ask: mixed}
+- id: within_1000
+  grade: g2
+  params: {max: 1000, ask: mixed}
+- id: within_10000
+  grade: g3
+  params: {max: 10000, ask: mixed}
+- id: big_numbers
+  grade: g4
+  params: {max: 999999, ask: mixed}

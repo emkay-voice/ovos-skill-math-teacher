@@ -16,6 +16,10 @@ p4:
     kind: practical
     activity: activity_more_fewer
 k:
+  - goal: bigger_and_smaller
+    practise: [comparing/within_10]
+  - goal: counting_on
+    practise: [number_patterns/counting_on]
   - goal: adding_within_10
     practise: [addition_facts/within_10]
   - goal: taking_away_within_10
@@ -25,6 +29,12 @@ k:
   - goal: bonds_to_10
     practise: [number_bonds/bonds_to_10, number_bonds/bonds_within_10]
 g1:
+  - goal: comparing_and_ordering
+    practise: [comparing/within_20, comparing/within_100, ordering/three_within_20, ordering/three_within_100]
+  - goal: counting_in_steps
+    practise: [number_patterns/twos_fives_tens]
+  - goal: odd_and_even
+    practise: [odd_even/within_20, odd_even/within_100]
   - goal: tens_and_ones
     practise: [place_value/tens_and_ones, place_value/build_two_digits]
   - goal: adding_within_20
@@ -40,6 +50,10 @@ g1:
   - goal: first_columns
     practise: [column_addition/2_and_1_no_carry]
 g2:
+  - goal: comparing_to_1000
+    practise: [comparing/within_1000, ordering/four_within_1000, odd_even/within_1000]
+  - goal: patterns
+    practise: [number_patterns/back_and_forth, number_patterns/threes_and_fours]
   - goal: hundreds_tens_ones
     practise: [place_value/hundreds]
   - goal: adding_within_100
@@ -60,6 +74,12 @@ g2:
     kind: practical
     activity: activity_shop
 g3:
+  - goal: rounding_to_ten
+    practise: [rounding/two_digits_to_ten, rounding/three_digits_to_ten]
+  - goal: comparing_to_10000
+    practise: [comparing/within_10000, ordering/four_within_10000, odd_even/big_numbers]
+  - goal: big_steps
+    practise: [number_patterns/big_steps]
   - goal: thousands
     practise: [place_value/hundreds_with_zeros, place_value/thousands]
   - goal: column_addition_three_digits
@@ -73,6 +93,12 @@ g3:
   - goal: halves_to_100
     practise: [doubles_halves/halves_to_100]
 g4:
+  - goal: rounding_to_hundred
+    practise: [rounding/to_hundred, rounding/to_ten_or_hundred]
+  - goal: comparing_big_numbers
+    practise: [comparing/big_numbers, ordering/five_big_numbers]
+  - goal: table_patterns
+    practise: [number_patterns/any_table]
   - goal: big_numbers_place_value
     practise: [place_value/big_numbers]
   - goal: all_tables
@@ -84,6 +110,8 @@ g4:
   - goal: division_facts
     practise: [division_facts/by_6_to_9, division_facts/all_tables]
 g5:
+  - goal: rounding_to_thousand
+    practise: [rounding/to_thousand]
   - goal: big_numbers
     practise: [column_addition/5_and_4_mixed]
   - goal: tables_11_12
@@ -91,6 +119,8 @@ g5:
   - goal: big_subtraction
     practise: [column_subtraction/5_and_4_mixed]
 g6:
+  - goal: rounding_big_numbers
+    practise: [rounding/big_numbers]
   - goal: first_equations
     practise: [linear_equations/one_step_add]
 g7:
