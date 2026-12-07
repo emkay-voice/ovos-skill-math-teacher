@@ -1,0 +1,21 @@
+- id: within_5
+  grade: p4
+  params: {max_a: 5, bridge_ten: never, min_b: 1}
+- id: within_10
+  grade: k
+  params: {max_a: 10, bridge_ten: never, min_b: 0}
+- id: teens
+  grade: g1
+  params: {max_a: 20, bridge_ten: never, min_b: 1}
+- id: down_through_ten
+  grade: g1
+  params: {max_a: 20, bridge_ten: always, min_b: 2}
+- id: within_20_mixed
+  grade: g1
+  params: {max_a: 20, bridge_ten: mixed, min_b: 1}
+- id: within_100_no_bridge
+  grade: g2
+  params: {max_a: 100, bridge_ten: never, min_b: 10}
+- id: within_100_mixed
+  grade: g2
+  params: {max_a: 100, bridge_ten: mixed, min_b: 10}

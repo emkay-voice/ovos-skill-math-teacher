@@ -1,0 +1,15 @@
+- id: by_2_5_10
+  grade: g3
+  params: {tables: [2, 5, 10], max_factor: 10}
+- id: by_3_4
+  grade: g3
+  params: {tables: [3, 4], max_factor: 10}
+- id: by_6_to_9
+  grade: g4
+  params: {tables: [6, 7, 8, 9], max_factor: 10}
+- id: all_tables
+  grade: g4
+  params: {tables: [2, 3, 4, 5, 6, 7, 8, 9, 10], max_factor: 10}
+- id: by_11_12
+  grade: g5
+  params: {tables: [11, 12], max_factor: 12}

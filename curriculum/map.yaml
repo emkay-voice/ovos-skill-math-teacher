@@ -8,6 +8,8 @@ p3:
 p4:
   - goal: adding_within_5
     practise: [addition_facts/within_5]
+  - goal: taking_away_within_5
+    practise: [subtraction_facts/within_5]
   - goal: bonds_to_5
     practise: [number_bonds/bonds_to_5]
   - goal: more_and_fewer
@@ -16,6 +18,10 @@ p4:
 k:
   - goal: adding_within_10
     practise: [addition_facts/within_10]
+  - goal: taking_away_within_10
+    practise: [subtraction_facts/within_10]
+  - goal: first_doubles
+    practise: [doubles_halves/doubles_to_5]
   - goal: bonds_to_10
     practise: [number_bonds/bonds_to_10, number_bonds/bonds_within_10]
 g1:
@@ -25,6 +31,12 @@ g1:
     practise: [addition_facts/teens, addition_facts/making_ten, addition_facts/within_20_mixed]
   - goal: bonds_to_20
     practise: [number_bonds/bonds_to_20]
+  - goal: taking_away_within_20
+    practise: [subtraction_facts/teens, subtraction_facts/down_through_ten, subtraction_facts/within_20_mixed]
+  - goal: doubles_and_halves_to_20
+    practise: [doubles_halves/doubles_to_10, doubles_halves/halves_to_20]
+  - goal: first_column_subtraction
+    practise: [column_subtraction/2_and_1_no_borrow]
   - goal: first_columns
     practise: [column_addition/2_and_1_no_carry]
 g2:
@@ -38,6 +50,12 @@ g2:
     practise: [column_addition/2_and_2_no_carry, column_addition/2_and_2_carry]
   - goal: tables_2_5_10
     practise: [times_tables/tables_2_5_10]
+  - goal: taking_away_within_100
+    practise: [subtraction_facts/within_100_no_bridge, subtraction_facts/within_100_mixed]
+  - goal: column_subtraction_two_digits
+    practise: [column_subtraction/2_and_2_no_borrow, column_subtraction/2_and_2_borrow]
+  - goal: doubles_and_halves
+    practise: [doubles_halves/doubles_halves_to_20, doubles_halves/doubles_to_100]
   - goal: money_in_a_shop
     kind: practical
     activity: activity_shop
@@ -48,6 +66,12 @@ g3:
     practise: [column_addition/3_and_2_mixed, column_addition/3_and_3_carry]
   - goal: tables_3_4_6_9
     practise: [times_tables/tables_3_4, times_tables/tables_2_to_5, times_tables/tables_6_9]
+  - goal: column_subtraction_three_digits
+    practise: [column_subtraction/3_and_2_mixed, column_subtraction/3_and_3_borrow]
+  - goal: first_division
+    practise: [division_facts/by_2_5_10, division_facts/by_3_4]
+  - goal: halves_to_100
+    practise: [doubles_halves/halves_to_100]
 g4:
   - goal: big_numbers_place_value
     practise: [place_value/big_numbers]
@@ -55,11 +79,17 @@ g4:
     practise: [times_tables/tables_7_8, times_tables/all_tables, times_tables/missing_factor]
   - goal: column_addition_four_digits
     practise: [column_addition/4_and_4_mixed]
+  - goal: column_subtraction_four_digits
+    practise: [column_subtraction/4_and_3_mixed]
+  - goal: division_facts
+    practise: [division_facts/by_6_to_9, division_facts/all_tables]
 g5:
   - goal: big_numbers
     practise: [column_addition/5_and_4_mixed]
   - goal: tables_11_12
-    practise: [times_tables/tables_11_12]
+    practise: [times_tables/tables_11_12, division_facts/by_11_12]
+  - goal: big_subtraction
+    practise: [column_subtraction/5_and_4_mixed]
 g6:
   - goal: first_equations
     practise: [linear_equations/one_step_add]

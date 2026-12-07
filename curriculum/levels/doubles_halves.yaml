@@ -1,0 +1,18 @@
+- id: doubles_to_5
+  grade: k
+  params: {max: 5, kind: double}
+- id: doubles_to_10
+  grade: g1
+  params: {max: 10, kind: double}
+- id: halves_to_20
+  grade: g1
+  params: {max: 20, kind: half}
+- id: doubles_halves_to_20
+  grade: g2
+  params: {max: 20, kind: mixed}
+- id: doubles_to_100
+  grade: g2
+  params: {max: 100, kind: double}
+- id: halves_to_100
+  grade: g3
+  params: {max: 100, kind: half}

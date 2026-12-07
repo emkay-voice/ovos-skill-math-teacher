@@ -62,7 +62,7 @@ class MathSpeech:
                 return ", ".join(self.write(v, field) for v in value)
             from .engines.linear_equations import written
             return written(value, divide=self.line("sign_divide"))
-        if field == "place":
+        if field in ("place", "next_place"):
             return self.line(f"place_{value}")
         return None
 
@@ -75,6 +75,6 @@ class MathSpeech:
             if value and all(isinstance(v, int) for v in value):
                 return ", ".join(self.number(v) for v in value)
             return self.expression(value)
-        if field == "place":
+        if field in ("place", "next_place"):
             return self.line(f"place_{value}")
         return None

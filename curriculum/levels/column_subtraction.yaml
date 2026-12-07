@@ -1,0 +1,21 @@
+- id: 2_and_1_no_borrow
+  grade: g1
+  params: {digits_a: 2, digits_b: 1, borrowing: never}
+- id: 2_and_2_no_borrow
+  grade: g2
+  params: {digits_a: 2, digits_b: 2, borrowing: never}
+- id: 2_and_2_borrow
+  grade: g2
+  params: {digits_a: 2, digits_b: 2, borrowing: always}
+- id: 3_and_2_mixed
+  grade: g3
+  params: {digits_a: 3, digits_b: 2, borrowing: mixed}
+- id: 3_and_3_borrow
+  grade: g3
+  params: {digits_a: 3, digits_b: 3, borrowing: always}
+- id: 4_and_3_mixed
+  grade: g4
+  params: {digits_a: 4, digits_b: 3, borrowing: mixed}
+- id: 5_and_4_mixed
+  grade: g5
+  params: {digits_a: 5, digits_b: 4, borrowing: mixed}

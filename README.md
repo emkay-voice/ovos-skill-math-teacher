@@ -18,7 +18,7 @@ the shared library behind Emkay's teachers.
 ## Examples
 
 - "Teach me maths"
-- "Teach me plus" – in your head or set out in columns? It asks, or picks by grade
+- "Teach me plus" or "teach me minus" – in your head or set out in columns? It asks, or picks by grade
 - "Teach me ones, tens and hundreds"
 - "Explain column addition to me again" – shown and done together again, whatever level you are on; "… from the start" begins with the easiest
 - "Teach me the times tables"
@@ -64,7 +64,11 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Ones, tens and hundreds | what a digit is worth, which digit is where, building a number from its parts – 2 to 6 digits | 1 – 5 |
 | Adding in your head | within 5, within 10, the teens, making ten, within 100 (tens first) – always on a line | pre-school – 2 |
 | Number bonds | to 5, 10, 20, 100 | pre-school – 2 |
+| Taking away in your head | within 5, 10, 20 (down through ten), 100 (tens first) – always on a line | pre-school – 2 |
+| Doubles and halves | to 5, 10, 20, 100 | kindergarten – 3 |
 | Column addition | 2 to 5 digits, carrying never / mixed / always – always set out, ones first | 1 – 5 |
+| Column subtraction | 2 to 5 digits, borrowing never / mixed / always – the lending digit crossed out, one less above it, a small 1 in front of the digit that borrowed | 1 – 5 |
+| Division | from the times tables: 2, 5, 10 → 3, 4 → 6 to 9 → 11, 12 | 3 – 5 |
 | Times tables | 2, 5, 10 → 3, 4 → 6, 9 → 7, 8 → all → the missing factor → 11, 12 | 2 – 5 |
 | Equations | one step, two steps, with negatives, x on both sides | 6 – 9 |
 

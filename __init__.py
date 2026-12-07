@@ -20,7 +20,8 @@ from .speech import MathSpeech
 class MathTeacherSkill(TeacherSkill):
     teacher_id = "math"
     # "teach me plus": in your head (on a line) or set out in columns
-    topic_groups = {"plus": ["addition_facts", "column_addition"]}
+    topic_groups = {"plus": ["addition_facts", "column_addition"],
+                    "minus": ["subtraction_facts", "column_subtraction"]}
 
     @classproperty
     def runtime_requirements(self):

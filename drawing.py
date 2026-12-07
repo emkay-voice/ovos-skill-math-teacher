@@ -149,6 +149,19 @@ def columns_svg(board: dict, labels: dict = None, width: int = 960, height: int 
         for col, ch in enumerate(reversed(r)):
             out.append(f'<text x="{x_of(col)}" y="{y}" {FONT} font-size="{size}" fill="{plain.TEXT}" '
                        f'text-anchor="middle">{ch}</text>')
+    # borrowing (minus): the lending digit crossed out with one less above it,
+    # and a small 1 in front of the digit that borrowed
+    y_top = y_rows[0]
+    for col, new_digit in (st.get("tops") or {}).items():
+        col = int(col)
+        x = x_of(col)
+        out.append(f'<line x1="{x - cell * 0.28}" y1="{y_top - size * 0.15}" x2="{x + cell * 0.28}" '
+                   f'y2="{y_top - size * 0.55}" stroke="{plain.AMBER}" stroke-width="5" stroke-linecap="round"/>')
+        out.append(f'<text x="{x}" y="{y_carry}" {FONT} font-size="38" fill="{plain.AMBER}" '
+                   f'text-anchor="middle">{new_digit}</text>')
+    for col in st.get("tens_added") or []:
+        out.append(f'<text x="{x_of(col) - cell * 0.42}" y="{y_top - size * 0.45}" {FONT} font-size="30" '
+                   f'fill="{plain.AMBER}" text-anchor="middle">1</text>')
     out.append(f'<text x="{x_of(ncols)}" y="{y_rows[-1]}" {FONT} font-size="{size}" fill="{plain.TEXT}" '
                f'text-anchor="middle">{escape(d.get("sign", "+"))}</text>')
     out.append(f'<line x1="{x_of(ncols) - cell / 2}" y1="{y_line}" x2="{right}" y2="{y_line}" '
