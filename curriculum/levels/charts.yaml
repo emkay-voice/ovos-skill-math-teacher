@@ -1,0 +1,15 @@
+- id: read_ones
+  grade: g2
+  params: {forms: [read], scale: 1, bars: 4}
+- id: most_and_least
+  grade: g2
+  params: {forms: [read, most, least], scale: 1, bars: 4}
+- id: read_twos
+  grade: g3
+  params: {forms: [read, most, least, difference], scale: 2, bars: 4}
+- id: read_fives
+  grade: g4
+  params: {forms: [read, difference, total], scale: 5, bars: 5}
+- id: read_tens
+  grade: g5
+  params: {forms: [read, most, least, difference, total], scale: 10, bars: 5}

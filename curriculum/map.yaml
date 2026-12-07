@@ -111,6 +111,8 @@ g2:
     practise: [clock_reading/quarters, clock_reading/five_minutes]
   - goal: fractions_of_shapes
     practise: [fraction_shapes/unit_fractions, fraction_shapes/several_parts]
+  - goal: reading_charts
+    practise: [charts/read_ones, charts/most_and_least]
 g3:
   - goal: rounding_to_ten
     practise: [rounding/two_digits_to_ten, rounding/three_digits_to_ten]
@@ -152,6 +154,8 @@ g3:
     practise: [long_multiplication/two_digits_no_carry, long_multiplication/two_digits]
   - goal: fractions_up_to_tenths
     practise: [fraction_shapes/up_to_tenths]
+  - goal: charts_counting_by_twos
+    practise: [charts/read_twos]
   - goal: right_angles
     practise: [angles/acute_right_obtuse]
   - goal: division_set_out
@@ -207,6 +211,8 @@ g4:
     practise: [fraction_ops/equivalent, fraction_ops/add_and_subtract_same]
   - goal: kinds_of_angles
     practise: [angles/all_kinds]
+  - goal: charts_counting_by_fives
+    practise: [charts/read_fives]
   - goal: angles_on_a_line
     practise: [angles/on_a_line]
 g5:
@@ -250,6 +256,8 @@ g5:
     practise: [fraction_ops/simplify, fraction_ops/add_related]
   - goal: angles_round_a_point_and_in_triangles
     practise: [angles/round_a_point, angles/in_a_triangle]
+  - goal: charts_counting_by_tens
+    practise: [charts/read_tens]
 g6:
   - goal: rounding_big_numbers
     practise: [rounding/big_numbers]

@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -564,6 +564,65 @@ def angle_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+def bar_chart_svg(board: dict, labels: dict = None, width: int = 960, height: int = 600) -> str:
+    """A bar chart as in a school book: the numbers up the side with a line
+    for each step, the bars with their names under them. The bars asked
+    about are lit up; when it is worked out, a dashed line goes from the top
+    of the bar across to the numbers."""
+    labels = labels or {}
+    d = board["drawing"]
+    items, values, scale = d["items"], d["values"], d["scale"]
+    states = d.get("states") or []
+    ask, at = board.get("ask_step"), board.get("step", -1)
+    idx = ask - 1 if ask is not None else at
+    reveal = states[idx].get("reveal") if 0 <= idx < len(states) else idx >= len(states)
+    focus = set(d.get("focus") or [])
+    if reveal and d.get("answer_item"):
+        focus = {d["answer_item"]}
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    x0, y0, w, h = 95, 480, 565, 410                 # the axes' corner, the plot's size
+    top = 10 * scale
+    y_of = lambda v: y0 - h * v / top
+    for k in range(11):
+        v, y = k * scale, y_of(k * scale)
+        out.append(f'<line x1="{x0}" y1="{y:.1f}" x2="{x0 + w}" y2="{y:.1f}" stroke="{plain.LINE}" stroke-width="2"/>')
+        out.append(f'<text x="{x0 - 14}" y="{y + 9:.1f}" {FONT} font-size="26" fill="{plain.TEXT}" '
+                   f'text-anchor="end">{v}</text>')
+    slot = w / len(items)
+    bw = slot * 0.6
+    names = [labels.get(f"choice_{item}") or item for item in items]
+    fit = slot * 1.45 / max(len(n) for n in names)
+    fs = max(18, min(24, int(fit)))
+    stagger = fit < 18                                # long names: every other one a line lower
+    for i, (item, v) in enumerate(zip(items, values)):
+        x = x0 + slot * i + (slot - bw) / 2
+        lit = item in focus
+        fill = plain.AMBER if lit else plain.ACCENT
+        out.append(f'<rect x="{x:.1f}" y="{y_of(v):.1f}" width="{bw:.1f}" height="{y0 - y_of(v):.1f}" '
+                   f'fill="{fill}" fill-opacity="{1 if lit or not focus else 0.55}" rx="4"/>')
+        name = names[i]
+        ny = y0 + 36 + (28 if stagger and i % 2 else 0)
+        out.append(f'<text x="{x + bw / 2:.1f}" y="{ny}" {TEXT_FONT} font-size="{fs}" font-weight="bold" '
+                   f'fill="{plain.TEXT}" text-anchor="middle">{escape(name)}</text>')
+        if reveal and lit:
+            out.append(f'<line x1="{x0}" y1="{y_of(v):.1f}" x2="{x:.1f}" y2="{y_of(v):.1f}" stroke="{plain.AMBER}" '
+                       f'stroke-width="4" stroke-dasharray="10 8"/>')
+    out.append(f'<path d="M {x0} {y0 - h - 20} L {x0} {y0} L {x0 + w + 10} {y0}" fill="none" '
+               f'stroke="{plain.TEXT}" stroke-width="5"/>')
+    current = board.get("current") or ((board.get("lines") or [""])[-1])
+    tone = plain.AMBER if board.get("asking") else plain.ACCENT
+    y = 240
+    for part in wrap(current or "", 13)[:6]:
+        out.append(f'<text x="{810}" y="{y}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{tone}" '
+                   f'text-anchor="middle">{escape(part)}</text>')
+        y += 42
+    out.append("</svg>")
+    return "".join(out)
+
+
 def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
     """847 : 7 = 121 written as by hand: the answer digit by digit after the
     equals sign, what is left over small in front of the next digit, the
@@ -694,4 +753,6 @@ def draw(board: dict, labels: dict = None) -> str:
         return division_svg(board)
     if kind == "angle":
         return angle_svg(board)
+    if kind == "bar_chart":
+        return bar_chart_svg(board, labels)
     return columns_svg(board, labels)

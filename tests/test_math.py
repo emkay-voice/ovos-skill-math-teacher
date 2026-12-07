@@ -328,3 +328,15 @@ def test_kinds_of_angles_are_heard(lang, said, kind):
     p = Problem(question="angle_name", data={}, answer=kind, kind=CHOICE,
                 choices=["acute", "right", "obtuse", "straight", "reflex"])
     assert parse_answer(said, p, lang, lambda n: phrases(lang, n)) == kind
+
+
+def test_a_bar_chart_is_drawn_with_the_names_in_the_language(tmp_path):
+    from ovos_skill_math_teacher.drawing import draw
+    from ovos_skill_math_teacher.engines.charts import ITEMS
+    t = teacher(tmp_path, "da-DK", count=1)
+    turn = Lesson(t, t.progress.add("sofie", "g4"), "charts").start()
+    labels = {f"choice_{i}": phrases("da-DK", f"choice_{i}")[0] for i in ITEMS}
+    svgs = [draw(b, labels) for b in turn.boards if (b.get("drawing") or {}).get("kind") == "bar_chart"]
+    assert svgs and any(name in svgs[0] for name in ("æbler", "hunde", "fodbold", "katte", "bananer", "svømning",
+                                                     "pærer", "kaniner", "håndbold", "appelsiner", "fisk", "dans",
+                                                     "blommer", "hamstere", "ridning"))

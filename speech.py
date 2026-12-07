@@ -142,7 +142,7 @@ class MathSpeech:
             return written(value, divide=self.line("sign_divide"))
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")
-        if isinstance(value, str) and field in ("kind", "answer"):
+        if isinstance(value, str) and field in ("kind", "answer", "item", "item2"):
             return self.line(f"choice_{value}")
         if field == "frac":
             return value
@@ -175,7 +175,7 @@ class MathSpeech:
                 said = [self.number(v) for v in value]
                 return ", ".join(said[:-1]) + f' {self.line("word_and")} ' + said[-1]
             return self.expression(value)
-        if isinstance(value, str) and field in ("kind", "answer"):
+        if isinstance(value, str) and field in ("kind", "answer", "item", "item2"):
             return self.line(f"choice_{value}")
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")
@@ -183,6 +183,8 @@ class MathSpeech:
             return self.clock(value)
         if field == "time":                      # "3:15" -> "kvart over tre"
             return self.clock_words(value)
+        if field == "theme":                    # "fruit" -> "frugt" (yndlingsfrugt)
+            return self.line(f"theme_{value}")
         if field == "kid":                      # "n3" -> "Emma"
             return self.line(f"name_{value}")
         if field == "frac":                      # "3/4" -> "tre fjerdedele"

@@ -14,6 +14,7 @@ from ovos_utils import classproperty
 
 from .drawing import PLACES, draw
 from .engines import all_engines
+from .engines.charts import ITEMS as CHART_ITEMS
 from . import homework
 from .speech import MathSpeech, parse_answer
 
@@ -49,6 +50,7 @@ class MathTeacherSkill(TeacherSkill):
         # the places' short names over the columns (E, T, H)
         line = self._word_line(self.lang)
         labels = {p: line(f"label_{p}") for p in PLACES}
+        labels.update({f"choice_{i}": line(f"choice_{i}") for i in CHART_ITEMS})    # under the bars of a chart
         return draw(board, labels)
 
     def homework_problem(self, utterance):
