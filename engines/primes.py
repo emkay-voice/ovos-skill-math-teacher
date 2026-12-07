@@ -34,6 +34,17 @@ class Primes(Engine):
             if rng.random() < 0.5 and not prime:
                 continue
             break
+        return self.build(n)
+
+    def for_values(self, n):
+        """Is the number the learner said a prime?"""
+        if not isinstance(n, int) or not 2 <= n < 961:
+            return None
+        return self.build(n)
+
+    def build(self, n):
+        d = smallest_factor(n)
+        prime = d is None
         tried = [p for p in SMALL_PRIMES if p * p <= n]
         limit = next(p for p in SMALL_PRIMES if p * p > n)
         data = {"n": n, "tried": tried or [n], "limit": limit}

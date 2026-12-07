@@ -3,3 +3,9 @@ hvordan regner (man|jeg) {problem}
 hvordan løser (man|jeg) {problem}
 lektiehjælp (til|med|i) {problem}
 (forklar|vis mig) hvordan man regner {problem}
+løs (ligningen|) {problem}
+hvad (er|giver) {problem} (plus|minus|gange|divideret med) {other}
+er {problem} et primtal
+hvad er (gennemsnittet|middeltallet|medianen|typetallet|variationsbredden|arealet|omkredsen) af {problem}
+(rund|afrund) {problem} (af|) til nærmeste (tier|ti|hundrede|tusind|tusinde)
+hvordan finder man (gennemsnittet|medianen|arealet|omkredsen) af {problem}

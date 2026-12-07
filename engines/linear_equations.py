@@ -90,6 +90,19 @@ class LinearEquations(Engine):
             a = rng.randint(c + 1, params["max_coef"])
             b = num(1, 20)
         d = a * x + b - c * x
+        return self.build(a, b, c, d)
+
+    def for_values(self, a, b, c, d):
+        """The problem a·x + b = c·x + d as the learner said it – homework
+        help. None when x is not a whole number."""
+        if a == c or (d - b) % (a - c):
+            return None
+        if a < c:                                       # x on the right: turn it round
+            a, b, c, d = c, d, a, b
+        return self.build(a, b, c, d)
+
+    def build(self, a, b, c, d):
+        x = (d - b) // (a - c)
         eq = equation(a, b, c, d)
         steps, cur_a, cur_d = [], a, d
         if c:

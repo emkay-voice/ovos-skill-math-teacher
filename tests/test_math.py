@@ -251,6 +251,29 @@ def _phrases(lang):
     ("da-DK", "hvordan regner man 347 gange 6", "long_multiplication", 2082),
     ("da-DK", "hvordan regner man 847 divideret med 7", "short_division", 121),
     ("da-DK", "hvordan regner man 47 gange 23", "long_multiplication", 1081),
+    ("da-DK", "hvordan løser man 3x plus 5 er lig med 20", "linear_equations", 5),
+    ("da-DK", "tre x plus fem lig med tyve", "linear_equations", 5),
+    ("da-DK", "2x + 3 = x + 9", "linear_equations", 6),
+    ("en-US", "how do I solve 5x - 3 = 2x + 9", "linear_equations", 4),
+    ("da-DK", "hvad er to tredjedele plus en sjettedel", "fraction_ops", "5/6"),
+    ("da-DK", "hvad er 3/4 minus 1/3", "fraction_ops", "5/12"),
+    ("en-US", "what is a half plus a quarter", "fraction_ops", "3/4"),
+    ("da-DK", "hvad er 3,5 plus 1,25", "decimals", 4.75),
+    ("da-DK", "hvad er tre komma fem plus en komma to fem", "decimals", 4.75),
+    ("da-DK", "hvad er 4,7 gange 10", "decimals", 47),
+    ("da-DK", "hvordan regner man 3 plus 4 gange 2", "order_of_operations", 11),
+    ("da-DK", "parentes 4 plus 6 slut parentes gange 3", "order_of_operations", 30),
+    ("da-DK", "hvad er 2/3 af 12", "fractions_of_amounts", 8),
+    ("da-DK", "hvad er gennemsnittet af 4, 8 og 12", "averages", 8),
+    ("da-DK", "hvad er medianen af 3, 9, 4 og 7", "averages", 5.5),
+    ("en-US", "what is the average of 3, 5 and 10", "averages", 6),
+    ("da-DK", "er 91 et primtal", "primes", "no"),
+    ("en-US", "is 97 a prime number", "primes", "yes"),
+    ("da-DK", "rund 347 af til nærmeste ti", "rounding", 350),
+    ("da-DK", "hvad er arealet af et rektangel på 8 gange 5 centimeter", "area_perimeter", 40),
+    ("da-DK", "hvad er omkredsen af et rektangel der er 8 og 5 meter", "area_perimeter", 26),
+    ("da-DK", "arealet af en trekant med grundlinje 6 og højde 4", "area_perimeter", 12),
+    ("da-DK", "et rektangel har arealet 24 og den ene side er 6 hvor lang er den anden side", "area_perimeter", 4),
     ("da-DK", "hvad er 7 i anden", "powers_roots", 49),
     ("da-DK", "hvordan finder man kvadratroden af 144", "powers_roots", 12),
     ("en-US", "how do i work out 4 cubed", "powers_roots", 64),
@@ -354,3 +377,21 @@ def test_area_is_drawn_to_scale_and_said_with_its_unit(tmp_path):
     assert any("centimeter" in l or " meter" in l for l in turn.lines)
     svgs = [draw(b, {}) for b in turn.boards if (b.get("drawing") or {}).get("kind") == "rect"]
     assert svgs and any(" cm</text>" in s or " m</text>" in s for s in svgs)
+
+
+@pytest.mark.parametrize("lang, said, concept", [
+    ("da-DK", "hvad er en nævner", "denominator"), ("da-DK", "hvad betyder fællesnævner", "common_denominator"),
+    ("da-DK", "hvad er et primtal", "prime"), ("da-DK", "hvad er mente", "carry"),
+    ("da-DK", "forklar mig hvad en ret vinkel er", "right_angle"), ("en-US", "what is the median", "median"),
+    ("en-US", "what does denominator mean", "denominator")])
+def test_words_are_explained(lang, said, concept):
+    from ovos_skill_math_teacher import concepts
+    found = concepts.find(said, _phrases(lang))
+    assert found and found[0] == concept and found[1] in {e.id for e in engines()}
+
+
+def test_every_word_has_its_explanation():
+    from ovos_skill_math_teacher.concepts import CONCEPTS
+    for lang in ("da-DK", "en-US"):
+        for name in CONCEPTS:
+            assert phrases(lang, f"concept_{name}"), f"{lang}: concept_{name}"

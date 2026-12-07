@@ -156,11 +156,24 @@ class MathSpeech:
             return self.line(f"symbol_{value}")
         return None
 
+    def fraction(self, value: str) -> str:
+        """ "3/4" -> "tre fjerdedele", "9/12" -> "ni tolvtedele", "5/16" -> "fem over seksten"."""
+        n, d = (int(x) for x in value.split("/"))
+        try:
+            return self.line(f"frac_{n}_{d}")
+        except KeyError:
+            pass
+        try:
+            word = self.line(f"den_word_{d}" if n == 1 else f"den_words_{d}")
+            return f"{self.line('frac_one') if n == 1 else self.number(n)} {word}"
+        except KeyError:
+            return f"{self.number(n)} {self.line('frac_over')} {self.number(d)}"
+
     def say(self, value, field: str) -> Optional[str]:
         if isinstance(value, bool):
             return None
         if isinstance(value, str) and FRAC_VALUE.fullmatch(value):    # "3/4" -> "tre fjerdedele"
-            return self.line("frac_" + value.replace("/", "_"))
+            return self.fraction(value)
         if isinstance(value, str) and TIME.fullmatch(value) and field not in CLOCK_FIELDS:   # on the clock face: "kvart over tre"
             return self.clock_words(value)
         if field in ("h", "next_h") and value == 1:      # hours on the clock: Danish "klokken et"
@@ -196,7 +209,7 @@ class MathSpeech:
         if field == "kid":                      # "n3" -> "Emma"
             return self.line(f"name_{value}")
         if field == "frac":                      # "3/4" -> "tre fjerdedele"
-            return self.line("frac_" + value.replace("/", "_"))
+            return self.fraction(value)
         if field in ("big", "small"):            # "cm" -> "centimeter"
             return self.line(f"measure_{value}")
         if field == "big1":                      # "m" -> "en meter"

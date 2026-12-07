@@ -55,6 +55,31 @@ class Decimals(Engine):
                 continue
             if a != int(a) or b != int(b):
                 break
+        return self.build(a, op, b)
+
+    def for_values(self, a, op, b):
+        """Homework help: 3,5 + 1,75, 4,2 − 1,35, 4,7 × 10, 36 : 100."""
+        if op in ("×", ":") and b in (10, 100, 1000):
+            return self.build_move(a, "×10" if op == "×" else ":10", b)
+        if op in ("×", ":") and a in (10, 100, 1000):
+            return self.build_move(b, "×10", a) if op == "×" else None
+        if op not in ("+", "-") or (op == "-" and a < b):
+            return None
+        return self.build(_r(a), op, _r(b))
+
+    def build_move(self, a, op, f):
+        moves = len(str(f)) - 1
+        ans = _r(a * f) if op == "×10" else _r(a / f)
+        data = {"a": a, "f": f, "moves": moves, "answer": ans}
+        key = "dc_times" if op == "×10" else "dc_divide"
+        q = "decimals_times" if op == "×10" else "decimals_divide"
+        sign = "×" if op == "×10" else ":"
+        p = Problem(question=q, data=data, answer=ans, display=f"{a:g} {sign} {f} = ?",
+                    steps=[Step(key, data, ask=ans, ask_key=key)], hints=[Step("hint_dc_move", data)])
+        p.add_mistake(_r(a / f) if op == "×10" else _r(a * f), "comma_wrong_way")
+        return p
+
+    def build(self, a, op, b):
         places = max(_places(a), _places(b))
         ai, bi = round(a * 10 ** places), round(b * 10 ** places)
         si = ai + bi if op == "+" else ai - bi

@@ -13,6 +13,7 @@ from ovos_utils.process_utils import RuntimeRequirements
 from ovos_utils import classproperty
 
 from .drawing import PLACES, draw
+from . import concepts
 from .engines import all_engines
 from .engines.charts import ITEMS as CHART_ITEMS
 from . import homework
@@ -56,6 +57,10 @@ class MathTeacherSkill(TeacherSkill):
     def homework_problem(self, utterance):
         # "hjælp mig med 47 plus 38": the engine that teaches it, with those numbers
         return homework.find(utterance, self.lang, self.engines, lambda name: self.voc_list(name, lang=self.lang))
+
+    def concept(self, utterance):
+        # "hvad er en nævner": the word explained, and an example from its topic
+        return concepts.find(utterance, lambda name: self.voc_list(name, lang=self.lang))
 
     def parse_answer(self, utterance, problem, lang):
         # numbers, a list of numbers (ordering), or a choice (odd or even)

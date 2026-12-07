@@ -62,22 +62,54 @@ class OrderOfOperations(Engine):
         p.add_mistake(left_to_right(t), "left_to_right")
         return p
 
+    def for_tokens(self, tokens):
+        """The worked steps of an expression the learner said – homework help:
+        [3, "+", 4, "×", "(", 6, "-", 2, ")"]. None if it can't be done in whole
+        numbers (a division that doesn't go)."""
+        try:
+            steps, now = self._steps(list(tokens))
+        except (ValueError, IndexError, ZeroDivisionError, TypeError):
+            return None
+        if len(now) != 1 or not steps:
+            return None
+        ans = now[0]
+        data = {"expr": list(tokens), "answer": ans}
+        p = Problem(question="order_of_operations", data=data, answer=ans,
+                    display=" ".join(str(x) for x in tokens).replace("( ", "(").replace(" )", ")").replace("-", "−"),
+                    steps=steps, hints=[Step("hint_oo", data)])
+        p.add_mistake(left_to_right(list(tokens)), "left_to_right")
+        return p
+
+    @staticmethod
+    def _one(t, lo, hi):
+        """Work out one operation between lo and hi (no brackets in there):
+        times and divide first, then from the left. Returns (part, value, i)."""
+        ops = [i for i in range(lo + 1, hi, 2) if t[i] in ("×", "÷")]
+        i = ops[0] if ops else lo + 1
+        part = t[i - 1:i + 2]
+        if part[1] == "÷" and (part[2] == 0 or part[0] % part[2]):
+            raise ValueError("does not go")
+        return part, calc(*part), i, bool(ops)
+
     def _steps(self, tokens):
         steps, t = [], list(tokens)
         while len(t) > 1:
             if "(" in t:
-                i = t.index("(")
-                part = t[i + 1:i + 4]
-                value = calc(*part)
-                t = t[:i] + [value] + t[i + 5:]
+                # the innermost brackets: the last "(" and the ")" after it
+                i = max(k for k, x in enumerate(t) if x == "(")
+                j = t.index(")", i)
+                if j - i == 2:                                 # (7): the brackets just go
+                    t = t[:i] + [t[i + 1]] + t[j + 1:]
+                    continue
+                part, value, k, _ = self._one(t, i + 1, j)
+                t = t[:k - 1] + [value] + t[k + 2:]
+                if t[i + 2] == ")":                            # the brackets are done
+                    t = t[:i] + [t[i + 1]] + t[i + 3:]
                 key = "oo_brackets" if len(t) > 1 else "oo_last"
             else:
-                ops = [i for i in range(1, len(t), 2) if t[i] in ("×", "÷")]
-                i = ops[0] if ops else 1
-                part = t[i - 1:i + 2]
-                value = calc(*part)
+                part, value, i, first = self._one(t, 0, len(t))
                 t = t[:i - 1] + [value] + t[i + 2:]
-                key = "oo_last" if len(t) == 1 else "oo_times_first" if ops else "oo_left_to_right"
+                key = "oo_last" if len(t) == 1 else "oo_times_first" if first else "oo_left_to_right"
             data = {"part": part, "value": value, "now": list(t)}
             steps.append(Step(key, data, ask=value, ask_key=key))
         return steps, t

@@ -11,7 +11,7 @@ building a problem, and homework help needs nothing extra in them.
 import re
 from typing import Callable, List, Optional, Tuple
 
-from .speech import numbers_in
+from .speech import _as_digits, numbers_in
 
 OPERATORS = ("percent", "plus", "minus", "times", "divide")   # vocab: op_<name>.voc
 SYMBOLS = {"+": "plus", "-": "minus", "−": "minus", "×": "times", "*": "times", "x": "times",
@@ -133,8 +133,112 @@ def _power_tries(form, n):
     return []
 
 
+def _has(text: str, name: str, phrases) -> bool:
+    low = f" {(text or '').lower()} "
+    return any(re.search(rf"(?<!\w){re.escape(p.lower())}(?!\w)", low) for p in phrases(name) or [] if p.strip())
+
+
+def _done(engines, eid, problem, fits):
+    if problem is None:
+        return None
+    problem.engine, problem.level = eid, _level(engines[eid], fits)
+    return eid, problem
+
+
+def find_by_words(text: str, lang: str, engines: dict, phrases):
+    """Problems told in words: "gennemsnittet af 4, 8 og 12", "er 91 et primtal",
+    "rund 347 af til nærmeste ti", "arealet af et rektangel på 8 gange 5"."""
+    # "et rektangel", "a triangle": an article is not the number 1
+    plain = re.sub(r"(?<!\w)(en|et|a|an|one)(?!\w)", " ", (text or "").lower())
+    nums = [n for n in numbers_in(_as_digits(plain, lang), lang) if isinstance(n, (int, float))]
+    ints = [n for n in nums if isinstance(n, int)]
+    for what in ("mean", "median", "mode", "range"):
+        if _has(text, f"hw_{what}", phrases) and "averages" in engines and len(ints) >= 2:
+            return _done(engines, "averages", engines["averages"].for_values(ints, what),
+                         lambda p, w=what: w in p["measures"])
+    if _has(text, "hw_prime", phrases) and "primes" in engines and ints:
+        n = max(ints)
+        return _done(engines, "primes", engines["primes"].for_values(n), lambda p: n <= p["max"])
+    if _has(text, "hw_round", phrases) and "rounding" in engines and len(ints) >= 2 and ints[-1] in (10, 100, 1000):
+        n, to = ints[0], ints[-1]
+        if n > to and n % to:
+            p = build(engines["rounding"], {"digits": len(str(n)), "to": [to]}, [to, n])
+            return _done(engines, "rounding", p, lambda q: to in q["to"] and q["digits"] >= len(str(n)))
+    shape = "triangle" if _has(text, "hw_triangle", phrases) else "rect"
+    unit = "m" if _has(text, "hw_metres", phrases) else "cm"
+    if "area_perimeter" in engines and len(ints) >= 2:
+        e = engines["area_perimeter"]
+        if _has(text, "hw_side", phrases) and _has(text, "hw_area", phrases):
+            area, side = max(ints[:2]), min(ints[:2])
+            return _done(engines, "area_perimeter", e.for_values("missing_side", side, 0, unit, area=area),
+                         lambda p: "missing_side" in p["forms"])
+        if _has(text, "hw_area", phrases):
+            form = "triangle" if shape == "triangle" else "area"
+            return _done(engines, "area_perimeter", e.for_values(form, ints[0], ints[1], unit),
+                         lambda p, f=form: f in p["forms"])
+        if _has(text, "hw_perimeter", phrases):
+            return _done(engines, "area_perimeter", e.for_values("perimeter", ints[0], ints[1], unit),
+                         lambda p: "perimeter" in p["forms"])
+    return None
+
+
+def find_read(text: str, lang: str, engines: dict, phrases):
+    """Problems read as maths: equations, fractions, decimals, longer sums."""
+    from .homework_read import linear, read
+    tokens = read(text, lang, phrases)
+    if not tokens:
+        return None
+    eq = linear(tokens)
+    if eq and "linear_equations" in engines:
+        a, b, c, d = eq
+        e = engines["linear_equations"]
+        p = e.for_values(a, b, c, d)
+        neg = p is not None and p.answer < 0
+        coef, const = (a, b) if a else (c, d)          # the side with x
+        form = "both_sides" if a and c else "one_step_add" if abs(coef) == 1 else \
+            "one_step_mult" if const == 0 else "two_step"
+        return _done(engines, "linear_equations", p,
+                     lambda q, f=form, n=neg: q["form"] == f and (q.get("negatives", False) or not n))
+    fracs = [t for t in tokens if isinstance(t, tuple)]
+    if len(tokens) == 3 and len(fracs) == 2 and tokens[1] in ("+", "-") and "fraction_ops" in engines:
+        from .engines.fraction_ops import for_values
+        (_, n1, d1), (_, n2, d2) = tokens[0], tokens[2]
+        return _done(engines, "fraction_ops", for_values(n1, d1, tokens[1], n2, d2),
+                     lambda q: ("add_related" if d1 != d2 else "add_same") in q["forms"])
+    if len(tokens) == 3 and fracs and tokens[1] == "of" and isinstance(tokens[2], int) \
+            and "fractions_of_amounts" in engines:
+        _, n, d = tokens[0]
+        amount = tokens[2]
+        if d and amount % d == 0:
+            values = [d] + ([] if n == 1 else [n]) + [amount // d]
+            p = build(engines["fractions_of_amounts"], {"dens": [d], "unit_only": n == 1,
+                                                        "max_part": max(amount // d, 2)}, values)
+            return _done(engines, "fractions_of_amounts", p, lambda q: d in q["dens"])
+    if fracs:
+        return None
+    nums = [t for t in tokens if isinstance(t, (int, float)) and not isinstance(t, bool)]
+    if len(tokens) == 3 and any(isinstance(t, float) for t in nums) and "decimals" in engines \
+            and tokens[1] in ("+", "-", "×", "÷"):
+        op = {"÷": ":"}.get(tokens[1], tokens[1])
+        a, b = tokens[0], tokens[2]
+        return _done(engines, "decimals", engines["decimals"].for_values(a, op, b),
+                     lambda q: (op in q["ops"]) or (op in ("×", ":") and ("×10" in q["ops"] or ":10" in q["ops"])))
+    plain = all(isinstance(t, int) or t in ("+", "-", "×", "÷", "(", ")") for t in tokens)
+    if plain and "order_of_operations" in engines and (len(nums) > 2 or "(" in tokens):
+        return _done(engines, "order_of_operations", engines["order_of_operations"].for_tokens(tokens),
+                     lambda q: ("brackets" in q["forms"]) == ("(" in tokens))
+    return None
+
+
 def find(text: str, lang: str, engines: dict, phrases) -> Optional[Tuple[str, object]]:
     """(engine id, problem) for the sum in what was said, or None."""
+    for finder in (find_by_words, find_read):
+        try:
+            found = finder(text, lang, engines, phrases)
+        except (ValueError, TypeError, KeyError, IndexError, ZeroDivisionError):
+            found = None
+        if found:
+            return found
     power = parse_power(text, lang, phrases)
     if power:
         for eid, params, values, fits in _power_tries(*power):

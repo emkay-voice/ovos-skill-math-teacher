@@ -28,6 +28,24 @@ class AreaPerimeter(Engine):
         if w == h and form != "grid":
             h = h - 1 if h > 2 else h + 1
         w, h = max(w, h), min(w, h)                  # lying down: the long side at the bottom
+        return self.build(form, w, h, unit, rng.randint(0, w))
+
+    def for_values(self, form, w, h, unit="cm", area=None):
+        """Homework help: the perimeter or area of a w × h rectangle, the area of a
+        triangle (base w, height h), or the missing side when the area is known."""
+        if form == "missing_side":
+            if not area or not w or area % w:
+                return None
+            w, h = w, area // w
+        if not (isinstance(w, int) and isinstance(h, int)) or w < 1 or h < 1:
+            return None
+        if form == "triangle" and (w * h) % 2:
+            return None
+        if form != "missing_side" and form != "triangle":
+            w, h = max(w, h), min(w, h)
+        return self.build(form, w, h, unit, 0)
+
+    def build(self, form, w, h, unit, apex):
         data = {"w": w, "h": h, "unit": unit, "sq_unit": unit}
         drawing = {"kind": "rect", "w": w, "h": h, "unit": unit, "shape": "rect", "grid": False,
                    "labels": "two", "unknown": None}
@@ -68,7 +86,7 @@ class AreaPerimeter(Engine):
             data.update(w=w, rect=w * h, answer=ans)
             steps = [Step("ap_tri_rect", data, ask=w * h, ask_key="ap_tri_rect"),
                      Step("ap_tri_half", data, ask=ans, ask_key="ap_tri_half")]
-            drawing.update(w=w, shape="triangle", apex=rng.randint(0, w))
+            drawing.update(w=w, shape="triangle", apex=min(apex, w))
             mistakes.append((w * h, "forgot_the_half"))
             question = "area_triangle"
         drawing["states"] = [{"reveal": False}] * (len(steps) - 1) + [{"reveal": True}]

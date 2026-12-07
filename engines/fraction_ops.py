@@ -125,3 +125,56 @@ class FractionOps(Engine):
         if a + b < d1 + d2:
             p.add_mistake(f(a + b, d1 + d2), "added_the_bottoms")
         return p
+
+
+def _lcm(a, b):
+    return a * b // gcd(a, b)
+
+
+def for_values(n1, d1, op, n2, d2):
+    """Homework help: n1/d1 + n2/d2 or n1/d1 − n2/d2 with any bottom numbers.
+    The same bottoms: add the tops. Else first the same size parts – the
+    smallest bottom number both go into – then add or take the tops."""
+    if not all(isinstance(x, int) for x in (n1, d1, n2, d2)) or d1 < 1 or d2 < 1 or op not in ("+", "-"):
+        return None
+    sign = "+" if op == "+" else "−"
+    name = "add" if op == "+" else "sub"
+    if d1 == d2:
+        top = n1 + n2 if op == "+" else n1 - n2
+        if top < 0:
+            return None
+        d = d1
+        data = {"frac1": f(n1, d), "frac2": f(n2, d), "a": n1, "b": n2, "d": d, "top": top}
+        steps = [Step(f"fo_{name}_tops", data, ask=top, ask_key=f"fo_{name}_tops")]
+        question = f"fraction_{name}"
+    else:
+        d = _lcm(d1, d2)
+        a, b = n1 * d // d1, n2 * d // d2
+        top = a + b if op == "+" else a - b
+        if top < 0:
+            return None
+        data = {"frac1": f(n1, d1), "frac2": f(n2, d2), "frac1b": f(a, d), "frac2b": f(b, d),
+                "d1": d1, "d2": d2, "d": d, "a": a, "b": b, "top": top}
+        steps = [Step("fo_common_bottom", data, ask=d, ask_key="fo_common_bottom"),
+                 Step("fo_both_into", data),
+                 Step(f"fo_{name}_tops", data, ask=top, ask_key=f"fo_{name}_tops")]
+        question = f"fraction_{name}_any"
+    result = f(top, d)
+    if top == 0:
+        ans = "0"
+    elif top % d == 0:
+        ans = str(top // d)
+    else:
+        sn, sd = simplest(top, d)
+        ans = f(sn, sd)
+    data.update(result=result, answer=ans)
+    steps.append(Step("fo_result", data))
+    if ans != result:
+        steps.append(Step("fo_shorten", {**data, "frac": result}))
+    p = Problem(question=question, data=data, answer=ans, kind=TEXT,
+                accepted=[result] if ans != result else [],
+                display=f"{n1}/{d1} {sign} {n2}/{d2} = ?", steps=steps,
+                hints=[Step("hint_fo_same" if d1 == d2 else "hint_fo_any", data)])
+    if op == "+" and d1 != d2:
+        p.add_mistake(f(n1 + n2, d1 + d2), "added_the_bottoms")
+    return p

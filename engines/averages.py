@@ -39,15 +39,37 @@ class Averages(Engine):
             if len(set(nums)) < 2:
                 continue
             break
+        return self.build(nums, what)
+
+    def for_values(self, nums, what):
+        """The mean, median, mode or range of the numbers the learner said."""
+        nums = [x for x in nums if isinstance(x, int)]
+        if len(nums) < 2 or what not in ("mean", "median", "mode", "range"):
+            return None
+        if what == "mode":
+            counts = {x: nums.count(x) for x in nums}
+            best = max(counts.values())
+            if best < 2 or list(counts.values()).count(best) > 1:
+                return None
+        return self.build(nums, what)
+
+    def build(self, nums, what):
+        n = len(nums)
         s = sorted(nums)
         data = {"nums": nums, "sorted": s, "count": n}
         if what == "mean":
             total = sum(nums)
-            ans = total // n
+            ans = total // n if total % n == 0 else round(total / n, 2)
             data.update(total=total, answer=ans)
             steps = [Step("av_sum", data, ask=total, ask_key="av_sum"),
                      Step("av_share", data, ask=ans, ask_key="av_share")]
             mistakes = [(total, "forgot_to_share"), (s[n // 2], "took_the_middle")]
+        elif what == "median" and n % 2 == 0:
+            lo, hi = s[n // 2 - 1], s[n // 2]
+            ans = (lo + hi) // 2 if (lo + hi) % 2 == 0 else (lo + hi) / 2
+            data.update(answer=ans, lo=lo, hi=hi)
+            steps = [Step("av_sort", data), Step("av_middle_two", data, ask=ans, ask_key="av_middle_two")]
+            mistakes = []
         elif what == "median":
             ans = s[n // 2]
             data.update(answer=ans, place=n // 2 + 1)
