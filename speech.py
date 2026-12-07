@@ -146,6 +146,8 @@ class MathSpeech:
             return self.line(f"place_{value}")
         if isinstance(value, str) and field in ("kind", "answer", "item", "item2"):
             return self.line(f"choice_{value}")
+        if field == "thing":
+            return self.line(f"thing_{value}")
         if field == "sq_unit":                   # "cm" -> "cm²"
             return f"{value}²"
         if field == "frac":
@@ -204,6 +206,8 @@ class MathSpeech:
             return self.line(f"measure_{value}")
         if field == "sq_unit":                  # "cm" -> "kvadratcentimeter"
             return self.line(f"square_{value}")
+        if field == "thing":                    # "t1" -> "æg" (in a recipe)
+            return self.line(f"thing_{value}")
         if field == "nth":                      # "n5" -> "femte" (2 i femte)
             return self.line(f"nth_{value}")
         if field == "theme":                    # "fruit" -> "frugt" (yndlingsfrugt)
@@ -258,6 +262,9 @@ def parse_answer(utterance: str, problem, lang: str, phrases):
                                 or problem.question.startswith("fraction_") and "/" in str(problem.answer)
                                 or problem.question == "pct_to_frac"):
         return fraction_in(utterance, lang, phrases)
+    if problem is not None and problem.question == "ratio_simplify":    # "to til tre", "2:3"
+        nums = [n for n in numbers_in(_as_digits(utterance or "", lang), lang) if isinstance(n, int)]
+        return f"{nums[0]}:{nums[1]}" if len(nums) >= 2 else None
     if problem is not None and problem.kind == ORDER:
         nums = numbers_in(utterance, lang)
         return nums or None

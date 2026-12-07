@@ -170,6 +170,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | comparing fractions and times whole | working with fractions (compare), working with fractions (times whole) |
 | angles round a point and in triangles | angles (round a point), angles (in a triangle) |
 | charts counting by tens | bar charts (read tens) |
+| recipes for more | ratios (recipes) |
 | area missing side | perimeter and area (missing side) |
 
 ## Grade 6
@@ -191,6 +192,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | division set out two digits first | division set out (four digits taken two) |
 | fraction arithmetic | working with fractions (all together) |
 | fraction times fraction | working with fractions (times fraction) |
+| ratios | ratios (shorten ratios), ratios (share in a ratio) |
 | times three by two digits | multiplication set out (three by two digits) |
 | angles all | angles (all together) |
 | area of triangles | perimeter and area (triangles) |
@@ -206,6 +208,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | primes to 100 | prime numbers (up to 100) |
 | powers | powers and roots (cubes and powers) |
 | percent conversions all | fractions, decimals and percent (everything) |
+| ratios all | ratios (all ratios) |
 
 ## Grade 8
 

@@ -87,6 +87,8 @@ def said_answer(lang):
         a = lesson.last_problem.answer
         if isinstance(a, list):
             return ", ".join(str(n) for n in a)
+        if lesson.last_problem.question == "ratio_simplify":       # "2 til 3"
+            return a.replace(":", " til " if lang.startswith("da") else " to ")
         if isinstance(a, str) and ":" in a:          # a time, said in words: "kvart over tre"
             return speech(lang).clock_words(a)
         if isinstance(a, str) and "/" in a:          # a fraction, said in words: "tre fjerdedele"
@@ -276,6 +278,9 @@ def _phrases(lang):
     ("da-DK", "et rektangel har arealet 24 og den ene side er 6 hvor lang er den anden side", "area_perimeter", 4),
     ("da-DK", "hvor mange centimeter er 3 meter", "units", 300),
     ("da-DK", "hvor mange procent er 15 af 60", "percent_conversions", 25),
+    ("da-DK", "forkort forholdet 6 til 9", "ratios", "2:3"),
+    ("da-DK", "del 20 i forholdet 2 til 3", "ratios", 8),
+    ("en-US", "share 35 in the ratio 3 to 4", "ratios", 15),
     ("da-DK", "hvad er størst, 2/3 eller 3/4", "fraction_ops", "3/4"),
     ("da-DK", "hvad er størst to tredjedele eller fem ottendedele", "fraction_ops", "2/3"),
     ("da-DK", "hvad er 2/3 gange 6", "fraction_ops", "4"),

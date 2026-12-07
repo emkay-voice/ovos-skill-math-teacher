@@ -270,6 +270,8 @@ g5:
     practise: [angles/round_a_point, angles/in_a_triangle]
   - goal: charts_counting_by_tens
     practise: [charts/read_tens]
+  - goal: recipes_for_more
+    practise: [ratios/recipes]
   - goal: area_missing_side
     practise: [area_perimeter/missing_side]
 g6:
@@ -303,6 +305,8 @@ g6:
     practise: [fraction_ops/all_together]
   - goal: fraction_times_fraction
     practise: [fraction_ops/times_fraction]
+  - goal: ratios
+    practise: [ratios/shorten_ratios, ratios/share_in_a_ratio]
   - goal: times_three_by_two_digits
     practise: [long_multiplication/three_by_two_digits]
   - goal: angles_all
@@ -325,6 +329,8 @@ g7:
     practise: [powers_roots/cubes_and_powers]
   - goal: percent_conversions_all
     practise: [percent_conversions/everything]
+  - goal: ratios_all
+    practise: [ratios/all_ratios]
 g8:
   - goal: equations_negatives
     practise: [linear_equations/two_step_negatives, linear_equations/both_sides]

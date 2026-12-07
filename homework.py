@@ -194,6 +194,12 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
             part, whole = ints[0], ints[1]
             return _done(engines, "percent_conversions", e.what_percent(part, whole),
                          lambda q: "what_percent" in q["forms"])
+    if _has(text, "hw_ratio", phrases) and "ratios" in engines and len(ints) >= 2:
+        e = engines["ratios"]
+        if len(ints) >= 3 and _has(text, "hw_share", phrases):         # "del 20 i forholdet 2 til 3"
+            total, a, b = ints[0], ints[1], ints[2]
+            return _done(engines, "ratios", e.share(total, a, b), lambda q: "share" in q["forms"])
+        return _done(engines, "ratios", e.simplify(ints[0], ints[1]), lambda q: "simplify" in q["forms"])
     found = _units(text, lang, ints, engines, phrases)
     if found:
         return found

@@ -1,0 +1,12 @@
+- id: recipes
+  grade: g5
+  params: {forms: [scale], max: 10}
+- id: shorten_ratios
+  grade: g6
+  params: {forms: [simplify], max: 20}
+- id: share_in_a_ratio
+  grade: g6
+  params: {forms: [share], max: 10}
+- id: all_ratios
+  grade: g7
+  params: {forms: [simplify, share, scale], max: 50}
