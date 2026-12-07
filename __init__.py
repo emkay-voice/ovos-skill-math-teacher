@@ -12,13 +12,15 @@ from ovos_teacher_core.speech import Renderer
 from ovos_utils.process_utils import RuntimeRequirements
 from ovos_utils import classproperty
 
-from .drawing import draw
+from .drawing import PLACES, draw
 from .engines import all_engines
 from .speech import MathSpeech
 
 
 class MathTeacherSkill(TeacherSkill):
     teacher_id = "math"
+    # "teach me plus": in your head (on a line) or set out in columns
+    topic_groups = {"plus": ["addition_facts", "column_addition"]}
 
     @classproperty
     def runtime_requirements(self):
@@ -40,8 +42,11 @@ class MathTeacherSkill(TeacherSkill):
         return speech.say(value, field)
 
     def draw_board(self, board):
-        # sums set out in columns, filled in as they are worked out
-        return draw(board)
+        # sums set out in columns, filled in as they are worked out, with
+        # the places' short names over the columns (E, T, H)
+        line = self._word_line(self.lang)
+        labels = {p: line(f"label_{p}") for p in PLACES}
+        return draw(board, labels)
 
     def write_value(self, value, field, lang):
         return MathSpeech(lang, self._word_line(lang)).write(value, field)

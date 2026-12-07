@@ -1,0 +1,18 @@
+- id: tens_and_ones
+  grade: g1
+  params: {digits: 2, kinds: [value, digit]}
+- id: build_two_digits
+  grade: g1
+  params: {digits: 2, kinds: [build]}
+- id: hundreds
+  grade: g2
+  params: {digits: 3, kinds: [value, digit, build]}
+- id: hundreds_with_zeros
+  grade: g3
+  params: {digits: 3, kinds: [value, digit, build], zeros: true}
+- id: thousands
+  grade: g3
+  params: {digits: 4, kinds: [value, digit, build], zeros: true}
+- id: big_numbers
+  grade: g4
+  params: {digits: 6, kinds: [value, digit, build], zeros: true}

@@ -1,14 +1,13 @@
-"""Addition facts: 3 + 2, 8 + 5, 34 + 25.
+"""Adding in your head: 3 + 2, 8 + 5, 34 + 25 – on a line, never set out.
 
 Knobs: ``max_sum`` (5, 10, 20, 100), ``bridge_ten`` – does the sum cross a
 ten: never, mixed or always – and ``min_addend`` (0 allows "+ 0").
-Strategies taught: counting on (small sums), making ten (8 + 5 = 8 + 2 + 3),
-the ones in the teens (13 + 4) – and within 100 set out in columns, the ones
-first and the carry above, as it is written by hand (34 + 25).
+Strategies taught are the mental ones: counting on (small sums), making ten
+(8 + 5 = 8 + 2 + 3), the ones in the teens (13 + 4), and within 100 the tens
+first and then the ones (34 + 25 = 50 + 9) – the easiest to keep in your
+head. Setting a sum out in columns, ones first, is column_addition.
 """
 from ovos_teacher_core.engine import VOICE, Engine, Param, Problem, Step
-
-from .column_addition import column_steps, drawing
 
 
 class AdditionFacts(Engine):
@@ -57,12 +56,13 @@ class AdditionFacts(Engine):
                          ask=ones, ask_key="add_ones")
             steps = [first, Step("teen_done", {"ones": ones, "sum": s})]
         else:
-            steps, states, _, _ = column_steps(a, b)
-            first = steps[0]
-        hints = [Step("hint_column_start", {"x": a % 10, "y": b % 10}), Step("hint_column_carry", {})] \
-            if top > 20 else [Step("hint_" + first.key, first.data), Step("step_" + first.key, first.data)]
+            ta, tb, oa, ob = a // 10 * 10, b // 10 * 10, a % 10, b % 10
+            first = Step("tens_add", {"tens_a": ta, "tens_b": tb, "tens": ta + tb}, ask=ta + tb, ask_key="add_tens")
+            steps = [first,
+                     Step("ones_add", {"ones_a": oa, "ones_b": ob, "ones": oa + ob}, ask=oa + ob, ask_key="add_ones_ab"),
+                     Step("tens_ones_done", {"tens": ta + tb, "ones": oa + ob, "sum": s})]
         p = Problem(question="addition", data=data, answer=s, display=f"{a} + {b} = ?", steps=steps,
-                    hints=hints, drawing=drawing(a, b, states) if top > 20 else None)
+                    hints=[Step("hint_" + first.key, first.data), Step("step_" + first.key, first.data)])
         p.add_mistake(s - 1, "counted_start", nearly=True)
         p.add_mistake(s + 1, "counted_start", nearly=True)
         p.add_mistake(abs(a - b), "subtracted")

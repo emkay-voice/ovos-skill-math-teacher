@@ -17,6 +17,8 @@ from textwrap import wrap
 
 from ovos_teacher_core import board as plain
 
+PLACES = ["ones", "tens", "hundreds", "thousands", "ten_thousands", "hundred_thousands"]
+
 FONT = 'font-family="DejaVu Sans Mono, Menlo, Consolas, monospace"'
 TEXT_FONT = 'font-family="DejaVu Sans, Arial, sans-serif"'
 FOCUS = "#1f2b3a"
@@ -25,6 +27,8 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
+    if d.get("kind") == "places":
+        return True       # a number with its places: shown from the start
     return d.get("kind") == "columns" and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
 
@@ -43,7 +47,74 @@ def state(board: dict) -> dict:
     return states[step] if step >= 0 else empty
 
 
-def columns_svg(board: dict, width: int = 960, height: int = 600) -> str:
+def _labels(out, labels, x_of, ncols, y):
+    """The places' names, small, over the columns: E T H (ones, tens, hundreds)."""
+    for col in range(ncols):
+        text = (labels or {}).get(PLACES[col]) if col < len(PLACES) else None
+        if text:
+            out.append(f'<text x="{x_of(col)}" y="{y}" {TEXT_FONT} font-size="24" fill="{plain.DIM}" '
+                       f'text-anchor="middle">{escape(text)}</text>')
+
+
+def _current(out, board, title, y, width):
+    current = board.get("current")
+    if current is None:
+        current = (board.get("lines") or [""])[-1]
+    if current and current != title:
+        colour = plain.AMBER if board.get("asking") else plain.ACCENT
+        for part in wrap(current, 44)[:2]:
+            out.append(f'<text x="{width / 2}" y="{y}" {TEXT_FONT} font-size="32" fill="{colour}" '
+                       f'text-anchor="middle">{escape(part)}</text>')
+            y += 40
+
+
+def places_svg(board: dict, labels: dict = None, width: int = 960, height: int = 600) -> str:
+    """A number with its places named over it, the place asked about lit up.
+    Building a number from its parts, the digits are written one by one."""
+    d = board["drawing"]
+    states = d["states"]
+    step = board.get("step", -1)
+    ask = board.get("ask_step")
+    if ask is not None:
+        st = {**(states[ask - 1] if ask > 0 else {"filled": []}), "focus": states[ask]["focus"]}
+    elif step >= len(states):
+        st = {**states[-1], "focus": None}
+    elif step >= 0:
+        st = states[step]
+    else:
+        st = {"focus": None, "filled": [] if d.get("build") else None}
+    digits = str(d["number"])
+    n = len(digits)
+    filled = st.get("filled")
+    if d.get("build") and step >= len(states) - 1:
+        filled = None                                # built: the whole number
+    cell, size = 96, 92
+    right = width / 2 + n * cell / 2
+    x_of = lambda col: right - cell * (col + 0.5)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    title = board.get("title") or ""
+    out.append(f'<text x="{width / 2}" y="76" {TEXT_FONT} font-size="40" fill="{plain.DIM}" '
+               f'text-anchor="middle">{escape(title)}</text>')
+    top, y_num = 150, 300
+    if st.get("focus") is not None:
+        x = x_of(st["focus"])
+        out.append(f'<rect x="{x - cell / 2 + 6}" y="{top}" width="{cell - 12}" height="{y_num - top + 40}" '
+                   f'rx="18" fill="{FOCUS}" stroke="{plain.ACCENT}" stroke-width="3"/>')
+    _labels(out, labels, x_of, n, top + 50)
+    for col, ch in enumerate(reversed(digits)):
+        shown = filled is None or col in filled
+        colour = plain.ACCENT if col == st.get("focus") else plain.TEXT
+        out.append(f'<text x="{x_of(col)}" y="{y_num}" {FONT} font-size="{size}" fill="{colour}" '
+                   f'text-anchor="middle">{ch if shown else "_"}</text>')
+    _current(out, board, title, y_num + 110, width)
+    out.append("</svg>")
+    return "".join(out)
+
+
+def columns_svg(board: dict, labels: dict = None, width: int = 960, height: int = 600) -> str:
     d = board["drawing"]
     st = state(board)
     result = str(d["result"])
@@ -70,6 +141,7 @@ def columns_svg(board: dict, width: int = 960, height: int = 600) -> str:
         x = x_of(st["focus"])
         out.append(f'<rect x="{x - cell / 2 + 4}" y="{top}" width="{cell - 8}" height="{y_result - top + 18}" '
                    f'rx="16" fill="{FOCUS}" stroke="{plain.ACCENT}" stroke-width="3"/>')
+    _labels(out, labels, x_of, ncols, top - 4)
     for col in st.get("carries", []):                    # the carry, small, above its column
         out.append(f'<text x="{x_of(col)}" y="{y_carry}" {FONT} font-size="38" fill="{plain.AMBER}" '
                    f'text-anchor="middle">1</text>')
@@ -88,20 +160,16 @@ def columns_svg(board: dict, width: int = 960, height: int = 600) -> str:
 
     # what is being said right now, written under it (not when it is the
     # problem itself, which is already on its line at the top)
-    current = board.get("current")
-    if current is None:
-        current = (board.get("lines") or [""])[-1]
-    if current and current != title:
-        y = y_result + 64
-        colour = plain.AMBER if board.get("asking") else plain.ACCENT
-        for part in wrap(current, 44)[:2]:
-            out.append(f'<text x="{width / 2}" y="{y}" {TEXT_FONT} font-size="32" fill="{colour}" '
-                       f'text-anchor="middle">{escape(part)}</text>')
-            y += 40
+    _current(out, board, title, y_result + 64, width)
     out.append("</svg>")
     return "".join(out)
 
 
-def draw(board: dict) -> str:
-    """The board as SVG: set out in columns when it is time, else plain."""
-    return columns_svg(board) if set_out(board) else plain.svg(board)
+def draw(board: dict, labels: dict = None) -> str:
+    """The board as SVG: set out when it is time, else plain. ``labels`` are
+    the places' short names in the language ({"ones": "E", "tens": "T" …})."""
+    if not set_out(board):
+        return plain.svg(board)
+    if board["drawing"]["kind"] == "places":
+        return places_svg(board, labels)
+    return columns_svg(board, labels)

@@ -18,6 +18,9 @@ the shared library behind Emkay's teachers.
 ## Examples
 
 - "Teach me maths"
+- "Teach me plus" – in your head or set out in columns? It asks, or picks by grade
+- "Teach me ones, tens and hundreds"
+- "Explain column addition to me again" – shown and done together again, whatever level you are on; "… from the start" begins with the easiest
 - "Teach me the times tables"
 - "I want to practise equations"
 - "Give me 10 plus sums"
@@ -37,10 +40,18 @@ the shared library behind Emkay's teachers.
 On a device with a screen, everything the teacher says is written on it while
 it is said: the problem big at the top and the working under it, in numbers
 and signs – "8 + 2 = 10", "3 = 2 + 1", "10 + 1 = 11". Hearing and reading go
-well together. Sums in columns are first written on a line and then set out
+well together.
+
+Adding in your head and setting a sum out are two different things, and the
+teacher keeps them apart: adding in your head is always on a line, with the
+shortcuts you use in your head; column addition is always set out. Each
+lesson says which it is.
+
+Sums in columns are first written on a line and then set out
 the way you write them by hand: the numbers under each other, the answer
 written one digit at a time from the ones, the carry written small above the
-next column, and the column being worked on lit up.
+next column, the places' names (O, T, H – in Danish E, T, H) over the
+columns, and the column being worked on lit up.
 
 Four right out of five moves you up a level, two wrong in a row moves you down.
 Levels you have mastered come back after 1, 3, 7 and 21 days. Each child has
@@ -50,9 +61,10 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 
 | Topic | Levels | Grades |
 |---|---|---|
-| Plus sums | within 5, within 10, the teens, making ten, within 100 | pre-school – 2 |
+| Ones, tens and hundreds | what a digit is worth, which digit is where, building a number from its parts – 2 to 6 digits | 1 – 5 |
+| Adding in your head | within 5, within 10, the teens, making ten, within 100 (tens first) – always on a line | pre-school – 2 |
 | Number bonds | to 5, 10, 20, 100 | pre-school – 2 |
-| Column addition | 2 to 5 digits, carrying never / mixed / always | 1 – 5 |
+| Column addition | 2 to 5 digits, carrying never / mixed / always – always set out, ones first | 1 – 5 |
 | Times tables | 2, 5, 10 → 3, 4 → 6, 9 → 7, 8 → all → the missing factor → 11, 12 | 2 – 5 |
 | Equations | one step, two steps, with negatives, x on both sides | 6 – 9 |
 

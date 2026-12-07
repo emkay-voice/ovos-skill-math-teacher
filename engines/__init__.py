@@ -7,8 +7,9 @@ from .addition_facts import AdditionFacts
 from .column_addition import ColumnAddition
 from .linear_equations import LinearEquations
 from .number_bonds import NumberBonds
+from .place_value import PlaceValue
 from .times_tables import TimesTables
 
 
 def all_engines():
-    return [AdditionFacts(), NumberBonds(), ColumnAddition(), TimesTables(), LinearEquations()]
+    return [PlaceValue(), AdditionFacts(), NumberBonds(), ColumnAddition(), TimesTables(), LinearEquations()]

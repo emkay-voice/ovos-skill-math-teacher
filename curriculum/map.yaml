@@ -19,6 +19,8 @@ k:
   - goal: bonds_to_10
     practise: [number_bonds/bonds_to_10, number_bonds/bonds_within_10]
 g1:
+  - goal: tens_and_ones
+    practise: [place_value/tens_and_ones, place_value/build_two_digits]
   - goal: adding_within_20
     practise: [addition_facts/teens, addition_facts/making_ten, addition_facts/within_20_mixed]
   - goal: bonds_to_20
@@ -26,6 +28,8 @@ g1:
   - goal: first_columns
     practise: [column_addition/2_and_1_no_carry]
 g2:
+  - goal: hundreds_tens_ones
+    practise: [place_value/hundreds]
   - goal: adding_within_100
     practise: [addition_facts/within_100_no_carry, addition_facts/within_100_mixed]
   - goal: bonds_to_100
@@ -38,11 +42,15 @@ g2:
     kind: practical
     activity: activity_shop
 g3:
+  - goal: thousands
+    practise: [place_value/hundreds_with_zeros, place_value/thousands]
   - goal: column_addition_three_digits
     practise: [column_addition/3_and_2_mixed, column_addition/3_and_3_carry]
   - goal: tables_3_4_6_9
     practise: [times_tables/tables_3_4, times_tables/tables_2_to_5, times_tables/tables_6_9]
 g4:
+  - goal: big_numbers_place_value
+    practise: [place_value/big_numbers]
   - goal: all_tables
     practise: [times_tables/tables_7_8, times_tables/all_tables, times_tables/missing_factor]
   - goal: column_addition_four_digits
