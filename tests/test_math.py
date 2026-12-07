@@ -208,3 +208,23 @@ def test_a_pattern_is_written_with_a_gap(tmp_path):
     board = turn.boards[-1]
     assert "__" in board["title"]
     assert not any("None" in line for line in [board["title"], *board["lines"]])
+
+
+def test_fractions_are_written_stacked_and_titles_in_the_language(tmp_path):
+    from ovos_skill_math_teacher.drawing import draw
+    t = teacher(tmp_path, "da-DK", count=1)
+    turn = Lesson(t, t.progress.add("sofie", "g5"), "fractions_of_amounts").start()
+    board = turn.boards[-1]
+    assert " af " in board["title"]                     # written the Danish way, not "3/4 · 20"
+    svg = draw(board, {})
+    assert "<line" in svg and "/" not in svg.split("</text>")[0].split(">")[-1]
+
+
+def test_time_is_shown_on_clock_faces(tmp_path):
+    from ovos_skill_math_teacher.drawing import draw
+    t = teacher(tmp_path, "da-DK", count=1)
+    turn = Lesson(t, t.progress.add("sofie", "g4"), "clock_time").start()
+    board = turn.boards[-1]
+    assert "." in board["title"] and ":" not in board["title"]   # 14.35 in Danish
+    svg = draw(board, {})
+    assert svg.count("<circle") >= 4 and ">12</text>" in svg

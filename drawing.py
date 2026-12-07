@@ -12,6 +12,8 @@ worked step, how far the working has come: how many digits of the answer are
 written, which columns have a carry above them, and the column in focus.
 The board from ovos-teacher-core says which step is being said.
 """
+import math
+import re
 from html import escape
 from textwrap import wrap
 
@@ -27,8 +29,8 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") == "places":
-        return True       # a number with its places: shown from the start
+    if d.get("kind") in ("places", "clock"):
+        return True       # a number with its places, a clock: shown from the start
     return d.get("kind") == "columns" and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
 
@@ -178,11 +180,193 @@ def columns_svg(board: dict, labels: dict = None, width: int = 960, height: int 
     return "".join(out)
 
 
+# ---- fractions written as on paper: 3 over a line over 4 ----------------
+
+FRACTION = re.compile(r"(?<![\d/.,])(\d+)/(\d+)(?![\d/])")
+
+
+def _width(text: str, size: float) -> float:
+    """About how wide text is in DejaVu Sans / Arial – only used to centre a
+    line and to place a fraction; the text itself is anchored to the
+    fractions, so a small error never makes them overlap."""
+    w = 0.0
+    for ch in text:
+        w += 0.64 if ch.isdigit() else 0.32 if ch == " " else 0.7 if ch.isupper() else 0.58
+    return w * size
+
+
+def _fraction_size(size: float) -> float:
+    return size * (0.72 if size > 50 else 0.86)     # small lines need bigger digits to read
+
+
+def _fraction_width(num: str, den: str, size: float) -> float:
+    return max(len(num), len(den)) * 0.62 * _fraction_size(size) + size * 0.36
+
+
+def math_text(out: list, text: str, x: float, y: float, size: float, colour: str,
+              anchor: str = "start", bold: bool = False) -> None:
+    """A line of text with every fraction in it written stacked."""
+    weight = ' font-weight="bold"' if bold else ""
+    parts = FRACTION.split(text)
+    if len(parts) == 1:
+        out.append(f'<text x="{x:.0f}" y="{y:.0f}" {TEXT_FONT} font-size="{size:.0f}"{weight} fill="{colour}" '
+                   f'text-anchor="{anchor}">{escape(text)}</text>')
+        return
+    segs = []                                  # ("t", text) and ("f", num, den)
+    for i in range(0, len(parts), 3):
+        if parts[i]:
+            segs.append(("t", parts[i]))
+        if i + 2 < len(parts):
+            segs.append(("f", parts[i + 1], parts[i + 2]))
+    widths = [_width(s[1], size) if s[0] == "t" else _fraction_width(s[1], s[2], size) for s in segs]
+    total = sum(widths)
+    cursor = x - total / 2 if anchor == "middle" else x - total if anchor == "end" else x
+    fs = _fraction_size(size)
+    bar = y - size * 0.32                      # the fraction line sits where a minus would
+    for i, (seg, w) in enumerate(zip(segs, widths)):
+        if seg[0] == "f":
+            cx = cursor + w / 2
+            half = (w - size * 0.2) / 2
+            out.append(f'<text x="{cx:.0f}" y="{bar - fs * 0.16:.0f}" {FONT} font-size="{fs:.0f}"{weight} '
+                       f'fill="{colour}" text-anchor="middle">{seg[1]}</text>')
+            out.append(f'<line x1="{cx - half:.0f}" y1="{bar:.0f}" x2="{cx + half:.0f}" y2="{bar:.0f}" '
+                       f'stroke="{colour}" stroke-width="{max(2, size / 14):.0f}" stroke-linecap="round"/>')
+            out.append(f'<text x="{cx:.0f}" y="{bar + fs * 0.86:.0f}" {FONT} font-size="{fs:.0f}"{weight} '
+                       f'fill="{colour}" text-anchor="middle">{seg[2]}</text>')
+        else:
+            # text before the first fraction ends where it begins; the rest start after one
+            first = i == 0
+            tx, ta = (cursor + w, "end") if first else (cursor, "start")
+            out.append(f'<text x="{tx:.0f}" y="{y:.0f}" {TEXT_FONT} font-size="{size:.0f}"{weight} '
+                       f'fill="{colour}" text-anchor="{ta}" xml:space="preserve">{escape(seg[1])}</text>')
+        cursor += w
+
+
+def plain_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """The plain board from ovos-teacher-core, with fractions written stacked."""
+    texts = [board.get("title") or "", *(board.get("lines") or [])]
+    if not any(FRACTION.search(t) for t in texts):
+        return plain.svg(board, width, height)
+    pad, title_size, size = 40, 72, 34
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    y = pad + title_size + 10
+    title = board.get("title")
+    if title:
+        tsize = title_size if len(title) <= 22 else max(40, int(title_size * 22 / len(title)))
+        if FRACTION.search(title):
+            y += int(tsize * 0.25)
+        math_text(out, title, width / 2, y, tsize, plain.TEXT, "middle", bold=True)
+        y += 30 + (int(tsize * 0.35) if FRACTION.search(title) else 0)
+        out.append(f'<line x1="{pad + 20}" y1="{y}" x2="{width - pad - 20}" y2="{y}" stroke="{plain.LINE}" stroke-width="3"/>')
+    y += 20
+    lines = board.get("lines") or []
+    chars = int((width - 2 * pad - 40) / (size * 0.56))
+    rows = []
+    for i, line in enumerate(lines):
+        for part in wrap(line, chars) or [""]:
+            rows.append((part, i == len(lines) - 1))
+    step = lambda t: int(size * (2.1 if FRACTION.search(t) else 1.45))
+    while rows and y + sum(step(t) for t, _ in rows) > height - pad:
+        rows.pop(0)
+    for text, newest in rows:
+        y += step(text)
+        colour = (plain.AMBER if board.get("asking") else plain.ACCENT) if newest else plain.DIM
+        math_text(out, text, pad + 20, y - (int(size * 0.3) if FRACTION.search(text) else 0), size, colour,
+                  bold=newest)
+    out.append("</svg>")
+    return "".join(out)
+
+
+TIMES = re.compile(r"(\d{1,2}[.:]\d\d)\s*→\s*(\d{1,2}[.:]\d\d)")
+
+
+# ---- a clock face: numbers, quarters, five minutes and minutes -----------
+
+def _hand(cx, cy, angle, length, width, colour):
+    a = math.radians(angle - 90)
+    return (f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{cx + length * math.cos(a):.1f}" '
+            f'y2="{cy + length * math.sin(a):.1f}" stroke="{colour}" stroke-width="{width}" stroke-linecap="round"/>')
+
+
+def clock_face(out: list, cx: float, cy: float, r: float, time: str, arc=None) -> None:
+    """A classic clock showing ``time`` ("14:35"). ``arc`` = (from, to) in
+    minutes lights up the part of the face the minute hand sweeps."""
+    h, m = (int(v) for v in time.split(":"))
+    out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#f7f4ec" stroke="{plain.LINE}" stroke-width="6"/>')
+    if arc:
+        a0, a1 = arc
+        if a1 - a0 >= 60:
+            out.append(f'<circle cx="{cx}" cy="{cy}" r="{r * 0.9:.1f}" fill="{plain.ACCENT}" fill-opacity="0.3"/>')
+        elif a1 > a0:
+            p = lambda mins: (cx + r * 0.9 * math.cos(math.radians(mins * 6 - 90)),
+                              cy + r * 0.9 * math.sin(math.radians(mins * 6 - 90)))
+            (x0, y0), (x1, y1) = p(a0), p(a1)
+            big = 1 if a1 - a0 > 30 else 0
+            out.append(f'<path d="M {cx} {cy} L {x0:.1f} {y0:.1f} A {r * 0.9:.1f} {r * 0.9:.1f} 0 {big} 1 '
+                       f'{x1:.1f} {y1:.1f} Z" fill="{plain.ACCENT}" fill-opacity="0.35"/>')
+    for i in range(60):                        # minutes, five minutes, quarters
+        a = math.radians(i * 6 - 90)
+        quarter, five = i % 15 == 0, i % 5 == 0
+        inner = r * (0.8 if quarter else 0.86 if five else 0.92)
+        width = 6 if quarter else 4 if five else 2
+        out.append(f'<line x1="{cx + inner * math.cos(a):.1f}" y1="{cy + inner * math.sin(a):.1f}" '
+                   f'x2="{cx + r * 0.97 * math.cos(a):.1f}" y2="{cy + r * 0.97 * math.sin(a):.1f}" '
+                   f'stroke="#1b2430" stroke-width="{width}" stroke-linecap="round"/>')
+    for n in range(1, 13):
+        a = math.radians(n * 30 - 90)
+        size = r * (0.2 if n % 3 == 0 else 0.16)
+        weight = ' font-weight="bold"' if n % 3 == 0 else ""
+        out.append(f'<text x="{cx + r * 0.66 * math.cos(a):.1f}" y="{cy + r * 0.66 * math.sin(a) + size * 0.36:.1f}" '
+                   f'{TEXT_FONT} font-size="{size:.0f}"{weight} fill="#1b2430" text-anchor="middle">{n}</text>')
+    out.append(_hand(cx, cy, (h % 12 + m / 60) * 30, r * 0.48, 10, "#1b2430"))
+    out.append(_hand(cx, cy, m * 6, r * 0.78, 6, "#1b2430"))
+    out.append(f'<circle cx="{cx}" cy="{cy}" r="{r * 0.05:.1f}" fill="{plain.AMBER}"/>')
+
+
+def clock_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """The two times as clock faces, with what is being said under them. The
+    minutes being counted light up."""
+    d = board["drawing"]
+    states = d.get("states") or []
+    ask, step = board.get("ask_step"), board.get("step", -1)
+    idx = ask if ask is not None else step
+    st = states[idx] if 0 <= idx < len(states) else {}
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    title = board.get("title") or ""
+    shown = [d["start"], d["end"]]
+    for line in [title, *(board.get("lines") or [])]:   # the times as this language writes them: 14.35
+        m = TIMES.search(line)
+        if m:
+            shown = [m.group(1), m.group(2)]
+            break
+    r, cy = 170, 220
+    for i, (time, cx) in enumerate(((d["start"], width * 0.28), (d["end"], width * 0.72))):
+        arc = st.get("arc") if st.get("clock") == i else None
+        clock_face(out, cx, cy, r, time, arc)
+        out.append(f'<text x="{cx}" y="{cy + r + 56}" {FONT} font-size="48" font-weight="bold" fill="{plain.TEXT}" '
+                   f'text-anchor="middle">{escape(shown[i])}</text>')
+    out.append(f'<text x="{width / 2}" y="{cy + 16}" {TEXT_FONT} font-size="56" fill="{plain.ACCENT}" '
+               f'text-anchor="middle">→</text>')
+    _current(out, board, title, cy + r + 112, width)
+    out.append("</svg>")
+    return "".join(out)
+
+
 def draw(board: dict, labels: dict = None) -> str:
-    """The board as SVG: set out when it is time, else plain. ``labels`` are
-    the places' short names in the language ({"ones": "E", "tens": "T" …})."""
+    """The board as SVG: set out when it is time, else plain (with fractions
+    stacked). ``labels`` are the places' short names in the language
+    ({"ones": "E", "tens": "T" …})."""
     if not set_out(board):
-        return plain.svg(board)
-    if board["drawing"]["kind"] == "places":
+        return plain_svg(board)
+    kind = board["drawing"]["kind"]
+    if kind == "places":
         return places_svg(board, labels)
+    if kind == "clock":
+        return clock_svg(board)
     return columns_svg(board, labels)
