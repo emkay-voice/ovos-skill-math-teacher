@@ -46,7 +46,11 @@ class ColumnAddition(Engine):
             break
         s = a + b
         da, db = _digits(a), _digits(b)
-        steps, carry, no_carry, whole_columns = [], 0, 0, ""
+        # The working as it is written by hand, after each step: how many
+        # digits of the answer are written (from the right), which columns
+        # have a carry written above them, and the column being worked on.
+        steps, states, carry, no_carry, whole_columns = [], [], 0, 0, ""
+        carries = []
         for i in range(max(len(da), len(db))):
             x, y = (da[i] if i < len(da) else 0), (db[i] if i < len(db) else 0)
             col = x + y + carry
@@ -59,15 +63,22 @@ class ColumnAddition(Engine):
             else:
                 steps.append(Step("column", d, ask=col, ask_key="column_sum"))
             if col >= 10:
+                states.append({"done": i, "carries": list(carries), "focus": i})
+                carries.append(i + 1)
                 steps.append(Step("column_write_carry", d))
+                states.append({"done": i + 1, "carries": list(carries), "focus": i})
+            else:
+                states.append({"done": i + 1, "carries": list(carries), "focus": i})
             carry = col // 10
         if carry:
             steps.append(Step("column_final_carry", {"carry": carry}))
+            states.append({"done": len(str(s)), "carries": list(carries), "focus": len(str(s)) - 1})
         steps.append(Step("column_done", {"a": a, "b": b, "sum": s}))
+        states.append({"done": len(str(s)), "carries": list(carries), "focus": None})
         p = Problem(question="column_addition", data={"a": a, "b": b, "sum": s}, answer=s,
                     display=f"{a} + {b} = ?", steps=steps,
                     hints=[Step("hint_column_start", {"x": da[0], "y": db[0]}), Step("hint_column_carry", {})],
-                    drawing={"kind": "column_addition", "a": a, "b": b})
+                    drawing={"kind": "columns", "sign": "+", "rows": [a, b], "result": s, "states": states})
         p.add_mistake(no_carry, "forgot_carry")
         p.add_mistake(int(whole_columns), "wrote_whole_column")
         return p

@@ -37,7 +37,10 @@ the shared library behind Emkay's teachers.
 On a device with a screen, everything the teacher says is written on it while
 it is said: the problem big at the top and the working under it, in numbers
 and signs – "8 + 2 = 10", "3 = 2 + 1", "10 + 1 = 11". Hearing and reading go
-well together.
+well together. Sums in columns are first written on a line and then set out
+the way you write them by hand: the numbers under each other, the answer
+written one digit at a time from the ones, the carry written small above the
+next column, and the column being worked on lit up.
 
 Four right out of five moves you up a level, two wrong in a row moves you down.
 Levels you have mastered come back after 1, 3, 7 and 21 days. Each child has

@@ -122,3 +122,38 @@ def test_together_lets_the_learner_say_the_answer(tmp_path):
     finals = ("Så hvad er svaret?", "Hvad får vi så?", "Og svaret er?")   # together_final
     final = next(lines for lines in turns if lines[-1] in finals)
     assert not any(sum_said in line for line in final), final
+
+
+def test_sums_are_first_on_a_line_then_set_out_in_columns():
+    from ovos_skill_math_teacher.drawing import columns_svg, draw, set_out, state
+    e = next(e for e in engines() if e.id == "column_addition")
+    p = e.generate("3_and_3_carry", 5)
+    assert len(p.drawing["states"]) == len(p.steps)
+    board = {"title": p.display, "lines": [], "drawing": p.drawing, "step": -1, "ask_step": None, "solving": False}
+    assert not set_out(board)                                     # read out: on a line
+    assert draw(board) == __import__("ovos_teacher_core.board", fromlist=["svg"]).svg(board)
+    assert set_out({**board, "solving": True})                    # to work it out: in columns
+    assert state({**board, "solving": True})["done"] == 0
+    first = state({**board, "step": 0})
+    assert first["focus"] == 0 and first["done"] in (0, 1)        # the ones first
+    full = state({**board, "step": len(p.steps)})
+    assert full["done"] == len(str(p.answer)) and full["focus"] is None
+    asked = state({**board, "ask_step": 0})
+    assert asked["done"] == 0 and asked["focus"] == 0
+    picture = columns_svg({**board, "step": len(p.steps)})
+    for digit in str(p.answer):
+        assert f">{digit}</text>" in picture
+
+
+def test_carries_go_above_the_next_column():
+    e = next(e for e in engines() if e.id == "column_addition")
+    for seed in range(200):
+        p = e.generate("3_and_3_carry", seed)
+        a, b = p.drawing["rows"]
+        carried, carry = [], 0
+        for i in range(len(str(p.answer))):
+            col = (a // 10 ** i) % 10 + (b // 10 ** i) % 10 + carry
+            carry = col // 10
+            if carry:
+                carried.append(i + 1)
+        assert p.drawing["states"][-1]["carries"] == carried

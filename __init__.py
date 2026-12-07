@@ -12,6 +12,7 @@ from ovos_teacher_core.speech import Renderer
 from ovos_utils.process_utils import RuntimeRequirements
 from ovos_utils import classproperty
 
+from .drawing import draw
 from .engines import all_engines
 from .speech import MathSpeech
 
@@ -37,6 +38,10 @@ class MathTeacherSkill(TeacherSkill):
     def say_value(self, value, field, lang):
         speech = MathSpeech(lang, self._word_line(lang), self.settings.get("numbers_as_words", True))
         return speech.say(value, field)
+
+    def draw_board(self, board):
+        # sums set out in columns, filled in as they are worked out
+        return draw(board)
 
     def write_value(self, value, field, lang):
         return MathSpeech(lang, self._word_line(lang)).write(value, field)
