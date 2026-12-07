@@ -264,6 +264,8 @@ g5:
     practise: [short_division/four_digits]
   - goal: shortening_and_related_bottoms
     practise: [fraction_ops/simplify, fraction_ops/add_related]
+  - goal: comparing_fractions_and_times_whole
+    practise: [fraction_ops/compare, fraction_ops/times_whole]
   - goal: angles_round_a_point_and_in_triangles
     practise: [angles/round_a_point, angles/in_a_triangle]
   - goal: charts_counting_by_tens
@@ -299,6 +301,8 @@ g6:
     practise: [short_division/four_digits_taken_two]
   - goal: fraction_arithmetic
     practise: [fraction_ops/all_together]
+  - goal: fraction_times_fraction
+    practise: [fraction_ops/times_fraction]
   - goal: times_three_by_two_digits
     practise: [long_multiplication/three_by_two_digits]
   - goal: angles_all

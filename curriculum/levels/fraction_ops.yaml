@@ -10,6 +10,15 @@
 - id: add_related
   grade: g5
   params: {forms: [add_related], dens: [2, 3, 4, 5]}
+- id: compare
+  grade: g5
+  params: {forms: [compare], dens: [2, 3, 4, 5, 6, 8]}
+- id: times_whole
+  grade: g5
+  params: {forms: [times_whole], dens: [2, 3, 4, 5]}
 - id: all_together
   grade: g6
   params: {forms: [equivalent, simplify, add_same, sub_same, add_related], dens: [2, 3, 4, 5, 6, 8, 10]}
+- id: times_fraction
+  grade: g6
+  params: {forms: [times_fraction, compare], dens: [2, 3, 4, 5, 6]}

@@ -30,7 +30,8 @@ class FractionOps(Engine):
     voice_fit = BOTH
     params = [
         Param("forms", "list", default=["equivalent"],
-              choices=["equivalent", "simplify", "add_same", "sub_same", "add_related"]),
+              choices=["equivalent", "simplify", "add_same", "sub_same", "add_related",
+                       "compare", "times_whole", "times_fraction"]),
         Param("dens", "list", default=[2, 3, 4, 5], choices=DENS),
     ]
 
@@ -69,6 +70,21 @@ class FractionOps(Engine):
             if g != 2 and n % 2 == 0 and d % 2 == 0:
                 p.add_mistake(f(n // 2, d // 2), "not_all_the_way", nearly=True)
             return p
+        if form == "compare":
+            while True:
+                d1, d2 = rng.choice(dens), rng.choice(dens)
+                n1, n2 = rng.randint(1, d1 - 1) if d1 > 1 else 1, rng.randint(1, d2 - 1) if d2 > 1 else 1
+                if n1 * d2 != n2 * d1:
+                    break
+            return compare_values(n1, d1, n2, d2)
+        if form == "times_whole":
+            d = rng.choice([x for x in dens if x > 1] or [3])
+            n = rng.randint(1, d - 1)
+            w = d * rng.randint(1, 5)
+            return times_values(n, d, w, 1)
+        if form == "times_fraction":
+            d1, d2 = rng.choice(dens), rng.choice(dens)
+            return times_values(rng.randint(1, d1 - 1), d1, rng.randint(1, d2 - 1), d2)
         if form in ("add_same", "sub_same"):
             d = rng.choice([x for x in dens if x >= 3] or [3])
             if form == "add_same":
@@ -177,4 +193,56 @@ def for_values(n1, d1, op, n2, d2):
                 hints=[Step("hint_fo_same" if d1 == d2 else "hint_fo_any", data)])
     if op == "+" and d1 != d2:
         p.add_mistake(f(n1 + n2, d1 + d2), "added_the_bottoms")
+    return p
+
+
+def compare_values(n1, d1, n2, d2):
+    """Which is bigger, n1/d1 or n2/d2? Same size parts first, then the tops."""
+    if n1 * d2 == n2 * d1 or not (d1 and d2):
+        return None
+    d = _lcm(d1, d2)
+    a, b = n1 * d // d1, n2 * d // d2
+    big = f(n1, d1) if a > b else f(n2, d2)
+    small = f(n2, d2) if a > b else f(n1, d1)
+    data = {"frac1": f(n1, d1), "frac2": f(n2, d2), "d1": d1, "d2": d2, "d": d, "a": a, "b": b,
+            "frac1b": f(a, d), "frac2b": f(b, d), "big": big, "answer": big}
+    steps = []
+    if d1 != d2:
+        steps += [Step("fo_common_bottom", data, ask=d, ask_key="fo_common_bottom"), Step("fo_both_into", data)]
+    steps.append(Step("fo_compare_tops", data))
+    p = Problem(question="fraction_compare", data=data, answer=big, kind=TEXT, display=f"{n1}/{d1} ? {n2}/{d2}",
+                steps=steps, hints=[Step("hint_fo_compare", data)])
+    p.add_mistake(small, "bigger_bottom_smaller_parts")
+    return p
+
+
+def times_values(n1, d1, n2, d2):
+    """n1/d1 × n2/d2 – a whole number is n/1: top times top, bottom times bottom."""
+    if not (d1 and d2):
+        return None
+    top, bottom = n1 * n2, d1 * d2
+    if top % bottom == 0:
+        ans = str(top // bottom)
+    else:
+        sn, sd = simplest(top, bottom)
+        ans = f(sn, sd)
+    whole = d2 == 1
+    data = {"frac1": f(n1, d1), "frac2": f(n2, d2), "n1": n1, "d1": d1, "n2": n2, "d2": d2,
+            "top": top, "bottom": bottom, "result": f(top, bottom), "answer": ans}
+    if whole:
+        steps = [Step("fo_times_whole_top", data, ask=top, ask_key="fo_times_whole_top")]
+        question, display = "fraction_times_whole", f"{n1}/{d1} × {n2} = ?"
+    else:
+        steps = [Step("fo_times_tops", data, ask=top, ask_key="fo_times_tops"),
+                 Step("fo_times_bottoms", data, ask=bottom, ask_key="fo_times_bottoms")]
+        question, display = "fraction_times", f"{n1}/{d1} × {n2}/{d2} = ?"
+    if ans != f(top, bottom):
+        steps.append(Step("fo_times_shorten", {**data, "frac": f(top, bottom)}))
+    p = Problem(question=question, data=data, answer=ans, kind=TEXT,
+                accepted=[f(top, bottom)] if ans != f(top, bottom) else [],
+                display=display, steps=steps, hints=[Step("hint_fo_times", data)])
+    if not whole:
+        p.add_mistake(f(top, d1) if d1 == d2 else None, "kept_the_bottom")
+    else:
+        p.add_mistake(f(n1 * n2, d1 * n2) if n2 > 1 else None, "multiplied_the_bottom_too")
     return p

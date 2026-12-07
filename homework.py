@@ -340,6 +340,20 @@ def find_read(text: str, lang: str, engines: dict, phrases):
         (_, n1, d1), (_, n2, d2) = tokens[0], tokens[2]
         return _done(engines, "fraction_ops", for_values(n1, d1, tokens[1], n2, d2),
                      lambda q: ("add_related" if d1 != d2 else "add_same") in q["forms"])
+    if len(fracs) == 2 and len(tokens) == 2 and _has(text, "hw_bigger", phrases) and "fraction_ops" in engines:
+        from .engines.fraction_ops import compare_values
+        (_, n1, d1), (_, n2, d2) = fracs
+        return _done(engines, "fraction_ops", compare_values(n1, d1, n2, d2), lambda q: "compare" in q["forms"])
+    if len(tokens) == 3 and tokens[1] == "×" and fracs and "fraction_ops" in engines:
+        from .engines.fraction_ops import times_values
+        a, b = tokens[0], tokens[2]
+        if isinstance(a, int):
+            a, b = b, a
+        if isinstance(a, tuple):
+            n2, d2 = (b[1], b[2]) if isinstance(b, tuple) else (b, 1) if isinstance(b, int) else (None, None)
+            if n2 is not None:
+                form = "times_whole" if d2 == 1 else "times_fraction"
+                return _done(engines, "fraction_ops", times_values(a[1], a[2], n2, d2), lambda q: form in q["forms"])
     if len(tokens) == 3 and fracs and tokens[1] == "of" and isinstance(tokens[2], int) \
             and "fractions_of_amounts" in engines:
         _, n, d = tokens[0]
