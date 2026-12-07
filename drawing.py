@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "numberline"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") == "columns" and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -291,9 +291,12 @@ def _hand(cx, cy, angle, length, width, colour):
             f'y2="{cy + length * math.sin(a):.1f}" stroke="{colour}" stroke-width="{width}" stroke-linecap="round"/>')
 
 
-def clock_face(out: list, cx: float, cy: float, r: float, time: str, arc=None) -> None:
+def clock_face(out: list, cx: float, cy: float, r: float, time: str, arc=None,
+               hand: str = None, fives: bool = False) -> None:
     """A classic clock showing ``time`` ("14:35"). ``arc`` = (from, to) in
-    minutes lights up the part of the face the minute hand sweeps."""
+    minutes lights up the part of the face the minute hand sweeps; ``hand``
+    ("hour" or "minute") lights that hand up; ``fives`` writes the minutes
+    (5, 10 … 55) small outside the face."""
     h, m = (int(v) for v in time.split(":"))
     out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#f7f4ec" stroke="{plain.LINE}" stroke-width="6"/>')
     if arc:
@@ -321,8 +324,16 @@ def clock_face(out: list, cx: float, cy: float, r: float, time: str, arc=None) -
         weight = ' font-weight="bold"' if n % 3 == 0 else ""
         out.append(f'<text x="{cx + r * 0.66 * math.cos(a):.1f}" y="{cy + r * 0.66 * math.sin(a) + size * 0.36:.1f}" '
                    f'{TEXT_FONT} font-size="{size:.0f}"{weight} fill="#1b2430" text-anchor="middle">{n}</text>')
-    out.append(_hand(cx, cy, (h % 12 + m / 60) * 30, r * 0.48, 10, "#1b2430"))
-    out.append(_hand(cx, cy, m * 6, r * 0.78, 6, "#1b2430"))
+    if fives:
+        for i in range(12):
+            a = math.radians(i * 30 - 90)
+            size = r * 0.11
+            out.append(f'<text x="{cx + r * 1.13 * math.cos(a):.1f}" y="{cy + r * 1.13 * math.sin(a) + size * 0.36:.1f}" '
+                       f'{FONT} font-size="{size:.0f}" fill="{plain.ACCENT}" text-anchor="middle">{i * 5:02d}</text>')
+    out.append(_hand(cx, cy, (h % 12 + m / 60) * 30, r * 0.48, 12 if hand == "hour" else 10,
+                     plain.AMBER if hand == "hour" else "#1b2430"))
+    out.append(_hand(cx, cy, m * 6, r * 0.78, 8 if hand == "minute" else 6,
+                     plain.ACCENT if hand == "minute" else "#1b2430"))
     out.append(f'<circle cx="{cx}" cy="{cy}" r="{r * 0.05:.1f}" fill="{plain.AMBER}"/>')
 
 
@@ -354,6 +365,39 @@ def clock_svg(board: dict, width: int = 960, height: int = 600) -> str:
     out.append(f'<text x="{width / 2}" y="{cy + 16}" {TEXT_FONT} font-size="56" fill="{plain.ACCENT}" '
                f'text-anchor="middle">→</text>')
     _current(out, board, title, cy + r + 112, width)
+    out.append("</svg>")
+    return "".join(out)
+
+
+def clock1_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """One big clock face to read, with what is being said beside it. The
+    hand being talked about lights up; for the minutes, 5, 10 … 55 are
+    written round the face."""
+    d = board["drawing"]
+    states = d.get("states") or []
+    ask, step = board.get("ask_step"), board.get("step", -1)
+    idx = ask if ask is not None else step
+    st = states[idx] if 0 <= idx < len(states) else {}
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    clock_face(out, 300, 300, 205, d["time"], hand=st.get("hand"), fives=bool(st.get("fives")))
+    title = board.get("title") or ""
+    out.append(f'<text x="{(560 + width - 40) / 2}" y="120" {TEXT_FONT} font-size="38" font-weight="bold" '
+               f'fill="{plain.TEXT}" text-anchor="middle">{escape(title)}</text>')
+    lines = board.get("lines") or []
+    current = board.get("current")
+    shown = [l for l in lines if l != title][-4:]
+    y = 220
+    for line in shown:
+        newest = line == (current or (lines[-1] if lines else None))
+        colour = (plain.AMBER if board.get("asking") else plain.ACCENT) if newest else plain.DIM
+        for part in wrap(line, 18):
+            out.append(f'<text x="580" y="{y}" {TEXT_FONT} font-size="32"{' font-weight="bold"' if newest else ''} '
+                       f'fill="{colour}">{escape(part)}</text>')
+            y += 42
+        y += 12
     out.append("</svg>")
     return "".join(out)
 
@@ -428,4 +472,6 @@ def draw(board: dict, labels: dict = None) -> str:
         return clock_svg(board)
     if kind == "numberline":
         return numberline_svg(board)
+    if kind == "clock1":
+        return clock1_svg(board)
     return columns_svg(board, labels)

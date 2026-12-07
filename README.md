@@ -22,6 +22,7 @@ the shared library behind Emkay's teachers.
 - "Teach me ones, tens and hundreds"
 - "Explain column addition to me again" – shown and done together again, whatever level you are on; "… from the start" begins with the easiest
 - "Teach me the times tables"
+- "Teach me to tell the time", "lær mig klokken"
 - "Teach me word problems", "teach me money", "teach me time", "teach me the order of operations"
 - "Teach me percentages", "teach me fractions", "teach me units", "negative numbers", "missing numbers"
 - "Is it odd or even?" – "Teach me odd and even", "teach me rounding", "number patterns", "which is bigger"
@@ -81,6 +82,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Missing numbers | ? + 5 = 12, 12 − ? = 7, ? × 4 = 20 – turn the sum around, then check | kindergarten – 4 |
 | Word problems | stories with plus and minus, then groups and sharing – what happens in the story decides the sum | 1 – 5 |
 | Money | change from 20, 50, 100 … 1000 – count up from the price like a shopkeeper | 1 – 5 |
+| Telling the time | a clock face – whole and half hours, quarters, five minutes, any minute; the little hand, the big hand, then say it the way we say the time ("kvart over tre", "halv fire"). Any way of saying it is heard | 1 – 3 |
 | How long | from one time to another in minutes – to the whole hour, whole hours, the rest | 2 – 5 |
 | Column addition | 2 to 5 digits, carrying never / mixed / always – always set out, ones first | 1 – 5 |
 | Column subtraction | 2 to 5 digits, borrowing never / mixed / always – the lending digit crossed out, one less above it, a small 1 in front of the digit that borrowed | 1 – 5 |

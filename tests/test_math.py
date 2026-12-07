@@ -87,6 +87,8 @@ def said_answer(lang):
         a = lesson.last_problem.answer
         if isinstance(a, list):
             return ", ".join(str(n) for n in a)
+        if isinstance(a, str) and ":" in a:          # a time, said in words: "kvart over tre"
+            return speech(lang).clock_words(a)
         if isinstance(a, str):
             return phrases(lang, f"choice_{a}")[0]
         return str(a)
@@ -264,3 +266,23 @@ def test_the_number_line_is_drawn_with_its_arrow(tmp_path):
     turn = Lesson(t, t.progress.add("sofie", "g1"), "number_line").start()
     first, last = draw(turn.boards[2], {}), draw(turn.boards[-1], {})
     assert ">?</text>" in first and "<path" in first
+
+
+
+@pytest.mark.parametrize("lang, time, words", [
+    ("da-DK", "3:00", "tre"), ("da-DK", "3:15", "kvart over tre"), ("da-DK", "3:30", "halv fire"),
+    ("da-DK", "3:45", "kvart i fire"), ("da-DK", "3:50", "ti minutter i fire"), ("da-DK", "12:30", "halv et"),
+    ("en-US", "3:30", "half past three"), ("en-US", "3:45", "quarter to four"), ("en-US", "7:00", "seven o'clock"),
+])
+def test_the_time_is_said_and_heard_the_way_people_say_it(lang, time, words):
+    from ovos_skill_math_teacher.speech import clock_in
+    assert speech(lang).clock_words(time) == words
+    assert clock_in(words, lang) == time
+
+
+def test_reading_the_clock_draws_one_big_face(tmp_path):
+    from ovos_skill_math_teacher.drawing import draw
+    t = teacher(tmp_path, "da-DK", count=1)
+    turn = Lesson(t, t.progress.add("sofie", "g2"), "clock_reading").start()
+    svg = draw(turn.boards[-1], {})
+    assert ">12</text>" in svg and svg.count("<line") > 60

@@ -13,6 +13,8 @@
  "teacher.demo": "Vis alle emner",
  "teacher.demo_pause": "Pause i gennemgangen (sekunder)",
  "teacher.demo_pause.hint": "»Vis mig alle eksempler« gennemgår alle emner med ét eksempel hver – »vis mig eksempler på procent« ét emne på alle niveauer. Det her er pausen mellem eksemplerne; sig »stop« for at slutte.",
+ "teacher.answer_seconds": "Betænkningstid (sekunder)",
+ "teacher.answer_seconds.hint": "Hvor længe læreren venter stille på et svar – og lytter igen undervejs – før den spørger igen. Nogle børn tænker længe, og det er helt fint.",
  "math.title": "Matematiklærer",
  "math.intro": "En tålmodig matematiklærer, fra at tælle til ligninger. Sig »lær mig matematik« – eller nævn et emne: plusstykker, talvenner, plus i opstilling, tabeller, ligninger. Sig »hjælp«, »ved ikke« eller »stop« undervejs.",
  "math.numbers_as_words": "Sig tal som ord",

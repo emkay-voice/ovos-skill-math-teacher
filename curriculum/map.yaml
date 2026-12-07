@@ -63,6 +63,8 @@ g1:
     practise: [money/change_from_20]
   - goal: number_line_in_twos_and_fives
     practise: [number_line/twos_and_fives]
+  - goal: whole_and_half_hours
+    practise: [clock_reading/whole_hours, clock_reading/half_hours]
 g2:
   - goal: comparing_to_1000
     practise: [comparing/within_1000, ordering/four_within_1000, odd_even/within_1000]
@@ -103,6 +105,8 @@ g2:
     practise: [number_line/tens_to_100, number_line/halfway_to_100]
   - goal: first_estimates
     practise: [estimating/plus_to_tens]
+  - goal: quarters_and_five_minutes
+    practise: [clock_reading/quarters, clock_reading/five_minutes]
 g3:
   - goal: rounding_to_ten
     practise: [rounding/two_digits_to_ten, rounding/three_digits_to_ten]
@@ -138,6 +142,8 @@ g3:
     practise: [number_line/hundreds_to_1000]
   - goal: estimate_plus_and_minus
     practise: [estimating/plus_minus_to_tens]
+  - goal: clock_to_the_minute
+    practise: [clock_reading/any_minute]
 g4:
   - goal: rounding_to_hundred
     practise: [rounding/to_hundred, rounding/to_ten_or_hundred]

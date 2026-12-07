@@ -1,0 +1,15 @@
+- id: whole_hours
+  grade: g1
+  params: {minutes: whole_hours}
+- id: half_hours
+  grade: g1
+  params: {minutes: half_hours}
+- id: quarters
+  grade: g2
+  params: {minutes: quarters}
+- id: five_minutes
+  grade: g2
+  params: {minutes: fives}
+- id: any_minute
+  grade: g3
+  params: {minutes: any}

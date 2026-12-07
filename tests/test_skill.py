@@ -110,7 +110,7 @@ def test_the_demo_of_one_topic(skill, monkeypatch):
     ("da-DK", "lær mig procent", "percentages"), ("da-DK", "lær mig brøker", "fractions_of_amounts"),
     ("da-DK", "lær mig måleenheder", "units"), ("da-DK", "lær mig negative tal", "negatives"),
     ("da-DK", "lær mig manglende tal", "missing_numbers"), ("da-DK", "lær mig tekststykker", "word_problems"),
-    ("da-DK", "lær mig byttepenge", "money"), ("da-DK", "lær mig klokken", "clock_time"),
+    ("da-DK", "lær mig byttepenge", "money"), ("da-DK", "lær mig klokken", "clock_reading"), ("da-DK", "lær mig tidsregning", "clock_time"),
     ("da-DK", "lær mig regnearternes hierarki", "order_of_operations"), ("da-DK", "lær mig afrunding", "rounding"),
     ("da-DK", "lær mig lige og ulige", "odd_even"), ("da-DK", "lær mig talrækker", "number_patterns"),
     ("da-DK", "lær mig overslag", "estimating"), ("da-DK", "lær mig tallinjen", "number_line"),

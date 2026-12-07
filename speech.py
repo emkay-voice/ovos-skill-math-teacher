@@ -16,6 +16,7 @@ On the board everything is written the way it is in an exercise book: 47,
 (the decimal point, division) are dialogs too: ``sign_decimal``,
 ``sign_divide``.
 """
+import re
 from typing import Callable, Optional
 
 from ovos_number_parser import pronounce_number
@@ -55,6 +56,7 @@ def danish(n: int, leading: bool = True) -> str:
 
 
 CLOCK_FIELDS = ("start", "end", "hour", "last_hour")
+TIME = re.compile(r"\d{1,2}:\d\d")
 
 OPERATORS = {"+": "word_plus", "-": "word_minus", "=": "word_equals",
              "×": "word_times", "÷": "word_divided_by", "x": "word_x",
@@ -90,12 +92,33 @@ class MathSpeech:
         zero = self.line("clock_zero") + " " if m < 10 else ""
         return f"{self.number(h)} {zero}{self.number(m)}"
 
+    def clock_words(self, text: str) -> str:
+        """3:15 -> "kvart over tre", 3:30 -> "halv fire", 3:50 -> "ti minutter i
+        fire" – the way the time is said (``clock_say_*`` dialogs)."""
+        h, m = (int(x) for x in text.split(":"))
+        nxt = h % 12 + 1
+        name = lambda n: self.line("clock_one") if n == 1 else self.number(n)   # Danish "halv et"
+        if m == 0:
+            key, data = "clock_say_whole", {"h": name(h)}
+        elif m == 30:      # "half past three" – but Danish says "halv fire": the next hour
+            half = nxt if self.line("clock_half_counts_next").strip() == "1" else h
+            key, data = "clock_say_30", {"h": name(half)}
+        elif m in (15, 45):
+            key, data = f"clock_say_{m}", {"h": name(h), "next": name(nxt)}
+        elif m < 30:
+            key, data = "clock_say_past", {"m": name(m), "h": name(h), "next": name(nxt)}
+        else:
+            key, data = "clock_say_to", {"to": name(60 - m), "h": name(h), "next": name(nxt)}
+        return self.line(key, data)
+
     def expression(self, tokens) -> str:
         return " ".join(self.number(t) if isinstance(t, (int, float)) else
                         self.line(OPERATORS[t]) if t in OPERATORS else str(t) for t in tokens)
 
     def write(self, value, field: str) -> Optional[str]:
         """How a value is written on the board."""
+        if isinstance(value, str) and TIME.fullmatch(value):
+            return value.replace(":", self.line("sign_time"))
         if isinstance(value, bool):
             return None
         if isinstance(value, float) and value.is_integer():
@@ -126,6 +149,10 @@ class MathSpeech:
     def say(self, value, field: str) -> Optional[str]:
         if isinstance(value, bool):
             return None
+        if isinstance(value, str) and TIME.fullmatch(value) and field not in CLOCK_FIELDS:   # on the clock face: "kvart over tre"
+            return self.clock_words(value)
+        if field in ("h", "next_h") and value == 1:      # hours on the clock: Danish "klokken et"
+            return self.line("clock_one")
         if field == "to":                       # round to the nearest "ten", "hundred"
             return self.line(f"unit_{value}")
         if isinstance(value, (int, float)):
@@ -141,6 +168,8 @@ class MathSpeech:
             return self.line(f"place_{value}")
         if field in CLOCK_FIELDS and isinstance(value, str):
             return self.clock(value)
+        if field == "time":                      # "3:15" -> "kvart over tre"
+            return self.clock_words(value)
         if field == "kid":                      # "n3" -> "Emma"
             return self.line(f"name_{value}")
         if field == "frac":                      # "3/4" -> "tre fjerdedele"
@@ -175,6 +204,8 @@ def parse_answer(utterance: str, problem, lang: str, phrases):
     import re
     from ovos_teacher_core.engine import CHOICE, ORDER
     from ovos_teacher_core.skill import default_parse
+    if problem is not None and problem.question == "clock_reading":
+        return clock_in(utterance, lang)
     if problem is not None and problem.kind == ORDER:
         nums = numbers_in(utterance, lang)
         return nums or None
@@ -187,3 +218,73 @@ def parse_answer(utterance: str, problem, lang: str, phrases):
                     best, best_len = choice, len(phrase)
         return best
     return default_parse(utterance, problem, lang)
+
+
+# ---- the time, said the way people say it --------------------------------
+
+CLOCK_RULES = {
+    # (pattern on the words with numbers as digits, (hour, minute) from the groups)
+    "da": [
+        (r"kvart over (\d+)", lambda g: (g[0], 15)),
+        (r"kvart i (\d+)", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) (?:minutter? )?i halv (\d+)", lambda g: (g[1] - 1, 30 - g[0])),
+        (r"(\d+) (?:minutter? )?over halv (\d+)", lambda g: (g[1] - 1, 30 + g[0])),
+        (r"halv (\d+)", lambda g: (g[0] - 1, 30)),
+        (r"(\d+) (?:minutter? )?over (\d+)", lambda g: (g[1], g[0])),
+        (r"(\d+) (?:minutter? )?i (\d+)", lambda g: (g[1] - 1, 60 - g[0])),
+    ],
+    "en": [
+        (r"quarter past (\d+)", lambda g: (g[0], 15)),
+        (r"quarter to (\d+)", lambda g: (g[0] - 1, 45)),
+        (r"half past (\d+)", lambda g: (g[0], 30)),
+        (r"(\d+) (?:minutes? )?past (\d+)", lambda g: (g[1], g[0])),
+        (r"(\d+) (?:minutes? )?to (\d+)", lambda g: (g[1] - 1, 60 - g[0])),
+        (r"(\d+) o ?clock", lambda g: (g[0], 0)),
+        (r"(\d+) oh (\d)", lambda g: (g[0], g[1])),
+    ],
+}
+
+
+def _as_digits(text: str, lang: str) -> str:
+    """Every number word as digits: "kvart over tre" -> "kvart over 3"."""
+    from ovos_teacher_core.skill import default_parse
+    words = []
+    for word in re.findall(r"[\w']+|[.:]", text.lower().replace("'", "")):
+        n = None if word.isdigit() or word in ".:" else default_parse(word, None, lang)
+        words.append(str(int(n)) if isinstance(n, (int, float)) and float(n).is_integer() and n >= 0 else word)
+    merged = []                                    # English "twenty four" -> 24
+    for w in words:
+        if (w.isdigit() and merged and merged[-1].isdigit() and int(merged[-1]) in range(20, 100, 10)
+                and 0 < int(w) < 10):
+            merged[-1] = str(int(merged[-1]) + int(w))
+        else:
+            merged.append(w)
+    return " ".join(merged).replace(" . ", ".").replace(" : ", ":")
+
+
+def clock_in(utterance: str, lang: str) -> Optional[str]:
+    """The time said, as "h:mm" on a 12-hour clock: "kvart over tre",
+    "halv fire" (3.30), "ti minutter i fem", "tre femten", "3.15",
+    "quarter to five", "seven o'clock". None if no time was said."""
+    text = _as_digits(utterance or "", lang)
+    m = re.search(r"(\d{1,2})[.:](\d{2})", text)
+    found = (int(m.group(1)), int(m.group(2))) if m else None
+    if not found:
+        for pattern, make in CLOCK_RULES.get(lang.split("-")[0].lower(), []):
+            m = re.search(rf"\b{pattern}\b", text)
+            if m:
+                found = make([int(x) for x in m.groups()])
+                break
+    if not found:
+        nums = [int(x) for x in re.findall(r"\d+", text)]
+        if len(nums) >= 2 and 0 < nums[-2] <= 24 and nums[-1] < 60:
+            found = (nums[-2], nums[-1])            # "tre femten"
+        elif len(nums) == 1 and 0 < nums[0] <= 24:
+            found = (nums[0], 0)                     # "klokken er tre"
+    if not found:
+        return None
+    h, mins = found
+    if not 0 <= mins < 60:
+        return None
+    h = h % 12 or 12
+    return f"{h}:{mins:02d}"
