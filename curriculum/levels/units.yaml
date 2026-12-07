@@ -1,0 +1,18 @@
+- id: metres_to_cm
+  grade: g2
+  params: {pairs: [m_cm], way: to_small, max: 5}
+- id: length_both_ways
+  grade: g3
+  params: {pairs: [m_cm, cm_mm], way: both, max: 10}
+- id: weight_and_volume
+  grade: g3
+  params: {pairs: [kg_g, l_dl, l_ml], way: both, max: 10}
+- id: two_units
+  grade: g4
+  params: {pairs: [m_cm, kg_g, l_dl], way: two_units, max: 9}
+- id: hours_and_km
+  grade: g4
+  params: {pairs: [h_min, km_m], way: both, max: 10}
+- id: all_units
+  grade: g5
+  params: {pairs: [m_cm, cm_mm, km_m, kg_g, l_ml, l_dl, h_min], way: two_units, max: 20}

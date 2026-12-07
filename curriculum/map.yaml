@@ -28,6 +28,8 @@ k:
     practise: [doubles_halves/doubles_to_5]
   - goal: bonds_to_10
     practise: [number_bonds/bonds_to_10, number_bonds/bonds_within_10]
+  - goal: missing_number_within_10
+    practise: [missing_numbers/plus_within_10]
 g1:
   - goal: comparing_and_ordering
     practise: [comparing/within_20, comparing/within_100, ordering/three_within_20, ordering/three_within_100]
@@ -49,6 +51,10 @@ g1:
     practise: [column_subtraction/2_and_1_no_borrow]
   - goal: first_columns
     practise: [column_addition/2_and_1_no_carry]
+  - goal: missing_numbers_within_20
+    practise: [missing_numbers/plus_within_20, missing_numbers/plus_minus_within_20]
+  - goal: halves
+    practise: [fractions_of_amounts/halves]
 g2:
   - goal: comparing_to_1000
     practise: [comparing/within_1000, ordering/four_within_1000, odd_even/within_1000]
@@ -73,6 +79,12 @@ g2:
   - goal: money_in_a_shop
     kind: practical
     activity: activity_shop
+  - goal: missing_numbers_within_100
+    practise: [missing_numbers/plus_minus_within_100]
+  - goal: halves_and_quarters
+    practise: [fractions_of_amounts/halves_and_quarters]
+  - goal: metres_and_centimetres
+    practise: [units/metres_to_cm]
 g3:
   - goal: rounding_to_ten
     practise: [rounding/two_digits_to_ten, rounding/three_digits_to_ten]
@@ -92,6 +104,12 @@ g3:
     practise: [division_facts/by_2_5_10, division_facts/by_3_4]
   - goal: halves_to_100
     practise: [doubles_halves/halves_to_100]
+  - goal: missing_factor
+    practise: [missing_numbers/missing_factor]
+  - goal: unit_fractions
+    practise: [fractions_of_amounts/unit_fractions]
+  - goal: length_weight_volume
+    practise: [units/length_both_ways, units/weight_and_volume]
 g4:
   - goal: rounding_to_hundred
     practise: [rounding/to_hundred, rounding/to_ten_or_hundred]
@@ -109,6 +127,14 @@ g4:
     practise: [column_subtraction/4_and_3_mixed]
   - goal: division_facts
     practise: [division_facts/by_6_to_9, division_facts/all_tables]
+  - goal: missing_numbers_any
+    practise: [missing_numbers/all_within_1000]
+  - goal: fractions_of_amounts
+    practise: [fractions_of_amounts/three_quarters_and_more]
+  - goal: two_units
+    practise: [units/two_units, units/hours_and_km]
+  - goal: below_zero
+    practise: [negatives/temperature_to_10, negatives/temperature_both_ways]
 g5:
   - goal: rounding_to_thousand
     practise: [rounding/to_thousand]
@@ -118,20 +144,38 @@ g5:
     practise: [times_tables/tables_11_12, division_facts/by_11_12]
   - goal: big_subtraction
     practise: [column_subtraction/5_and_4_mixed]
+  - goal: any_fraction_of
+    practise: [fractions_of_amounts/any_fraction]
+  - goal: all_units
+    practise: [units/all_units]
+  - goal: negative_sums
+    practise: [negatives/sums_to_20]
+  - goal: first_percentages
+    practise: [percentages/half_and_tenth, percentages/quarters]
 g6:
   - goal: rounding_big_numbers
     practise: [rounding/big_numbers]
   - goal: first_equations
     practise: [linear_equations/one_step_add]
+  - goal: fractions_of_big_amounts
+    practise: [fractions_of_amounts/big_amounts]
+  - goal: negatives_to_100
+    practise: [negatives/mixed_to_100]
+  - goal: percent_in_tens_and_fives
+    practise: [percentages/tens, percentages/fives]
 g7:
   - goal: equations
     practise: [linear_equations/one_step_mult, linear_equations/two_step]
   - goal: explain_your_steps
     kind: oral
     activity: activity_explain_steps
+  - goal: any_percentage
+    practise: [percentages/any_percent]
 g8:
   - goal: equations_negatives
     practise: [linear_equations/two_step_negatives, linear_equations/both_sides]
+  - goal: percent_of_big_amounts
+    practise: [percentages/big_amounts]
 g9:
   - goal: equations_x_both_sides
     practise: [linear_equations/both_sides_negatives]

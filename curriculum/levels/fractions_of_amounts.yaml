@@ -1,0 +1,18 @@
+- id: halves
+  grade: g1
+  params: {dens: [2], unit_only: true, max_part: 10}
+- id: halves_and_quarters
+  grade: g2
+  params: {dens: [2, 4], unit_only: true, max_part: 10}
+- id: unit_fractions
+  grade: g3
+  params: {dens: [2, 3, 4, 5, 10], unit_only: true, max_part: 10}
+- id: three_quarters_and_more
+  grade: g4
+  params: {dens: [3, 4, 5], unit_only: false, max_part: 10}
+- id: any_fraction
+  grade: g5
+  params: {dens: [2, 3, 4, 5, 6, 8, 10], unit_only: false, max_part: 12}
+- id: big_amounts
+  grade: g6
+  params: {dens: [3, 4, 5, 6, 8, 10], unit_only: false, max_part: 50}

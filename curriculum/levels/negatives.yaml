@@ -1,0 +1,12 @@
+- id: temperature_to_10
+  grade: g4
+  params: {form: temperature, max: 10, start_negative: false}
+- id: temperature_both_ways
+  grade: g4
+  params: {form: temperature, max: 10, start_negative: true}
+- id: sums_to_20
+  grade: g5
+  params: {form: sums, max: 20, start_negative: true}
+- id: mixed_to_100
+  grade: g6
+  params: {form: mixed, max: 100, start_negative: true}

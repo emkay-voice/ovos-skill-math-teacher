@@ -1,0 +1,18 @@
+- id: plus_within_10
+  grade: k
+  params: {ops: ["+"], max: 10, where: second}
+- id: plus_within_20
+  grade: g1
+  params: {ops: ["+"], max: 20, where: either}
+- id: plus_minus_within_20
+  grade: g1
+  params: {ops: ["+", "-"], max: 20, where: either}
+- id: plus_minus_within_100
+  grade: g2
+  params: {ops: ["+", "-"], max: 100, where: either}
+- id: missing_factor
+  grade: g3
+  params: {ops: ["×"], max: 100, where: either}
+- id: all_within_1000
+  grade: g4
+  params: {ops: ["+", "-", "×"], max: 1000, where: either}

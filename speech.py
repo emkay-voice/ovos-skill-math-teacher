@@ -102,6 +102,10 @@ class MathSpeech:
             return self.line(f"place_{value}")
         if isinstance(value, str) and field in ("kind", "answer"):
             return self.line(f"choice_{value}")
+        if field == "frac":
+            return value
+        if field in ("big", "small", "big1"):
+            return self.line(f"symbol_{value}")
         return None
 
     def say(self, value, field: str) -> Optional[str]:
@@ -120,6 +124,12 @@ class MathSpeech:
             return self.line(f"choice_{value}")
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")
+        if field == "frac":                      # "3/4" -> "tre fjerdedele"
+            return self.line("frac_" + value.replace("/", "_"))
+        if field in ("big", "small"):            # "cm" -> "centimeter"
+            return self.line(f"measure_{value}")
+        if field == "big1":                      # "m" -> "en meter"
+            return self.line(f"measure_one_{value}")
         return None
 
 
