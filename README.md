@@ -142,6 +142,10 @@ content is taken from there; everything here is written for this project.
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
 
+## A guide for teachers and parents
+
+[docs/guide](docs/guide/README.md) – every topic with its levels, a worked example and the boards as Emkay shows them, the curriculum map, homework help and more, also as a [PDF](docs/guide/emkay-maths-teacher-guide.pdf). Made from the teacher itself by `tools/make_guide.py`.
+
 ## Homework help
 
 Say the problem as it stands in the book – "hvordan regner man 47 gange 23",
