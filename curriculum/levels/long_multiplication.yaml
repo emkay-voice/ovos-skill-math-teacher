@@ -10,3 +10,9 @@
 - id: four_digits
   grade: g5
   params: {digits: 4, carrying: always}
+- id: two_by_two_digits
+  grade: g5
+  params: {digits: 2, carrying: mixed, multiplier: 2}
+- id: three_by_two_digits
+  grade: g6
+  params: {digits: 3, carrying: mixed, multiplier: 2}

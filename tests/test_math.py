@@ -250,6 +250,7 @@ def _phrases(lang):
     ("en-US", "how do i work out 9 times 7", "times_tables", 63),
     ("da-DK", "hvordan regner man 347 gange 6", "long_multiplication", 2082),
     ("da-DK", "hvordan regner man 847 divideret med 7", "short_division", 121),
+    ("da-DK", "hvordan regner man 47 gange 23", "long_multiplication", 1081),
     ("da-DK", "hvad er 7 i anden", "powers_roots", 49),
     ("da-DK", "hvordan finder man kvadratroden af 144", "powers_roots", 12),
     ("en-US", "how do i work out 4 cubed", "powers_roots", 64),
@@ -264,7 +265,7 @@ def test_homework_finds_the_engine_and_the_very_problem(lang, said, eid, answer)
 def test_homework_it_cannot_do_yet():
     from ovos_skill_math_teacher import homework
     E = {e.id: e for e in engines()}
-    assert homework.find("hvordan regner man 23 gange 45", "da-DK", E, _phrases("da-DK")) is None
+    assert homework.find("hvordan regner man 2345 gange 678", "da-DK", E, _phrases("da-DK")) is None
     assert homework.find("hvordan regner man det", "da-DK", E, _phrases("da-DK")) is None
 
 

@@ -244,6 +244,8 @@ g5:
     practise: [estimating/thousands]
   - goal: times_set_out_four_digits
     practise: [long_multiplication/four_digits]
+  - goal: times_two_digit_multiplier
+    practise: [long_multiplication/two_by_two_digits]
   - goal: hundredths_and_times_ten
     practise: [decimals/hundredths, decimals/times_and_divide_by_10]
   - goal: median_and_mean
@@ -287,6 +289,8 @@ g6:
     practise: [short_division/four_digits_taken_two]
   - goal: fraction_arithmetic
     practise: [fraction_ops/all_together]
+  - goal: times_three_by_two_digits
+    practise: [long_multiplication/three_by_two_digits]
   - goal: angles_all
     practise: [angles/all_together]
 g7:

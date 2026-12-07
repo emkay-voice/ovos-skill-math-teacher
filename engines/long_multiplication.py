@@ -1,9 +1,12 @@
-"""Multiplication set out: 347 × 6 written the way it is done by hand.
+"""Multiplication set out: 347 × 6 written the way it is done by hand, and
+47 × 23 with a two-digit multiplier.
 
-Knobs: ``digits`` (digits in the big number) and ``carrying`` (never,
-mixed, always). Strategy taught: from the ones, each digit times the small
-number, plus what was carried; write the ones digit and carry the tens –
-written small above the next column. The last column is written whole.
+Knobs: ``digits`` (digits in the big number), ``carrying`` (never, mixed,
+always) and ``multiplier`` (1 or 2 digits). Strategy taught: from the ones,
+each digit times the small number, plus what was carried; write the ones
+digit and carry the tens – written small above the next column. The last
+column is written whole. With two digits: first times the ones, then times
+the tens – a 0 first, because they are tens – and add the two lines.
 """
 from ovos_teacher_core.engine import BOTH, Engine, Param, Problem, Step
 
@@ -66,14 +69,17 @@ def without_carries(a, b):
 
 class LongMultiplication(Engine):
     id = "long_multiplication"
-    grade_from, grade_to = "g3", "g5"
+    grade_from, grade_to = "g3", "g6"
     voice_fit = BOTH
     params = [
         Param("digits", "int", default=2, min=2, max=4),
         Param("carrying", "choice", default="mixed", choices=["never", "mixed", "always"]),
+        Param("multiplier", "int", default=1, min=1, max=2),
     ]
 
     def make(self, params, rng):
+        if params.get("multiplier", 1) == 2:
+            return self.make_two(params, rng)
         carrying = params["carrying"]
         if carrying == "mixed":
             carrying = rng.choice(["never", "always", "always"])
@@ -92,4 +98,27 @@ class LongMultiplication(Engine):
         if wrong != a * b:
             p.add_mistake(wrong, "forgot_carry_mul")
         p.add_mistake(a + b, "added")
+        return p
+
+    def make_two(self, params, rng):
+        """47 × 23: 47 × 3 = 141, 47 × 20 = 940, 141 + 940 = 1081."""
+        a = rng.randint(10 ** (params["digits"] - 1), 10 ** params["digits"] - 1)
+        b = rng.randint(11, 99)
+        while b % 10 == 0:                                   # 47 × 20 is the easy kind
+            b = rng.randint(11, 99)
+        ones, tens = b % 10, b // 10
+        p1, p2 = a * ones, a * tens * 10
+        data = {"a": a, "b": b, "ones": ones, "tens": tens, "tens_value": tens * 10,
+                "p1": p1, "p2": p2, "q": a * tens, "product_all": a * b, "answer": a * b}
+        steps = [Step("mul2_ones", data, ask=p1, ask_key="mul2_ones"),
+                 Step("mul2_tens", data, ask=p2, ask_key="mul2_tens"),
+                 Step("mul2_add", data, ask=a * b, ask_key="mul2_add"),
+                 Step("mul_done", data)]
+        states = [{"show": 1, "focus": "ones"}, {"show": 2, "focus": "tens"}, {"show": 3, "focus": None},
+                  {"show": 3, "focus": None}]
+        p = Problem(question="long_multiplication", data=data, answer=a * b, display=f"{a} × {b} = ?",
+                    steps=steps, hints=[Step("hint_mul2", data)],
+                    drawing={"kind": "mul2", "a": a, "b": b, "p1": p1, "p2": p2, "result": a * b, "states": states})
+        if a * ones + a * tens != a * b:
+            p.add_mistake(a * ones + a * tens, "forgot_the_zero")
         return p

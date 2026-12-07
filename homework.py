@@ -181,6 +181,9 @@ def find(text: str, lang: str, engines: dict, phrases) -> Optional[Tuple[str, ob
             tries.append(("times_tables", {"tables": [b], "max_factor": 12, "missing": "product"},
                           [b, a, 0.9], lambda p: b in p["tables"]))
         big, small = max(a, b), min(a, b)
+        if 11 <= small <= 99 and small % 10 and 10 <= big <= 999:     # set out: 47 × 23
+            tries.append(("long_multiplication", {"digits": _digits(big), "carrying": "never", "multiplier": 2},
+                          [big, small], lambda p: p.get("multiplier") == 2 and p["digits"] == _digits(big)))
         if 2 <= small <= 9 and 10 <= big <= 9999:          # set out: 347 × 6
             from .engines.long_multiplication import _carries
             tries.append(("long_multiplication", {"digits": _digits(big),

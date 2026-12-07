@@ -31,7 +31,7 @@ def set_out(board: dict) -> bool:
     d = board.get("drawing") or {}
     if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart"):
         return True       # a number with its places, a clock, a number line: shown from the start
-    return d.get("kind") in ("columns", "division") and (
+    return d.get("kind") in ("columns", "division", "mul2") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
 
 
@@ -623,6 +623,66 @@ def bar_chart_svg(board: dict, labels: dict = None, width: int = 960, height: in
     return "".join(out)
 
 
+def mul2_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """47 × 23 set out: the two lines – times the ones, then times the tens
+    with its 0 – and their sum under the second line. The multiplier digit
+    in use is lit up."""
+    d = board["drawing"]
+    states = d.get("states") or []
+    ask, at = board.get("ask_step"), board.get("step", -1)
+    idx = ask if ask is not None else at
+    st = states[idx] if 0 <= idx < len(states) else (states[-1] if idx >= len(states) and states else {})
+    show = st.get("show", 0)
+    if ask is not None:
+        show -= 1                                        # not yet the line being asked for
+    focus = st.get("focus") if idx >= 0 else None
+    a, b, p1, p2, res = (str(d[k]) for k in ("a", "b", "p1", "p2", "result"))
+    cell, size = 62, 56
+    ncols = max(len(res), len(p2), len(a), len(b)) + 1
+    right = width / 2 + ncols * cell / 2
+    x_of = lambda col: right - cell * (col + 0.5)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    title = board.get("title") or ""
+    out.append(f'<text x="{width / 2}" y="70" {TEXT_FONT} font-size="36" fill="{plain.DIM}" '
+               f'text-anchor="middle">{escape(title)}</text>')
+
+    def row(text, y, colour=plain.TEXT, bold=False, lit=None, dim_last=False):
+        for col, ch in enumerate(reversed(text)):
+            c = plain.AMBER if lit is not None and col == lit else colour
+            if dim_last and col == 0:
+                c = plain.DIM
+            weight = 'font-weight="bold" ' if bold else ""
+            out.append(f'<text x="{x_of(col)}" y="{y}" {FONT} font-size="{size}" '
+                       f'{weight}fill="{c}" text-anchor="middle">{ch}</text>')
+
+    def sign(ch, y):
+        out.append(f'<text x="{x_of(ncols - 1)}" y="{y}" {FONT} font-size="{size}" fill="{plain.TEXT}" '
+                   f'text-anchor="middle">{ch}</text>')
+
+    def rule(y):
+        out.append(f'<line x1="{x_of(ncols - 1) - cell / 2}" y1="{y}" x2="{right}" y2="{y}" '
+                   f'stroke="{plain.TEXT}" stroke-width="4" stroke-linecap="round"/>')
+
+    row(a, 150)
+    row(b, 212, lit={"ones": 0, "tens": 1}.get(focus))
+    sign("×", 212)
+    rule(232)
+    if show >= 1:
+        row(p1, 292, colour=plain.ACCENT)
+    if show >= 2:
+        row(p2, 354, colour=plain.ACCENT, dim_last=True)
+        sign("+", 354)
+    rule(374)
+    if show >= 3:
+        row(res, 436, bold=True, colour=plain.ACCENT)
+    _current(out, board, title, 500, width)
+    out.append("</svg>")
+    return "".join(out)
+
+
 def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
     """847 : 7 = 121 written as by hand: the answer digit by digit after the
     equals sign, what is left over small in front of the next digit, the
@@ -753,6 +813,8 @@ def draw(board: dict, labels: dict = None) -> str:
         return division_svg(board)
     if kind == "angle":
         return angle_svg(board)
+    if kind == "mul2":
+        return mul2_svg(board)
     if kind == "bar_chart":
         return bar_chart_svg(board, labels)
     return columns_svg(board, labels)
