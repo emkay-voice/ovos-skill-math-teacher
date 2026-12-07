@@ -86,12 +86,15 @@ def columns_svg(board: dict, width: int = 960, height: int = 600) -> str:
             out.append(f'<text x="{x_of(col)}" y="{y_result}" {FONT} font-size="{size}" font-weight="bold" '
                        f'fill="{plain.ACCENT}" text-anchor="middle">{ch}</text>')
 
-    # the newest thing said, written under it
-    lines = board.get("lines") or []
-    if lines:
+    # what is being said right now, written under it (not when it is the
+    # problem itself, which is already on its line at the top)
+    current = board.get("current")
+    if current is None:
+        current = (board.get("lines") or [""])[-1]
+    if current and current != title:
         y = y_result + 64
         colour = plain.AMBER if board.get("asking") else plain.ACCENT
-        for part in wrap(lines[-1], 44)[:2]:
+        for part in wrap(current, 44)[:2]:
             out.append(f'<text x="{width / 2}" y="{y}" {TEXT_FONT} font-size="32" fill="{colour}" '
                        f'text-anchor="middle">{escape(part)}</text>')
             y += 40
