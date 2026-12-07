@@ -27,7 +27,7 @@ the shared library behind Emkay's teachers.
 - "Is it odd or even?" – "Teach me odd and even", "teach me rounding", "number patterns", "which is bigger"
 - "I want to practise equations"
 - "Give me 10 plus sums"
-- "Show me all the examples" – every topic with one worked example; "show me examples of percentages" – that topic at every level (for testing, or for showing it off)
+- "Show me all the maths examples" – every topic with one worked example; "show me examples of percentages" – that topic at every level (for testing, or for showing it off)
 - "It's Sofie's turn"
 - "How am I doing in maths?"
 - During a lesson: "hint", "say it again", "I don't know", "stop"

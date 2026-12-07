@@ -91,7 +91,7 @@ def test_explain_again_from_the_start(skill, monkeypatch):
 def test_the_demo_shows_every_topic(skill, monkeypatch):
     lang(monkeypatch, "da-DK")
     skill.settings["demo_pause"] = 0
-    skill.handle_demo(Message("x", {"utterance": "vis mig alle eksempler"}))
+    skill.handle_demo(Message("x", {"utterance": "vis mig alle matematikeksempler"}))
     text = " ".join(t for t in skill.said if t)
     assert "Det var hele gennemgangen" in text
     assert skill.progress.names() == []
