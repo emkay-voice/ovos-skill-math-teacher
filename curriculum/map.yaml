@@ -152,6 +152,8 @@ g3:
     practise: [long_multiplication/two_digits_no_carry, long_multiplication/two_digits]
   - goal: fractions_up_to_tenths
     practise: [fraction_shapes/up_to_tenths]
+  - goal: right_angles
+    practise: [angles/acute_right_obtuse]
   - goal: division_set_out
     practise: [short_division/two_digits_no_rest, short_division/two_digits]
 g4:
@@ -203,6 +205,10 @@ g4:
     practise: [short_division/three_digits]
   - goal: equivalent_fractions_and_adding
     practise: [fraction_ops/equivalent, fraction_ops/add_and_subtract_same]
+  - goal: kinds_of_angles
+    practise: [angles/all_kinds]
+  - goal: angles_on_a_line
+    practise: [angles/on_a_line]
 g5:
   - goal: rounding_to_thousand
     practise: [rounding/to_thousand]
@@ -242,6 +248,8 @@ g5:
     practise: [short_division/four_digits]
   - goal: shortening_and_related_bottoms
     practise: [fraction_ops/simplify, fraction_ops/add_related]
+  - goal: angles_round_a_point_and_in_triangles
+    practise: [angles/round_a_point, angles/in_a_triangle]
 g6:
   - goal: rounding_big_numbers
     practise: [rounding/big_numbers]
@@ -267,6 +275,8 @@ g6:
     practise: [short_division/four_digits_taken_two]
   - goal: fraction_arithmetic
     practise: [fraction_ops/all_together]
+  - goal: angles_all
+    practise: [angles/all_together]
 g7:
   - goal: equations
     practise: [linear_equations/one_step_mult, linear_equations/two_step]

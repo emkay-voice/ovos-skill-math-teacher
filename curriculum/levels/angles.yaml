@@ -1,0 +1,18 @@
+- id: acute_right_obtuse
+  grade: g3
+  params: {forms: [name], kinds: [acute, right, obtuse], step: 10}
+- id: all_kinds
+  grade: g4
+  params: {forms: [name], kinds: [acute, right, obtuse, straight, reflex], step: 10}
+- id: on_a_line
+  grade: g4
+  params: {forms: [right, straight], step: 10}
+- id: round_a_point
+  grade: g5
+  params: {forms: [straight, point], step: 5}
+- id: in_a_triangle
+  grade: g5
+  params: {forms: [triangle], step: 5}
+- id: all_together
+  grade: g6
+  params: {forms: [name, right, straight, point, triangle], kinds: [acute, right, obtuse, straight, reflex], step: 1}

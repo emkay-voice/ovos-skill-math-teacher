@@ -309,3 +309,22 @@ def test_a_fraction_shape_is_drawn_and_its_fraction_built(tmp_path):
     turn = Lesson(t, t.progress.add("sofie", "g2"), "fraction_shapes").start()
     svgs = [draw(b, {}) for b in turn.boards]
     assert any(">?</text>" in s for s in svgs) and "<path" in svgs[-1] or "<rect" in svgs[-1]
+
+
+def test_angles_are_drawn_with_a_question_mark_until_worked_out(tmp_path):
+    from ovos_skill_math_teacher.drawing import draw
+    t = teacher(tmp_path, "da-DK", count=1)
+    turn = Lesson(t, t.progress.add("sofie", "g5"), "angles").start()
+    svgs = [draw(b, {}) for b in turn.boards]
+    assert any(">?</text>" in s for s in svgs)
+    assert any("°</text>" in s for s in svgs)
+
+
+@pytest.mark.parametrize("lang,said,kind", [
+    ("da-DK", "det er en stump vinkel", "obtuse"), ("da-DK", "ret", "right"),
+    ("en-US", "an acute angle", "acute"), ("en-US", "it's reflex", "reflex")])
+def test_kinds_of_angles_are_heard(lang, said, kind):
+    from ovos_teacher_core.engine import CHOICE, Problem
+    p = Problem(question="angle_name", data={}, answer=kind, kind=CHOICE,
+                choices=["acute", "right", "obtuse", "straight", "reflex"])
+    assert parse_answer(said, p, lang, lambda n: phrases(lang, n)) == kind

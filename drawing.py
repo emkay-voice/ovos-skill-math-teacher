@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -452,6 +452,118 @@ def fraction_shape_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+def _wedge(out, cx, cy, t0, t1, r, fill):
+    """A filled arc at the corner from t0 to t1 degrees (counted the maths way, anticlockwise)."""
+    big = 1 if (t1 - t0) > 180 else 0
+    x0, y0 = cx + r * math.cos(math.radians(t0)), cy - r * math.sin(math.radians(t0))
+    x1, y1 = cx + r * math.cos(math.radians(t1)), cy - r * math.sin(math.radians(t1))
+    out.append(f'<path d="M {cx:.1f} {cy:.1f} L {x0:.1f} {y0:.1f} A {r} {r} 0 {big} 0 {x1:.1f} {y1:.1f} Z" '
+               f'fill="{fill}" fill-opacity="0.35" stroke="{fill}" stroke-width="4"/>')
+
+
+def _corner(out, cx, cy, t0, size=34):
+    """The little square that marks a right angle."""
+    c, s = math.cos(math.radians(t0)), -math.sin(math.radians(t0))
+    c2, s2 = math.cos(math.radians(t0 + 90)), -math.sin(math.radians(t0 + 90))
+    p1 = (cx + size * c, cy + size * s)
+    p2 = (cx + size * (c + c2), cy + size * (s + s2))
+    p3 = (cx + size * c2, cy + size * s2)
+    out.append(f'<path d="M {p1[0]:.1f} {p1[1]:.1f} L {p2[0]:.1f} {p2[1]:.1f} L {p3[0]:.1f} {p3[1]:.1f}" '
+               f'fill="none" stroke="{plain.TEXT}" stroke-width="4"/>')
+
+
+def _ray(out, cx, cy, t, length):
+    out.append(f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{cx + length * math.cos(math.radians(t)):.1f}" '
+               f'y2="{cy - length * math.sin(math.radians(t)):.1f}" stroke="{plain.TEXT}" stroke-width="7" '
+               f'stroke-linecap="round"/>')
+
+
+def _label(out, cx, cy, t, r, text, colour):
+    x, y = cx + r * math.cos(math.radians(t)), cy - r * math.sin(math.radians(t))
+    out.append(f'<text x="{x:.1f}" y="{y + 14:.1f}" {FONT} font-size="40" font-weight="bold" fill="{colour}" '
+               f'text-anchor="middle">{escape(text)}</text>')
+
+
+def angle_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """Angles drawn as on paper: the arms, an arc in each angle with its
+    degrees, the little square in a right angle, and a ? in the missing one
+    until it is worked out."""
+    d = board["drawing"]
+    angles, unknown, shape = d["angles"], d.get("unknown"), d.get("shape", "one")
+    states = d.get("states") or []
+    ask, at = board.get("ask_step"), board.get("step", -1)
+    idx = ask - 1 if ask is not None else at
+    reveal = states[idx].get("reveal") if 0 <= idx < len(states) else idx >= len(states)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    colours = [plain.ACCENT, "#7fb3d5", plain.AMBER]
+
+    def text(i):
+        if i == unknown and not reveal:
+            return "?"
+        return f"{angles[i]}°"
+
+    def colour(i):
+        return plain.AMBER if i == unknown else plain.TEXT
+
+    if shape == "triangle":
+        a, b, c = angles
+        side = math.sin(math.radians(b)) / math.sin(math.radians(a + b))
+        pts = [(0.0, 0.0), (1.0, 0.0), (side * math.cos(math.radians(a)), side * math.sin(math.radians(a)))]
+        xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+        scale = min(520 / (max(xs) - min(xs)), 420 / (max(ys) - min(ys)))
+        ox = 340 - scale * (max(xs) + min(xs)) / 2
+        (ax, ay), (bx, by), (cx_, cy_) = [(ox + scale * x, 510 - scale * y) for x, y in pts]
+        corners = ((ax, ay, 0, a, 0), (bx, by, 180 - b, 180, 1), (cx_, cy_, 180 + a, 360 - b, 2))
+        for (x, y, t0, t1, i) in corners:
+            _wedge(out, x, y, t0, t1, 52, plain.AMBER if i == unknown else colours[i])
+        out.append(f'<path d="M {ax:.1f} {ay:.1f} L {bx:.1f} {by:.1f} L {cx_:.1f} {cy_:.1f} Z" fill="none" '
+                   f'stroke="{plain.TEXT}" stroke-width="7" stroke-linejoin="round"/>')
+        for (x, y, t0, t1, i) in corners:
+            near = min(105, 0.42 * math.hypot(bx - ax, by - ay))
+            _label(out, x, y, (t0 + t1) / 2, near if t1 - t0 > 30 else 150, text(i), colour(i))
+    else:
+        if shape == "straight":
+            cx, cy, start, length = 330, 420, 0, 260
+        elif shape == "point":
+            cx, cy, start, length = 330, 300, 0, 230
+        elif shape == "right":
+            cx, cy, start, length = 150, 470, 0, 380
+        else:
+            cx, cy, start, length = (330, 300, 0, 240) if angles[0] > 180 else (300, 450, 0, 280)
+        t = start
+        bounds = [t]
+        for a in angles:
+            t += a
+            bounds.append(t)
+        for i, a in enumerate(angles):
+            r = 70 if shape != "point" else 60 + 18 * i
+            if a == 90:
+                _corner(out, cx, cy, bounds[i], 44)
+            else:
+                _wedge(out, cx, cy, bounds[i], bounds[i + 1], r, plain.AMBER if i == unknown else colours[i % 3])
+        if shape == "right":
+            _corner(out, cx, cy, 0, 30)
+        if shape == "straight":
+            _ray(out, cx, cy, 180, length)
+        for b in bounds[:-1] if shape in ("point", "straight") else bounds:
+            _ray(out, cx, cy, b, length)
+        out.append(f'<circle cx="{cx}" cy="{cy}" r="7" fill="{plain.TEXT}"/>')
+        for i, a in enumerate(angles):
+            _label(out, cx, cy, (bounds[i] + bounds[i + 1]) / 2, 135 if a > 30 else 175, text(i), colour(i))
+    current = board.get("current") or ((board.get("lines") or [""])[-1])
+    tone = plain.AMBER if board.get("asking") else plain.ACCENT
+    y = 260
+    for part in wrap(current or "", 17)[:5]:
+        out.append(f'<text x="{760}" y="{y}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{tone}" '
+                   f'text-anchor="middle">{escape(part)}</text>')
+        y += 44
+    out.append("</svg>")
+    return "".join(out)
+
+
 def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
     """847 : 7 = 121 written as by hand: the answer digit by digit after the
     equals sign, what is left over small in front of the next digit, the
@@ -580,4 +692,6 @@ def draw(board: dict, labels: dict = None) -> str:
         return fraction_shape_svg(board)
     if kind == "division":
         return division_svg(board)
+    if kind == "angle":
+        return angle_svg(board)
     return columns_svg(board, labels)
