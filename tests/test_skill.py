@@ -19,6 +19,7 @@ def skill(tmp_path, monkeypatch):
         s.said.append(dialog)
         return s.answers.pop(0) if s.answers else None
     s.get_response = get_response
+    s.wait_for_answer = lambda: s.answers.pop(0) if s.answers else None   # what reaches the lesson (converse)
     s.gui = None
     yield s
     s.shutdown()
