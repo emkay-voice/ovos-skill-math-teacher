@@ -48,3 +48,27 @@ class WordProblems(Engine):
         wrong = {"add": a - b, "sub": a + b, "mult": a + b, "div": a * b}[op]
         p.add_mistake(wrong if wrong > 0 else None, "wrong_operation")
         return p
+
+
+def for_story(a, b, op, cue):
+    """Homework help for a word problem the learner reads out: the two numbers
+    and the word that tells what to do ("giver væk" – minus). The story is
+    theirs; the teacher says how to find the sum in it."""
+    if op == "sub" and a < b:
+        a, b = b, a
+    if op == "div" and (b == 0 or a % b):
+        a, b = (b, a) if b and b % a == 0 else (a, b)
+        if b == 0 or a % b:
+            return None
+    ans = {"add": a + b, "sub": a - b, "mult": a * b, "div": a // b if b else None}[op]
+    sign = {"add": "+", "sub": "−", "mult": "×", "div": ":"}[op]
+    data = {"a": a, "b": b, "cue": cue, "answer": ans, "op": op}
+    steps = [Step("wph_numbers", data),
+             Step(f"wph_cue_{op}", data),
+             Step(f"wph_sum_{op}", data, ask=ans, ask_key=f"wph_sum_{op}")]
+    p = Problem(question="word_problem_homework", data=data, answer=ans, display=f"{a} {sign} {b} = ?",
+                steps=steps, hints=[Step(f"wph_cue_{op}", data)])
+    other = {"add": a - b if a > b else None, "sub": a + b, "mult": a + b, "div": a * b}[op]
+    if other is not None and other != ans:
+        p.add_mistake(other, "wrong_operation")
+    return p

@@ -138,6 +138,17 @@ def _has(text: str, name: str, phrases) -> bool:
     return any(re.search(rf"(?<!\w){re.escape(p.lower())}(?!\w)", low) for p in phrases(name) or [] if p.strip())
 
 
+def _cue(text: str, name: str, phrases) -> Optional[str]:
+    """The word in what was said that tells what to do – the longest that fits."""
+    low = f" {(text or '').lower()} "
+    hits = []
+    for p in phrases(name) or []:
+        m = re.search(rf"(?<!\w){re.escape(p.lower())}(?!\w)", low) if p.strip() else None
+        if m:
+            hits.append((m.start(), -len(p), p))
+    return min(hits)[2] if hits else None        # the first in the story, the longest there
+
+
 def _done(engines, eid, problem, fits):
     if problem is None:
         return None
@@ -164,6 +175,18 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
         if n > to and n % to:
             p = build(engines["rounding"], {"digits": len(str(n)), "to": [to]}, [to, n])
             return _done(engines, "rounding", p, lambda q: to in q["to"] and q["digits"] >= len(str(n)))
+    found = _units(text, lang, ints, engines, phrases)
+    if found:
+        return found
+    if _has(text, "hw_change", phrases) and _has(text, "hw_money", phrases) and "money" in engines and len(ints) >= 2:
+        paid, price = max(ints[:2]), min(ints[:2])
+        if 0 < price < paid:
+            p = build(engines["money"], {"notes": [paid], "round_prices": False}, [paid, price])
+            return _done(engines, "money", p, lambda q: paid in q["notes"])
+    if _has(text, "hw_how_long", phrases) and "clock_time" in engines:
+        found = _how_long(text, lang, engines, phrases)
+        if found:
+            return found
     shape = "triangle" if _has(text, "hw_triangle", phrases) else "rect"
     unit = "m" if _has(text, "hw_metres", phrases) else "cm"
     if "area_perimeter" in engines and len(ints) >= 2:
@@ -179,6 +202,99 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
         if _has(text, "hw_perimeter", phrases):
             return _done(engines, "area_perimeter", e.for_values("perimeter", ints[0], ints[1], unit),
                          lambda p: "perimeter" in p["forms"])
+    return None
+
+
+UNITS = ("km", "m", "cm", "mm", "kg", "g", "l", "dl", "ml", "h", "min")
+
+
+def _units(text, lang, ints, engines, phrases):
+    """ "hvor mange centimeter er 3 meter", "how many grams is 4 kilograms"."""
+    if "units" not in engines or not ints:
+        return None
+    from .engines.units import PAIRS
+    low = f" {(text or '').lower()} "
+    seen = []                                       # (position, unit)
+    for u in UNITS:
+        for phrase in phrases(f"unit_{u}") or []:
+            for m in re.finditer(rf"(?<!\w){re.escape(phrase.lower())}(?!\w)", low):
+                seen.append((m.start(), u))
+    seen = sorted(set(seen))
+    units = list(dict.fromkeys(u for _, u in seen))
+    if len(units) != 2:
+        return None
+    for pair, (big, small, factor) in PAIRS.items():
+        if set(units) != {big, small}:
+            continue
+        # the number belongs to the unit said right after it: "3 meter"
+        n = ints[0]
+        after = None
+        for pos, u in seen:
+            said_before = _as_digits(low[:pos], lang)
+            if re.search(rf"{n}\s*$", said_before.strip() + " ") or said_before.strip().endswith(str(n)):
+                after = u
+                break
+        if after == big:
+            p = build(engines["units"], {"pairs": [pair], "way": "to_small", "max": max(n, 2)}, [pair, n])
+            return _done(engines, "units", p, lambda q: pair in q["pairs"] and q["way"] in ("to_small", "both"))
+        if after == small and n % factor == 0:
+            k = n // factor
+            p = build(engines["units"], {"pairs": [pair], "way": "to_big", "max": max(k, 2)}, [pair, k])
+            return _done(engines, "units", p, lambda q: pair in q["pairs"] and q["way"] in ("to_big", "both"))
+    return None
+
+
+def _how_long(text, lang, engines, phrases):
+    """ "hvor lang tid er der fra 14.35 til 15.10", "from quarter past two to half past three"."""
+    from .speech import clock_in
+    low = (text or "").lower()
+    parts = None
+    for word in phrases("hw_until") or []:
+        i = low.rfind(f" {word.lower()} ")
+        if i > 0:
+            parts = low[:i], low[i + len(word) + 2:]
+            break
+    if not parts:
+        return None
+    times = []
+    for part in parts:
+        digits = re.findall(r"(\d{1,2})[.:](\d{2})", part)
+        if digits:
+            h, m = (int(x) for x in digits[-1])
+        else:
+            c = clock_in(part.split(" fra ")[-1].split(" from ")[-1], lang)
+            if not c:
+                return None
+            h, m = (int(x) for x in c.split(":"))
+        times.append(h * 60 + m)
+    start, end = times
+    while end <= start:
+        end += 12 * 60
+    while start < 7 * 60:
+        start, end = start + 12 * 60, end + 12 * 60
+    if start > 20 * 60:
+        return None
+    dur = end - start
+    p = build(engines["clock_time"], {"minutes": "any", "max_minutes": max(dur, 30)}, [start, dur])
+    step = lambda q: {"whole_hours": 60, "half_hours": 30, "fives": 5, "any": 1}[q["minutes"]]
+    return _done(engines, "clock_time", p,
+                 lambda q: start % step(q) == 0 and dur % step(q) == 0 and q["max_minutes"] >= dur)
+
+
+def find_story(text: str, lang: str, engines: dict, phrases):
+    """A word problem read out: two numbers and the word that tells what to do.
+    Tried last, when nothing else fitted."""
+    plain = re.sub(r"(?<!\w)(en|et|a|an|one)(?!\w)", " ", (text or "").lower())
+    ints = [n for n in numbers_in(_as_digits(plain, lang), lang) if isinstance(n, int)]
+    if len(ints) == 2 and "word_problems" in engines:
+        for op in ("div", "mult", "sub", "add"):          # the clearest word wins: "hver får" is sharing
+            cue = _cue(text, f"wp_cue_{op}", phrases)
+            if cue:
+                from .engines.word_problems import for_story
+                a, b = ints
+                p = for_story(a, b, op, cue)
+                top = max(a, b, p.answer) if p else 0
+                return _done(engines, "word_problems", p, lambda q, o=op: o in q["ops"] and q["max"] >= top)
     return None
 
 
@@ -248,7 +364,10 @@ def find(text: str, lang: str, engines: dict, phrases) -> Optional[Tuple[str, ob
                 return eid, problem
     said = parse(text, lang, phrases)
     if not said:
-        return None
+        try:
+            return find_story(text, lang, engines, phrases)
+        except (ValueError, TypeError, KeyError, IndexError, ZeroDivisionError):
+            return None
     a, op, b = said
     tries = []                                     # (engine id, params, values, level fits)
     if op == "plus":
@@ -315,4 +434,7 @@ def find(text: str, lang: str, engines: dict, phrases) -> Optional[Tuple[str, ob
         if problem is not None:
             problem.engine, problem.level = eid, _level(engine, fits)
             return eid, problem
-    return None
+    try:
+        return find_story(text, lang, engines, phrases)
+    except (ValueError, TypeError, KeyError, IndexError, ZeroDivisionError):
+        return None

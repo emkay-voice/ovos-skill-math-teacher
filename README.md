@@ -140,3 +140,14 @@ content is taken from there; everything here is written for this project.
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+## Homework help
+
+Say the problem as it stands in the book – "hvordan regner man 47 gange 23",
+"3x plus 5 er lig med 20", "to tredjedele plus en sjettedel", "(4 + 6) × 3",
+"hvad er gennemsnittet af 4, 8 og 12", "hvor mange centimeter er 3 meter",
+"hvor lang tid er der fra 14.35 til 15.10" – or read out a word problem
+("Peter har 12 æbler og giver 5 til Ida …"). The teacher offers to work it out
+together, so the child finds the answer, or shows how. "Hjælp mig med mine
+lektier" asks what the problem says, and "hvad er en nævner?" explains the word
+with an example at the child's level.

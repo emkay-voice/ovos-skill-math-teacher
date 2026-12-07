@@ -8,3 +8,6 @@ is {problem} a prime (number|)
 what is the (average|mean|median|mode|range|area|perimeter) of {problem}
 round {problem} to the nearest (ten|hundred|thousand)
 how do i find the (average|mean|median|area|perimeter) of {problem}
+how many {unit} (is|are|in) {problem}
+how long is it from {problem}
+how much change (do|will) i get {problem}
