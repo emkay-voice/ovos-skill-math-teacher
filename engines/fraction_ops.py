@@ -1,0 +1,127 @@
+"""Working with fractions: the same fraction with other parts (2/3 = ?/12),
+shortening it (6/8 = 3/4), and plus and minus – the same bottom number, and
+then one bottom number that goes into the other.
+
+Knobs: ``forms`` (equivalent, simplify, add_same, sub_same, add_related) and
+``dens`` (the bottom numbers). Strategy taught: the bottom number says how
+many parts the whole is cut into, the top number how many we have. To get
+other parts, multiply (or divide) top and bottom by the same number. To add,
+the parts must be the same size: same bottom number, then add the tops.
+"""
+from math import gcd
+
+from ovos_teacher_core.engine import BOTH, NUMBER, TEXT, Engine, Param, Problem, Step
+
+DENS = [2, 3, 4, 5, 6, 8, 10]
+
+
+def f(n, d):
+    return f"{n}/{d}"
+
+
+def simplest(n, d):
+    g = gcd(n, d)
+    return n // g, d // g
+
+
+class FractionOps(Engine):
+    id = "fraction_ops"
+    grade_from, grade_to = "g4", "g6"
+    voice_fit = BOTH
+    params = [
+        Param("forms", "list", default=["equivalent"],
+              choices=["equivalent", "simplify", "add_same", "sub_same", "add_related"]),
+        Param("dens", "list", default=[2, 3, 4, 5], choices=DENS),
+    ]
+
+    def make(self, params, rng):
+        form = rng.choice(params["forms"])
+        dens = params["dens"]
+        if form == "equivalent":
+            while True:
+                b = rng.choice(dens)
+                k = rng.randint(2, 5)
+                if b * k <= 10 or b * k in (12, 15, 16, 20, 25, 30):
+                    break
+            a = rng.randint(1, b - 1)
+            c = b * k
+            data = {"frac": f(a, b), "a": a, "b": b, "c": c, "k": k, "answer": a * k}
+            steps = [Step("fo_factor", data, ask=k, ask_key="fo_factor"),
+                     Step("fo_times", data, ask=a * k, ask_key="fo_times")]
+            p = Problem(question="fraction_equivalent", data=data, answer=a * k, kind=NUMBER,
+                        display=f"{a}/{b} = ?/{c}", steps=steps, hints=[Step("hint_fo_equivalent", data)])
+            p.add_mistake(a + (c - b), "added_not_multiplied")
+            p.add_mistake(a, "kept_the_top")
+            return p
+        if form == "simplify":
+            while True:
+                d = rng.choice([x for x in dens if x >= 4] or [4])
+                n = rng.randint(2, d - 1)
+                if gcd(n, d) > 1:
+                    break
+            sn, sd = simplest(n, d)
+            g = gcd(n, d)
+            ans = f(sn, sd)
+            data = {"frac": f(n, d), "n": n, "d": d, "g": g, "sn": sn, "sd": sd, "answer": ans}
+            steps = [Step("fo_common", data), Step("fo_divide", data)]
+            p = Problem(question="fraction_simplify", data=data, answer=ans, kind=TEXT,
+                        display=f"{n}/{d} = ?", steps=steps, hints=[Step("hint_fo_simplify", data)])
+            if g != 2 and n % 2 == 0 and d % 2 == 0:
+                p.add_mistake(f(n // 2, d // 2), "not_all_the_way", nearly=True)
+            return p
+        if form in ("add_same", "sub_same"):
+            d = rng.choice([x for x in dens if x >= 3] or [3])
+            if form == "add_same":
+                a = rng.randint(1, d - 2)
+                b = rng.randint(1, d - 1 - a)
+                top = a + b
+            else:
+                a = rng.randint(2, d - 1)
+                b = rng.randint(1, a - 1)
+                top = a - b
+            sn, sd = simplest(top, d)
+            ans = f(sn, sd)
+            sign = "+" if form == "add_same" else "−"
+            data = {"frac1": f(a, d), "frac2": f(b, d), "a": a, "b": b, "d": d, "top": top,
+                    "result": f(top, d), "answer": ans}
+            name = "add" if form == "add_same" else "sub"
+            steps = [Step(f"fo_{name}_tops", data, ask=top, ask_key=f"fo_{name}_tops"),
+                     Step("fo_result", data)]
+            if ans != f(top, d):
+                steps.append(Step("fo_shorten", {**data, "frac": f(top, d)}))
+            p = Problem(question=f"fraction_{name}", data=data, answer=ans, kind=TEXT,
+                        accepted=[f(top, d)] if ans != f(top, d) else [],
+                        display=f"{a}/{d} {sign} {b}/{d} = ?", steps=steps, hints=[Step("hint_fo_same", data)])
+            if form == "add_same":
+                p.add_mistake(f(top, 2 * d), "added_the_bottoms")
+            return p
+        # add_related: 1/2 + 1/4 – one bottom number goes into the other
+        while True:
+            d1 = rng.choice([x for x in dens if x <= 5] or [2])
+            k = rng.choice([2, 3])
+            d2 = d1 * k
+            if d2 in DENS:
+                break
+        a = rng.randint(1, d1 - 1)
+        # the second fraction as it would be written: not one that shortens (2/6)
+        room = [x for x in range(1, d2 - a * k) if gcd(x, d2) == 1] or [1]
+        b = rng.choice(room)
+        if a * k + b >= d2:
+            a, b = 1, 1
+        a2 = a * k
+        top = a2 + b
+        sn, sd = simplest(top, d2)
+        ans = f(sn, sd)
+        data = {"frac1": f(a, d1), "frac2": f(b, d2), "frac1b": f(a2, d2), "a": a, "a2": a2, "b": b,
+                "d1": d1, "d2": d2, "k": k, "top": top, "result": f(top, d2), "answer": ans}
+        steps = [Step("fo_same_parts", data, ask=a2, ask_key="fo_same_parts"),
+                 Step("fo_add_tops_related", data, ask=top, ask_key="fo_add_tops_related"),
+                 Step("fo_result", {**data, "d": d2})]
+        if ans != f(top, d2):
+            steps.append(Step("fo_shorten", {**data, "frac": f(top, d2)}))
+        p = Problem(question="fraction_add_related", data=data, answer=ans, kind=TEXT,
+                    accepted=[f(top, d2)] if ans != f(top, d2) else [],
+                    display=f"{a}/{d1} + {b}/{d2} = ?", steps=steps, hints=[Step("hint_fo_related", data)])
+        if a + b < d1 + d2:
+            p.add_mistake(f(a + b, d1 + d2), "added_the_bottoms")
+        return p

@@ -228,7 +228,8 @@ def parse_answer(utterance: str, problem, lang: str, phrases):
     from ovos_teacher_core.skill import default_parse
     if problem is not None and problem.question == "clock_reading":
         return clock_in(utterance, lang)
-    if problem is not None and problem.question == "fraction_shape":
+    if problem is not None and problem.question in ("fraction_shape", "fraction_simplify", "fraction_add",
+                                                    "fraction_sub", "fraction_add_related"):
         return fraction_in(utterance, lang, phrases)
     if problem is not None and problem.kind == ORDER:
         nums = numbers_in(utterance, lang)

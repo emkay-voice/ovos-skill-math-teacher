@@ -201,6 +201,8 @@ g4:
     practise: [averages/range_and_mode]
   - goal: division_set_out_three_digits
     practise: [short_division/three_digits]
+  - goal: equivalent_fractions_and_adding
+    practise: [fraction_ops/equivalent, fraction_ops/add_and_subtract_same]
 g5:
   - goal: rounding_to_thousand
     practise: [rounding/to_thousand]
@@ -238,6 +240,8 @@ g5:
     practise: [primes/up_to_20]
   - goal: division_set_out_four_digits
     practise: [short_division/four_digits]
+  - goal: shortening_and_related_bottoms
+    practise: [fraction_ops/simplify, fraction_ops/add_related]
 g6:
   - goal: rounding_big_numbers
     practise: [rounding/big_numbers]
@@ -261,6 +265,8 @@ g6:
     practise: [primes/up_to_50]
   - goal: division_set_out_two_digits_first
     practise: [short_division/four_digits_taken_two]
+  - goal: fraction_arithmetic
+    practise: [fraction_ops/all_together]
 g7:
   - goal: equations
     practise: [linear_equations/one_step_mult, linear_equations/two_step]

@@ -23,7 +23,7 @@ class MathTeacherSkill(TeacherSkill):
     # "teach me plus": in your head (on a line) or set out in columns
     topic_groups = {"plus": ["addition_facts", "column_addition"],
                     "minus": ["subtraction_facts", "column_subtraction"],
-                    "fractions": ["fraction_shapes", "fractions_of_amounts"]}
+                    "fractions": ["fraction_shapes", "fractions_of_amounts", "fraction_ops"]}
 
     @classproperty
     def runtime_requirements(self):

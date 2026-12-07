@@ -1,0 +1,15 @@
+- id: equivalent
+  grade: g4
+  params: {forms: [equivalent], dens: [2, 3, 4, 5]}
+- id: add_and_subtract_same
+  grade: g4
+  params: {forms: [add_same, sub_same], dens: [3, 4, 5, 6, 8, 10]}
+- id: simplify
+  grade: g5
+  params: {forms: [simplify], dens: [4, 6, 8, 10]}
+- id: add_related
+  grade: g5
+  params: {forms: [add_related], dens: [2, 3, 4, 5]}
+- id: all_together
+  grade: g6
+  params: {forms: [equivalent, simplify, add_same, sub_same, add_related], dens: [2, 3, 4, 5, 6, 8, 10]}

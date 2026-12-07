@@ -14,6 +14,7 @@ from .decimals import Decimals
 from .division_facts import DivisionFacts
 from .doubles_halves import DoublesHalves
 from .estimating import Estimating
+from .fraction_ops import FractionOps
 from .fraction_shapes import FractionShapes
 from .fractions_of_amounts import FractionsOfAmounts
 from .linear_equations import LinearEquations
@@ -41,5 +42,5 @@ def all_engines():
     return [PlaceValue(), Comparing(), Ordering(), NumberPatterns(), NumberLine(), OddEven(), Rounding(), Estimating(),
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
-            WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), Decimals(), Units(), Negatives(),
+            WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), Units(), Negatives(),
             OrderOfOperations(), Percentages(), Averages(), Primes(), LinearEquations()]
