@@ -30,6 +30,7 @@ from .percentages import Percentages
 from .primes import Primes
 from .place_value import PlaceValue
 from .rounding import Rounding
+from .short_division import ShortDivision
 from .subtraction_facts import SubtractionFacts
 from .times_tables import TimesTables
 from .units import Units
@@ -39,6 +40,6 @@ from .word_problems import WordProblems
 def all_engines():
     return [PlaceValue(), Comparing(), Ordering(), NumberPatterns(), NumberLine(), OddEven(), Rounding(), Estimating(),
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
-            ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(),
+            ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
             WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), Decimals(), Units(), Negatives(),
             OrderOfOperations(), Percentages(), Averages(), Primes(), LinearEquations()]

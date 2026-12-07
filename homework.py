@@ -159,6 +159,11 @@ def find(text: str, lang: str, engines: dict, phrases) -> Optional[Tuple[str, ob
         q = a // b
         tries.append(("division_facts", {"tables": [b], "max_factor": 12}, [b, q],
                       lambda p: b in p["tables"]))
+        if 2 <= b <= 9 and 10 <= a <= 9999:                  # set out: 847 : 7
+            first = int(str(a)[0])
+            tries.append(("short_division", {"digits": _digits(a), "leading": "always" if first < b else "never",
+                                             "rests": True},
+                          [b, q], lambda p: p["digits"] == _digits(a)))
     elif op == "percent":
         step = _percent_step(a)
         if b % step == 0:

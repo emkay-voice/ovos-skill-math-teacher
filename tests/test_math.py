@@ -249,6 +249,7 @@ def _phrases(lang):
     ("da-DK", "hvordan regner man 15 procent af 80", "percentages", 12),
     ("en-US", "how do i work out 9 times 7", "times_tables", 63),
     ("da-DK", "hvordan regner man 347 gange 6", "long_multiplication", 2082),
+    ("da-DK", "hvordan regner man 847 divideret med 7", "short_division", 121),
 ])
 def test_homework_finds_the_engine_and_the_very_problem(lang, said, eid, answer):
     from ovos_skill_math_teacher import homework

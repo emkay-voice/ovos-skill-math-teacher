@@ -31,7 +31,7 @@ def set_out(board: dict) -> bool:
     d = board.get("drawing") or {}
     if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape"):
         return True       # a number with its places, a clock, a number line: shown from the start
-    return d.get("kind") == "columns" and (
+    return d.get("kind") in ("columns", "division") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
 
 
@@ -452,6 +452,58 @@ def fraction_shape_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """847 : 7 = 121 written as by hand: the answer digit by digit after the
+    equals sign, what is left over small in front of the next digit, the
+    digits being divided lit up."""
+    d = board["drawing"]
+    a, b, ans = str(d["a"]), str(d["b"]), str(d["answer"])
+    states = d.get("states") or []
+    ask, at = board.get("ask_step"), board.get("step", -1)
+    idx = ask if ask is not None else at
+    if 0 <= idx < len(states):
+        st = dict(states[idx])
+        if ask is not None and st.get("written"):      # while asking: not yet the digit asked for
+            st["written"] -= 1
+    elif idx >= len(states) and states:
+        st = states[-1]
+    else:
+        st = {"written": 0, "rests": {}, "focus": None}
+    cell, size, y = 70, 74, 280
+    glyphs = len(a) + 3 + len(ans)                       # a, " : b =", the answer
+    x0 = width / 2 - glyphs * cell / 2
+    xa = lambda i: x0 + cell * (i + 0.5)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    title = board.get("title") or ""
+    out.append(f'<text x="{width / 2}" y="76" {TEXT_FONT} font-size="40" fill="{plain.DIM}" '
+               f'text-anchor="middle">{escape(title)}</text>')
+    if st.get("focus") is not None:
+        lo, hi = st.get("joined") or [st["focus"], st["focus"]]
+        out.append(f'<rect x="{xa(lo) - cell / 2 + 4}" y="{y - size - 30}" width="{cell * (hi - lo + 1) - 8}" '
+                   f'height="{size + 54}" rx="16" fill="{FOCUS}" stroke="{plain.ACCENT}" stroke-width="3"/>')
+    for i, ch in enumerate(a):
+        out.append(f'<text x="{xa(i)}" y="{y}" {FONT} font-size="{size}" fill="{plain.TEXT}" '
+                   f'text-anchor="middle">{ch}</text>')
+    for col, rest in (st.get("rests") or {}).items():   # left over, small in front of the next digit
+        x = xa(int(col)) - cell * 0.42
+        out.append(f'<text x="{x:.0f}" y="{y - size * 0.45:.0f}" {FONT} font-size="34" fill="{plain.AMBER}" '
+                   f'text-anchor="middle">{rest}</text>')
+    signs = [":", b, "="]
+    for k, ch in enumerate(signs):
+        out.append(f'<text x="{xa(len(a) + k)}" y="{y}" {FONT} font-size="{size}" fill="{plain.TEXT}" '
+                   f'text-anchor="middle">{escape(ch)}</text>')
+    for k, ch in enumerate(ans):
+        if k < st.get("written", 0):
+            out.append(f'<text x="{xa(len(a) + 3 + k)}" y="{y}" {FONT} font-size="{size}" font-weight="bold" '
+                       f'fill="{plain.ACCENT}" text-anchor="middle">{ch}</text>')
+    _current(out, board, title, y + 130, width)
+    out.append("</svg>")
+    return "".join(out)
+
+
 # ---- the number line ---------------------------------------------------
 
 def numberline_svg(board: dict, width: int = 960, height: int = 600) -> str:
@@ -526,4 +578,6 @@ def draw(board: dict, labels: dict = None) -> str:
         return clock1_svg(board)
     if kind == "fraction_shape":
         return fraction_shape_svg(board)
+    if kind == "division":
+        return division_svg(board)
     return columns_svg(board, labels)

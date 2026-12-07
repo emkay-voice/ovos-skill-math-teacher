@@ -92,6 +92,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Times tables | 2, 5, 10 → 3, 4 → 6, 9 → 7, 8 → all → the missing factor → 11, 12 | 2 – 5 |
 | Fractions of shapes | a circle or a bar cut into equal parts, some coloured – how much is coloured? The fraction is built beside it as on paper: all the parts under the line, the coloured ones over it. "Tre fjerdedele", "3/4" or "three out of four" are all heard | 1 – 4 |
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |
+| Division set out | 847 : 7 from the left, digit by digit – what is left over written small in front of the next digit; when the first digit is too small, two are taken | 3 – 6 |
 | Decimal numbers | 3,5 + 1,75 – line the commas up, work as with whole numbers, put the comma back; times and divide by 10, 100, 1000 – the comma moves. Said the Danish way, "nul komma femogtyve" | 4 – 6 |
 | Units | m and cm, cm and mm, km and m, kg and g, l, dl and ml, hours and minutes – how many small in one big, then times or divide; two units together | 2 – 6 |
 | Below zero | temperatures that rise and fall, sums across zero – to zero first, then the rest | 4 – 6 |
