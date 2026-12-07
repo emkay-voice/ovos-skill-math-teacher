@@ -206,6 +206,12 @@ class MathSpeech:
             return self.line(f"measure_{value}")
         if field == "sq_unit":                  # "cm" -> "kvadratcentimeter"
             return self.line(f"square_{value}")
+        if field in ("colour", "other"):        # "red" -> "røde" (3 røde kugler)
+            return self.line(f"colour_{value}")
+        if field == "colour1":                  # "red" -> "rød" (en rød kugle)
+            return self.line(f"colour1_{value}")
+        if field == "event":                    # "even" -> "et lige tal"
+            return self.line(f"event_{value}")
         if field == "thing":                    # "t1" -> "æg" (in a recipe)
             return self.line(f"thing_{value}")
         if field == "nth":                      # "n5" -> "femte" (2 i femte)
@@ -260,7 +266,8 @@ def parse_answer(utterance: str, problem, lang: str, phrases):
     if problem is not None and (problem.question in ("fraction_shape", "fraction_simplify", "fraction_add",
                                                      "fraction_sub", "fraction_add_related")
                                 or problem.question.startswith("fraction_") and "/" in str(problem.answer)
-                                or problem.question == "pct_to_frac"):
+                                or problem.question == "pct_to_frac"
+                                or problem.question.startswith("probability_")):
         return fraction_in(utterance, lang, phrases)
     if problem is not None and problem.question == "ratio_simplify":    # "to til tre", "2:3"
         nums = [n for n in numbers_in(_as_digits(utterance or "", lang), lang) if isinstance(n, int)]
@@ -370,6 +377,11 @@ def fraction_in(utterance: str, lang: str, phrases) -> Optional[str]:
         return best
     m = FRACTION_TEXT.search(_as_digits(utterance or "", lang))
     if m:
+        return f"{int(m.group(1))}/{int(m.group(2))}"
+    over = phrases("frac_over") or []
+    words = "|".join(re.escape(w.lower()) for w in over + ["over", "ud af", "out of"])
+    m = re.search(rf"(\d+)\s+(?:{words})\s+(\d+)", _as_digits(utterance or "", lang))
+    if m:                                          # "fem over nitten"
         return f"{int(m.group(1))}/{int(m.group(2))}"
     from .homework_read import read                # "ni tolvtedele", "seven twentieths"
     for tok in read(utterance or "", lang, phrases) or []:

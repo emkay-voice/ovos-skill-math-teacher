@@ -200,6 +200,10 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
             total, a, b = ints[0], ints[1], ints[2]
             return _done(engines, "ratios", e.share(total, a, b), lambda q: "share" in q["forms"])
         return _done(engines, "ratios", e.simplify(ints[0], ints[1]), lambda q: "simplify" in q["forms"])
+    if _has(text, "hw_chance", phrases) and "probability" in engines:
+        found = _chance(text, lang, ints, engines, phrases)
+        if found:
+            return found
     found = _units(text, lang, ints, engines, phrases)
     if found:
         return found
@@ -227,6 +231,38 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
         if _has(text, "hw_perimeter", phrases):
             return _done(engines, "area_perimeter", e.for_values("perimeter", ints[0], ints[1], unit),
                          lambda p: "perimeter" in p["forms"])
+    return None
+
+
+def _chance(text, lang, ints, engines, phrases):
+    """ "sandsynligheden for at slå en sekser", "3 røde og 5 blå kugler – chancen for en rød"."""
+    from .engines.probability import COLOURS, DICE
+    e = engines["probability"]
+    low = f" {(text or '').lower()} "
+    if _has(text, "hw_die", phrases):
+        best = None
+        for event in DICE:
+            for phrase in phrases(f"event_{event}") or []:
+                m = re.search(rf"(?<!\w){re.escape(phrase.lower())}(?!\w)", low)
+                if m and (best is None or len(phrase) > best[1]):
+                    best = (event, len(phrase))
+        if best:
+            return _done(engines, "probability", e.dice(best[0]), lambda q: "dice" in q["forms"])
+    seen = []
+    for c in COLOURS:
+        for name in (f"colour_{c}", f"colour1_{c}"):
+            for phrase in phrases(name) or []:
+                for m in re.finditer(rf"(?<!\w){re.escape(phrase.lower())}(?!\w)", low):
+                    seen.append((m.start(), c))
+    seen = sorted(set(seen))
+    colours = list(dict.fromkeys(c for _, c in seen))
+    if len(colours) == 2 and len(ints) >= 2:
+        first, second = colours
+        target = seen[-1][1]
+        counts = dict(zip(colours, ints[:2]))
+        other = second if target == first else first
+        return _done(engines, "probability", e.bag(target, counts[target], other, counts[other]),
+                     lambda q, t=sum(ints[:2]): "bag" in q["forms"] and q["max"] >= t)
     return None
 
 

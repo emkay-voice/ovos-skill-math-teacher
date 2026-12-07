@@ -35,6 +35,7 @@ from .percentages import Percentages
 from .powers_roots import PowersRoots
 from .primes import Primes
 from .place_value import PlaceValue
+from .probability import Probability
 from .ratios import Ratios
 from .rounding import Rounding
 from .short_division import ShortDivision
@@ -49,4 +50,4 @@ def all_engines():
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
             WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), Units(), Negatives(),
-            OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Charts(), Averages(), Primes(), PowersRoots(), Angles(), AreaPerimeter(), LinearEquations()]
+            OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Probability(), Charts(), Averages(), Primes(), PowersRoots(), Angles(), AreaPerimeter(), LinearEquations()]

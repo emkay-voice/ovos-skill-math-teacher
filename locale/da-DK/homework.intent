@@ -16,3 +16,5 @@ hvor mange procent er {problem}
 hvad er størst {problem}
 (forkort|del) {problem} i forholdet {other}
 forkort forholdet {problem}
+hvad er sandsynligheden for {problem}
+hvad er chancen for {problem}

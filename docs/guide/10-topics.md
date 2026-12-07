@@ -1,6 +1,6 @@
 # Topics
 
-The teacher has **40 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
+The teacher has **41 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
 
 | # | Topic | Grades | Levels |
 |---|---|---|---|
@@ -37,10 +37,11 @@ The teacher has **40 topics**. Each one is a page with its levels, a worked exam
 | 31 | [Percentages](topics/31-percentages.md) | grade 5 – grade 8 | 6 |
 | 32 | [Fractions, decimals and percent](topics/32-percent-conversions.md) | grade 5 – grade 8 | 5 |
 | 33 | [Ratios](topics/33-ratios.md) | grade 5 – grade 8 | 4 |
-| 34 | [Bar charts](topics/34-charts.md) | grade 2 – grade 6 | 5 |
-| 35 | [Averages](topics/35-averages.md) | grade 4 – grade 8 | 5 |
-| 36 | [Prime numbers](topics/36-primes.md) | grade 5 – grade 8 | 4 |
-| 37 | [Powers and roots](topics/37-powers-roots.md) | grade 5 – grade 9 | 4 |
-| 38 | [Angles](topics/38-angles.md) | grade 3 – grade 7 | 6 |
-| 39 | [Perimeter and area](topics/39-area-perimeter.md) | grade 3 – grade 7 | 5 |
-| 40 | [Equations](topics/40-linear-equations.md) | grade 6 – grade 9 | 6 |
+| 34 | [Probability](topics/34-probability.md) | grade 4 – grade 8 | 3 |
+| 35 | [Bar charts](topics/35-charts.md) | grade 2 – grade 6 | 5 |
+| 36 | [Averages](topics/36-averages.md) | grade 4 – grade 8 | 5 |
+| 37 | [Prime numbers](topics/37-primes.md) | grade 5 – grade 8 | 4 |
+| 38 | [Powers and roots](topics/38-powers-roots.md) | grade 5 – grade 9 | 4 |
+| 39 | [Angles](topics/39-angles.md) | grade 3 – grade 7 | 6 |
+| 40 | [Perimeter and area](topics/40-area-perimeter.md) | grade 3 – grade 7 | 5 |
+| 41 | [Equations](topics/41-linear-equations.md) | grade 6 – grade 9 | 6 |

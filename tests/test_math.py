@@ -92,7 +92,8 @@ def said_answer(lang):
         if isinstance(a, str) and ":" in a:          # a time, said in words: "kvart over tre"
             return speech(lang).clock_words(a)
         if isinstance(a, str) and "/" in a:          # a fraction, said in words: "tre fjerdedele"
-            return phrases(lang, "frac_" + a.replace("/", "_"))[0]
+            said = phrases(lang, "frac_" + a.replace("/", "_"))
+            return said[0] if said else speech(lang).fraction(a)
         if isinstance(a, str):
             return phrases(lang, f"choice_{a}")[0]
         return str(a)
@@ -279,6 +280,9 @@ def _phrases(lang):
     ("da-DK", "hvor mange centimeter er 3 meter", "units", 300),
     ("da-DK", "hvor mange procent er 15 af 60", "percent_conversions", 25),
     ("da-DK", "forkort forholdet 6 til 9", "ratios", "2:3"),
+    ("da-DK", "hvad er sandsynligheden for at slå en sekser", "probability", "1/6"),
+    ("da-DK", "en pose har 3 røde og 5 blå kugler hvad er sandsynligheden for at trække en rød", "probability", "3/8"),
+    ("en-US", "what is the probability of rolling an even number", "probability", "1/2"),
     ("da-DK", "del 20 i forholdet 2 til 3", "ratios", 8),
     ("en-US", "share 35 in the ratio 3 to 4", "ratios", 15),
     ("da-DK", "hvad er størst, 2/3 eller 3/4", "fraction_ops", "3/4"),

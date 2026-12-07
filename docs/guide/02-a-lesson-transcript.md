@@ -5,46 +5,48 @@ A child in grade 3 doing *addition set out in columns*: first the teacher shows 
 **Teacher:** Right, Sofie! Today we're working on column addition.  
 **Teacher:** Now we set it out in columns, the way you write it in your book: the numbers under each other, ones under ones, tens under tens. We always start with the ones, and if a column makes ten or more, the ten is carried over to the next column.  
 **Teacher:** Watch me do the first one.  
-**Teacher:** Set it out in columns: one hundred and fifty three plus one hundred and thirty seven.  
-**Teacher:** The ones: three plus seven is ten.  
+**Teacher:** Set it out in columns: nine hundred and ninety plus one hundred and thirteen.  
+**Teacher:** The ones: zero plus three is three.  
+**Teacher:** The tens: nine plus one is ten.  
 **Teacher:** Write zero and carry one.  
-**Teacher:** The tens: five plus three plus the one we carried is nine.  
-**Teacher:** The hundreds: one plus one is two.  
-**Teacher:** One hundred and fifty three plus one hundred and thirty seven is two hundred and ninety.  
-**Teacher:** The answer is two hundred and ninety.  
-**Teacher:** Now let's do one together.  
-**Teacher:** In columns: what is five hundred and eighty one plus four hundred and fifty five?  
-**Teacher:** In the ones: what is one plus five?  
-**Child:** 6  
-**Teacher:** Right.  
-**Teacher:** The ones: one plus five is six.  
-**Teacher:** In the tens: what is eight plus five?  
-**Child:** 13  
+**Teacher:** The hundreds: nine plus one plus the one we carried is eleven.  
+**Teacher:** Write one and carry one.  
+**Teacher:** Last of all, the carry goes in front.  
+**Teacher:** Nine hundred and ninety plus one hundred and thirteen is one thousand, one hundred and three.  
+**Teacher:** So it's one thousand, one hundred and three.  
+**Teacher:** The next one we'll do together.  
+**Teacher:** In columns: what is two hundred and sixty plus eight hundred and forty five?  
+**Teacher:** In the ones: what is zero plus five?  
+**Child:** 5  
 **Teacher:** Exactly.  
-**Teacher:** The tens: eight plus five is thirteen.  
-**Teacher:** Write three and carry one.  
-**Teacher:** What is five plus four, plus the one we carried?  
+**Teacher:** The ones: zero plus five is five.  
+**Teacher:** In the tens: what is six plus four?  
 **Child:** 10  
-**Teacher:** Right.  
-**Teacher:** The hundreds: five plus four plus the one we carried is ten.  
-**Teacher:** So what do we get?  
-**Child:** 1036  
-**Teacher:** Yes, one thousand, thirty six!  
+**Teacher:** Good.  
+**Teacher:** The tens: six plus four is ten.  
+**Teacher:** Write zero and carry one.  
+**Teacher:** What is two plus eight, plus the one we carried?  
+**Child:** 11  
+**Teacher:** Exactly.  
+**Teacher:** The hundreds: two plus eight plus the one we carried is eleven.  
+**Teacher:** And the answer is?  
+**Child:** 1105  
+**Teacher:** Good thinking – one thousand, one hundred and five.  
 **Teacher:** Your turn! Here come three.  
-**Teacher:** Set it out in columns: seven hundred and twenty plus five hundred and eighty seven.  
-**Child:** 207  
+**Teacher:** Set it out in columns: six hundred and eighty plus two hundred and forty four.  
+**Child:** 824  
 **Teacher:** Not quite.  
 **Teacher:** I think you forgot the carry.  
 **Teacher:** Try once more.  
-**Child:** 1307  
+**Child:** 924  
 **Teacher:** Right! You got there.  
 **Teacher:** Number two.  
-**Teacher:** In columns: what is seven hundred and sixty two plus three hundred and sixty seven?  
-**Child:** 1129  
-**Teacher:** That's it!  
+**Teacher:** In columns: what is eight hundred and sixty eight plus three hundred and nineteen?  
+**Child:** 1187  
+**Teacher:** Exactly!  
 **Teacher:** Next one.  
-**Teacher:** Set it out in columns: seven hundred and eleven plus four hundred and forty five.  
-**Child:** 1156  
-**Teacher:** Right! It's one thousand, one hundred and fifty six.  
+**Teacher:** Set it out in columns: one hundred and sixteen plus three hundred and ninety four.  
+**Child:** 510  
+**Teacher:** Right! It's five hundred and ten.  
 **Teacher:** three of three right today, Sofie.  
 **Teacher:** Nicely done. Bye for now!

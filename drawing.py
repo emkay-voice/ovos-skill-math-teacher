@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division", "mul2") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -755,6 +755,49 @@ def rect_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+PAINT = {"red": "#ef5350", "blue": "#42a5f5", "green": "#66bb6a", "yellow": "#ffd54f"}
+PIPS = {1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)], 4: [(-1, -1), (1, -1), (-1, 1), (1, 1)],
+        5: [(-1, -1), (1, -1), (0, 0), (-1, 1), (1, 1)], 6: [(-1, -1), (1, -1), (-1, 0), (1, 0), (-1, 1), (1, 1)]}
+
+
+def chance_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """The balls in the bag, or the six faces of a die with the good ones lit up."""
+    d = board["drawing"]
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    if d["kind"] == "bag":
+        balls = d["colours"]
+        cols = 6 if len(balls) > 12 else 5 if len(balls) > 8 else 4
+        r = 30 if len(balls) <= 20 else 22
+        out.append(f'<path d="M 70 150 Q 60 520 330 520 Q 600 520 590 150 Z" fill="#3a2c1f" stroke="#8d6e63" stroke-width="6"/>')
+        for i, c in enumerate(balls):
+            row, col = divmod(i, cols)
+            x = 330 - (cols - 1) * (2 * r + 10) / 2 + col * (2 * r + 10)
+            y = 470 - row * (2 * r + 8)
+            out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="{PAINT.get(c, plain.ACCENT)}" stroke="#1b2430" stroke-width="3"/>')
+    else:
+        good = set(d.get("good") or [])
+        for k in range(1, 7):
+            row, col = divmod(k - 1, 3)
+            x, y, s = 90 + col * 170, 130 + row * 190, 140
+            lit = k in good
+            out.append(f'<rect x="{x}" y="{y}" width="{s}" height="{s}" rx="22" fill="{"#fff8e1" if lit else "#f7f4ec"}" '
+                       f'stroke="{plain.AMBER if lit else "#1b2430"}" stroke-width="{8 if lit else 4}"/>')
+            for px, py in PIPS[k]:
+                out.append(f'<circle cx="{x + s / 2 + px * 36}" cy="{y + s / 2 + py * 36}" r="12" fill="#1b2430"/>')
+    current = board.get("current") or ((board.get("lines") or [""])[-1])
+    tone = plain.AMBER if board.get("asking") else plain.ACCENT
+    y = 240
+    for part in wrap(current or "", 15)[:6]:
+        out.append(f'<text x="{810}" y="{y}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{tone}" '
+                   f'text-anchor="middle">{escape(part)}</text>')
+        y += 42
+    out.append("</svg>")
+    return "".join(out)
+
+
 def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
     """847 : 7 = 121 written as by hand: the answer digit by digit after the
     equals sign, what is left over small in front of the next digit, the
@@ -885,6 +928,8 @@ def draw(board: dict, labels: dict = None) -> str:
         return division_svg(board)
     if kind == "angle":
         return angle_svg(board)
+    if kind in ("bag", "dice"):
+        return chance_svg(board)
     if kind == "rect":
         return rect_svg(board)
     if kind == "mul2":

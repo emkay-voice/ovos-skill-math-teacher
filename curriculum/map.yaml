@@ -215,6 +215,8 @@ g4:
     practise: [angles/all_kinds]
   - goal: charts_counting_by_fives
     practise: [charts/read_fives]
+  - goal: chance_with_dice
+    practise: [probability/dice]
   - goal: area_of_rectangles
     practise: [area_perimeter/area_of_rectangles]
   - goal: angles_on_a_line
@@ -272,6 +274,8 @@ g5:
     practise: [charts/read_tens]
   - goal: recipes_for_more
     practise: [ratios/recipes]
+  - goal: chance_as_a_fraction
+    practise: [probability/small_bags]
   - goal: area_missing_side
     practise: [area_perimeter/missing_side]
 g6:
@@ -307,6 +311,8 @@ g6:
     practise: [fraction_ops/times_fraction]
   - goal: ratios
     practise: [ratios/shorten_ratios, ratios/share_in_a_ratio]
+  - goal: chance_big_bags
+    practise: [probability/big_bags]
   - goal: times_three_by_two_digits
     practise: [long_multiplication/three_by_two_digits]
   - goal: angles_all

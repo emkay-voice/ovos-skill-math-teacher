@@ -138,6 +138,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | equivalent fractions and adding | working with fractions (equivalent), working with fractions (add and subtract same) |
 | kinds of angles | angles (all kinds) |
 | charts counting by fives | bar charts (read fives) |
+| chance with dice | probability (dice) |
 | area of rectangles | perimeter and area (area of rectangles) |
 | angles on a line | angles (on a line) |
 
@@ -171,6 +172,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | angles round a point and in triangles | angles (round a point), angles (in a triangle) |
 | charts counting by tens | bar charts (read tens) |
 | recipes for more | ratios (recipes) |
+| chance as a fraction | probability (small bags) |
 | area missing side | perimeter and area (missing side) |
 
 ## Grade 6
@@ -193,6 +195,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | fraction arithmetic | working with fractions (all together) |
 | fraction times fraction | working with fractions (times fraction) |
 | ratios | ratios (shorten ratios), ratios (share in a ratio) |
+| chance big bags | probability (big bags) |
 | times three by two digits | multiplication set out (three by two digits) |
 | angles all | angles (all together) |
 | area of triangles | perimeter and area (triangles) |
