@@ -1,0 +1,12 @@
+- id: squares_to_10
+  grade: g5
+  params: {forms: [square], max: 10}
+- id: squares_and_roots
+  grade: g6
+  params: {forms: [square, sqrt], max: 12}
+- id: cubes_and_powers
+  grade: g7
+  params: {forms: [square, cube, power, sqrt], max: 15}
+- id: all_together
+  grade: g8
+  params: {forms: [square, cube, power, sqrt, cbrt], max: 20}

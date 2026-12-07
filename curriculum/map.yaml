@@ -250,6 +250,8 @@ g5:
     practise: [averages/median, averages/mean]
   - goal: primes_to_20
     practise: [primes/up_to_20]
+  - goal: square_numbers
+    practise: [powers_roots/squares_to_10]
   - goal: division_set_out_four_digits
     practise: [short_division/four_digits]
   - goal: shortening_and_related_bottoms
@@ -279,6 +281,8 @@ g6:
     practise: [averages/all_four]
   - goal: primes_to_50
     practise: [primes/up_to_50]
+  - goal: squares_and_square_roots
+    practise: [powers_roots/squares_and_roots]
   - goal: division_set_out_two_digits_first
     practise: [short_division/four_digits_taken_two]
   - goal: fraction_arithmetic
@@ -297,6 +301,8 @@ g7:
     practise: [order_of_operations/all_forms]
   - goal: primes_to_100
     practise: [primes/up_to_100]
+  - goal: powers
+    practise: [powers_roots/cubes_and_powers]
 g8:
   - goal: equations_negatives
     practise: [linear_equations/two_step_negatives, linear_equations/both_sides]
@@ -306,6 +312,8 @@ g8:
     practise: [averages/big_numbers]
   - goal: big_primes
     practise: [primes/up_to_900]
+  - goal: powers_and_roots
+    practise: [powers_roots/all_together]
 g9:
   - goal: equations_x_both_sides
     practise: [linear_equations/both_sides_negatives]

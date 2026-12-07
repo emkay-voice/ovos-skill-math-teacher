@@ -109,8 +109,39 @@ def _percent_step(p):
     return 10 if p % 10 == 0 else 20 if p % 5 == 0 else 100
 
 
+def parse_power(text: str, lang: str, phrases) -> Optional[Tuple[str, int]]:
+    """("square", 7) from "hvad er 7 i anden", ("sqrt", 49) from "kvadratroden af 49", or None."""
+    low = f" {(text or '').lower()} "
+    for form in ("cbrt", "sqrt", "cube", "square"):         # cube root before "root of"
+        for phrase in phrases(f"op_{form}") or []:
+            m = re.search(rf"(?<!\w){re.escape(phrase.lower())}(?!\w)", low)
+            if not m:
+                continue
+            nums = numbers_in(low[m.end():] if form in ("sqrt", "cbrt") else low[:m.start()], lang)
+            if nums and isinstance(nums[0 if form in ("sqrt", "cbrt") else -1], int):
+                return form, nums[0 if form in ("sqrt", "cbrt") else -1]
+    return None
+
+
+def _power_tries(form, n):
+    if form in ("square", "cube") and 2 <= n <= 20:
+        return [("powers_roots", {"forms": [form], "max": 20}, [form, n], lambda p: form in p["forms"] and n <= p["max"])]
+    k = 2 if form == "sqrt" else 3
+    root = round(n ** (1 / k))
+    if root ** k == n and 2 <= root <= 20:
+        return [("powers_roots", {"forms": [form], "max": 20}, [form, root], lambda p: form in p["forms"] and root <= p["max"])]
+    return []
+
+
 def find(text: str, lang: str, engines: dict, phrases) -> Optional[Tuple[str, object]]:
     """(engine id, problem) for the sum in what was said, or None."""
+    power = parse_power(text, lang, phrases)
+    if power:
+        for eid, params, values, fits in _power_tries(*power):
+            problem = build(engines[eid], params, values) if eid in engines else None
+            if problem is not None:
+                problem.engine, problem.level = eid, _level(engines[eid], fits)
+                return eid, problem
     said = parse(text, lang, phrases)
     if not said:
         return None

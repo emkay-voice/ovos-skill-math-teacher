@@ -170,7 +170,7 @@ class MathSpeech:
         if isinstance(value, list):
             if value and all(isinstance(v, int) or v is None for v in value):
                 # a pattern with a gap: "five, ten, what, twenty"; a list: "45, 30, 53 and 8"
-                if None in value or len(value) < 2 or field == "count":        # counting on: no "and"
+                if None in value or len(value) < 2 or field in ("count", "chain"):        # counting on: no "and"
                     return ", ".join(self.line("word_blank") if v is None else self.number(v) for v in value)
                 said = [self.number(v) for v in value]
                 return ", ".join(said[:-1]) + f' {self.line("word_and")} ' + said[-1]
@@ -183,6 +183,8 @@ class MathSpeech:
             return self.clock(value)
         if field == "time":                      # "3:15" -> "kvart over tre"
             return self.clock_words(value)
+        if field == "nth":                      # "n5" -> "femte" (2 i femte)
+            return self.line(f"nth_{value}")
         if field == "theme":                    # "fruit" -> "frugt" (yndlingsfrugt)
             return self.line(f"theme_{value}")
         if field == "kid":                      # "n3" -> "Emma"
