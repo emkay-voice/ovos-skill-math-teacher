@@ -144,6 +144,8 @@ g3:
     practise: [estimating/plus_minus_to_tens]
   - goal: clock_to_the_minute
     practise: [clock_reading/any_minute]
+  - goal: times_set_out
+    practise: [long_multiplication/two_digits_no_carry, long_multiplication/two_digits]
 g4:
   - goal: rounding_to_hundred
     practise: [rounding/to_hundred, rounding/to_ten_or_hundred]
@@ -181,6 +183,8 @@ g4:
     practise: [number_line/big_steps]
   - goal: estimate_hundreds_and_times
     practise: [estimating/hundreds, estimating/times_one_digit]
+  - goal: times_set_out_three_digits
+    practise: [long_multiplication/three_digits]
 g5:
   - goal: rounding_to_thousand
     practise: [rounding/to_thousand]
@@ -208,6 +212,8 @@ g5:
     practise: [order_of_operations/times_and_divide_first, order_of_operations/two_products]
   - goal: estimate_thousands
     practise: [estimating/thousands]
+  - goal: times_set_out_four_digits
+    practise: [long_multiplication/four_digits]
 g6:
   - goal: rounding_big_numbers
     practise: [rounding/big_numbers]

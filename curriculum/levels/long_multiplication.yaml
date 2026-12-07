@@ -1,0 +1,12 @@
+- id: two_digits_no_carry
+  grade: g3
+  params: {digits: 2, carrying: never}
+- id: two_digits
+  grade: g3
+  params: {digits: 2, carrying: always}
+- id: three_digits
+  grade: g4
+  params: {digits: 3, carrying: mixed}
+- id: four_digits
+  grade: g5
+  params: {digits: 4, carrying: always}

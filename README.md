@@ -86,6 +86,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | How long | from one time to another in minutes – to the whole hour, whole hours, the rest | 2 – 5 |
 | Column addition | 2 to 5 digits, carrying never / mixed / always – always set out, ones first | 1 – 5 |
 | Column subtraction | 2 to 5 digits, borrowing never / mixed / always – the lending digit crossed out, one less above it, a small 1 in front of the digit that borrowed | 1 – 5 |
+| Multiplication set out | 347 × 6 written as by hand – each digit times, from the ones, the carry written small above the next column | 3 – 5 |
 | Division | from the times tables: 2, 5, 10 → 3, 4 → 6 to 9 → 11, 12 | 3 – 5 |
 | Times tables | 2, 5, 10 → 3, 4 → 6, 9 → 7, 8 → all → the missing factor → 11, 12 | 2 – 5 |
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |

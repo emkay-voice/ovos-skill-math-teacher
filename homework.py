@@ -149,6 +149,12 @@ def find(text: str, lang: str, engines: dict, phrases) -> Optional[Tuple[str, ob
         if 1 <= b <= 12 and 2 <= a <= 12:
             tries.append(("times_tables", {"tables": [b], "max_factor": 12, "missing": "product"},
                           [b, a, 0.9], lambda p: b in p["tables"]))
+        big, small = max(a, b), min(a, b)
+        if 2 <= small <= 9 and 10 <= big <= 9999:          # set out: 347 × 6
+            from .engines.long_multiplication import _carries
+            tries.append(("long_multiplication", {"digits": _digits(big),
+                                                  "carrying": "always" if _carries(big, small) else "never"},
+                          [big, small], lambda p: p["digits"] == _digits(big)))
     elif op == "divide" and b and a % b == 0:
         q = a // b
         tries.append(("division_facts", {"tables": [b], "max_factor": 12}, [b, q],

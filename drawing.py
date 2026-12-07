@@ -145,8 +145,9 @@ def columns_svg(board: dict, labels: dict = None, width: int = 960, height: int 
                    f'rx="16" fill="{FOCUS}" stroke="{plain.ACCENT}" stroke-width="3"/>')
     _labels(out, labels, x_of, ncols, top - 4)
     for col in st.get("carries", []):                    # the carry, small, above its column
+        digit = (st.get("carry_digits") or {}).get(str(col), 1)   # times can carry more than 1
         out.append(f'<text x="{x_of(col)}" y="{y_carry}" {FONT} font-size="38" fill="{plain.AMBER}" '
-                   f'text-anchor="middle">1</text>')
+                   f'text-anchor="middle">{digit}</text>')
     for r, y in zip(rows, y_rows):
         for col, ch in enumerate(reversed(r)):
             out.append(f'<text x="{x_of(col)}" y="{y}" {FONT} font-size="{size}" fill="{plain.TEXT}" '
