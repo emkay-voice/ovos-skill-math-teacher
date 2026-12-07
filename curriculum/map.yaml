@@ -1,0 +1,69 @@
+# Our own reading of what children learn in each grade, on the shared grade
+# ladder – not an official curriculum. Each goal names the levels that
+# practise it; practical and oral goals give an everyday activity instead.
+p3:
+  - goal: counting_things
+    kind: practical
+    activity: activity_count_things
+p4:
+  - goal: adding_within_5
+    practise: [addition_facts/within_5]
+  - goal: bonds_to_5
+    practise: [number_bonds/bonds_to_5]
+  - goal: more_and_fewer
+    kind: practical
+    activity: activity_more_fewer
+k:
+  - goal: adding_within_10
+    practise: [addition_facts/within_10]
+  - goal: bonds_to_10
+    practise: [number_bonds/bonds_to_10, number_bonds/bonds_within_10]
+g1:
+  - goal: adding_within_20
+    practise: [addition_facts/teens, addition_facts/making_ten, addition_facts/within_20_mixed]
+  - goal: bonds_to_20
+    practise: [number_bonds/bonds_to_20]
+  - goal: first_columns
+    practise: [column_addition/2_and_1_no_carry]
+g2:
+  - goal: adding_within_100
+    practise: [addition_facts/within_100_no_carry, addition_facts/within_100_mixed]
+  - goal: bonds_to_100
+    practise: [number_bonds/bonds_to_100_tens, number_bonds/bonds_to_100]
+  - goal: column_addition_two_digits
+    practise: [column_addition/2_and_2_no_carry, column_addition/2_and_2_carry]
+  - goal: tables_2_5_10
+    practise: [times_tables/tables_2_5_10]
+  - goal: money_in_a_shop
+    kind: practical
+    activity: activity_shop
+g3:
+  - goal: column_addition_three_digits
+    practise: [column_addition/3_and_2_mixed, column_addition/3_and_3_carry]
+  - goal: tables_3_4_6_9
+    practise: [times_tables/tables_3_4, times_tables/tables_2_to_5, times_tables/tables_6_9]
+g4:
+  - goal: all_tables
+    practise: [times_tables/tables_7_8, times_tables/all_tables, times_tables/missing_factor]
+  - goal: column_addition_four_digits
+    practise: [column_addition/4_and_4_mixed]
+g5:
+  - goal: big_numbers
+    practise: [column_addition/5_and_4_mixed]
+  - goal: tables_11_12
+    practise: [times_tables/tables_11_12]
+g6:
+  - goal: first_equations
+    practise: [linear_equations/one_step_add]
+g7:
+  - goal: equations
+    practise: [linear_equations/one_step_mult, linear_equations/two_step]
+  - goal: explain_your_steps
+    kind: oral
+    activity: activity_explain_steps
+g8:
+  - goal: equations_negatives
+    practise: [linear_equations/two_step_negatives, linear_equations/both_sides]
+g9:
+  - goal: equations_x_both_sides
+    practise: [linear_equations/both_sides_negatives]

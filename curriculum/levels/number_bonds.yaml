@@ -1,0 +1,18 @@
+- id: bonds_to_5
+  grade: p4
+  params: {whole: 5, fixed_whole: true, missing: part}
+- id: bonds_to_10
+  grade: k
+  params: {whole: 10, fixed_whole: true, missing: part}
+- id: bonds_within_10
+  grade: k
+  params: {whole: 10, fixed_whole: false, missing: mixed}
+- id: bonds_to_20
+  grade: g1
+  params: {whole: 20, fixed_whole: true, missing: part}
+- id: bonds_to_100_tens
+  grade: g2
+  params: {whole: 100, fixed_whole: true, missing: part, tens_only: true}
+- id: bonds_to_100
+  grade: g2
+  params: {whole: 100, fixed_whole: true, missing: part}

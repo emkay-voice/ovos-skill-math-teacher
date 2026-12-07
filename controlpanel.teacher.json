@@ -1,0 +1,33 @@
+{
+ "controlpanel": 1,
+ "id": "math-teacher",
+ "title": "math.title",
+ "group": "everyday",
+ "order": 62,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.math.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "math.intro"
+  },
+  {
+   "type": "teacher-core"
+  },
+  {
+   "type": "form",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "numbers_as_words",
+     "label": "math.numbers_as_words",
+     "hint": "math.numbers_as_words.hint",
+     "type": "checkbox",
+     "default": true
+    }
+   ]
+  }
+ ]
+}

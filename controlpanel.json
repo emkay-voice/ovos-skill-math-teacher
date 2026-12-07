@@ -1,0 +1,85 @@
+{
+ "controlpanel": 1,
+ "id": "math-teacher",
+ "title": "math.title",
+ "group": "everyday",
+ "order": 62,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.math.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "math.intro"
+  },
+  {
+   "type": "list",
+   "query": "ovos.teacher.math.learners",
+   "key": "name",
+   "title": "{name}",
+   "text": "{grade}",
+   "meta": "teacher.learner.meta",
+   "empty": "teacher.learners.empty",
+   "heading": "teacher.learners",
+   "refresh": 30
+  },
+  {
+   "type": "actions",
+   "actions": [
+    {
+     "label": "common.stop",
+     "send": "ovos.teacher.math.stop"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "practice_count",
+     "label": "teacher.practice_count",
+     "hint": "teacher.practice_count.hint",
+     "type": "number",
+     "default": 6,
+     "min": 3,
+     "max": 20,
+     "step": 1
+    },
+    {
+     "name": "explain",
+     "label": "teacher.explain",
+     "hint": "teacher.explain.hint",
+     "type": "select",
+     "default": "normal",
+     "options": [
+      {
+       "value": "normal",
+       "label": "teacher.explain.normal"
+      },
+      {
+       "value": "short",
+       "label": "teacher.explain.short"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "numbers_as_words",
+     "label": "math.numbers_as_words",
+     "hint": "math.numbers_as_words.hint",
+     "type": "checkbox",
+     "default": true
+    }
+   ]
+  }
+ ]
+}

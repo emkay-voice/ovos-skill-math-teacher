@@ -3,29 +3,67 @@
 > **Concept** – an idea being tried out: built, but not yet used day to day.
 > It may change a lot, or be dropped. Not in the Emkay store yet.
 
-A patient maths teacher by voice, from counting in pre-school to quadratic
-equations in grade 9 and 10. It shows you how, works one through with you,
-then lets you practise on your own – moving up and down the levels as you
-learn, explaining your mistakes and bringing old topics back now and then so
-they stick.
+A patient maths teacher by voice, from counting in pre-school to equations in
+grade 9. It shows you how, works one through with you, then lets you practise
+on your own – moving up and down the levels as you learn, explaining your
+mistakes and bringing old topics back now and then so they stick. Made for
+[Emkay](https://github.com/emkay-voice/emkay), works on any
+[OpenVoiceOS](https://openvoiceos.org).
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
-the shared library behind Emkay's teachers, and made for
-[Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in the browser. It
-works on any [OpenVoiceOS](https://openvoiceos.org).
+the shared library behind Emkay's teachers.
 
-**Status:** being built. Planned work is tracked in the issues.
+[![Build](https://github.com/emkay-voice/ovos-skill-math-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-math-teacher/actions/workflows/publish.yml)
 
 ## Examples
 
 - "Teach me maths"
 - "Teach me the times tables"
 - "I want to practise equations"
+- "Give me 10 plus sums"
 - "It's Sofie's turn"
+- "How am I doing in maths?"
+- During a lesson: "hint", "say it again", "I don't know", "stop"
+
+## How a lesson goes
+
+1. **I show you** – the teacher solves one out loud, step by step.
+2. **We do one together** – it asks the small questions on the way
+   ("let's fill up to ten first – how many more does 8 need?").
+3. **You practise** – a handful on your own. A wrong answer gets a hint or an
+   explanation of the mistake ("I think you forgot the carry"), a second wrong
+   answer gets the whole working.
+
+Four right out of five moves you up a level, two wrong in a row moves you down.
+Levels you have mastered come back after 1, 3, 7 and 21 days. Each child has
+their own place, kept on the device – say "it's Sofie's turn" to switch.
+
+## What it teaches so far
+
+| Topic | Levels | Grades |
+|---|---|---|
+| Plus sums | within 5, within 10, the teens, making ten, within 100 | pre-school – 2 |
+| Number bonds | to 5, 10, 20, 100 | pre-school – 2 |
+| Column addition | 2 to 5 digits, carrying never / mixed / always | 1 – 5 |
+| Times tables | 2, 5, 10 → 3, 4 → 6, 9 → 7, 8 → all → the missing factor → 11, 12 | 2 – 5 |
+| Equations | one step, two steps, with negatives, x on both sides | 6 – 9 |
+
+More are coming – see the issues. The levels are in
+[curriculum/levels](curriculum/levels), and [curriculum/map.yaml](curriculum/map.yaml)
+says which grade practises what. The map is our own reading of what children
+learn in each grade, on ovos-teacher-core's shared grade ladder – not an
+official curriculum.
+
+## Settings
+
+In the control panel: the learners and where each of them is, how many
+problems a lesson has, whether a level the learner knows starts with one done
+together, and whether numbers are said as words (most voices read them better
+that way).
 
 ## Languages
 
-English and Danish first; then every Emkay language.
+English and Danish while the idea is being tried; then every Emkay language.
 
 ## Thanks
 

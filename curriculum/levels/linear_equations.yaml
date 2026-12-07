@@ -1,0 +1,18 @@
+- id: one_step_add
+  grade: g6
+  params: {form: one_step_add, negatives: false, max_solution: 20}
+- id: one_step_mult
+  grade: g7
+  params: {form: one_step_mult, negatives: false, max_coef: 10, max_solution: 12}
+- id: two_step
+  grade: g7
+  params: {form: two_step, negatives: false, max_coef: 9, max_solution: 10}
+- id: two_step_negatives
+  grade: g8
+  params: {form: two_step, negatives: true, max_coef: 9, max_solution: 10}
+- id: both_sides
+  grade: g8
+  params: {form: both_sides, negatives: false, max_coef: 9, max_solution: 10}
+- id: both_sides_negatives
+  grade: g9
+  params: {form: both_sides, negatives: true, max_coef: 9, max_solution: 10}

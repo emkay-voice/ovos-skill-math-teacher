@@ -1,0 +1,15 @@
+{
+ "teacher.learners": "Learners",
+ "teacher.learner.meta": "{topics}",
+ "teacher.learners.empty": "No learners yet. Say \"it's Sofie's turn\" – with the child's own name – to add one.",
+ "teacher.practice_count": "Problems per lesson",
+ "teacher.practice_count.hint": "How many the learner does on their own after the example and the one done together.",
+ "teacher.explain": "Explaining",
+ "teacher.explain.hint": "Whether a level the learner already knows starts with one done together.",
+ "teacher.explain.normal": "One together first",
+ "teacher.explain.short": "Straight to practice",
+ "math.title": "Maths teacher",
+ "math.intro": "A patient maths teacher, from counting to equations. Say \"teach me maths\" – or name a topic: plus sums, number bonds, column addition, times tables, equations. Say \"hint\", \"I don't know\" or \"stop\" on the way.",
+ "math.numbers_as_words": "Say numbers as words",
+ "math.numbers_as_words.hint": "Most voices read numbers better as words. Turn it off if your voice reads digits well."
+}

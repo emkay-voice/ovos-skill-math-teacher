@@ -1,0 +1,73 @@
+"""Column addition: 47 + 38 set out in columns.
+
+Knobs: ``digits_a`` and ``digits_b`` (digits in each number) and ``carrying``
+(never, mixed or always). Strategy taught: add column by column from the
+ones, write the ones digit, carry the ten.
+"""
+from ovos_teacher_core.engine import BOTH, Engine, Param, Problem, Step
+
+PLACES = ["ones", "tens", "hundreds", "thousands", "ten_thousands"]
+
+
+def _digits(n):
+    return [int(c) for c in reversed(str(n))]
+
+
+def _carries(a, b):
+    da, db = _digits(a), _digits(b)
+    carry = False
+    c = 0
+    for i in range(max(len(da), len(db))):
+        s = (da[i] if i < len(da) else 0) + (db[i] if i < len(db) else 0) + c
+        c = s // 10
+        carry = carry or c > 0
+    return carry
+
+
+class ColumnAddition(Engine):
+    id = "column_addition"
+    grade_from, grade_to = "g1", "g5"
+    voice_fit = BOTH
+    params = [
+        Param("digits_a", "int", default=2, min=1, max=5),
+        Param("digits_b", "int", default=2, min=1, max=5),
+        Param("carrying", "choice", default="mixed", choices=["never", "mixed", "always"]),
+    ]
+
+    def make(self, params, rng):
+        carrying = params["carrying"]
+        if carrying == "mixed":
+            carrying = rng.choice(["never", "always", "always"])
+        while True:
+            a = rng.randint(10 ** (params["digits_a"] - 1), 10 ** params["digits_a"] - 1)
+            b = rng.randint(10 ** (params["digits_b"] - 1), 10 ** params["digits_b"] - 1)
+            if (carrying == "never") == _carries(a, b):
+                continue
+            break
+        s = a + b
+        da, db = _digits(a), _digits(b)
+        steps, carry, no_carry, whole_columns = [], 0, 0, ""
+        for i in range(max(len(da), len(db))):
+            x, y = (da[i] if i < len(da) else 0), (db[i] if i < len(db) else 0)
+            col = x + y + carry
+            no_carry += ((x + y) % 10) * 10 ** i
+            whole_columns = str(x + y) + whole_columns
+            d = {"place": PLACES[i], "x": x, "y": y, "carry_in": carry, "col": col,
+                 "write": col % 10, "carry_out": col // 10}
+            if carry:
+                steps.append(Step("column_carry_in", d, ask=col, ask_key="column_with_carry"))
+            else:
+                steps.append(Step("column", d, ask=col, ask_key="column_sum"))
+            if col >= 10:
+                steps.append(Step("column_write_carry", d))
+            carry = col // 10
+        if carry:
+            steps.append(Step("column_final_carry", {"carry": carry}))
+        steps.append(Step("column_done", {"a": a, "b": b, "sum": s}))
+        p = Problem(question="column_addition", data={"a": a, "b": b, "sum": s}, answer=s,
+                    display=f"{a} + {b} = ?", steps=steps,
+                    hints=[Step("hint_column_start", {"x": da[0], "y": db[0]}), Step("hint_column_carry", {})],
+                    drawing={"kind": "column_addition", "a": a, "b": b})
+        p.add_mistake(no_carry, "forgot_carry")
+        p.add_mistake(int(whole_columns), "wrote_whole_column")
+        return p

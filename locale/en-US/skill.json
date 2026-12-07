@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Maths teacher",
+ "description": "A patient maths teacher by voice, from counting to equations: it shows you, works one through with you, then lets you practise.",
+ "examples": [
+  "Teach me maths",
+  "Teach me the times tables",
+  "Give me 10 plus sums",
+  "It's Sofie's turn",
+  "How am I doing in maths?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}

@@ -1,0 +1,24 @@
+- id: tables_2_5_10
+  grade: g2
+  params: {tables: [2, 5, 10], max_factor: 10, missing: product}
+- id: tables_3_4
+  grade: g3
+  params: {tables: [3, 4], max_factor: 10, missing: product}
+- id: tables_2_to_5
+  grade: g3
+  params: {tables: [2, 3, 4, 5, 10], max_factor: 10, missing: product}
+- id: tables_6_9
+  grade: g3
+  params: {tables: [6, 9], max_factor: 10, missing: product}
+- id: tables_7_8
+  grade: g4
+  params: {tables: [7, 8], max_factor: 10, missing: product}
+- id: all_tables
+  grade: g4
+  params: {tables: [2, 3, 4, 5, 6, 7, 8, 9, 10], max_factor: 10, missing: product}
+- id: missing_factor
+  grade: g4
+  params: {tables: [2, 3, 4, 5, 6, 7, 8, 9, 10], max_factor: 10, missing: factor}
+- id: tables_11_12
+  grade: g5
+  params: {tables: [11, 12], max_factor: 12, missing: mixed}

@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Matematiklærer",
+ "description": "En tålmodig matematiklærer med stemmen, fra at tælle til ligninger: den viser dig, regner én med dig og lader dig så øve selv.",
+ "examples": [
+  "Lær mig matematik",
+  "Lær mig tabeller",
+  "Giv mig 10 plusstykker",
+  "Det er Sofies tur",
+  "Hvordan går det med min matematik?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}

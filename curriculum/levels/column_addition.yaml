@@ -1,0 +1,21 @@
+- id: 2_and_1_no_carry
+  grade: g1
+  params: {digits_a: 2, digits_b: 1, carrying: never}
+- id: 2_and_2_no_carry
+  grade: g2
+  params: {digits_a: 2, digits_b: 2, carrying: never}
+- id: 2_and_2_carry
+  grade: g2
+  params: {digits_a: 2, digits_b: 2, carrying: always}
+- id: 3_and_2_mixed
+  grade: g3
+  params: {digits_a: 3, digits_b: 2, carrying: mixed}
+- id: 3_and_3_carry
+  grade: g3
+  params: {digits_a: 3, digits_b: 3, carrying: always}
+- id: 4_and_4_mixed
+  grade: g4
+  params: {digits_a: 4, digits_b: 4, carrying: mixed}
+- id: 5_and_4_mixed
+  grade: g5
+  params: {digits_a: 5, digits_b: 4, carrying: mixed}
