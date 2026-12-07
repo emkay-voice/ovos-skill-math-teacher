@@ -30,6 +30,8 @@ k:
     practise: [number_bonds/bonds_to_10, number_bonds/bonds_within_10]
   - goal: missing_number_within_10
     practise: [missing_numbers/plus_within_10]
+  - goal: the_number_line_to_20
+    practise: [number_line/ones_to_20]
 g1:
   - goal: comparing_and_ordering
     practise: [comparing/within_20, comparing/within_100, ordering/three_within_20, ordering/three_within_100]
@@ -59,6 +61,8 @@ g1:
     practise: [word_problems/plus_minus_within_10, word_problems/plus_minus_within_20]
   - goal: change_from_20
     practise: [money/change_from_20]
+  - goal: number_line_in_twos_and_fives
+    practise: [number_line/twos_and_fives]
 g2:
   - goal: comparing_to_1000
     practise: [comparing/within_1000, ordering/four_within_1000, odd_even/within_1000]
@@ -95,6 +99,10 @@ g2:
     practise: [money/change_from_50, money/change_from_100]
   - goal: how_long
     practise: [clock_time/whole_hours, clock_time/half_hours]
+  - goal: number_line_to_100
+    practise: [number_line/tens_to_100, number_line/halfway_to_100]
+  - goal: first_estimates
+    practise: [estimating/plus_to_tens]
 g3:
   - goal: rounding_to_ten
     practise: [rounding/two_digits_to_ten, rounding/three_digits_to_ten]
@@ -126,6 +134,10 @@ g3:
     practise: [money/round_prices_big_notes]
   - goal: five_minutes
     practise: [clock_time/five_minutes]
+  - goal: number_line_to_1000
+    practise: [number_line/hundreds_to_1000]
+  - goal: estimate_plus_and_minus
+    practise: [estimating/plus_minus_to_tens]
 g4:
   - goal: rounding_to_hundred
     practise: [rounding/to_hundred, rounding/to_ten_or_hundred]
@@ -159,6 +171,10 @@ g4:
     practise: [clock_time/across_the_hour]
   - goal: times_before_plus
     practise: [order_of_operations/times_before_plus]
+  - goal: number_line_big_steps
+    practise: [number_line/big_steps]
+  - goal: estimate_hundreds_and_times
+    practise: [estimating/hundreds, estimating/times_one_digit]
 g5:
   - goal: rounding_to_thousand
     practise: [rounding/to_thousand]
@@ -184,6 +200,8 @@ g5:
     practise: [clock_time/any_minute]
   - goal: order_of_operations
     practise: [order_of_operations/times_and_divide_first, order_of_operations/two_products]
+  - goal: estimate_thousands
+    practise: [estimating/thousands]
 g6:
   - goal: rounding_big_numbers
     practise: [rounding/big_numbers]
@@ -197,6 +215,8 @@ g6:
     practise: [percentages/tens, percentages/fives]
   - goal: brackets
     practise: [order_of_operations/brackets]
+  - goal: estimate_products
+    practise: [estimating/times_two_digits]
 g7:
   - goal: equations
     practise: [linear_equations/one_step_mult, linear_equations/two_step]

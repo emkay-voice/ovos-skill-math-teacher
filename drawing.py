@@ -29,8 +29,8 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock"):
-        return True       # a number with its places, a clock: shown from the start
+    if d.get("kind") in ("places", "clock", "numberline"):
+        return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") == "columns" and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
 
@@ -358,6 +358,63 @@ def clock_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+# ---- the number line ---------------------------------------------------
+
+def numberline_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """A number line with its marks, the start and end written, and an arrow
+    (or a "?") on the number asked for. While it is worked out, one jump is
+    lit up, then the jumps to the arrow; at the end the number is written."""
+    d = board["drawing"]
+    start, end, step, arrow = d["start"], d["end"], d["step"], d["arrow"]
+    states = d.get("states") or []
+    ask, at = board.get("ask_step"), board.get("step", -1)
+    idx = ask if ask is not None else at
+    st = states[idx] if 0 <= idx < len(states) else {}
+    shown = idx >= len(states) and idx >= 0           # the answer is out
+    x0, x1, y = 110, width - 110, 280
+    pos = lambda v: x0 + (v - start) * (x1 - x0) / (end - start)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    title = board.get("title") or ""
+    out.append(f'<text x="{width / 2}" y="84" {FONT} font-size="48" font-weight="bold" fill="{plain.TEXT}" '
+               f'text-anchor="middle">{escape(title)}</text>')
+    if st.get("gap"):                                   # the whole distance
+        out.append(f'<rect x="{x0}" y="{y - 14}" width="{x1 - x0}" height="28" rx="14" fill="{plain.ACCENT}" fill-opacity="0.25"/>')
+    if st.get("half") or (shown and d.get("ends")):     # half of it, from the start
+        out.append(f'<rect x="{x0}" y="{y - 14}" width="{pos(arrow) - x0:.0f}" height="28" rx="14" '
+                   f'fill="{plain.ACCENT}" fill-opacity="0.35"/>')
+    jumps = st.get("jumps") or ((arrow - start) // step if shown and not d.get("ends") else 0)
+    if st.get("one"):
+        jumps = 1
+    for j in range(jumps):                              # little hops along the line
+        a, b = pos(start + j * step), pos(start + (j + 1) * step)
+        out.append(f'<path d="M {a:.1f} {y - 8} Q {(a + b) / 2:.1f} {y - 60} {b:.1f} {y - 8}" fill="none" '
+                   f'stroke="{plain.ACCENT}" stroke-width="4"/>')
+    out.append(f'<line x1="{x0 - 30}" y1="{y}" x2="{x1 + 30}" y2="{y}" stroke="{plain.TEXT}" stroke-width="5" '
+               f'stroke-linecap="round"/>')
+    count = round((end - start) / step)
+    for i in range(count + 1):
+        v = start + i * step
+        big = i in (0, count) or count >= 10 and i % 5 == 0
+        h = 26 if big else 16
+        out.append(f'<line x1="{pos(v):.1f}" y1="{y - h}" x2="{pos(v):.1f}" y2="{y + h}" stroke="{plain.TEXT}" '
+                   f'stroke-width="{5 if big else 3}" stroke-linecap="round"/>')
+    for v in (start, end):
+        out.append(f'<text x="{pos(v):.1f}" y="{y + 72}" {FONT} font-size="40" font-weight="bold" '
+                   f'fill="{plain.TEXT}" text-anchor="middle">{v}</text>')
+    ax = pos(arrow)
+    colour = plain.ACCENT if shown else plain.AMBER
+    out.append(f'<path d="M {ax:.1f} {y - 22} L {ax - 18:.1f} {y - 58} L {ax + 18:.1f} {y - 58} Z" fill="{colour}"/>')
+    out.append(f'<line x1="{ax:.1f}" y1="{y - 58}" x2="{ax:.1f}" y2="{y - 96}" stroke="{colour}" stroke-width="8"/>')
+    out.append(f'<text x="{ax:.1f}" y="{y - 108}" {FONT} font-size="44" font-weight="bold" fill="{colour}" '
+               f'text-anchor="middle">{arrow if shown else "?"}</text>')
+    _current(out, board, title, y + 170, width)
+    out.append("</svg>")
+    return "".join(out)
+
+
 def draw(board: dict, labels: dict = None) -> str:
     """The board as SVG: set out when it is time, else plain (with fractions
     stacked). ``labels`` are the places' short names in the language
@@ -369,4 +426,6 @@ def draw(board: dict, labels: dict = None) -> str:
         return places_svg(board, labels)
     if kind == "clock":
         return clock_svg(board)
+    if kind == "numberline":
+        return numberline_svg(board)
     return columns_svg(board, labels)

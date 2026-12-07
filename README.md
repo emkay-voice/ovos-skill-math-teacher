@@ -27,6 +27,7 @@ the shared library behind Emkay's teachers.
 - "Is it odd or even?" – "Teach me odd and even", "teach me rounding", "number patterns", "which is bigger"
 - "I want to practise equations"
 - "Give me 10 plus sums"
+- "How do I work out 47 plus 38?", "help me with the sum 56 divided by 8" – homework help: the teacher works your own sum out step by step, then offers one like it together
 - "Show me all the maths examples" – every topic with one worked example; "show me examples of percentages" – that topic at every level (for testing, or for showing it off)
 - "It's Sofie's turn"
 - "How am I doing in maths?"
@@ -69,6 +70,8 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Numbers in order | three to five numbers, smallest or biggest first – say them in a row | 1 – 4 |
 | Number patterns | counting on, twos, fives and tens, back and forth, threes and fours, big steps – find the step, fill the gap | kindergarten – 4 |
 | Odd and even | within 20 to big numbers – only the last digit decides | 1 – 3 |
+| The number line | which number is the arrow on – what one jump is worth, then count; halfway between two numbers | kindergarten – 5 |
+| Estimating | roughly how much is 48 + 31, 74 × 7 – round first, then work with the round numbers | 2 – 6 |
 | Rounding | to the nearest ten, hundred or thousand – between which two, then the five rule | 3 – 6 |
 | Ones, tens and hundreds | what a digit is worth, which digit is where, building a number from its parts – 2 to 6 digits | 1 – 5 |
 | Adding in your head | within 5, within 10, the teens, making ten, within 100 (tens first) – always on a line | pre-school – 2 |

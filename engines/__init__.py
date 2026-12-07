@@ -10,12 +10,14 @@ from .clock_time import ClockTime
 from .column_subtraction import ColumnSubtraction
 from .division_facts import DivisionFacts
 from .doubles_halves import DoublesHalves
+from .estimating import Estimating
 from .fractions_of_amounts import FractionsOfAmounts
 from .linear_equations import LinearEquations
 from .missing_numbers import MissingNumbers
 from .money import Money
 from .negatives import Negatives
 from .number_bonds import NumberBonds
+from .number_line import NumberLine
 from .number_patterns import NumberPatterns
 from .odd_even import OddEven
 from .order_of_operations import OrderOfOperations
@@ -29,7 +31,7 @@ from .word_problems import WordProblems
 
 
 def all_engines():
-    return [PlaceValue(), Comparing(), Ordering(), NumberPatterns(), OddEven(), Rounding(),
+    return [PlaceValue(), Comparing(), Ordering(), NumberPatterns(), NumberLine(), OddEven(), Rounding(), Estimating(),
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), DivisionFacts(),
             WordProblems(), Money(), ClockTime(), FractionsOfAmounts(), Units(), Negatives(),

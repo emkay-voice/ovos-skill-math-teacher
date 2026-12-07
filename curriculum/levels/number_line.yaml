@@ -1,0 +1,18 @@
+- id: ones_to_20
+  grade: k
+  params: {form: arrow, steps: [1], max: 20}
+- id: twos_and_fives
+  grade: g1
+  params: {form: arrow, steps: [2, 5], max: 100}
+- id: tens_to_100
+  grade: g2
+  params: {form: arrow, steps: [10], max: 100}
+- id: halfway_to_100
+  grade: g2
+  params: {form: halfway, steps: [1, 2, 5, 10], max: 100}
+- id: hundreds_to_1000
+  grade: g3
+  params: {form: both, steps: [10, 20, 50, 100], max: 1000}
+- id: big_steps
+  grade: g4
+  params: {form: both, steps: [25, 50, 100, 1000], max: 10000}

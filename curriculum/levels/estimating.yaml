@@ -1,0 +1,18 @@
+- id: plus_to_tens
+  grade: g2
+  params: {ops: ["+"], round_to: 10, max: 99}
+- id: plus_minus_to_tens
+  grade: g3
+  params: {ops: ["+", "-"], round_to: 10, max: 99}
+- id: hundreds
+  grade: g4
+  params: {ops: ["+", "-"], round_to: 100, max: 999}
+- id: times_one_digit
+  grade: g4
+  params: {ops: ["×"], round_to: 10, max: 99}
+- id: thousands
+  grade: g5
+  params: {ops: ["+", "-"], round_to: 1000, max: 9999}
+- id: times_two_digits
+  grade: g6
+  params: {ops: ["×"], round_to: 10, max: 99, times_both: true}

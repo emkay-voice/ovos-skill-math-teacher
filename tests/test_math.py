@@ -228,3 +228,39 @@ def test_time_is_shown_on_clock_faces(tmp_path):
     assert "." in board["title"] and ":" not in board["title"]   # 14.35 in Danish
     svg = draw(board, {})
     assert svg.count("<circle") >= 4 and ">12</text>" in svg
+
+
+def _phrases(lang):
+    return lambda name: phrases(lang, name)
+
+
+@pytest.mark.parametrize("lang, said, eid, answer", [
+    ("da-DK", "hjælp mig med regnestykket 47 plus 38", "addition_facts", 85),
+    ("da-DK", "hvordan regner man 8 plus 5", "addition_facts", 13),
+    ("da-DK", "hvordan regner man 356 plus 278", "column_addition", 634),
+    ("da-DK", "hvordan regner man otteogfyrre minus nitten", "subtraction_facts", 29),
+    ("da-DK", "hvordan regner man 432 minus 211", "column_subtraction", 221),
+    ("da-DK", "hvordan regner man syv gange otte", "times_tables", 56),
+    ("da-DK", "hvordan regner man 56 divideret med 8", "division_facts", 7),
+    ("da-DK", "hvordan regner man 15 procent af 80", "percentages", 12),
+    ("en-US", "how do i work out 9 times 7", "times_tables", 63),
+])
+def test_homework_finds_the_engine_and_the_very_problem(lang, said, eid, answer):
+    from ovos_skill_math_teacher import homework
+    found = homework.find(said, lang, {e.id: e for e in engines()}, _phrases(lang))
+    assert found and found[0] == eid and found[1].answer == answer and found[1].level
+
+
+def test_homework_it_cannot_do_yet():
+    from ovos_skill_math_teacher import homework
+    E = {e.id: e for e in engines()}
+    assert homework.find("hvordan regner man 23 gange 45", "da-DK", E, _phrases("da-DK")) is None
+    assert homework.find("hvordan regner man det", "da-DK", E, _phrases("da-DK")) is None
+
+
+def test_the_number_line_is_drawn_with_its_arrow(tmp_path):
+    from ovos_skill_math_teacher.drawing import draw
+    t = teacher(tmp_path, "da-DK", count=1)
+    turn = Lesson(t, t.progress.add("sofie", "g1"), "number_line").start()
+    first, last = draw(turn.boards[2], {}), draw(turn.boards[-1], {})
+    assert ">?</text>" in first and "<path" in first

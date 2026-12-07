@@ -14,6 +14,7 @@ from ovos_utils import classproperty
 
 from .drawing import PLACES, draw
 from .engines import all_engines
+from . import homework
 from .speech import MathSpeech, parse_answer
 
 
@@ -48,6 +49,10 @@ class MathTeacherSkill(TeacherSkill):
         line = self._word_line(self.lang)
         labels = {p: line(f"label_{p}") for p in PLACES}
         return draw(board, labels)
+
+    def homework_problem(self, utterance):
+        # "hjælp mig med 47 plus 38": the engine that teaches it, with those numbers
+        return homework.find(utterance, self.lang, self.engines, lambda name: self.voc_list(name, lang=self.lang))
 
     def parse_answer(self, utterance, problem, lang):
         # numbers, a list of numbers (ordering), or a choice (odd or even)

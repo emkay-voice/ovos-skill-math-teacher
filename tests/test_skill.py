@@ -113,9 +113,18 @@ def test_the_demo_of_one_topic(skill, monkeypatch):
     ("da-DK", "lær mig byttepenge", "money"), ("da-DK", "lær mig klokken", "clock_time"),
     ("da-DK", "lær mig regnearternes hierarki", "order_of_operations"), ("da-DK", "lær mig afrunding", "rounding"),
     ("da-DK", "lær mig lige og ulige", "odd_even"), ("da-DK", "lær mig talrækker", "number_patterns"),
+    ("da-DK", "lær mig overslag", "estimating"), ("da-DK", "lær mig tallinjen", "number_line"),
     ("en-US", "teach me percentages", "percentages"), ("en-US", "teach me money", "money"),
     ("en-US", "teach me word problems", "word_problems"), ("en-US", "teach me the order of operations", "order_of_operations"),
 ])
 def test_every_new_topic_is_found(skill, monkeypatch, lang_, said, eid):
     lang(monkeypatch, lang_)
     assert skill.topic_in(said) == eid
+
+
+def test_homework_help(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    skill.answers = ["nej"]
+    skill.handle_homework(Message("x", {"utterance": "hvordan regner man 47 plus 38", "problem": "47 plus 38"}))
+    text = " ".join(t for t in skill.said if t)
+    assert "femogfirs" in text or "85" in text
