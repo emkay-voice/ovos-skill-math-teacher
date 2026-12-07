@@ -38,6 +38,9 @@ class MathTeacherSkill(TeacherSkill):
         speech = MathSpeech(lang, self._word_line(lang), self.settings.get("numbers_as_words", True))
         return speech.say(value, field)
 
+    def write_value(self, value, field, lang):
+        return MathSpeech(lang, self._word_line(lang)).write(value, field)
+
     def _word_line(self, lang):
         """The words for numbers and equations ("plus", "enerne"), per language."""
         if not hasattr(self, "_words"):

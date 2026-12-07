@@ -27,7 +27,7 @@ def equation(a, b, c, d):
     return side(a, b) + ["="] + side(c, d)
 
 
-def written(tokens):
+def written(tokens, divide="÷"):
     """3x − 4 = 5, for the screen."""
     parts, glue = [], False
     for i, t in enumerate(tokens):
@@ -41,7 +41,7 @@ def written(tokens):
         elif glue:
             parts[-1] += str(t)
         else:
-            parts.append({"-": "−"}.get(t, str(t)).replace("-", "−"))
+            parts.append({"-": "−", "÷": divide}.get(t, str(t)).replace("-", "−"))
         glue = False
     return " ".join(parts)
 

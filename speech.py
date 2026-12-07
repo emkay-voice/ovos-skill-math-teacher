@@ -10,6 +10,11 @@
 
 The words themselves are dialogs in ``locale/<lang>/`` (``word_plus``,
 ``place_tens`` …), so they translate like everything else.
+
+On the board everything is written the way it is in an exercise book: 47,
+−6, 0,5 (or 0.5), 3x + 4 = 19, 56 : 8 – the signs that differ by language
+(the decimal point, division) are dialogs too: ``sign_decimal``,
+``sign_divide``.
 """
 from typing import Callable, Optional
 
@@ -41,6 +46,25 @@ class MathSpeech:
     def expression(self, tokens) -> str:
         return " ".join(self.number(t) if isinstance(t, (int, float)) else
                         self.line(OPERATORS[t]) if t in OPERATORS else str(t) for t in tokens)
+
+    def write(self, value, field: str) -> Optional[str]:
+        """How a value is written on the board."""
+        if isinstance(value, bool):
+            return None
+        if isinstance(value, float) and value.is_integer():
+            value = int(value)
+        if isinstance(value, int):
+            return str(value).replace("-", "−")
+        if isinstance(value, float):
+            return f"{value:.10g}".replace("-", "−").replace(".", self.line("sign_decimal"))
+        if isinstance(value, list):
+            if value and all(isinstance(v, int) for v in value):
+                return ", ".join(self.write(v, field) for v in value)
+            from .engines.linear_equations import written
+            return written(value, divide=self.line("sign_divide"))
+        if field == "place":
+            return self.line(f"place_{value}")
+        return None
 
     def say(self, value, field: str) -> Optional[str]:
         if isinstance(value, bool):

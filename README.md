@@ -34,6 +34,11 @@ the shared library behind Emkay's teachers.
    explanation of the mistake ("I think you forgot the carry"), a second wrong
    answer gets the whole working.
 
+On a device with a screen, everything the teacher says is written on it while
+it is said: the problem big at the top and the working under it, in numbers
+and signs – "8 + 2 = 10", "3 = 2 + 1", "10 + 1 = 11". Hearing and reading go
+well together.
+
 Four right out of five moves you up a level, two wrong in a row moves you down.
 Levels you have mastered come back after 1, 3, 7 and 21 days. Each child has
 their own place, kept on the device – say "it's Sofie's turn" to switch.
@@ -58,7 +63,7 @@ official curriculum.
 
 In the control panel: the learners and where each of them is, how many
 problems a lesson has, whether a level the learner knows starts with one done
-together, and whether numbers are said as words (most voices read them better
+together, whether the working is written on the screen, and whether numbers are said as words (most voices read them better
 that way).
 
 ## Languages
