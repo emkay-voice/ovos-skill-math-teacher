@@ -95,6 +95,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Angles | Acute, right, obtuse, straight and reflex; the missing angle in a right angle, on a straight line, round a point and in a triangle – drawn with arcs and degrees | 3 – 7 |
 | Bar charts | How many chose bananas, which did most and fewest choose, how many more, how many in all – with one line counting 1, 2, 5 or 10 | 2 – 6 |
 | Powers and roots | 7² = 49, 2⁵ step by step, √144, ∛27 – and homework help for "what is 7 squared" or "the square root of 144" | 5 – 9 |
+| Perimeter and area | Counting squares, the way round a rectangle, length times width, the missing side, and a triangle as half its rectangle – drawn to scale with the sides and units on it | 3 – 7 |
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |
 | Division set out | 847 : 7 from the left, digit by digit – what is left over written small in front of the next digit; when the first digit is too small, two are taken | 3 – 6 |
 | Decimal numbers | 3,5 + 1,75 – line the commas up, work as with whole numbers, put the comma back; times and divide by 10, 100, 1000 – the comma moves. Said the Danish way, "nul komma femogtyve" | 4 – 6 |

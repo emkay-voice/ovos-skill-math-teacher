@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division", "mul2") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -683,6 +683,78 @@ def mul2_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+def rect_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """A rectangle (or a triangle in its rectangle) drawn to scale, the sides
+    written on it with their unit; squares to count when it is on a grid."""
+    d = board["drawing"]
+    w, h, unit = d["w"], d["h"], d["unit"]
+    states = d.get("states") or []
+    ask, at = board.get("ask_step"), board.get("step", -1)
+    idx = ask - 1 if ask is not None else at
+    reveal = states[idx].get("reveal") if 0 <= idx < len(states) else idx >= len(states)
+    s = min(420 / w, 340 / h, 72)                     # room for the sides' lengths all round
+    x0, yb = 130 + (420 - w * s) / 2, 460
+    x1, yt = x0 + w * s, yb - h * s
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    label = lambda x, y, text, anchor="middle", colour=plain.TEXT: out.append(
+        f'<text x="{x:.1f}" y="{y:.1f}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{colour}" '
+        f'text-anchor="{anchor}">{escape(text)}</text>')
+    if d.get("shape") == "triangle":
+        ax = x0 + d.get("apex", 0) * s
+        out.append(f'<rect x="{x0:.1f}" y="{yt:.1f}" width="{w * s:.1f}" height="{h * s:.1f}" fill="none" '
+                   f'stroke="{plain.DIM}" stroke-width="3" stroke-dasharray="10 8"/>')
+        out.append(f'<path d="M {x0:.1f} {yb} L {x1:.1f} {yb} L {ax:.1f} {yt:.1f} Z" fill="{plain.ACCENT}" '
+                   f'fill-opacity="0.35" stroke="{plain.TEXT}" stroke-width="6" stroke-linejoin="round"/>')
+        out.append(f'<line x1="{ax:.1f}" y1="{yt:.1f}" x2="{ax:.1f}" y2="{yb}" stroke="{plain.AMBER}" '
+                   f'stroke-width="4" stroke-dasharray="8 7"/>')
+        label((x0 + x1) / 2, yb + 40, f"{w} {unit}")
+        hx = ax + 12 if ax < x1 - 60 else ax - 12
+        label(hx, (yt + yb) / 2 + 10, f"{h} {unit}", "start" if ax < x1 - 60 else "end", plain.AMBER)
+    else:
+        out.append(f'<rect x="{x0:.1f}" y="{yt:.1f}" width="{w * s:.1f}" height="{h * s:.1f}" '
+                   f'fill="{plain.ACCENT}" fill-opacity="0.22"/>')
+        if d.get("grid"):
+            for i in range(1, w):
+                out.append(f'<line x1="{x0 + i * s:.1f}" y1="{yt:.1f}" x2="{x0 + i * s:.1f}" y2="{yb}" '
+                           f'stroke="{plain.DIM}" stroke-width="2"/>')
+            for j in range(1, h):
+                out.append(f'<line x1="{x0:.1f}" y1="{yb - j * s:.1f}" x2="{x1:.1f}" y2="{yb - j * s:.1f}" '
+                           f'stroke="{plain.DIM}" stroke-width="2"/>')
+        out.append(f'<rect x="{x0:.1f}" y="{yt:.1f}" width="{w * s:.1f}" height="{h * s:.1f}" fill="none" '
+                   f'stroke="{plain.TEXT}" stroke-width="6"/>')
+        if d.get("labels") in ("two", "four"):
+            label((x0 + x1) / 2, yb + 40, f"{w} {unit}")
+            side = "?" if d.get("unknown") == "h" and not reveal else f"{h} {unit}"
+            label(x1 + 14, (yt + yb) / 2 + 10, side, "start",
+                  plain.AMBER if d.get("unknown") == "h" else plain.TEXT)
+        if d.get("labels") == "four":
+            label((x0 + x1) / 2, yt - 14, f"{w} {unit}")
+            label(x0 - 14, (yt + yb) / 2 + 10, f"{h} {unit}", "end")
+    inside = None
+    if d.get("area") is not None:
+        inside = f"{d['area']} {unit}²"
+    elif reveal and d.get("labels") != "four":
+        inside = f"{d['answer']} {unit}²" if d.get("labels") != "none" else str(d["answer"])
+    if inside:
+        cx = (x0 + x1) / 2
+        cy = (yt + yb) / 2 + (h * s / 6 if d.get("shape") == "triangle" else 0)
+        out.append(f'<text x="{cx:.1f}" y="{cy + 14:.1f}" {TEXT_FONT} font-size="40" font-weight="bold" '
+                   f'fill="{plain.AMBER}" text-anchor="middle" stroke="{plain.CARD}" stroke-width="6" '
+                   f'paint-order="stroke">{escape(inside)}</text>')
+    current = board.get("current") or ((board.get("lines") or [""])[-1])
+    tone = plain.AMBER if board.get("asking") else plain.ACCENT
+    y = 240
+    for part in wrap(current or "", 15)[:6]:
+        out.append(f'<text x="{810}" y="{y}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{tone}" '
+                   f'text-anchor="middle">{escape(part)}</text>')
+        y += 42
+    out.append("</svg>")
+    return "".join(out)
+
+
 def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
     """847 : 7 = 121 written as by hand: the answer digit by digit after the
     equals sign, what is left over small in front of the next digit, the
@@ -813,6 +885,8 @@ def draw(board: dict, labels: dict = None) -> str:
         return division_svg(board)
     if kind == "angle":
         return angle_svg(board)
+    if kind == "rect":
+        return rect_svg(board)
     if kind == "mul2":
         return mul2_svg(board)
     if kind == "bar_chart":

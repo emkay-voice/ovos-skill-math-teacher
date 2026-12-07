@@ -7,6 +7,7 @@ from .addition_facts import AdditionFacts
 from .column_addition import ColumnAddition
 from .comparing import Comparing, Ordering
 from .angles import Angles
+from .area_perimeter import AreaPerimeter
 from .charts import Charts
 from .averages import Averages
 from .clock_reading import ClockReading
@@ -46,4 +47,4 @@ def all_engines():
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
             WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), Units(), Negatives(),
-            OrderOfOperations(), Percentages(), Charts(), Averages(), Primes(), PowersRoots(), Angles(), LinearEquations()]
+            OrderOfOperations(), Percentages(), Charts(), Averages(), Primes(), PowersRoots(), Angles(), AreaPerimeter(), LinearEquations()]

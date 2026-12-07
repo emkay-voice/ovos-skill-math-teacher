@@ -156,6 +156,8 @@ g3:
     practise: [fraction_shapes/up_to_tenths]
   - goal: charts_counting_by_twos
     practise: [charts/read_twos]
+  - goal: perimeter_and_counting_squares
+    practise: [area_perimeter/count_squares, area_perimeter/perimeter]
   - goal: right_angles
     practise: [angles/acute_right_obtuse]
   - goal: division_set_out
@@ -213,6 +215,8 @@ g4:
     practise: [angles/all_kinds]
   - goal: charts_counting_by_fives
     practise: [charts/read_fives]
+  - goal: area_of_rectangles
+    practise: [area_perimeter/area_of_rectangles]
   - goal: angles_on_a_line
     practise: [angles/on_a_line]
 g5:
@@ -262,6 +266,8 @@ g5:
     practise: [angles/round_a_point, angles/in_a_triangle]
   - goal: charts_counting_by_tens
     practise: [charts/read_tens]
+  - goal: area_missing_side
+    practise: [area_perimeter/missing_side]
 g6:
   - goal: rounding_big_numbers
     practise: [rounding/big_numbers]
@@ -293,6 +299,8 @@ g6:
     practise: [long_multiplication/three_by_two_digits]
   - goal: angles_all
     practise: [angles/all_together]
+  - goal: area_of_triangles
+    practise: [area_perimeter/triangles]
 g7:
   - goal: equations
     practise: [linear_equations/one_step_mult, linear_equations/two_step]

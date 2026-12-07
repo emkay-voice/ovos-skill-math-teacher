@@ -1,0 +1,15 @@
+- id: count_squares
+  grade: g3
+  params: {forms: [grid], max: 6, units: [cm]}
+- id: perimeter
+  grade: g3
+  params: {forms: [perimeter], max: 10, units: [cm]}
+- id: area_of_rectangles
+  grade: g4
+  params: {forms: [area, perimeter], max: 12, units: [cm, m]}
+- id: missing_side
+  grade: g5
+  params: {forms: [area, missing_side], max: 12, units: [cm, m]}
+- id: triangles
+  grade: g6
+  params: {forms: [triangle, area, missing_side], max: 20, units: [cm, m]}

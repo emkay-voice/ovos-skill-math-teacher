@@ -144,6 +144,8 @@ class MathSpeech:
             return self.line(f"place_{value}")
         if isinstance(value, str) and field in ("kind", "answer", "item", "item2"):
             return self.line(f"choice_{value}")
+        if field == "sq_unit":                   # "cm" -> "cm²"
+            return f"{value}²"
         if field == "frac":
             return value
         if field in CLOCK_FIELDS:                # 14:35 -> 14.35 in Danish
@@ -183,6 +185,10 @@ class MathSpeech:
             return self.clock(value)
         if field == "time":                      # "3:15" -> "kvart over tre"
             return self.clock_words(value)
+        if field == "unit":                     # "cm" -> "centimeter"
+            return self.line(f"measure_{value}")
+        if field == "sq_unit":                  # "cm" -> "kvadratcentimeter"
+            return self.line(f"square_{value}")
         if field == "nth":                      # "n5" -> "femte" (2 i femte)
             return self.line(f"nth_{value}")
         if field == "theme":                    # "fruit" -> "frugt" (yndlingsfrugt)

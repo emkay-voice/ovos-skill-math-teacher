@@ -345,3 +345,12 @@ def test_a_bar_chart_is_drawn_with_the_names_in_the_language(tmp_path):
     assert svgs and any(name in svgs[0] for name in ("æbler", "hunde", "fodbold", "katte", "bananer", "svømning",
                                                      "pærer", "kaniner", "håndbold", "appelsiner", "fisk", "dans",
                                                      "blommer", "hamstere", "ridning"))
+
+
+def test_area_is_drawn_to_scale_and_said_with_its_unit(tmp_path):
+    from ovos_skill_math_teacher.drawing import draw
+    t = teacher(tmp_path, "da-DK", count=1)
+    turn = Lesson(t, t.progress.add("sofie", "g4"), "area_perimeter").start()
+    assert any("centimeter" in l or " meter" in l for l in turn.lines)
+    svgs = [draw(b, {}) for b in turn.boards if (b.get("drawing") or {}).get("kind") == "rect"]
+    assert svgs and any(" cm</text>" in s or " m</text>" in s for s in svgs)
