@@ -96,6 +96,8 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Units | m and cm, cm and mm, km and m, kg and g, l, dl and ml, hours and minutes – how many small in one big, then times or divide; two units together | 2 – 6 |
 | Below zero | temperatures that rise and fall, sums across zero – to zero first, then the rest | 4 – 6 |
 | Order of operations | times before plus, divide too, two products, brackets | 4 – 7 |
+| Averages | the mean (add up, share), the median (in order, the middle one), the mode and the range | 4 – 8 |
+| Prime numbers | is 91 a prime? Try 2, 3, 5, 7 … only up to where the divisor times itself is too big. "Yes" and "no" are answers here | 5 – 8 |
 | Percentages | 50 % and 10 %, quarters, tens and fives, then any percent through 1 % | 5 – 8 |
 | Equations | one step, two steps, with negatives, x on both sides | 6 – 9 |
 

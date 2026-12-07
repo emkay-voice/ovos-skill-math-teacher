@@ -1,0 +1,15 @@
+- id: range_and_mode
+  grade: g4
+  params: {measures: [range, mode], count: [5, 6, 7], max: 20}
+- id: median
+  grade: g5
+  params: {measures: [median], count: [3, 5, 7], max: 50}
+- id: mean
+  grade: g5
+  params: {measures: [mean], count: [3, 4], max: 20}
+- id: all_four
+  grade: g6
+  params: {measures: [mean, median, mode, range], count: [4, 5, 6], max: 100}
+- id: big_numbers
+  grade: g8
+  params: {measures: [mean, median, mode, range], count: [5, 6, 7], max: 1000}

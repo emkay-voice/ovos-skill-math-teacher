@@ -1,0 +1,12 @@
+- id: up_to_20
+  grade: g5
+  params: {max: 20}
+- id: up_to_50
+  grade: g6
+  params: {max: 50}
+- id: up_to_100
+  grade: g7
+  params: {max: 100}
+- id: up_to_900
+  grade: g8
+  params: {max: 900}

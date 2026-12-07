@@ -195,6 +195,8 @@ g4:
     practise: [fraction_shapes/same_amount_other_names]
   - goal: tenths
     practise: [decimals/tenths_plus, decimals/tenths_plus_minus]
+  - goal: range_and_mode
+    practise: [averages/range_and_mode]
 g5:
   - goal: rounding_to_thousand
     practise: [rounding/to_thousand]
@@ -226,6 +228,10 @@ g5:
     practise: [long_multiplication/four_digits]
   - goal: hundredths_and_times_ten
     practise: [decimals/hundredths, decimals/times_and_divide_by_10]
+  - goal: median_and_mean
+    practise: [averages/median, averages/mean]
+  - goal: primes_to_20
+    practise: [primes/up_to_20]
 g6:
   - goal: rounding_big_numbers
     practise: [rounding/big_numbers]
@@ -243,6 +249,10 @@ g6:
     practise: [estimating/times_two_digits]
   - goal: decimals_all
     practise: [decimals/by_10_100_1000, decimals/all_mixed]
+  - goal: averages
+    practise: [averages/all_four]
+  - goal: primes_to_50
+    practise: [primes/up_to_50]
 g7:
   - goal: equations
     practise: [linear_equations/one_step_mult, linear_equations/two_step]
@@ -253,11 +263,17 @@ g7:
     practise: [percentages/any_percent]
   - goal: all_operations
     practise: [order_of_operations/all_forms]
+  - goal: primes_to_100
+    practise: [primes/up_to_100]
 g8:
   - goal: equations_negatives
     practise: [linear_equations/two_step_negatives, linear_equations/both_sides]
   - goal: percent_of_big_amounts
     practise: [percentages/big_amounts]
+  - goal: averages_of_big_numbers
+    practise: [averages/big_numbers]
+  - goal: big_primes
+    practise: [primes/up_to_900]
 g9:
   - goal: equations_x_both_sides
     practise: [linear_equations/both_sides_negatives]

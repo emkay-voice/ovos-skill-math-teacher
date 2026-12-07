@@ -169,8 +169,11 @@ class MathSpeech:
             return self.number(value)
         if isinstance(value, list):
             if value and all(isinstance(v, int) or v is None for v in value):
-                # a count, or a pattern with a gap: "five, ten, what, twenty"
-                return ", ".join(self.line("word_blank") if v is None else self.number(v) for v in value)
+                # a pattern with a gap: "five, ten, what, twenty"; a list: "45, 30, 53 and 8"
+                if None in value or len(value) < 2 or field == "count":        # counting on: no "and"
+                    return ", ".join(self.line("word_blank") if v is None else self.number(v) for v in value)
+                said = [self.number(v) for v in value]
+                return ", ".join(said[:-1]) + f' {self.line("word_and")} ' + said[-1]
             return self.expression(value)
         if isinstance(value, str) and field in ("kind", "answer"):
             return self.line(f"choice_{value}")

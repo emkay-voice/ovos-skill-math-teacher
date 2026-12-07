@@ -6,6 +6,7 @@ levels in ``curriculum/levels/<id>.yaml`` and its dialogs in ``locale/``.
 from .addition_facts import AdditionFacts
 from .column_addition import ColumnAddition
 from .comparing import Comparing, Ordering
+from .averages import Averages
 from .clock_reading import ClockReading
 from .clock_time import ClockTime
 from .column_subtraction import ColumnSubtraction
@@ -26,6 +27,7 @@ from .number_patterns import NumberPatterns
 from .odd_even import OddEven
 from .order_of_operations import OrderOfOperations
 from .percentages import Percentages
+from .primes import Primes
 from .place_value import PlaceValue
 from .rounding import Rounding
 from .subtraction_facts import SubtractionFacts
@@ -39,4 +41,4 @@ def all_engines():
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(),
             WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), Decimals(), Units(), Negatives(),
-            OrderOfOperations(), Percentages(), LinearEquations()]
+            OrderOfOperations(), Percentages(), Averages(), Primes(), LinearEquations()]
