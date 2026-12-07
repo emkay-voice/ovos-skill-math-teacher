@@ -86,3 +86,36 @@ def test_explain_again_from_the_start(skill, monkeypatch):
     assert runs[0].level == "5_and_4_mixed"
     skill.handle_explain(Message("x", {"utterance": "forklar mig plus i opstilling fra start", "topic": "plus i opstilling"}))
     assert runs[1].level == "2_and_1_no_carry"
+
+
+def test_the_demo_shows_every_topic(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    skill.settings["demo_pause"] = 0
+    skill.handle_demo(Message("x", {"utterance": "vis mig alle eksempler"}))
+    text = " ".join(t for t in skill.said if t)
+    assert "Det var hele gennemgangen" in text
+    assert skill.progress.names() == []
+    assert sum(t.startswith("Emne ") for t in skill.said if t) == len(skill.engines)
+
+
+def test_the_demo_of_one_topic(skill, monkeypatch):
+    lang(monkeypatch, "da-DK")
+    skill.settings["demo_pause"] = 0
+    skill.handle_demo(Message("x", {"utterance": "vis mig alle niveauer i procent", "topic": "procent"}))
+    levels = len(skill.engines["percentages"].levels)
+    assert sum(t.startswith("Niveau ") for t in skill.said if t) == levels
+
+
+@pytest.mark.parametrize("lang_, said, eid", [
+    ("da-DK", "lær mig procent", "percentages"), ("da-DK", "lær mig brøker", "fractions_of_amounts"),
+    ("da-DK", "lær mig måleenheder", "units"), ("da-DK", "lær mig negative tal", "negatives"),
+    ("da-DK", "lær mig manglende tal", "missing_numbers"), ("da-DK", "lær mig tekststykker", "word_problems"),
+    ("da-DK", "lær mig byttepenge", "money"), ("da-DK", "lær mig klokken", "clock_time"),
+    ("da-DK", "lær mig regnearternes hierarki", "order_of_operations"), ("da-DK", "lær mig afrunding", "rounding"),
+    ("da-DK", "lær mig lige og ulige", "odd_even"), ("da-DK", "lær mig talrækker", "number_patterns"),
+    ("en-US", "teach me percentages", "percentages"), ("en-US", "teach me money", "money"),
+    ("en-US", "teach me word problems", "word_problems"), ("en-US", "teach me the order of operations", "order_of_operations"),
+])
+def test_every_new_topic_is_found(skill, monkeypatch, lang_, said, eid):
+    lang(monkeypatch, lang_)
+    assert skill.topic_in(said) == eid

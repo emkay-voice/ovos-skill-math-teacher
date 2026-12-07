@@ -26,6 +26,10 @@
    "type": "actions",
    "actions": [
     {
+     "label": "teacher.demo",
+     "send": "ovos.teacher.math.demo"
+    },
+    {
      "label": "common.stop",
      "send": "ovos.teacher.math.stop"
     }
@@ -70,6 +74,16 @@
      "hint": "teacher.show_board.hint",
      "type": "checkbox",
      "default": true
+    },
+    {
+     "name": "demo_pause",
+     "label": "teacher.demo_pause",
+     "hint": "teacher.demo_pause.hint",
+     "type": "number",
+     "default": 2,
+     "min": 0,
+     "max": 30,
+     "step": 1
     }
    ]
   },

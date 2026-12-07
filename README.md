@@ -27,6 +27,7 @@ the shared library behind Emkay's teachers.
 - "Is it odd or even?" – "Teach me odd and even", "teach me rounding", "number patterns", "which is bigger"
 - "I want to practise equations"
 - "Give me 10 plus sums"
+- "Show me all the examples" – every topic with one worked example; "show me examples of percentages" – that topic at every level (for testing, or for showing it off)
 - "It's Sofie's turn"
 - "How am I doing in maths?"
 - During a lesson: "hint", "say it again", "I don't know", "stop"
@@ -55,12 +56,6 @@ the way you write them by hand: the numbers under each other, the answer
 written one digit at a time from the ones, the carry written small above the
 next column, the places' names (O, T, H – in Danish E, T, H) over the
 columns, and the column being worked on lit up.
-
-Fractions are written the way you write them on paper – 3 over a line over
-4 – and the problem is written in your language's own way: "3/4 of 20",
-"56 : 8" in Danish, times as 14.35. When the question is how long something
-takes, both times are shown on classic clock faces with numbers, quarters,
-five minutes and minutes, and the minutes being counted light up.
 
 Four right out of five moves you up a level, two wrong in a row moves you down.
 Levels you have mastered come back after 1, 3, 7 and 21 days. Each child has
