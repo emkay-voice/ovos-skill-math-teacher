@@ -113,7 +113,7 @@ def test_the_demo_of_one_topic(skill, monkeypatch):
     ("da-DK", "lær mig byttepenge", "money"), ("da-DK", "lær mig klokken", "clock_reading"), ("da-DK", "lær mig tidsregning", "clock_time"),
     ("da-DK", "lær mig regnearternes hierarki", "order_of_operations"), ("da-DK", "lær mig afrunding", "rounding"),
     ("da-DK", "lær mig lige og ulige", "odd_even"), ("da-DK", "lær mig talrækker", "number_patterns"),
-    ("da-DK", "lær mig overslag", "estimating"), ("da-DK", "lær mig gange i opstilling", "long_multiplication"), ("da-DK", "lær mig tallinjen", "number_line"),
+    ("da-DK", "lær mig overslag", "estimating"), ("da-DK", "lær mig gange i opstilling", "long_multiplication"), ("da-DK", "lær mig decimaltal", "decimals"), ("da-DK", "lær mig tallinjen", "number_line"),
     ("en-US", "teach me percentages", "percentages"), ("en-US", "teach me money", "money"),
     ("en-US", "teach me word problems", "word_problems"), ("en-US", "teach me the order of operations", "order_of_operations"),
 ])

@@ -9,6 +9,7 @@ from .comparing import Comparing, Ordering
 from .clock_reading import ClockReading
 from .clock_time import ClockTime
 from .column_subtraction import ColumnSubtraction
+from .decimals import Decimals
 from .division_facts import DivisionFacts
 from .doubles_halves import DoublesHalves
 from .estimating import Estimating
@@ -37,5 +38,5 @@ def all_engines():
     return [PlaceValue(), Comparing(), Ordering(), NumberPatterns(), NumberLine(), OddEven(), Rounding(), Estimating(),
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(),
-            WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), Units(), Negatives(),
+            WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), Decimals(), Units(), Negatives(),
             OrderOfOperations(), Percentages(), LinearEquations()]

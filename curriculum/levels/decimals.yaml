@@ -1,0 +1,18 @@
+- id: tenths_plus
+  grade: g4
+  params: {ops: ["+"], decimals: [1], max: 10}
+- id: tenths_plus_minus
+  grade: g4
+  params: {ops: ["+", "-"], decimals: [1], max: 100}
+- id: times_and_divide_by_10
+  grade: g5
+  params: {ops: ["×10", ":10"], decimals: [1, 2], max: 100, factors: [10]}
+- id: hundredths
+  grade: g5
+  params: {ops: ["+", "-"], decimals: [1, 2], max: 100}
+- id: by_10_100_1000
+  grade: g6
+  params: {ops: ["×10", ":10"], decimals: [1, 2, 3], max: 100, factors: [10, 100, 1000]}
+- id: all_mixed
+  grade: g6
+  params: {ops: ["+", "-", "×10", ":10"], decimals: [1, 2, 3], max: 1000, factors: [10, 100, 1000]}

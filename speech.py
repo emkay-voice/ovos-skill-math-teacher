@@ -77,7 +77,10 @@ class MathSpeech:
             return f'{self.line("word_minus")} {self.number(-n)}'
         if isinstance(n, float):
             whole, _, decimals = f"{n:.10g}".partition(".")
-            digits = " ".join(self.number(int(d)) for d in decimals)
+            if len(decimals) == 2 and decimals[0] != "0" and self.line("decimals_as_number").strip() == "1":
+                digits = self.number(int(decimals))        # Danish "nul komma femogtyve"
+            else:
+                digits = " ".join(self.number(int(d)) for d in decimals)
             return f'{self.number(int(whole))} {self.line("word_comma")} {digits}'
         if not self.words:
             return str(n)
@@ -118,6 +121,8 @@ class MathSpeech:
 
     def write(self, value, field: str) -> Optional[str]:
         """How a value is written on the board."""
+        if field in ("a_w", "b_w"):              # "3.50" with its trailing zero: 3,50 in Danish
+            return str(value).replace(".", self.line("sign_decimal"))
         if isinstance(value, str) and FRAC_VALUE.fullmatch(value):
             return value
         if isinstance(value, str) and TIME.fullmatch(value):
@@ -203,6 +208,15 @@ def numbers_in(utterance: str, lang: str) -> list:
     return [n for n in found if n is not None]
 
 
+DECIMAL_SAID = re.compile(r"(\d+) (?:komma|point|comma|punkt) ((?:\d+ ?)+)")
+
+
+def decimals_in(utterance: str, lang: str) -> str:
+    """ "nul komma femogtyve" -> "0.25", "zero point two five" -> "0.25"."""
+    text = _as_digits(utterance or "", lang)
+    return DECIMAL_SAID.sub(lambda m: m.group(1) + "." + m.group(2).replace(" ", ""), text)
+
+
 def parse_answer(utterance: str, problem, lang: str, phrases):
     """The answer in what was said. ``phrases(name)`` gives a vocab's phrases
     (choice_even.voc …) in the language."""
@@ -224,6 +238,8 @@ def parse_answer(utterance: str, problem, lang: str, phrases):
                 if re.search(rf"\b{re.escape(phrase.lower())}\b", text) and len(phrase) > best_len:
                     best, best_len = choice, len(phrase)
         return best
+    if re.search(r"\b(komma|point|comma|punkt)\b", (utterance or "").lower()):
+        return default_parse(decimals_in(utterance, lang), problem, lang)
     return default_parse(utterance, problem, lang)
 
 
