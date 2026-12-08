@@ -8,9 +8,13 @@
  "name": "Mathelehrer",
  "description": "Ein geduldiger Mathelehrer per Sprache, vom Zählen bis zu Gleichungen: Er zeigt es dir, rechnet eine Aufgabe mit dir zusammen und lässt dich dann selbst üben.",
  "examples": [
-  "Bring mir Mathe bei",
-  "Bring mir das Einmaleins bei",
-  "Gib mir 10 Aufgaben mit plus",
+  "Bring mir Mathe bei.",
+  "Kannst du mir Prozentrechnung beibringen?",
+  "Wollen wir ein paar Aufgaben zu das Einmaleins machen?",
+  "Erklär mir Rechnen mit Brüchen noch mal.",
+  "Lass uns die Uhr lesen wiederholen.",
+  "Es ist Schulzeit!",
+  "Was lernen wir heute?",
   "Sofie ist dran",
   "Wie läuft es bei mir in Mathe?"
  ],

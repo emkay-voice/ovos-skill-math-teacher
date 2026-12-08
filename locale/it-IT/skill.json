@@ -8,8 +8,13 @@
  "name": "Insegnante di matematica",
  "description": "Un'insegnante di matematica paziente, a voce, dal contare alle equazioni: ti mostra come si fa, fa un esercizio insieme a te, e poi ti lascia esercitare.",
  "examples": [
-  "Insegnami la matematica",
-  "Insegnami le tabelline",
+  "Insegnami matematica.",
+  "Mi insegni le percentuali?",
+  "Facciamo qualche esercizio delle tabelline?",
+  "Spiegami le operazioni con le frazioni un'altra volta.",
+  "Ripassiamo leggere l'orologio.",
+  "È ora di scuola!",
+  "Cosa impariamo oggi?",
   "Dammi 10 esercizi con il più",
   "Tocca a Sofia",
   "Come sto andando in matematica?"

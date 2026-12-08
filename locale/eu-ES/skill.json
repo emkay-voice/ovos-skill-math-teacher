@@ -8,9 +8,15 @@
  "name": "Matematika irakaslea",
  "description": "Ahotsez lan egiten duen matematika irakasle pazientea, zenbatzetik ekuazioetara: erakutsi egiten dizu, adibide bat zurekin batera egiten du, eta gero praktikatzen uzten dizu.",
  "examples": [
+  "Irakatsi iezadazu matematika.",
+  "Ehunekoak irakatsiko al didazu?",
+  "Biderketa-taulak ariketa batzuk egingo ditugu?",
+  "Azaldu iezadazu zatikiekin lan egitea berriro.",
+  "Ordua irakurtzea errepasatu dezagun.",
+  "Eskola ordua da!",
+  "Zer ikasiko dugu gaur?",
   "Irakatsi matematika",
   "Irakatsi biderketa-taulak",
-  "Eman 10 batuketa-ariketa",
   "Aneren txanda da",
   "Nola noa matematikan?"
  ],

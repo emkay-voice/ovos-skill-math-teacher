@@ -8,9 +8,13 @@
  "name": "Mattelærer",
  "description": "En tålmodig mattelærer med stemme, fra telling til likninger: Den viser deg, regner ett eksempel sammen med deg og lar deg så øve selv.",
  "examples": [
-  "Lær meg matte",
-  "Lær meg gangetabellen",
-  "Gi meg 10 oppgaver med pluss",
+  "Lær meg matte.",
+  "Kan du lære meg prosent?",
+  "Skal vi gjøre noen oppgaver i gangetabellen?",
+  "Forklar brøkregning en gang til.",
+  "La oss repetere å lese av klokka.",
+  "Det er skoletid!",
+  "Hva skal vi lære i dag?",
   "Nå er det Sofies tur",
   "Hvordan går det med matten min?"
  ],

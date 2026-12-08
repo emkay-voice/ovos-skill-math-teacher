@@ -8,9 +8,13 @@
  "name": "Profesor de matemáticas",
  "description": "Un profesor de matemáticas paciente que habla contigo, desde contar hasta las ecuaciones: te lo enseña, lo resuelve contigo paso a paso y luego te deja practicar.",
  "examples": [
-  "Enséñame matemáticas",
-  "Enséñame las tablas de multiplicar",
-  "Dame 10 problemas de sumas",
+  "Enséñame matemáticas.",
+  "¿Me enseñas los porcentajes?",
+  "¿Hacemos unos ejercicios de las tablas de multiplicar?",
+  "Explícame operar con fracciones otra vez.",
+  "Vamos a repasar leer la hora.",
+  "¡Es hora de clase!",
+  "¿Qué aprendemos hoy?",
   "Le toca a Sofía",
   "¿Qué tal voy en matemáticas?"
  ],

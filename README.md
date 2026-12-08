@@ -34,6 +34,14 @@ the shared library behind Emkay's teachers.
 - "It's Sofie's turn"
 - "How am I doing in maths?"
 - During a lesson: "hint", "say it again", "I don't know", "stop"
+- "School time!", "What shall we learn today?" – with the teacher pipeline, the day's plan across all the teachers
+
+With more teachers on the device, put teacher-core's **teacher pipeline**
+(`ovos-teacher-pipeline-high`, `-medium` and `-low`) before Padatious in
+`intents.pipeline`: then "teach me fractions" always comes here and "teach me
+to spell" to the reading teacher, in every language, with many more ways of
+asking. Without it the teacher's own intents work as before. See
+[teacher-core's docs/pipeline.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/pipeline.md).
 
 ## How a lesson goes
 

@@ -8,8 +8,13 @@
  "name": "Professeur de maths",
  "description": "Un professeur de maths patient, à la voix, du comptage aux équations : il te montre comment faire, en fait un avec toi, puis te laisse t'entraîner.",
  "examples": [
-  "Apprends-moi les maths",
-  "Apprends-moi les tables de multiplication",
+  "Apprends-moi les maths.",
+  "Tu peux m'apprendre les pourcentages ?",
+  "On fait quelques exercices des tables de multiplication ?",
+  "Explique-moi encore le calcul avec les fractions.",
+  "On révise lire l'heure ?",
+  "C'est l'heure de l'école !",
+  "Qu'est-ce qu'on apprend aujourd'hui ?",
   "Donne-moi 10 calculs avec plus",
   "C'est au tour de Sofie",
   "Où j'en suis en maths ?"

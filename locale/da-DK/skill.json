@@ -8,9 +8,13 @@
  "name": "Matematiklærer",
  "description": "En tålmodig matematiklærer med stemmen, fra at tælle til ligninger: den viser dig, regner én med dig og lader dig så øve selv.",
  "examples": [
-  "Lær mig matematik",
-  "Lær mig tabeller",
-  "Giv mig 10 opgaver med plus",
+  "Lær mig matematik.",
+  "Kan du lære mig procent?",
+  "Skal vi lave nogle opgaver i tabeller?",
+  "Forklar mig brøkregning.",
+  "Lad os repetere at aflæse uret.",
+  "Skoletid!",
+  "Hvad skal vi lære i dag?",
   "Det er Sofies tur",
   "Hvordan går det med min matematik?"
  ],

@@ -8,8 +8,13 @@
  "name": "Professor de matemàtiques",
  "description": "Un professor de matemàtiques pacient, per veu, des de comptar fins a les equacions: t'ho ensenya, en fa un amb tu i després et deixa practicar.",
  "examples": [
-  "Ensenya'm matemàtiques",
-  "Ensenya'm les taules de multiplicar",
+  "Ensenya'm matemàtiques.",
+  "Em pots ensenyar els percentatges?",
+  "Fem uns exercicis de les taules de multiplicar?",
+  "Explica'm operacions amb fraccions una altra vegada.",
+  "Repassem llegir el rellotge.",
+  "És hora d'anar a l'escola!",
+  "Què aprendrem avui?",
   "Dona'm 10 sumes",
   "Ara li toca a la Sofie",
   "Com vaig de matemàtiques?"

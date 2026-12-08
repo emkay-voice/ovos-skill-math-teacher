@@ -8,9 +8,13 @@
  "name": "Professor de matemática",
  "description": "Um professor de matemática paciente, por voz, de contar até equações: ele mostra como se faz, resolve uma junto com você e depois deixa você praticar.",
  "examples": [
-  "Me ensina matemática",
-  "Me ensina a tabuada",
-  "Me dá 10 contas de mais",
+  "Me ensina matemática.",
+  "Você pode me ensinar porcentagem?",
+  "Bora fazer uns exercícios de tabuada?",
+  "Me explica contas com frações de novo.",
+  "Vamos revisar ver as horas.",
+  "Hora da escola!",
+  "O que a gente vai aprender hoje?",
   "Agora é a vez da Sofia",
   "Como eu estou indo em matemática?"
  ],

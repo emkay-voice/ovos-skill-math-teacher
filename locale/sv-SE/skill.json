@@ -8,9 +8,13 @@
  "name": "Mattelärare",
  "description": "En tålmodig mattelärare som du pratar med, från att räkna till ekvationer: den visar hur man gör, räknar ett tal tillsammans med dig och låter dig sedan öva själv.",
  "examples": [
-  "Lär mig matte",
-  "Lär mig multiplikationstabellen",
-  "Ge mig 10 uppgifter i plus",
+  "Lär mig matte.",
+  "Kan du lära mig procent?",
+  "Ska vi räkna några tal i multiplikationstabellen?",
+  "Förklara att räkna med bråk en gång till.",
+  "Vi repeterar klockan!",
+  "Skoldags!",
+  "Vad ska vi lära oss idag?",
   "Nu är det Sofies tur",
   "Hur går det för mig i matte?"
  ],
