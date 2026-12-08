@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape", "box", "calendar", "symmetry", "pie"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape", "box", "calendar", "symmetry", "pie", "array", "scale"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division", "mul2") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -1147,6 +1147,10 @@ def draw(board: dict, labels: dict = None) -> str:
         return symmetry_svg(board)
     if kind == "pie":
         return pie_svg(board, labels)
+    if kind == "array":
+        return array_svg(board)
+    if kind == "scale":
+        return scale_svg(board)
     if kind == "shape":
         return shape_svg(board)
     if kind in ("bag", "dice"):
@@ -1299,6 +1303,79 @@ def pie_svg(board: dict, labels: dict = None, width: int = 960, height: int = 60
                        f'fill="{plain.AMBER}">= {escape(d["answer_label"])}</text>')
         y += 56
     _said(board, out, x=830, chars=9)
+    out.append("</svg>")
+    return "".join(out)
+
+
+def array_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """Dots in rows: the first row lit up while it is counted, and when it is
+    worked out the rows numbered down the side. Turned round, the same array
+    stands beside it the other way."""
+    d = board["drawing"]
+    reveal = _reveal(board)
+    out = _card(width, height)
+    rows, cols = d["rows"], d["cols"]
+
+    def dots(x0, y0, rows, cols, gap, lit_row=None, numbers=False):
+        for r in range(rows):
+            for c in range(cols):
+                lit = lit_row == r
+                out.append(f'<circle cx="{x0 + c * gap:.0f}" cy="{y0 + r * gap:.0f}" r="{gap * 0.32:.0f}" '
+                           f'fill="{plain.AMBER if lit else plain.ACCENT}"/>')
+            if numbers:
+                out.append(f'<text x="{x0 - gap * 0.8:.0f}" y="{y0 + r * gap + 9:.0f}" {FONT} font-size="26" '
+                           f'fill="{plain.AMBER}" text-anchor="middle">{r + 1}</text>')
+    if d.get("turned"):
+        gap = min(300 / max(cols, rows, 1), 46)
+        dots(80, 110, rows, cols, gap)
+        dots(80 + gap * cols + 70, 110, cols, rows, gap)
+        if reveal:
+            out.append(f'<text x="330" y="540" {FONT} font-size="34" font-weight="bold" fill="{plain.AMBER}" '
+                       f'text-anchor="middle">{rows} · {cols} = {cols} · {rows} = {rows * cols}</text>')
+    else:
+        gap = min(560 / max(cols, 1), 400 / max(rows, 1), 80)
+        dots(120, 290 - (rows - 1) * gap / 2, rows, cols, gap, lit_row=None if reveal else 0, numbers=reveal)
+        if reveal:
+            out.append(f'<text x="340" y="545" {FONT} font-size="34" font-weight="bold" fill="{plain.AMBER}" '
+                       f'text-anchor="middle">{rows} · {cols} = {rows * cols}</text>')
+    _said(board, out)
+    out.append("</svg>")
+    return "".join(out)
+
+
+def scale_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """The scale in the middle, the length on the paper above it (a ruler)
+    and in real life below it (a road) – the one asked for as "?" until it is
+    worked out."""
+    d = board["drawing"]
+    reveal = _reveal(board)
+    out = _card(width, height)
+    paper = d["paper"] if reveal or d["unknown"] != "paper" else "?"
+    real = d["real"] if reveal or d["unknown"] != "real" else "?"
+    short, long_ = 240, 560
+    pw, rw = (long_, short) if d.get("big") else (short, long_)
+    x0 = 70
+    mid = x0 + long_ / 2
+    out.append(f'<rect x="{x0}" y="120" width="{pw}" height="44" fill="#fff8e1" stroke="#1b2430" stroke-width="3"/>')
+    for k in range(0, pw + 1, 20):
+        h = 18 if k % 100 == 0 else 10
+        out.append(f'<line x1="{x0 + k}" y1="120" x2="{x0 + k}" y2="{120 + h}" stroke="#1b2430" stroke-width="2"/>')
+    out.append(f'<text x="{x0 + pw / 2:.0f}" y="102" {FONT} font-size="32" font-weight="bold" '
+               f'fill="{plain.AMBER if paper == "?" or (reveal and d["unknown"] == "paper") else plain.TEXT}" '
+               f'text-anchor="middle">{escape(paper)}</text>')
+    out.append(f'<text x="{mid:.0f}" y="290" {FONT} font-size="48" font-weight="bold" fill="{plain.ACCENT}" '
+               f'text-anchor="middle">{escape(d["scale"])}</text>')
+    out.append(f'<line x1="{mid:.0f}" y1="180" x2="{mid:.0f}" y2="240" stroke="{plain.DIM}" stroke-width="4" '
+               f'stroke-dasharray="8 6"/>')
+    out.append(f'<line x1="{mid:.0f}" y1="310" x2="{mid:.0f}" y2="370" stroke="{plain.DIM}" stroke-width="4" '
+               f'stroke-dasharray="8 6"/>')
+    out.append(f'<rect x="{x0}" y="390" width="{rw}" height="44" rx="6" fill="#4a5563"/>')
+    out.append(f'<line x1="{x0 + 10}" y1="412" x2="{x0 + rw - 10}" y2="412" stroke="#fff8e1" stroke-width="4" '
+               f'stroke-dasharray="22 16"/>')
+    out.append(f'<text x="{x0 + rw / 2:.0f}" y="485" {FONT} font-size="32" font-weight="bold" '
+               f'fill="{plain.AMBER if real == "?" or (reveal and d["unknown"] == "real") else plain.TEXT}" '
+               f'text-anchor="middle">{escape(real)}</text>')
+    _said(board, out, x=820, chars=11)
     out.append("</svg>")
     return "".join(out)
 

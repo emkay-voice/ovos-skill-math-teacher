@@ -1,0 +1,9 @@
+- id: small_arrays
+  grade: g1
+  params: {forms: [count], max_side: 4}
+- id: rows_and_turning
+  grade: g2
+  params: {forms: [count, rows, turn], max_side: 5}
+- id: bigger_arrays
+  grade: g3
+  params: {forms: [count, rows, turn], max_side: 10}

@@ -1,0 +1,9 @@
+- id: drawings_and_models
+  grade: g4
+  params: {forms: [model, enlarge]}
+- id: maps_in_metres
+  grade: g5
+  params: {forms: [map, back], scales: [100, 1000]}
+- id: maps_in_kilometres
+  grade: g6
+  params: {forms: [map, back, model], scales: [1000, 10000, 25000, 50000, 100000]}

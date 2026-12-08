@@ -5,46 +5,47 @@ A child in grade 3 doing *addition set out in columns*: first the teacher shows 
 **Teacher:** Right, Sofie! Today we're working on column addition.  
 **Teacher:** Now we set it out in columns, the way you write it in your book: the numbers under each other, ones under ones, tens under tens. We always start with the ones, and if a column makes ten or more, the ten is carried over to the next column.  
 **Teacher:** Watch me do the first one.  
-**Teacher:** Set it out in columns: three hundred and eighty two plus three hundred and eight.  
-**Teacher:** The ones: two plus eight is ten.  
-**Teacher:** Write zero and carry one.  
-**Teacher:** The tens: eight plus zero plus the one we carried is nine.  
-**Teacher:** The hundreds: three plus three is six.  
-**Teacher:** Three hundred and eighty two plus three hundred and eight is six hundred and ninety.  
-**Teacher:** The answer is six hundred and ninety.  
+**Teacher:** Set it out in columns: seven hundred and seventy two plus one hundred and forty one.  
+**Teacher:** The ones: two plus one is three.  
+**Teacher:** The tens: seven plus four is eleven.  
+**Teacher:** Write one and carry one.  
+**Teacher:** The hundreds: seven plus one plus the one we carried is nine.  
+**Teacher:** Seven hundred and seventy two plus one hundred and forty one is nine hundred and thirteen.  
+**Teacher:** The answer is nine hundred and thirteen.  
 **Teacher:** Now let's do one together.  
-**Teacher:** In columns: what is six hundred and eighty six plus three hundred and seventy three?  
-**Teacher:** In the ones: what is six plus three?  
-**Child:** 9  
+**Teacher:** In columns: what is five hundred and forty nine plus six hundred and fifty seven?  
+**Teacher:** In the ones: what is nine plus seven?  
+**Child:** 16  
 **Teacher:** Right.  
-**Teacher:** The ones: six plus three is nine.  
-**Teacher:** In the tens: what is eight plus seven?  
-**Child:** 15  
-**Teacher:** Exactly.  
-**Teacher:** The tens: eight plus seven is fifteen.  
-**Teacher:** Write five and carry one.  
-**Teacher:** What is six plus three, plus the one we carried?  
+**Teacher:** The ones: nine plus seven is sixteen.  
+**Teacher:** Write six and carry one.  
+**Teacher:** What is four plus five, plus the one we carried?  
 **Child:** 10  
-**Teacher:** Right.  
-**Teacher:** The hundreds: six plus three plus the one we carried is ten.  
+**Teacher:** Yes!  
+**Teacher:** The tens: four plus five plus the one we carried is ten.  
+**Teacher:** Write zero and carry one.  
+**Teacher:** What is five plus six, plus the one we carried?  
+**Child:** 12  
+**Teacher:** Exactly.  
+**Teacher:** The hundreds: five plus six plus the one we carried is twelve.  
 **Teacher:** So what do we get?  
-**Child:** 1059  
-**Teacher:** Yes, one thousand, fifty nine!  
+**Child:** 1206  
+**Teacher:** Correct!  
 **Teacher:** Your turn! Here come three.  
-**Teacher:** Set it out in columns: nine hundred and ten plus two hundred and thirty three.  
-**Child:** 143  
+**Teacher:** Set it out in columns: six hundred and fifty nine plus four hundred and twenty one.  
+**Child:** 70  
 **Teacher:** Not quite.  
 **Teacher:** I think you forgot the carry.  
 **Teacher:** Try once more.  
-**Child:** 1143  
+**Child:** 1080  
 **Teacher:** Right! You got there.  
 **Teacher:** Number two.  
-**Teacher:** In columns: what is eight hundred and fifteen plus one hundred and ninety?  
-**Child:** 1005  
-**Teacher:** That's it!  
+**Teacher:** In columns: what is four hundred plus seven hundred and fifty nine?  
+**Child:** 1159  
+**Teacher:** Exactly!  
 **Teacher:** Next one.  
-**Teacher:** Set it out in columns: five hundred and ninety two plus five hundred and fifty three.  
-**Child:** 1145  
-**Teacher:** Right! It's one thousand, one hundred and forty five.  
+**Teacher:** Set it out in columns: six hundred and forty seven plus two hundred and eighty three.  
+**Child:** 930  
+**Teacher:** Right! It's nine hundred and thirty.  
 **Teacher:** Three of three right today, Sofie.  
 **Teacher:** Nicely done. Bye for now!

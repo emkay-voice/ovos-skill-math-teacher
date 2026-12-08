@@ -105,6 +105,8 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | The calendar | The months in order, days of the week, how many days a month has (the knuckles), whole weeks, days between two dates – on a calendar page | 1 – 5 |
 | Symmetry | Lines of symmetry in squares, rectangles, triangles and regular polygons, mirror images on squared paper, finishing half a figure | 2 – 6 |
 | Pie charts | The biggest slice, slices as fractions and percents of everyone, the missing percent | 3 – 7 |
+| Dots in rows | Rows of dots as the picture of times – how many in all, how many rows, the same array turned round | 1 – 3 |
+| Scale | Maps in 1 : 100 to 1 : 100 000 – from the map to real life in metres and kilometres and back, models, drawings made bigger | 4 – 6 |
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |
 | Division set out | 847 : 7 from the left, digit by digit – what is left over written small in front of the next digit; when the first digit is too small, two are taken; then a two-digit divisor (864 : 12) with its table as a hint | 3 – 6 |
 | Decimal numbers | 3,5 + 1,75 – line the commas up, work as with whole numbers, put the comma back; times and divide by 10, 100, 1000 – the comma moves. Said the Danish way, "nul komma femogtyve" | 4 – 6 |

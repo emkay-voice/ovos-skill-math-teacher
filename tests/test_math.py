@@ -455,3 +455,11 @@ def test_symmetry_and_pie_charts():
     assert pie.percent("pets", ["dogs", "cats", "fish"], [50, 25, 25], 200, 1).answer == 50
     assert pie.missing("pets", ["dogs", "cats", "fish"], [40, 35, 25], 2).answer == 25
     assert pie.biggest("fruit", ["apples", "pears", "plums"], [20, 50, 30]).answer == "pears"
+
+
+def test_arrays_and_scale():
+    from ovos_skill_math_teacher.engines.arrays import Arrays
+    from ovos_skill_math_teacher.engines.scale import Scale
+    assert Arrays().count(3, 4).answer == 12 and Arrays().rows(3, 4).answer == 3 and Arrays().turn(2, 5).answer == 10
+    assert Scale().map(1000, 7).answer == 70 and Scale().map(100000, 3).answer == 3
+    assert Scale().back(10000, 4).answer == 4 and Scale().model(20, 5).answer == 100 and Scale().enlarge(5, 3).answer == 15

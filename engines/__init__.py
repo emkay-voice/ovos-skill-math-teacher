@@ -11,6 +11,7 @@ from .area_perimeter import AreaPerimeter
 from .calendar import Calendar
 from .charts import Charts
 from .averages import Averages
+from .arrays import Arrays
 from .clock_reading import ClockReading
 from .clock_time import ClockTime
 from .column_subtraction import ColumnSubtraction
@@ -41,6 +42,7 @@ from .probability import Probability
 from .ratios import Ratios
 from .rounding import Rounding
 from .rounding_decimals import RoundingDecimals
+from .scale import Scale
 from .shapes import Shapes
 from .short_division import ShortDivision
 from .symmetry import Symmetry
@@ -54,6 +56,6 @@ from .word_problems import WordProblems
 def all_engines():
     return [PlaceValue(), Comparing(), Ordering(), NumberPatterns(), NumberLine(), OddEven(), Rounding(), Estimating(),
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
-            ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
-            WordProblems(), Money(), ClockReading(), ClockTime(), Calendar(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), RoundingDecimals(), Units(), Negatives(),
+            ColumnAddition(), ColumnSubtraction(), Arrays(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
+            WordProblems(), Money(), ClockReading(), ClockTime(), Calendar(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), RoundingDecimals(), Units(), Scale(), Negatives(),
             OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Probability(), Charts(), PieCharts(), Averages(), Primes(), PowersRoots(), Shapes(), Symmetry(), Angles(), AreaPerimeter(), Volume(), LinearEquations()]

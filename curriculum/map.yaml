@@ -35,6 +35,8 @@ k:
   - goal: the_number_line_to_20
     practise: [number_line/ones_to_20]
 g1:
+  - goal: rows_of_dots
+    practise: [arrays/small_arrays]
   - goal: shapes_and_their_sides
     practise: [shapes/flat_shapes_and_sides]
   - goal: months_in_order
@@ -74,6 +76,8 @@ g1:
   - goal: halves_and_quarters_of_shapes
     practise: [fraction_shapes/halves_and_quarters]
 g2:
+  - goal: arrays_for_multiplying
+    practise: [arrays/rows_and_turning]
   - goal: lines_of_symmetry
     practise: [symmetry/lines_in_shapes]
   - goal: corners_and_solids
@@ -126,6 +130,8 @@ g2:
   - goal: reading_charts
     practise: [charts/read_ones, charts/most_and_least]
 g3:
+  - goal: arrays_up_to_ten
+    practise: [arrays/bigger_arrays]
   - goal: mirror_images
     practise: [symmetry/mirror_on_squared_paper]
   - goal: reading_pie_charts
@@ -183,6 +189,8 @@ g3:
   - goal: division_set_out
     practise: [short_division/two_digits_no_rest, short_division/two_digits]
 g4:
+  - goal: scale_drawings
+    practise: [scale/drawings_and_models]
   - goal: symmetry_in_polygons
     practise: [symmetry/lines_in_polygons]
   - goal: pie_charts_with_fractions
@@ -250,6 +258,8 @@ g4:
   - goal: angles_on_a_line
     practise: [angles/on_a_line]
 g5:
+  - goal: map_scale
+    practise: [scale/maps_in_metres]
   - goal: pie_charts_with_percent
     practise: [pie_charts/percent_slices]
   - goal: rounding_to_thousand
@@ -313,6 +323,8 @@ g5:
   - goal: area_missing_side
     practise: [area_perimeter/missing_side]
 g6:
+  - goal: map_scale_in_kilometres
+    practise: [scale/maps_in_kilometres]
   - goal: pie_charts_all_kinds
     practise: [pie_charts/all_kinds]
   - goal: rounding_big_numbers

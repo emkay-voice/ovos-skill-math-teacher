@@ -35,6 +35,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| rows of dots | dots in rows (small arrays) |
 | shapes and their sides | shapes (flat shapes and sides) |
 | months in order | the calendar (months in order) |
 | comparing and ordering | comparing numbers (within 20), comparing numbers (within 100), putting numbers in order (three within 20), putting numbers in order (three within 100) |
@@ -59,6 +60,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| arrays for multiplying | dots in rows (rows and turning) |
 | lines of symmetry | symmetry (lines in shapes) |
 | corners and solids | shapes (sides and corners), shapes (solids) |
 | days of the week | the calendar (days of the week) |
@@ -89,6 +91,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| arrays up to ten | dots in rows (bigger arrays) |
 | mirror images | symmetry (mirror on squared paper) |
 | reading pie charts | pie charts (biggest slice) |
 | faces of solids | shapes (faces of solids) |
@@ -122,6 +125,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| scale drawings | scale (drawings and models) |
 | symmetry in polygons | symmetry (lines in polygons) |
 | pie charts with fractions | pie charts (fraction slices) |
 | rounding to hundred | rounding (to hundred), rounding (to ten or hundred) |
@@ -160,6 +164,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| map scale | scale (maps in metres) |
 | pie charts with percent | pie charts (percent slices) |
 | rounding to thousand | rounding (to thousand) |
 | big numbers | column addition (5 and 4 mixed) |
@@ -196,6 +201,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| map scale in kilometres | scale (maps in kilometres) |
 | pie charts all kinds | pie charts (all kinds) |
 | rounding big numbers | rounding (big numbers) |
 | first equations | equations (one step add) |
