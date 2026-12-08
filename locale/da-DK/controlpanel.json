@@ -23,6 +23,6 @@
  "math.intro": "En tålmodig matematiklærer, fra at tælle til ligninger. Sig »lær mig matematik« – eller nævn et emne: plusstykker, talvenner, plus i opstilling, tabeller, ligninger. Sig »hjælp«, »ved ikke« eller »stop« undervejs.",
  "math.numbers_as_words": "Sig tal som ord",
  "math.numbers_as_words.hint": "De fleste stemmer læser tal bedre som ord. Slå det fra, hvis din stemme læser tal godt.",
- "math.replace_skills": "Overtag lommeregnerens job",
- "math.replace_skills.hint": "Læreren svarer selv på \"hvad er 47 gange 23?\" – og tilbyder at vise hvordan – så Emkays lommeregner slås fra, mens læreren er installeret. Slå det fra for at få lommeregneren tilbage."
+ "math.replace_skills": "Overtag lommeregnerens og øveskillenes job",
+ "math.replace_skills.hint": "Læreren svarer selv på \"hvad er 47 gange 23?\" – og tilbyder at vise hvordan – så Emkays lommeregner – og øveskillene til matematik og geometri, som læreren dækker – slås fra, mens læreren er installeret. Slå det fra for at få dem tilbage."
 }

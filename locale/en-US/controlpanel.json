@@ -23,6 +23,6 @@
  "math.intro": "A patient maths teacher, from counting to equations. Say \"teach me maths\" – or name a topic: plus sums, number bonds, column addition, times tables, equations. Say \"hint\", \"I don't know\" or \"stop\" on the way.",
  "math.numbers_as_words": "Say numbers as words",
  "math.numbers_as_words.hint": "Most voices read numbers better as words. Turn it off if your voice reads digits well.",
- "math.replace_skills": "Take over from the calculator",
- "math.replace_skills.hint": "The teacher answers \"what is 47 times 23?\" itself – and offers to show how – so Emkay's calculator is switched off while the teacher is installed. Turn this off to have the calculator back."
+ "math.replace_skills": "Take over from the calculator and the practice skills",
+ "math.replace_skills.hint": "The teacher answers \"what is 47 times 23?\" itself – and offers to show how – so Emkay's calculator – and the maths and geometry practice skills, which the teacher covers – are switched off while the teacher is installed. Turn this off to have them back."
 }
