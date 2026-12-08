@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape", "box", "calendar"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape", "box", "calendar", "symmetry", "pie"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division", "mul2") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -1143,6 +1143,10 @@ def draw(board: dict, labels: dict = None) -> str:
         return calendar_svg(board, labels)
     if kind == "box":
         return box_svg(board)
+    if kind == "symmetry":
+        return symmetry_svg(board)
+    if kind == "pie":
+        return pie_svg(board, labels)
     if kind == "shape":
         return shape_svg(board)
     if kind in ("bag", "dice"):
@@ -1154,6 +1158,149 @@ def draw(board: dict, labels: dict = None) -> str:
     if kind == "bar_chart":
         return bar_chart_svg(board, labels)
     return columns_svg(board, labels)
+
+
+SLICES = ["#42a5f5", "#66bb6a", "#ffd54f", "#ef5350", "#ab47bc"]
+
+
+def _reveal(board: dict) -> bool:
+    d = board["drawing"]
+    states = d.get("states") or []
+    ask, at = board.get("ask_step"), board.get("step", -1)
+    idx = ask - 1 if ask is not None else at
+    return states[idx].get("reveal") if 0 <= idx < len(states) else idx >= len(states)
+
+
+def _card(width, height):
+    return [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+            f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+            f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+            f'stroke="{plain.LINE}" stroke-width="3"/>']
+
+
+def _said(board, out, x=810, chars=13):
+    current = board.get("current") or ((board.get("lines") or [""])[-1])
+    tone = plain.AMBER if board.get("asking") else plain.ACCENT
+    y = 240
+    for part in wrap(current or "", chars)[:6]:
+        out.append(f'<text x="{x}" y="{y}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{tone}" '
+                   f'text-anchor="middle">{escape(part)}</text>')
+        y += 42
+
+
+def symmetry_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """A shape with its lines of symmetry dashed in once it is worked out, or
+    squared paper with a mirror line: a dot and its mirror image, or half a
+    figure and the squares that finish it."""
+    d = board["drawing"]
+    reveal = _reveal(board)
+    mirror = f'stroke="{plain.AMBER}" stroke-width="5" stroke-dasharray="14 10"'
+    if d["show"] == "shape":
+        svg = shape_svg({**board, "drawing": {"kind": "shape", "shape": d["shape"]}}, width, height)
+        if not reveal:
+            return svg
+        shape = d["shape"]
+        cx, cy = 320, 340 if shape in ("triangle", "pentagon", "hexagon") else 320
+        if shape == "rectangle":
+            ends = [((cx - 250, cy), (cx + 250, cy)), ((cx, cy - 160), (cx, cy + 160))]
+        else:
+            n, reach = d["lines"], 250
+            start = 0 if shape == "square" else -90
+            ends = []
+            for k in range(n):
+                a = math.radians(start + 180 * k / n)
+                ends.append(((cx - reach * math.cos(a), cy - reach * math.sin(a)),
+                             (cx + reach * math.cos(a), cy + reach * math.sin(a))))
+        lines = "".join(f'<line x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}" {mirror}/>' for a, b in ends)
+        return svg.replace("</svg>", lines + "</svg>")
+    out = _card(width, height)
+    cell, x0, y0, rows, cols = 46, 60, 130, 6, 12
+    for c in range(cols + 1):
+        out.append(f'<line x1="{x0 + c * cell}" y1="{y0}" x2="{x0 + c * cell}" y2="{y0 + rows * cell}" '
+                   f'stroke="{plain.LINE}" stroke-width="2"/>')
+    for r in range(rows + 1):
+        out.append(f'<line x1="{x0}" y1="{y0 + r * cell}" x2="{x0 + cols * cell}" y2="{y0 + r * cell}" '
+                   f'stroke="{plain.LINE}" stroke-width="2"/>')
+    line = d["line"]
+    lx = x0 + line * cell
+    if d["show"] == "mirror":
+        for c in range(cols + 1):
+            out.append(f'<text x="{x0 + c * cell}" y="{y0 + rows * cell + 40}" {FONT} font-size="24" '
+                       f'fill="{plain.TEXT}" text-anchor="middle">{c}</text>')
+        y = y0 + 3 * cell
+        x, far = d["x"], line - d["x"]
+        arrow = f'stroke="{plain.ACCENT}" stroke-width="4" stroke-dasharray="6 6"'
+        out.append(f'<line x1="{x0 + x * cell}" y1="{y - 30}" x2="{lx}" y2="{y - 30}" {arrow}/>')
+        out.append(f'<circle cx="{x0 + x * cell}" cy="{y}" r="14" fill="{plain.ACCENT}"/>')
+        if reveal:
+            ix = x0 + (line + far) * cell
+            out.append(f'<line x1="{lx}" y1="{y - 30}" x2="{ix}" y2="{y - 30}" {arrow}/>')
+            out.append(f'<circle cx="{ix}" cy="{y}" r="14" fill="{plain.AMBER}"/>')
+    else:
+        done = {tuple(c) for c in d.get("done") or []}
+        for c, r in d["cells"]:
+            out.append(f'<rect x="{x0 + c * cell}" y="{y0 + r * cell}" width="{cell}" height="{cell}" '
+                       f'fill="{plain.ACCENT}"/>')
+            mc = 2 * line - 1 - c
+            if (c, r) in done:
+                out.append(f'<rect x="{x0 + mc * cell}" y="{y0 + r * cell}" width="{cell}" height="{cell}" '
+                           f'fill="{plain.ACCENT}"/>')
+            elif reveal:
+                out.append(f'<rect x="{x0 + mc * cell + 4}" y="{y0 + r * cell + 4}" width="{cell - 8}" height="{cell - 8}" '
+                           f'fill="{plain.AMBER}" fill-opacity="0.8"/>')
+    out.append(f'<line x1="{lx}" y1="{y0 - 30}" x2="{lx}" y2="{y0 + rows * cell + 14}" {mirror}/>')
+    _said(board, out)
+    out.append("</svg>")
+    return "".join(out)
+
+
+def pie_svg(board: dict, labels: dict = None, width: int = 960, height: int = 600) -> str:
+    """A pie chart: the slices with their fraction or percent written in them,
+    the names beside it; the slice asked about is lit up, and when it is
+    worked out its answer is written by its name."""
+    labels = labels or {}
+    d = board["drawing"]
+    reveal = _reveal(board)
+    out = _card(width, height)
+    cx, cy, r = 245, 300, 205
+    focus = set(d.get("focus") or [])
+    a0 = -math.pi / 2
+    for i, (item, share) in enumerate(zip(d["items"], d["shares"])):
+        a1 = a0 + 2 * math.pi * share
+        big = 1 if share > 0.5 else 0
+        x0_, y0_ = cx + r * math.cos(a0), cy + r * math.sin(a0)
+        x1_, y1_ = cx + r * math.cos(a1), cy + r * math.sin(a1)
+        lit = item in focus and (reveal or d.get("answer_label") is not None)
+        edge = f'stroke="{plain.AMBER}" stroke-width="8"' if lit else 'stroke="#1b2430" stroke-width="3"'
+        if share >= 0.999:
+            out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{SLICES[i % 5]}" {edge}/>')
+        else:
+            out.append(f'<path d="M {cx} {cy} L {x0_:.1f} {y0_:.1f} A {r} {r} 0 {big} 1 {x1_:.1f} {y1_:.1f} Z" '
+                       f'fill="{SLICES[i % 5]}" stroke-linejoin="round" {edge}/>')
+        text = d["labels"][i]
+        if text == "?" and reveal and d.get("answer_label"):
+            text = d["answer_label"]
+        if text:
+            mid = (a0 + a1) / 2
+            tx, ty = cx + r * 0.62 * math.cos(mid), cy + r * 0.62 * math.sin(mid)
+            out.append(f'<text x="{tx:.1f}" y="{ty + 11:.1f}" {FONT} font-size="{30 if share >= 0.15 else 24}" '
+                       f'font-weight="bold" fill="#1b2430" text-anchor="middle">{escape(text)}</text>')
+        a0 = a1
+    y = 150
+    for i, item in enumerate(d["items"]):
+        name = labels.get(f"choice_{item}") or item
+        lit = item in focus and reveal
+        out.append(f'<rect x="490" y="{y - 26}" width="32" height="32" rx="6" fill="{SLICES[i % 5]}" stroke="#1b2430" stroke-width="2"/>')
+        out.append(f'<text x="534" y="{y}" {TEXT_FONT} font-size="26" font-weight="bold" '
+                   f'fill="{plain.AMBER if lit else plain.TEXT}">{escape(name)}</text>')
+        if lit and d.get("answer_label") and d["labels"][i] != "?":
+            y += 40
+            out.append(f'<text x="534" y="{y}" {FONT} font-size="34" font-weight="bold" '
+                       f'fill="{plain.AMBER}">= {escape(d["answer_label"])}</text>')
+        y += 56
+    _said(board, out, x=830, chars=9)
+    out.append("</svg>")
+    return "".join(out)
 
 
 def label_choices():

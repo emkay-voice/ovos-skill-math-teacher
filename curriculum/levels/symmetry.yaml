@@ -1,0 +1,9 @@
+- id: lines_in_shapes
+  grade: g2
+  params: {forms: [lines], shapes: [square, rectangle, triangle]}
+- id: mirror_on_squared_paper
+  grade: g3
+  params: {forms: [mirror, complete]}
+- id: lines_in_polygons
+  grade: g4
+  params: {forms: [lines, mirror, complete], shapes: [square, rectangle, triangle, pentagon, hexagon, octagon]}

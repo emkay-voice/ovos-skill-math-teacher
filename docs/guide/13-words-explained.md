@@ -44,3 +44,5 @@
 | range | The range is the biggest number minus the smallest – how spread out the numbers are. | averages |
 | bar chart | A bar chart shows how many there are of each thing with bars. Read it by going from the top of a bar straight across to the numbers – and check first what one line counts. | bar charts |
 | number line | A number line is a line with the numbers in order on it, smallest on the left. Jumping right is adding, jumping left is taking away. | the number line |
+| symmetry | A figure is symmetric when you can fold it along a line so the two halves cover each other exactly. That line is the line of symmetry – a square has 4, a rectangle 2. | symmetry |
+| pie chart | A pie chart is a circle cut into slices. The whole circle is everything – 100 percent – and each slice shows how big a part is. | pie charts |

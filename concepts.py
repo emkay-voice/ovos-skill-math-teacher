@@ -18,6 +18,7 @@ CONCEPTS = {
     "angle": "angles", "right_angle": "angles", "acute": "angles", "obtuse": "angles",
     "mean": "averages", "median": "averages", "mode": "averages", "range": "averages",
     "bar_chart": "charts", "number_line": "number_line",
+    "symmetry": "symmetry", "pie_chart": "pie_charts",
 }
 
 

@@ -149,6 +149,8 @@ class MathSpeech:
                 return self.line(f"choice_{value}")
             except KeyError:                     # already words, e.g. a date in a report
                 return value
+        if field == "a_shape":                  # "square" -> "et kvadrat"
+            return self.line(f"a_shape_{value}")
         if field == "thing":
             return self.line(f"thing_{value}")
         if field == "sq_unit":                   # "cm" -> "cm²"
@@ -218,6 +220,8 @@ class MathSpeech:
             return self.line(f"colour1_{value}")
         if field == "event":                    # "even" -> "et lige tal"
             return self.line(f"event_{value}")
+        if field == "a_shape":                  # "square" -> "et kvadrat"
+            return self.line(f"a_shape_{value}")
         if field == "thing":                    # "t1" -> "æg" (in a recipe)
             return self.line(f"thing_{value}")
         if field == "nth":                      # "n5" -> "femte" (2 i femte)

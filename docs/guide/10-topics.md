@@ -1,6 +1,6 @@
 # Topics
 
-The teacher has **45 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
+The teacher has **47 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
 
 | # | Topic | Grades | Levels |
 |---|---|---|---|
@@ -41,11 +41,13 @@ The teacher has **45 topics**. Each one is a page with its levels, a worked exam
 | 35 | [Ratios](topics/35-ratios.md) | grade 5 – grade 8 | 4 |
 | 36 | [Probability](topics/36-probability.md) | grade 4 – grade 8 | 3 |
 | 37 | [Bar charts](topics/37-charts.md) | grade 2 – grade 6 | 5 |
-| 38 | [Averages](topics/38-averages.md) | grade 4 – grade 8 | 5 |
-| 39 | [Prime numbers](topics/39-primes.md) | grade 5 – grade 8 | 4 |
-| 40 | [Powers and roots](topics/40-powers-roots.md) | grade 5 – grade 9 | 4 |
-| 41 | [Shapes](topics/41-shapes.md) | kindergarten – grade 5 | 5 |
-| 42 | [Angles](topics/42-angles.md) | grade 3 – grade 7 | 6 |
-| 43 | [Perimeter and area](topics/43-area-perimeter.md) | grade 3 – grade 7 | 5 |
-| 44 | [Volume](topics/44-volume.md) | grade 4 – grade 8 | 4 |
-| 45 | [Equations](topics/45-linear-equations.md) | grade 6 – grade 9 | 6 |
+| 38 | [Pie charts](topics/38-pie-charts.md) | grade 3 – grade 7 | 4 |
+| 39 | [Averages](topics/39-averages.md) | grade 4 – grade 8 | 5 |
+| 40 | [Prime numbers](topics/40-primes.md) | grade 5 – grade 8 | 4 |
+| 41 | [Powers and roots](topics/41-powers-roots.md) | grade 5 – grade 9 | 4 |
+| 42 | [Shapes](topics/42-shapes.md) | kindergarten – grade 5 | 5 |
+| 43 | [Symmetry](topics/43-symmetry.md) | grade 2 – grade 6 | 3 |
+| 44 | [Angles](topics/44-angles.md) | grade 3 – grade 7 | 6 |
+| 45 | [Perimeter and area](topics/45-area-perimeter.md) | grade 3 – grade 7 | 5 |
+| 46 | [Volume](topics/46-volume.md) | grade 4 – grade 8 | 4 |
+| 47 | [Equations](topics/47-linear-equations.md) | grade 6 – grade 9 | 6 |

@@ -1,0 +1,12 @@
+- id: biggest_slice
+  grade: g3
+  params: {forms: [biggest]}
+- id: fraction_slices
+  grade: g4
+  params: {forms: [fraction, biggest]}
+- id: percent_slices
+  grade: g5
+  params: {forms: [percent, missing]}
+- id: all_kinds
+  grade: g6
+  params: {forms: [fraction, percent, missing]}

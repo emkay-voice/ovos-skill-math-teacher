@@ -33,6 +33,7 @@ from .odd_even import OddEven
 from .order_of_operations import OrderOfOperations
 from .percent_conversions import PercentConversions
 from .percentages import Percentages
+from .pie_charts import PieCharts
 from .powers_roots import PowersRoots
 from .primes import Primes
 from .place_value import PlaceValue
@@ -42,6 +43,7 @@ from .rounding import Rounding
 from .rounding_decimals import RoundingDecimals
 from .shapes import Shapes
 from .short_division import ShortDivision
+from .symmetry import Symmetry
 from .subtraction_facts import SubtractionFacts
 from .times_tables import TimesTables
 from .units import Units
@@ -54,4 +56,4 @@ def all_engines():
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
             WordProblems(), Money(), ClockReading(), ClockTime(), Calendar(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), RoundingDecimals(), Units(), Negatives(),
-            OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Probability(), Charts(), Averages(), Primes(), PowersRoots(), Shapes(), Angles(), AreaPerimeter(), Volume(), LinearEquations()]
+            OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Probability(), Charts(), PieCharts(), Averages(), Primes(), PowersRoots(), Shapes(), Symmetry(), Angles(), AreaPerimeter(), Volume(), LinearEquations()]

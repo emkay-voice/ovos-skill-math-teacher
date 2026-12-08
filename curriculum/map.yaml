@@ -74,6 +74,8 @@ g1:
   - goal: halves_and_quarters_of_shapes
     practise: [fraction_shapes/halves_and_quarters]
 g2:
+  - goal: lines_of_symmetry
+    practise: [symmetry/lines_in_shapes]
   - goal: corners_and_solids
     practise: [shapes/sides_and_corners, shapes/solids]
   - goal: days_of_the_week
@@ -124,6 +126,10 @@ g2:
   - goal: reading_charts
     practise: [charts/read_ones, charts/most_and_least]
 g3:
+  - goal: mirror_images
+    practise: [symmetry/mirror_on_squared_paper]
+  - goal: reading_pie_charts
+    practise: [pie_charts/biggest_slice]
   - goal: faces_of_solids
     practise: [shapes/faces_of_solids]
   - goal: days_in_months_and_weeks
@@ -177,6 +183,10 @@ g3:
   - goal: division_set_out
     practise: [short_division/two_digits_no_rest, short_division/two_digits]
 g4:
+  - goal: symmetry_in_polygons
+    practise: [symmetry/lines_in_polygons]
+  - goal: pie_charts_with_fractions
+    practise: [pie_charts/fraction_slices]
   - goal: rounding_to_hundred
     practise: [rounding/to_hundred, rounding/to_ten_or_hundred]
   - goal: comparing_big_numbers
@@ -240,6 +250,8 @@ g4:
   - goal: angles_on_a_line
     practise: [angles/on_a_line]
 g5:
+  - goal: pie_charts_with_percent
+    practise: [pie_charts/percent_slices]
   - goal: rounding_to_thousand
     practise: [rounding/to_thousand]
   - goal: big_numbers
@@ -301,6 +313,8 @@ g5:
   - goal: area_missing_side
     practise: [area_perimeter/missing_side]
 g6:
+  - goal: pie_charts_all_kinds
+    practise: [pie_charts/all_kinds]
   - goal: rounding_big_numbers
     practise: [rounding/big_numbers]
   - goal: first_equations

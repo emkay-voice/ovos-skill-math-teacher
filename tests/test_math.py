@@ -276,6 +276,8 @@ def _phrases(lang):
     ("da-DK", "rund 347 af til nærmeste ti", "rounding", 350),
     ("da-DK", "afrund 3,47 til nærmeste hele tal", "rounding_decimals", 3),
     ("da-DK", "hvor mange dage er der i april", "calendar", 30),
+    ("da-DK", "hvor mange symmetriakser har et kvadrat", "symmetry", 4),
+    ("en-US", "how many lines of symmetry does a hexagon have", "symmetry", 6),
     ("en-US", "how many days are there in february", "calendar", 28),
     ("da-DK", "afrund 3,47 til en decimal", "rounding_decimals", 3.5),
     ("en-US", "round 2.346 to two decimal places", "rounding_decimals", 2.35),
@@ -439,3 +441,17 @@ def test_shapes_are_heard(lang, said, shape):
     from ovos_skill_math_teacher.engines.shapes import FLAT, SOLID
     p = Problem(question="shape_name", data={}, answer=shape, kind=CHOICE, choices=list(FLAT) + list(SOLID))
     assert parse_answer(said, p, lang, lambda n: phrases(lang, n)) == shape
+
+
+def test_symmetry_and_pie_charts():
+    from ovos_skill_math_teacher.engines.pie_charts import PieCharts
+    from ovos_skill_math_teacher.engines.symmetry import Symmetry
+    assert Symmetry().lines("square").answer == 4
+    assert Symmetry().lines("rectangle").answer == 2
+    assert Symmetry().mirror(6, 3).answer == 9
+    assert Symmetry().complete(6, [(2, 1), (3, 1), (4, 2)], [(2, 1)]).answer == 2
+    pie = PieCharts()
+    assert pie.fraction("fruit", ["apples", "pears"], ["3/4", "1/4"], 40, 0).answer == 30
+    assert pie.percent("pets", ["dogs", "cats", "fish"], [50, 25, 25], 200, 1).answer == 50
+    assert pie.missing("pets", ["dogs", "cats", "fish"], [40, 35, 25], 2).answer == 25
+    assert pie.biggest("fruit", ["apples", "pears", "plums"], [20, 50, 30]).answer == "pears"

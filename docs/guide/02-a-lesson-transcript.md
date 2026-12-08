@@ -5,49 +5,46 @@ A child in grade 3 doing *addition set out in columns*: first the teacher shows 
 **Teacher:** Right, Sofie! Today we're working on column addition.  
 **Teacher:** Now we set it out in columns, the way you write it in your book: the numbers under each other, ones under ones, tens under tens. We always start with the ones, and if a column makes ten or more, the ten is carried over to the next column.  
 **Teacher:** Watch me do the first one.  
-**Teacher:** Set it out in columns: five hundred and seventy two plus seven hundred and seventy nine.  
-**Teacher:** The ones: two plus nine is eleven.  
-**Teacher:** Write one and carry one.  
-**Teacher:** The tens: seven plus seven plus the one we carried is fifteen.  
-**Teacher:** Write five and carry one.  
-**Teacher:** The hundreds: five plus seven plus the one we carried is thirteen.  
-**Teacher:** Write three and carry one.  
-**Teacher:** Last of all, the carry goes in front.  
-**Teacher:** Five hundred and seventy two plus seven hundred and seventy nine is one thousand, three hundred and fifty one.  
-**Teacher:** So it's one thousand, three hundred and fifty one.  
+**Teacher:** Set it out in columns: three hundred and eighty two plus three hundred and eight.  
+**Teacher:** The ones: two plus eight is ten.  
+**Teacher:** Write zero and carry one.  
+**Teacher:** The tens: eight plus zero plus the one we carried is nine.  
+**Teacher:** The hundreds: three plus three is six.  
+**Teacher:** Three hundred and eighty two plus three hundred and eight is six hundred and ninety.  
+**Teacher:** The answer is six hundred and ninety.  
 **Teacher:** Now let's do one together.  
-**Teacher:** In columns: what is nine hundred and nineteen plus one hundred and fifty two?  
-**Teacher:** In the ones: what is nine plus two?  
-**Child:** 11  
+**Teacher:** In columns: what is six hundred and eighty six plus three hundred and seventy three?  
+**Teacher:** In the ones: what is six plus three?  
+**Child:** 9  
 **Teacher:** Right.  
-**Teacher:** The ones: nine plus two is eleven.  
-**Teacher:** Write one and carry one.  
-**Teacher:** What is one plus five, plus the one we carried?  
-**Child:** 7  
+**Teacher:** The ones: six plus three is nine.  
+**Teacher:** In the tens: what is eight plus seven?  
+**Child:** 15  
 **Teacher:** Exactly.  
-**Teacher:** The tens: one plus five plus the one we carried is seven.  
-**Teacher:** In the hundreds: what is nine plus one?  
+**Teacher:** The tens: eight plus seven is fifteen.  
+**Teacher:** Write five and carry one.  
+**Teacher:** What is six plus three, plus the one we carried?  
 **Child:** 10  
-**Teacher:** Good.  
-**Teacher:** The hundreds: nine plus one is ten.  
-**Teacher:** So what's the answer?  
-**Child:** 1071  
-**Teacher:** Good thinking – one thousand, seventy one.  
+**Teacher:** Right.  
+**Teacher:** The hundreds: six plus three plus the one we carried is ten.  
+**Teacher:** So what do we get?  
+**Child:** 1059  
+**Teacher:** Yes, one thousand, fifty nine!  
 **Teacher:** Your turn! Here come three.  
-**Teacher:** Set it out in columns: seven hundred and thirty five plus eight hundred and ninety six.  
-**Child:** 521  
-**Teacher:** Hmm, not that one.  
+**Teacher:** Set it out in columns: nine hundred and ten plus two hundred and thirty three.  
+**Child:** 143  
+**Teacher:** Not quite.  
 **Teacher:** I think you forgot the carry.  
 **Teacher:** Try once more.  
-**Child:** 1631  
-**Teacher:** Yes, one thousand, six hundred and thirty one! Good that you kept going.  
+**Child:** 1143  
+**Teacher:** Right! You got there.  
 **Teacher:** Number two.  
-**Teacher:** In columns: what is four hundred and sixty seven plus seven hundred and ninety five?  
-**Child:** 1262  
-**Teacher:** Yes, one thousand, two hundred and sixty two!  
-**Teacher:** And another.  
-**Teacher:** Set it out in columns: five hundred and eighty seven plus two hundred and forty two.  
-**Child:** 829  
-**Teacher:** Right! It's eight hundred and twenty nine.  
+**Teacher:** In columns: what is eight hundred and fifteen plus one hundred and ninety?  
+**Child:** 1005  
+**Teacher:** That's it!  
+**Teacher:** Next one.  
+**Teacher:** Set it out in columns: five hundred and ninety two plus five hundred and fifty three.  
+**Child:** 1145  
+**Teacher:** Right! It's one thousand, one hundred and forty five.  
 **Teacher:** Three of three right today, Sofie.  
 **Teacher:** Nicely done. Bye for now!

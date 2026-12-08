@@ -39,7 +39,7 @@ class Shapes(Engine):
     def build(self, form, shape, choices):
         if form == "name_2d":
             n = FLAT[shape]
-            data = {"shape": shape, "n": n, "answer": shape}
+            data = {"shape": shape, "a_shape": shape, "n": n, "answer": shape}
             steps = [Step("sh_count_sides" if n else "sh_round", data), Step("sh_is", data)]
             p = Problem(question="shape_name", data=data, answer=shape, kind=CHOICE, choices=list(choices),
                         display="?", steps=steps, hints=[Step("hint_sh_sides", data)],
@@ -51,13 +51,13 @@ class Shapes(Engine):
             return p
         if form in ("sides", "corners"):
             n = FLAT[shape]
-            data = {"shape": shape, "n": n, "answer": n}
+            data = {"shape": shape, "a_shape": shape, "n": n, "answer": n}
             steps = [Step("sh_count_sides_ask" if form == "sides" else "sh_count_corners", data, ask=n, ask_key=f"sh_count_{form}")]
             p = Problem(question=f"shape_{form}", data=data, answer=n, kind=NUMBER, display="?", steps=steps,
                         hints=[Step("hint_sh_sides" if form == "sides" else "hint_sh_corners", data)], drawing={"kind": "shape", "shape": shape, "dots": form == "corners"})
             return p
         faces, edges, corners = SOLID[shape]
-        data = {"shape": shape, "faces": faces, "edges": edges, "corners": corners}
+        data = {"shape": shape, "a_shape": shape, "faces": faces, "edges": edges, "corners": corners}
         if form == "name_3d":
             data["answer"] = shape
             steps = [Step("sh_solid_is", data)]

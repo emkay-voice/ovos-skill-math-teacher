@@ -171,6 +171,12 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
     if _has(text, "hw_prime", phrases) and "primes" in engines and ints:
         n = max(ints)
         return _done(engines, "primes", engines["primes"].for_values(n), lambda p: n <= p["max"])
+    if "symmetry" in engines and _has(text, "hw_lines_of_symmetry", phrases):
+        from .engines.symmetry import LINES
+        low = f" {(text or '').lower()} "
+        for shape in LINES:
+            if any(re.search(rf"(?<!\w){re.escape(p.lower())}", low) for p in phrases(f"choice_{shape}") or []):
+                return _done(engines, "symmetry", engines["symmetry"].lines(shape), lambda q: "lines" in q["forms"])
     if "calendar" in engines and _has(text, "hw_how_many_days", phrases):
         from .engines.calendar import MONTHS
         low = f" {(text or '').lower()} "

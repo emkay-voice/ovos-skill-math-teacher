@@ -59,6 +59,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| lines of symmetry | symmetry (lines in shapes) |
 | corners and solids | shapes (sides and corners), shapes (solids) |
 | days of the week | the calendar (days of the week) |
 | comparing to 1000 | comparing numbers (within 1000), putting numbers in order (four within 1000), odd and even (within 1000) |
@@ -88,6 +89,8 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| mirror images | symmetry (mirror on squared paper) |
+| reading pie charts | pie charts (biggest slice) |
 | faces of solids | shapes (faces of solids) |
 | days in months and weeks | the calendar (days in months) |
 | rounding to ten | rounding (two digits to ten), rounding (three digits to ten) |
@@ -119,6 +122,8 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| symmetry in polygons | symmetry (lines in polygons) |
+| pie charts with fractions | pie charts (fraction slices) |
 | rounding to hundred | rounding (to hundred), rounding (to ten or hundred) |
 | comparing big numbers | comparing numbers (big numbers), putting numbers in order (five big numbers) |
 | table patterns | number patterns (any table) |
@@ -155,6 +160,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| pie charts with percent | pie charts (percent slices) |
 | rounding to thousand | rounding (to thousand) |
 | big numbers | column addition (5 and 4 mixed) |
 | tables 11 12 | times tables (tables 11 12), division (by 11 12) |
@@ -190,6 +196,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| pie charts all kinds | pie charts (all kinds) |
 | rounding big numbers | rounding (big numbers) |
 | first equations | equations (one step add) |
 | fractions of big amounts | fractions of amounts (big amounts) |
