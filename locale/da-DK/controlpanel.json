@@ -9,7 +9,7 @@
  "teacher.explain.normal": "Én sammen først",
  "teacher.explain.short": "Direkte til øvelserne",
  "teacher.show_board": "Skriv på skærmen",
- "teacher.show_board.hint": "Mens læreren taler, står opgaven og udregningen på skærmen – man hører og læser godt sammen.",
+ "teacher.show_board.hint": "Mens læreren taler, står opgaven og udregningen på skærmen – man hører og læser godt sammen. Slå det fra på en enhed uden skærm: så springes de dele over, der kræver et billede.",
  "teacher.demo": "Vis alle emner",
  "teacher.demo_pause": "Pause i gennemgangen (sekunder)",
  "teacher.demo_pause.hint": "»Vis mig alle eksempler« gennemgår alle emner med ét eksempel hver – »vis mig eksempler på procent« ét emne på alle niveauer. Det her er pausen mellem eksemplerne; sig »stop« for at slutte.",
@@ -22,5 +22,7 @@
  "math.title": "Matematiklærer",
  "math.intro": "En tålmodig matematiklærer, fra at tælle til ligninger. Sig »lær mig matematik« – eller nævn et emne: plusstykker, talvenner, plus i opstilling, tabeller, ligninger. Sig »hjælp«, »ved ikke« eller »stop« undervejs.",
  "math.numbers_as_words": "Sig tal som ord",
- "math.numbers_as_words.hint": "De fleste stemmer læser tal bedre som ord. Slå det fra, hvis din stemme læser tal godt."
+ "math.numbers_as_words.hint": "De fleste stemmer læser tal bedre som ord. Slå det fra, hvis din stemme læser tal godt.",
+ "math.replace_skills": "Overtag lommeregnerens job",
+ "math.replace_skills.hint": "Læreren svarer selv på \"hvad er 47 gange 23?\" – og tilbyder at vise hvordan – så Emkays lommeregner slås fra, mens læreren er installeret. Slå det fra for at få lommeregneren tilbage."
 }

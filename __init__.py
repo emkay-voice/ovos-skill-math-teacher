@@ -22,6 +22,8 @@ from .speech import MathSpeech, parse_answer
 
 class MathTeacherSkill(TeacherSkill):
     teacher_id = "math"
+    # Emkay's calculator: the teacher answers sums itself (and offers to show how)
+    REPLACES = ("ovos-skill-calculator.emkay-voice",)
     # "teach me plus": in your head (on a line) or set out in columns
     topic_groups = {"plus": ["addition_facts", "column_addition"],
                     "minus": ["subtraction_facts", "column_subtraction"],

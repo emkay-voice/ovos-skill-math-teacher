@@ -99,6 +99,13 @@
      "step": 10
     },
     {
+     "name": "answer_questions",
+     "label": "teacher.answer_questions",
+     "hint": "teacher.answer_questions.hint",
+     "type": "checkbox",
+     "default": true
+    },
+    {
      "name": "show_board",
      "label": "teacher.show_board",
      "hint": "teacher.show_board.hint",
@@ -127,6 +134,13 @@
      "name": "numbers_as_words",
      "label": "math.numbers_as_words",
      "hint": "math.numbers_as_words.hint",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "replace_skills",
+     "label": "math.replace_skills",
+     "hint": "math.replace_skills.hint",
      "type": "checkbox",
      "default": true
     }

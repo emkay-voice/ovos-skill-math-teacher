@@ -26,6 +26,13 @@
      "hint": "math.numbers_as_words.hint",
      "type": "checkbox",
      "default": true
+    },
+    {
+     "name": "replace_skills",
+     "label": "math.replace_skills",
+     "hint": "math.replace_skills.hint",
+     "type": "checkbox",
+     "default": true
     }
    ]
   }
