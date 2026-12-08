@@ -10,3 +10,6 @@
 - id: all_together
   grade: g8
   params: {forms: [square, cube, power, sqrt, cbrt], max: 20}
+- id: powers_with_a_minus
+  grade: g9
+  params: {forms: [signed, power, cbrt], max: 20}

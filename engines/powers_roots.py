@@ -19,13 +19,16 @@ class PowersRoots(Engine):
     grade_from, grade_to = "g5", "g9"
     voice_fit = VOICE
     params = [
-        Param("forms", "list", default=["square"], choices=["square", "cube", "power", "sqrt", "cbrt"]),
+        Param("forms", "list", default=["square"], choices=["square", "cube", "power", "sqrt", "cbrt", "signed"]),
         Param("max", "int", default=10, min=5, max=20),
     ]
 
     def make(self, params, rng):
         form = rng.choice(params["forms"])
         top = params["max"]
+        if form == "signed":
+            n = rng.choice([2, 2, 3])
+            return self.signed(rng.randint(2, 9 if n == 2 else 5), n, rng.random() < 0.6)
         if form in ("square", "sqrt"):
             a, n = rng.randint(2, top), 2
         elif form in ("cube", "cbrt"):
@@ -65,4 +68,21 @@ class PowersRoots(Engine):
             p.add_mistake(a * n, "times_the_small_number")
         if a + n != ans and a + n != a * n:
             p.add_mistake(a + n, "added_the_small_number")
+        return p
+
+    def signed(self, a, n, bracket):
+        """(−3)² = 9 but −3² = −9: with a bracket the minus is in the power too."""
+        value = a ** n
+        ans = (-a) ** n if bracket else -value
+        data = {"a": a, "n": n, "nth": f"n{n}", "up": sup(n), "value": value, "answer": ans}
+        if bracket:
+            key = "sg_even" if n % 2 == 0 else "sg_odd"
+            shown = f"(−{a}){sup(n)} = ?"
+        else:
+            key = "sg_no_bracket"
+            shown = f"−{a}{sup(n)} = ?"
+        steps = [Step("sg_value", data, ask=value, ask_key="sg_value"), Step(key, data)]
+        p = Problem(question="power_signed_bracket" if bracket else "power_signed", data=data, answer=ans, kind=NUMBER,
+                    display=shown, steps=steps, hints=[Step("hint_sg_bracket", data)])
+        p.add_mistake(-ans, "sg_wrong_sign")
         return p

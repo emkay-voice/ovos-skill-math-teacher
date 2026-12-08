@@ -14,6 +14,7 @@ From easy to hard. The teacher starts a child at the hardest level of their grad
 | squares and roots | grade 6 | forms: square, sqrt; max: 12 |
 | cubes and powers | grade 7 | forms: square, cube, power, sqrt; max: 15 |
 | all together | grade 8 | forms: square, cube, power, sqrt, cbrt; max: 20 |
+| powers with a minus | grade 9 | forms: signed, power, cbrt; max: 20 |
 
 ## A worked example – level "cubes and powers"
 
@@ -35,6 +36,7 @@ When a wrong answer is one of these, the teacher says what went wrong instead of
 - *added the small number* – "The small number isn't added – it says how many times to multiply."
 - *halved not root* – "That's half of sixty four. The root times itself must give sixty four."
 - *divided by three* – "That's two hundred and sixteen divided by 3. The cube root times itself times itself must give two hundred and sixteen."
+- *sg wrong sign* – "Check the sign – is the minus inside the bracket?"
 
 ## Hints
 

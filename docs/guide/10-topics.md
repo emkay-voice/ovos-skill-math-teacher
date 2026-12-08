@@ -48,7 +48,7 @@ The teacher has **51 topics**. Each one is a page with its levels, a worked exam
 | 42 | [Venn diagrams](topics/42-venn.md) | grade 2 – grade 6 | 3 |
 | 43 | [Averages](topics/43-averages.md) | grade 4 – grade 8 | 5 |
 | 44 | [Prime numbers](topics/44-primes.md) | grade 5 – grade 8 | 4 |
-| 45 | [Powers and roots](topics/45-powers-roots.md) | grade 5 – grade 9 | 4 |
+| 45 | [Powers and roots](topics/45-powers-roots.md) | grade 5 – grade 9 | 5 |
 | 46 | [Shapes](topics/46-shapes.md) | kindergarten – grade 5 | 5 |
 | 47 | [Symmetry](topics/47-symmetry.md) | grade 2 – grade 6 | 3 |
 | 48 | [Angles](topics/48-angles.md) | grade 3 – grade 7 | 6 |

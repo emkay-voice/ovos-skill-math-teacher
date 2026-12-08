@@ -476,3 +476,10 @@ def test_counting_and_venn():
     assert v.only("football", "swimming", 5, 3, 4, 2).answer == 5
     assert v.both("football", "swimming", 5, 3, 4, 2).answer == 3
     assert v.neither("football", "swimming", 5, 3, 4, 2).answer == 2
+
+
+def test_powers_with_a_minus():
+    from ovos_skill_math_teacher.engines.powers_roots import PowersRoots
+    e = PowersRoots()
+    assert e.signed(3, 2, True).answer == 9 and e.signed(3, 2, False).answer == -9
+    assert e.signed(2, 3, True).answer == -8 and e.signed(2, 3, False).answer == -8
