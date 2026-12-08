@@ -1,0 +1,1 @@
+Um eine Dezimalzahl zu runden, such die letzte Ziffer, die du behältst, und schau auf die direkt dahinter: Ab 5 wird aufgerundet, darunter bleibt sie, wie sie ist.

@@ -17,7 +17,7 @@ from ovos_skill_math_teacher.speech import MathSpeech, parse_answer
 
 ROOT = dirname(dirname(__file__))
 LOCALE, CURRICULUM = join(ROOT, "locale"), join(ROOT, "curriculum")
-LANGS = ["en-US", "da-DK"]
+LANGS = ["en-US", "da-DK", "de-DE"]
 
 
 def engines():

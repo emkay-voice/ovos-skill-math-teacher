@@ -138,7 +138,7 @@ that way).
 
 ## Languages
 
-English and Danish while the idea is being tried; then every Emkay language.
+English and Danish written by hand. German **machine translated**, and only loosely read through – corrections from native speakers are very welcome. The other Emkay languages follow the same way. Each language also has its own way of reading a time out loud ("halb vier", "kvart over tre") in `speech.py`.
 
 ## Thanks
 

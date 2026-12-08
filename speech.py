@@ -311,6 +311,17 @@ CLOCK_RULES = {
         (r"(\d+) (?:minutter? )?over (\d+)", lambda g: (g[1], g[0])),
         (r"(\d+) (?:minutter? )?i (\d+)", lambda g: (g[1] - 1, 60 - g[0])),
     ],
+    "de": [
+        (r"viertel nach (\d+)", lambda g: (g[0], 15)),
+        (r"viertel vor (\d+)", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) (?:minuten? )?vor halb (\d+)", lambda g: (g[1] - 1, 30 - g[0])),
+        (r"(\d+) (?:minuten? )?nach halb (\d+)", lambda g: (g[1] - 1, 30 + g[0])),
+        (r"halb (\d+)", lambda g: (g[0] - 1, 30)),
+        (r"(\d+) (?:minuten? )?nach (\d+)", lambda g: (g[1], g[0])),
+        (r"(\d+) (?:minuten? )?vor (\d+)", lambda g: (g[1] - 1, 60 - g[0])),
+        (r"(\d+) uhr (\d+)", lambda g: (g[0], g[1])),
+        (r"(\d+) uhr", lambda g: (g[0], 0)),
+    ],
     "en": [
         (r"quarter past (\d+)", lambda g: (g[0], 15)),
         (r"quarter to (\d+)", lambda g: (g[0] - 1, 45)),

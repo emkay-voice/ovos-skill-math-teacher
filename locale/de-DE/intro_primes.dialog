@@ -1,0 +1,1 @@
+Eine Primzahl lässt sich nur durch 1 und sich selbst teilen – wie 2, 3, 5, 7 und 11. Zum Prüfen versuchst du, durch 2, 3, 5, 7 … zu teilen – aber nur, bis der Teiler mal sich selbst größer ist als die Zahl.

@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mathelehrer",
+ "description": "Ein geduldiger Mathelehrer per Sprache, vom Zählen bis zu Gleichungen: Er zeigt es dir, rechnet eine Aufgabe mit dir zusammen und lässt dich dann selbst üben.",
+ "examples": [
+  "Bring mir Mathe bei",
+  "Bring mir das Einmaleins bei",
+  "Gib mir 10 Aufgaben mit plus",
+  "Sofie ist dran",
+  "Wie läuft es bei mir in Mathe?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}
