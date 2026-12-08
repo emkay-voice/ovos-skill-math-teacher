@@ -57,7 +57,8 @@ def test_without_a_topic_the_grade_decides(skill, monkeypatch):
     lang(monkeypatch, "en-US")
     learner = skill.progress.add("emil", "g7")
     eid, level, mode = skill.choose(learner)
-    assert eid == "linear_equations" and mode == "lesson"
+    g7 = {ref.split("/")[0] for ref in skill.curriculum.levels_for("g7")}
+    assert eid in g7 and mode == "lesson"
 
 
 def test_numbers_can_be_digits(skill, monkeypatch):

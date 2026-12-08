@@ -201,6 +201,8 @@ g3:
   - goal: division_set_out
     practise: [short_division/two_digits_no_rest, short_division/two_digits]
 g4:
+  - goal: price_for_many
+    practise: [rates/price_for_many]
   - goal: scale_drawings
     practise: [scale/drawings_and_models]
   - goal: symmetry_in_polygons
@@ -337,6 +339,8 @@ g5:
   - goal: area_missing_side
     practise: [area_perimeter/missing_side]
 g6:
+  - goal: speed_and_distance
+    practise: [rates/speed_and_distance]
   - goal: map_scale_in_kilometres
     practise: [scale/maps_in_kilometres]
   - goal: pie_charts_all_kinds
@@ -388,6 +392,8 @@ g6:
   - goal: area_of_triangles
     practise: [area_perimeter/triangles]
 g7:
+  - goal: speed_and_time
+    practise: [rates/speed_and_time]
   - goal: equations
     practise: [linear_equations/one_step_mult, linear_equations/two_step]
   - goal: explain_your_steps
@@ -412,6 +418,8 @@ g7:
   - goal: rounding_to_two_decimals
     practise: [rounding_decimals/to_two_decimals]
 g8:
+  - goal: surface_area_of_boxes
+    practise: [volume/surface_area]
   - goal: equations_negatives
     practise: [linear_equations/two_step_negatives, linear_equations/both_sides]
   - goal: percent_of_big_amounts

@@ -131,6 +131,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| price for many | speed and price per piece (price for many) |
 | scale drawings | scale (drawings and models) |
 | symmetry in polygons | symmetry (lines in polygons) |
 | pie charts with fractions | pie charts (fraction slices) |
@@ -208,6 +209,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| speed and distance | speed and price per piece (speed and distance) |
 | map scale in kilometres | scale (maps in kilometres) |
 | pie charts all kinds | pie charts (all kinds) |
 | rounding big numbers | rounding (big numbers) |
@@ -238,6 +240,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| speed and time | speed and price per piece (speed and time) |
 | equations | equations (one step mult), equations (two step) |
 | explain your steps | *oral*: Ask your child to explain each step of an equation out loud – why that step, and what it does. |
 | any percentage | percentages (any percent) |
@@ -254,6 +257,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| surface area of boxes | volume (surface area) |
 | equations negatives | equations (two step negatives), equations (both sides) |
 | percent of big amounts | percentages (big amounts) |
 | averages of big numbers | averages (big numbers) |

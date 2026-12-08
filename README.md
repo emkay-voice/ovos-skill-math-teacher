@@ -99,9 +99,10 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Perimeter and area | Counting squares, the way round a rectangle, length times width, the missing side, and a triangle as half its rectangle – drawn to scale with the sides and units on it | 3 – 7 |
 | Fractions, decimals and percent | 3/4 = 0,75 = 75 %, every way round, and how many percent 15 is of 60 – make the bottom 100 | 5 – 8 |
 | Ratios | Shortening 6 : 9, sharing 20 in the ratio 2 : 3, a recipe for 4 made for 10 | 5 – 8 |
+| Speed and price per piece | What many cost and what one costs, how far a car gets in so many hours, how long a trip takes – find the one first | 4 – 7 |
 | Probability | The chance of drawing a red ball from a bag, of rolling a six or an even number – as a fraction, good ones over all of them; the bag and the die drawn | 4 – 8 |
 | Shapes | Names of flat shapes and solids, their sides, corners and faces – drawn as on paper, hidden edges dashed | 0 – 5 |
-| Volume | Counting the cubes of a box, length × width × height in layers, the missing side, and litres – the box drawn in perspective | 4 – 8 |
+| Volume | Counting the cubes of a box, length × width × height in layers, the missing side, litres, and the surface of a box (six faces, two of each) – the box drawn in perspective | 4 – 8 |
 | Rounding decimals | 3,47 to the nearest whole number, to one decimal, to two – look at the digit just after the last one kept | 5 – 8 |
 | The calendar | The months in order, days of the week, how many days a month has (the knuckles), whole weeks, days between two dates – on a calendar page | 1 – 5 |
 | Symmetry | Lines of symmetry in squares, rectangles, triangles and regular polygons, mirror images on squared paper, finishing half a figure | 2 – 6 |

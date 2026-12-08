@@ -1,6 +1,6 @@
 # Topics
 
-The teacher has **51 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
+The teacher has **52 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
 
 | # | Topic | Grades | Levels |
 |---|---|---|---|
@@ -42,16 +42,17 @@ The teacher has **51 topics**. Each one is a page with its levels, a worked exam
 | 36 | [Percentages](topics/36-percentages.md) | grade 5 – grade 8 | 6 |
 | 37 | [Fractions, decimals and percent](topics/37-percent-conversions.md) | grade 5 – grade 8 | 5 |
 | 38 | [Ratios](topics/38-ratios.md) | grade 5 – grade 8 | 4 |
-| 39 | [Probability](topics/39-probability.md) | grade 4 – grade 8 | 3 |
-| 40 | [Bar charts](topics/40-charts.md) | grade 2 – grade 6 | 5 |
-| 41 | [Pie charts](topics/41-pie-charts.md) | grade 3 – grade 7 | 4 |
-| 42 | [Venn diagrams](topics/42-venn.md) | grade 2 – grade 6 | 3 |
-| 43 | [Averages](topics/43-averages.md) | grade 4 – grade 8 | 5 |
-| 44 | [Prime numbers](topics/44-primes.md) | grade 5 – grade 8 | 4 |
-| 45 | [Powers and roots](topics/45-powers-roots.md) | grade 5 – grade 9 | 5 |
-| 46 | [Shapes](topics/46-shapes.md) | kindergarten – grade 5 | 5 |
-| 47 | [Symmetry](topics/47-symmetry.md) | grade 2 – grade 6 | 3 |
-| 48 | [Angles](topics/48-angles.md) | grade 3 – grade 7 | 6 |
-| 49 | [Perimeter and area](topics/49-area-perimeter.md) | grade 3 – grade 7 | 5 |
-| 50 | [Volume](topics/50-volume.md) | grade 4 – grade 8 | 4 |
-| 51 | [Equations](topics/51-linear-equations.md) | grade 6 – grade 9 | 6 |
+| 39 | [Speed and price per piece](topics/39-rates.md) | grade 4 – grade 8 | 3 |
+| 40 | [Probability](topics/40-probability.md) | grade 4 – grade 8 | 3 |
+| 41 | [Bar charts](topics/41-charts.md) | grade 2 – grade 6 | 5 |
+| 42 | [Pie charts](topics/42-pie-charts.md) | grade 3 – grade 7 | 4 |
+| 43 | [Venn diagrams](topics/43-venn.md) | grade 2 – grade 6 | 3 |
+| 44 | [Averages](topics/44-averages.md) | grade 4 – grade 8 | 5 |
+| 45 | [Prime numbers](topics/45-primes.md) | grade 5 – grade 8 | 4 |
+| 46 | [Powers and roots](topics/46-powers-roots.md) | grade 5 – grade 9 | 5 |
+| 47 | [Shapes](topics/47-shapes.md) | kindergarten – grade 5 | 5 |
+| 48 | [Symmetry](topics/48-symmetry.md) | grade 2 – grade 6 | 3 |
+| 49 | [Angles](topics/49-angles.md) | grade 3 – grade 7 | 6 |
+| 50 | [Perimeter and area](topics/50-area-perimeter.md) | grade 3 – grade 7 | 5 |
+| 51 | [Volume](topics/51-volume.md) | grade 4 – grade 8 | 5 |
+| 52 | [Equations](topics/52-linear-equations.md) | grade 6 – grade 9 | 6 |

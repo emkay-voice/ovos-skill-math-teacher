@@ -41,6 +41,7 @@ from .primes import Primes
 from .place_value import PlaceValue
 from .probability import Probability
 from .ratios import Ratios
+from .rates import Rates
 from .rounding import Rounding
 from .rounding_decimals import RoundingDecimals
 from .scale import Scale
@@ -60,4 +61,4 @@ def all_engines():
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), Arrays(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
             WordProblems(), Money(), ClockReading(), ClockTime(), Calendar(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), RoundingDecimals(), Units(), Scale(), Negatives(),
-            OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Probability(), Charts(), PieCharts(), Venn(), Averages(), Primes(), PowersRoots(), Shapes(), Symmetry(), Angles(), AreaPerimeter(), Volume(), LinearEquations()]
+            OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Rates(), Probability(), Charts(), PieCharts(), Venn(), Averages(), Primes(), PowersRoots(), Shapes(), Symmetry(), Angles(), AreaPerimeter(), Volume(), LinearEquations()]

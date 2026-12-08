@@ -1,0 +1,9 @@
+- id: price_for_many
+  grade: g4
+  params: {forms: [for_many, per_one]}
+- id: speed_and_distance
+  grade: g6
+  params: {forms: [distance, for_many, per_one]}
+- id: speed_and_time
+  grade: g7
+  params: {forms: [distance, time, per_one]}

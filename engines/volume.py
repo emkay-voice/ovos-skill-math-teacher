@@ -14,7 +14,7 @@ class Volume(Engine):
     grade_from, grade_to = "g4", "g8"
     voice_fit = BOTH
     params = [
-        Param("forms", "list", default=["count"], choices=["count", "volume", "missing", "litres"]),
+        Param("forms", "list", default=["count"], choices=["count", "volume", "missing", "litres", "surface"]),
         Param("max", "int", default=5, min=3, max=30),
     ]
 
@@ -42,7 +42,13 @@ class Volume(Engine):
         layer, vol = l * w, l * w * h
         data = {"l": l, "w": w, "h": h, "layer": layer, "vol": vol, "unit": "cm"}
         drawing = {"kind": "box", "l": l, "w": w, "h": h, "cubes": form == "count", "unknown": None}
-        if form == "missing":
+        if form == "surface":
+            lw, lh, wh = l * w, l * h, w * h
+            ans = 2 * (lw + lh + wh)
+            data.update(lw=lw, lh=lh, wh=wh, sum=lw + lh + wh, answer=ans, sq_unit="cm")
+            steps = [Step("vo_faces", data), Step("vo_surface", data, ask=ans, ask_key="vo_surface")]
+            question = "volume_surface"
+        elif form == "missing":
             ans = h
             data["answer"] = ans
             steps = [Step("vo_layer", data, ask=layer, ask_key="vo_layer"),
@@ -66,6 +72,10 @@ class Volume(Engine):
         drawing["answer"] = ans
         p = Problem(question=question, data=data, answer=ans, kind=NUMBER, display="?", steps=steps,
                     hints=[Step("hint_vo", data)], drawing=drawing)
+        if form == "surface":
+            if vol != ans:
+                p.add_mistake(vol, "vo_gave_volume")
+            p.add_mistake(ans // 2, "vo_half_faces", nearly=True)
         if form in ("count", "volume") and layer != ans:
             p.add_mistake(layer, "one_layer_only")
         if form in ("count", "volume") and l + w + h != ans:

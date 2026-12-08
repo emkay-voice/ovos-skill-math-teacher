@@ -10,3 +10,6 @@
 - id: litres
   grade: g7
   params: {forms: [volume, missing, litres], max: 20}
+- id: surface_area
+  grade: g8
+  params: {forms: [surface, volume, litres], max: 12}

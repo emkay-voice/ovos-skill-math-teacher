@@ -483,3 +483,12 @@ def test_powers_with_a_minus():
     e = PowersRoots()
     assert e.signed(3, 2, True).answer == 9 and e.signed(3, 2, False).answer == -9
     assert e.signed(2, 3, True).answer == -8 and e.signed(2, 3, False).answer == -8
+
+
+def test_rates_and_surface_area():
+    from ovos_skill_math_teacher.engines.rates import Rates
+    from ovos_skill_math_teacher.engines.volume import Volume
+    r = Rates()
+    assert r.distance(60, 3).answer == 180 and r.time(150, 50).answer == 3
+    assert r.per_one(36, 4).answer == 9 and r.for_many(7, 5).answer == 35
+    assert Volume().build("surface", 2, 3, 4).answer == 52
