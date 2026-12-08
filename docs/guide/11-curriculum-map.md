@@ -203,6 +203,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | ratios | ratios (shorten ratios), ratios (share in a ratio) |
 | chance big bags | probability (big bags) |
 | volume missing side | volume (missing side) |
+| dividing by two digits | division set out (two digit divisor) |
 | times three by two digits | multiplication set out (three by two digits) |
 | angles all | angles (all together) |
 | area of triangles | perimeter and area (triangles) |
@@ -220,6 +221,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | percent conversions all | fractions, decimals and percent (everything) |
 | ratios all | ratios (all ratios) |
 | volume and litres | volume (litres) |
+| dividing by two digits bigger | division set out (two digit divisor four digits) |
 
 ## Grade 8
 

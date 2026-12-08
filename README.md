@@ -102,7 +102,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Shapes | Names of flat shapes and solids, their sides, corners and faces – drawn as on paper, hidden edges dashed | 0 – 5 |
 | Volume | Counting the cubes of a box, length × width × height in layers, the missing side, and litres – the box drawn in perspective | 4 – 8 |
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |
-| Division set out | 847 : 7 from the left, digit by digit – what is left over written small in front of the next digit; when the first digit is too small, two are taken | 3 – 6 |
+| Division set out | 847 : 7 from the left, digit by digit – what is left over written small in front of the next digit; when the first digit is too small, two are taken; then a two-digit divisor (864 : 12) with its table as a hint | 3 – 6 |
 | Decimal numbers | 3,5 + 1,75 – line the commas up, work as with whole numbers, put the comma back; times and divide by 10, 100, 1000 – the comma moves. Said the Danish way, "nul komma femogtyve" | 4 – 6 |
 | Units | m and cm, cm and mm, km and m, kg and g, l, dl and ml, hours and minutes – how many small in one big, then times or divide; two units together | 2 – 6 |
 | Below zero | temperatures that rise and fall, sums across zero – to zero first, then the rest | 4 – 6 |
@@ -151,6 +151,8 @@ Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by
 [docs/guide](docs/guide/README.md) – every topic with its levels, a worked example and the boards as Emkay shows them, the curriculum map, homework help and more, also as a [PDF](docs/guide/emkay-maths-teacher-guide.pdf). Made from the teacher itself by `tools/make_guide.py`.
 
 ## Homework help
+
+**Questions asked of the assistant** – "hvad er 47 gange 23", "hvad er en nævner", "er 91 et primtal", "hvor mange procent er 15 af 60" – are answered by the teacher (OVOS common query, before Wikipedia and the calculator): a short answer, then "skal jeg vise dig, hvordan man regner det ud?".
 
 Say the problem as it stands in the book – "hvordan regner man 47 gange 23",
 "3x plus 5 er lig med 20", "to tredjedele plus en sjettedel", "(4 + 6) × 3",

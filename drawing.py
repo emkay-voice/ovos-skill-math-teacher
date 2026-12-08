@@ -957,7 +957,7 @@ def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
     else:
         st = {"written": 0, "rests": {}, "focus": None}
     cell, size, y = 70, 74, 280
-    glyphs = len(a) + 3 + len(ans)                       # a, " : b =", the answer
+    glyphs = len(a) + 2 + len(b) + len(ans)              # a, " : b =", the answer – b a cell per digit
     x0 = width / 2 - glyphs * cell / 2
     xa = lambda i: x0 + cell * (i + 0.5)
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
@@ -978,13 +978,13 @@ def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
         x = xa(int(col)) - cell * 0.42
         out.append(f'<text x="{x:.0f}" y="{y - size * 0.45:.0f}" {FONT} font-size="34" fill="{plain.AMBER}" '
                    f'text-anchor="middle">{rest}</text>')
-    signs = [":", b, "="]
+    signs = [":"] + list(b) + ["="]
     for k, ch in enumerate(signs):
         out.append(f'<text x="{xa(len(a) + k)}" y="{y}" {FONT} font-size="{size}" fill="{plain.TEXT}" '
                    f'text-anchor="middle">{escape(ch)}</text>')
     for k, ch in enumerate(ans):
         if k < st.get("written", 0):
-            out.append(f'<text x="{xa(len(a) + 3 + k)}" y="{y}" {FONT} font-size="{size}" font-weight="bold" '
+            out.append(f'<text x="{xa(len(a) + 2 + len(b) + k)}" y="{y}" {FONT} font-size="{size}" font-weight="bold" '
                        f'fill="{plain.ACCENT}" text-anchor="middle">{ch}</text>')
     _current(out, board, title, y + 130, width)
     out.append("</svg>")

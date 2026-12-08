@@ -254,6 +254,7 @@ def _phrases(lang):
     ("da-DK", "hvordan regner man 347 gange 6", "long_multiplication", 2082),
     ("da-DK", "hvordan regner man 847 divideret med 7", "short_division", 121),
     ("da-DK", "hvordan regner man 47 gange 23", "long_multiplication", 1081),
+    ("da-DK", "hvordan regner man 864 divideret med 12", "short_division", 72),
     ("da-DK", "hvordan løser man 3x plus 5 er lig med 20", "linear_equations", 5),
     ("da-DK", "tre x plus fem lig med tyve", "linear_equations", 5),
     ("da-DK", "2x + 3 = x + 9", "linear_equations", 6),

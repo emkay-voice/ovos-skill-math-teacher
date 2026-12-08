@@ -49,18 +49,19 @@ def forgot_rests(a, b):
 
 class ShortDivision(Engine):
     id = "short_division"
-    grade_from, grade_to = "g3", "g6"
+    grade_from, grade_to = "g3", "g7"
     voice_fit = BOTH
     params = [
         Param("digits", "int", default=2, min=2, max=4),
         Param("leading", "choice", default="never", choices=["never", "mixed", "always"]),
         Param("rests", "bool", default=True),
+        Param("divisor", "int", default=1, min=1, max=2),
     ]
 
     def make(self, params, rng):
         n = params["digits"]
         while True:
-            b = rng.randint(2, 9)
+            b = rng.randint(2, 9) if params.get("divisor", 1) == 1 else rng.randint(11, 25)
             a = rng.randint(10 ** (n - 1) // b + 1, (10 ** n - 1) // b) * b
             first = int(str(a)[0])
             leading = first < b
@@ -74,8 +75,11 @@ class ShortDivision(Engine):
             break
         ans = a // b
         data = {"a": a, "b": b, "answer": ans}
+        hints = [Step("hint_sd", data)]
+        if b > 9:                                     # the divisor's table helps: 15, 30, 45, 60 …
+            hints.insert(0, Step("hint_sd_table", {**data, "table": [b * k for k in range(1, 6)]}))
         p = Problem(question="short_division", data=data, answer=ans, display=f"{a} : {b} = ?", steps=steps,
-                    hints=[Step("hint_sd", data)],
+                    hints=hints,
                     drawing={"kind": "division", "a": a, "b": b, "answer": ans, "states": states})
         wrong = forgot_rests(a, b)
         if wrong != ans:

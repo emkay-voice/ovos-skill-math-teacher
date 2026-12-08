@@ -224,6 +224,9 @@ def homework_page():
            "finds the topic and works out **that very problem** – first asking whether to work it out together "
            "(the steps become small questions, so the child finds the answer) or to be shown how. Afterwards it "
            "offers one like it to do together.", "",
+           "**Questions asked of the assistant** are answered by the teacher too. \"What is 47 times 23?\", \"what is a "
+           "denominator?\" or \"is 91 a prime?\" asked of Emkay in general gets the teacher's short answer – before "
+           "Wikipedia or the calculator – and then the offer: \"Shall I show you how to work it out?\"", "",
            "\"Help me with my homework\" makes the teacher ask what the problem says – and ask once more, another way, "
            "if it didn't understand. Asking what a word means works too (see *Words explained*).", "",
            "## What it understands", "", "Each of these was put to the teacher when this guide was made:", "",

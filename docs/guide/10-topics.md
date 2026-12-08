@@ -22,7 +22,7 @@ The teacher has **43 topics**. Each one is a page with its levels, a worked exam
 | 16 | [Times tables](topics/16-times-tables.md) | grade 2 – grade 5 | 8 |
 | 17 | [Multiplication set out](topics/17-long-multiplication.md) | grade 3 – grade 6 | 6 |
 | 18 | [Division](topics/18-division-facts.md) | grade 3 – grade 5 | 5 |
-| 19 | [Division set out](topics/19-short-division.md) | grade 3 – grade 6 | 5 |
+| 19 | [Division set out](topics/19-short-division.md) | grade 3 – grade 7 | 7 |
 | 20 | [Word problems](topics/20-word-problems.md) | grade 1 – grade 5 | 6 |
 | 21 | [Money and change](topics/21-money.md) | grade 1 – grade 5 | 6 |
 | 22 | [Telling the time](topics/22-clock-reading.md) | grade 1 – grade 3 | 5 |

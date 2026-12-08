@@ -503,6 +503,10 @@ def find(text: str, lang: str, engines: dict, phrases) -> Optional[Tuple[str, ob
             tries.append(("short_division", {"digits": _digits(a), "leading": "always" if first < b else "never",
                                              "rests": True},
                           [b, q], lambda p: p["digits"] == _digits(a)))
+        if 11 <= b <= 25 and 100 <= a <= 9999:               # a two-digit divisor: 864 : 12
+            first = int(str(a)[0])
+            tries.append(("short_division", {"digits": _digits(a), "leading": "always", "rests": True, "divisor": 2},
+                          [b, q], lambda p: p.get("divisor", 1) == 2 and p["digits"] == _digits(a)))
     elif op == "percent":
         step = _percent_step(a)
         if b % step == 0:

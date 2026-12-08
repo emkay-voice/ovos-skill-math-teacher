@@ -327,6 +327,8 @@ g6:
     practise: [probability/big_bags]
   - goal: volume_missing_side
     practise: [volume/missing_side]
+  - goal: dividing_by_two_digits
+    practise: [short_division/two_digit_divisor]
   - goal: times_three_by_two_digits
     practise: [long_multiplication/three_by_two_digits]
   - goal: angles_all
@@ -353,6 +355,8 @@ g7:
     practise: [ratios/all_ratios]
   - goal: volume_and_litres
     practise: [volume/litres]
+  - goal: dividing_by_two_digits_bigger
+    practise: [short_division/two_digit_divisor_four_digits]
 g8:
   - goal: equations_negatives
     practise: [linear_equations/two_step_negatives, linear_equations/both_sides]
