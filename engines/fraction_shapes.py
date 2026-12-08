@@ -8,13 +8,13 @@ line, all the parts under it.
 """
 from math import gcd
 
-from ovos_teacher_core.engine import BOTH, TEXT, Engine, Param, Problem, Step
+from ovos_teacher_core.engine import BOTH, TEXT, Engine, Param, Problem, Step, SCREEN
 
 
 class FractionShapes(Engine):
     id = "fraction_shapes"
     grade_from, grade_to = "g1", "g4"
-    voice_fit = BOTH
+    voice_fit = SCREEN
     params = [
         Param("dens", "list", default=[2, 4], choices=[2, 3, 4, 5, 6, 8, 10]),
         Param("unit_only", "bool", default=True),

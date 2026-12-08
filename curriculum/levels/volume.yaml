@@ -1,8 +1,10 @@
 - id: count_cubes
   grade: g4
+  screen: true
   params: {forms: [count], max: 4}
 - id: boxes
   grade: g5
+  screen: true
   params: {forms: [volume, count], max: 10}
 - id: missing_side
   grade: g6

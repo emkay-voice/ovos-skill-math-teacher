@@ -1,12 +1,16 @@
 - id: up_to_five
   grade: p3
+  screen: true
   params: {forms: [count], max: 5}
 - id: up_to_ten
   grade: p4
+  screen: true
   params: {forms: [count, one_more], max: 10}
 - id: one_more_one_less
   grade: k
+  screen: true
   params: {forms: [count, one_more, one_less], max: 10}
 - id: ten_frames
   grade: g1
+  screen: true
   params: {forms: [make_ten, count, one_less], max: 20}

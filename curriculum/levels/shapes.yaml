@@ -1,15 +1,20 @@
 - id: four_flat_shapes
   grade: k
+  screen: true
   params: {forms: [name_2d], shapes: [triangle, square, rectangle, circle]}
 - id: flat_shapes_and_sides
   grade: g1
+  screen: true
   params: {forms: [name_2d, sides], shapes: [triangle, square, rectangle, circle, pentagon, hexagon]}
 - id: sides_and_corners
   grade: g2
+  screen: true
   params: {forms: [sides, corners, name_2d], shapes: [triangle, square, rectangle, pentagon, hexagon, octagon, circle]}
 - id: solids
   grade: g2
+  screen: true
   params: {forms: [name_3d], shapes: [cube, cuboid, sphere, cylinder, cone, pyramid]}
 - id: faces_of_solids
   grade: g3
+  screen: true
   params: {forms: [name_3d, faces], shapes: [cube, cuboid, pyramid, prism, cylinder, cone, sphere]}

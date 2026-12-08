@@ -66,6 +66,8 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 
 ## What it teaches so far
 
+On a device without a screen ("Write on the screen" off in the control panel) the parts that need the picture – bar charts, reading a clock face, fractions of a shape, naming a shape, counting dots, the biggest slice of a pie, finishing half a figure – are left out, and the teacher says so once.
+
 | Topic | Levels | Grades |
 |---|---|---|
 | Counting | Dots to count up to 5, 10 and 20 – touch each one once – one more and one less, how many more make ten on a ten frame | pre-school – 1 |

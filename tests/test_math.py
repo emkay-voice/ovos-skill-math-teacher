@@ -492,3 +492,16 @@ def test_rates_and_surface_area():
     assert r.distance(60, 3).answer == 180 and r.time(150, 50).answer == 3
     assert r.per_one(36, 4).answer == 9 and r.for_many(7, 5).answer == 35
     assert Volume().build("surface", 2, 3, 4).answer == 52
+
+
+def test_without_a_screen_the_picture_topics_are_left_out():
+    from ovos_skill_math_teacher.engines import all_engines
+    from ovos_teacher_core import curriculum as cur
+    from os.path import dirname, join
+    import ovos_skill_math_teacher as pkg
+    engines = all_engines()
+    cur.load(join(dirname(pkg.__file__), "curriculum"), engines)
+    by_id = {e.id: e for e in engines}
+    assert not by_id["charts"].usable_levels(False) and not by_id["clock_reading"].usable_levels(False)
+    assert by_id["pie_charts"].usable_levels(False) and by_id["symmetry"].usable_levels(False)
+    assert len(by_id["times_tables"].usable_levels(False)) == len(by_id["times_tables"].levels)

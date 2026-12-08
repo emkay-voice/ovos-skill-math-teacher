@@ -8,7 +8,7 @@ we say the time: "kvart over tre", "halv fire", "ti minutter i fem".
 The answer can be said any way people say the time ("kvart over tre",
 "tre femten", "3.15"); it is heard by ``speech.clock_in``.
 """
-from ovos_teacher_core.engine import BOTH, TEXT, Engine, Param, Problem, Step
+from ovos_teacher_core.engine import BOTH, TEXT, Engine, Param, Problem, Step, SCREEN
 
 STEPS = {"whole_hours": 60, "half_hours": 30, "quarters": 15, "fives": 5, "any": 1}
 
@@ -16,7 +16,7 @@ STEPS = {"whole_hours": 60, "half_hours": 30, "quarters": 15, "fives": 5, "any":
 class ClockReading(Engine):
     id = "clock_reading"
     grade_from, grade_to = "g1", "g3"
-    voice_fit = BOTH
+    voice_fit = SCREEN
     params = [Param("minutes", "choice", default="whole_hours", choices=list(STEPS))]
 
     def make(self, params, rng):

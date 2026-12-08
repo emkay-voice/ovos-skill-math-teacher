@@ -6,7 +6,7 @@ one line on the chart counts: 1, 2, 5 or 10) and ``bars`` (how many bars).
 Strategy taught: go from the top of the bar straight across to the numbers
 at the side; check what one line counts before reading.
 """
-from ovos_teacher_core.engine import BOTH, CHOICE, NUMBER, Engine, Param, Problem, Step
+from ovos_teacher_core.engine import BOTH, CHOICE, NUMBER, Engine, Param, Problem, Step, SCREEN
 
 THEMES = {
     "fruit": ["apples", "bananas", "pears", "oranges", "plums"],
@@ -19,7 +19,7 @@ ITEMS = [item for items in THEMES.values() for item in items]
 class Charts(Engine):
     id = "charts"
     grade_from, grade_to = "g2", "g6"
-    voice_fit = BOTH
+    voice_fit = SCREEN
     params = [
         Param("forms", "list", default=["read"], choices=["read", "most", "least", "difference", "total"]),
         Param("scale", "int", default=1, min=1, max=10),

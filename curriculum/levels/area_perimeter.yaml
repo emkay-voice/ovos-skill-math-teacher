@@ -1,5 +1,6 @@
 - id: count_squares
   grade: g3
+  screen: true
   params: {forms: [grid], max: 6, units: [cm]}
 - id: perimeter
   grade: g3

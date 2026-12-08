@@ -1,8 +1,10 @@
 - id: biggest_slice
   grade: g3
+  screen: true
   params: {forms: [biggest]}
 - id: fraction_slices
   grade: g4
+  screen: true
   params: {forms: [fraction, biggest]}
 - id: percent_slices
   grade: g5
