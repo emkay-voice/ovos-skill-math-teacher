@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de matemàtiques",
+ "description": "Un professor de matemàtiques pacient, per veu, des de comptar fins a les equacions: t'ho ensenya, en fa un amb tu i després et deixa practicar.",
+ "examples": [
+  "Ensenya'm matemàtiques",
+  "Ensenya'm les taules de multiplicar",
+  "Dona'm 10 sumes",
+  "Ara li toca a la Sofie",
+  "Com vaig de matemàtiques?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}

@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de matemática",
+ "description": "Um professor de matemática paciente, por voz, de contar até equações: ele mostra como se faz, resolve uma junto com você e depois deixa você praticar.",
+ "examples": [
+  "Me ensina matemática",
+  "Me ensina a tabuada",
+  "Me dá 10 contas de mais",
+  "Agora é a vez da Sofia",
+  "Como eu estou indo em matemática?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}

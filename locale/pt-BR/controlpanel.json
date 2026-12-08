@@ -1,0 +1,8 @@
+{
+"math.title": "Professor de matemática",
+"math.intro": "Um professor de matemática paciente, de contar até equações. Diga \"me ensina matemática\" – ou fale um assunto: contas de mais, amigos do 10, conta armada, tabuada, equações. No meio do caminho, diga \"dica\", \"não sei\" ou \"parar\".",
+"math.numbers_as_words": "Falar os números por extenso",
+"math.numbers_as_words.hint": "A maioria das vozes lê melhor os números escritos por extenso. Desative se a sua voz lê bem os algarismos.",
+"math.replace_skills": "Substituir a calculadora e as skills de exercícios",
+"math.replace_skills.hint": "O professor responde sozinho \"quanto é 47 vezes 23?\" – e oferece mostrar como se faz –, por isso a calculadora do Emkay – e as skills de exercícios de matemática e geometria, que o professor já cobre – ficam desligadas enquanto o professor estiver instalado. Desative esta opção para tê-las de volta."
+}

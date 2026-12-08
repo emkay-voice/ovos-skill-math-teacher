@@ -1,0 +1,5 @@
+dá-me {count} (problemas|perguntas|contas|exercícios) (de|sobre|com) {topic}
+treino rápido (de|) {topic}
+faz-me perguntas (sobre|de) {topic}
+{count} contas rápidas de {topic}
+matemática rápida

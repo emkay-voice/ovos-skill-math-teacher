@@ -1,0 +1,9 @@
+ajuda'm amb (l'operació|aquesta operació|els deures|els deures de mates|els deures de matemàtiques|aquest problema) {problem}
+com (es fa|es calcula|es resol|faig|calculo|resolc) {problem}
+ajuda amb els deures (amb|per a|de) {problem}
+(explica'm|ensenya'm) com (es fa|es calcula|es resol) {problem}
+resol (l'equació|) {problem}
+arrodoneix {problem} a la (desena|centena|unitat de miler) més propera
+com (trobo|calculo) (la mitjana|la mediana|l'àrea|el perímetre) de {problem}
+simplifica la (raó|proporció) {problem}
+reparteix {problem} en la (raó|proporció) {other}

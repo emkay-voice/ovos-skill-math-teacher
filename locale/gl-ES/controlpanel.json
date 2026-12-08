@@ -1,0 +1,8 @@
+{
+"math.title": "Profesor de matemáticas",
+"math.intro": "Un profesor de matemáticas paciente, dende contar ata as ecuacións. Di \"ensíname matemáticas\", ou nomea un tema: sumas, parellas de números, sumas en columna, táboas de multiplicar, ecuacións. Polo camiño podes dicir \"pista\", \"non o sei\" ou \"para\".",
+"math.numbers_as_words": "Dicir os números con palabras",
+"math.numbers_as_words.hint": "A maioría das voces len mellor os números escritos con palabras. Desactívao se a túa voz le ben as cifras.",
+"math.replace_skills": "Substituír a calculadora e as habilidades de práctica",
+"math.replace_skills.hint": "O profesor responde el mesmo a \"canto é 47 por 23?\", e ofrécese a amosar como se fai, así que a calculadora de Emkay e as habilidades de práctica de matemáticas e xeometría, que o profesor xa cobre, desactívanse mentres o profesor estea instalado. Desactiva isto para recuperalas."
+}

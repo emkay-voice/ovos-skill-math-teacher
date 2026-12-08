@@ -1,0 +1,1 @@
+Un nombre primer només es pot dividir entre 1 i entre ell mateix, com el 2, el 3, el 5, el 7 i l'11. Per comprovar-ho, prova de dividir entre 2, 3, 5, 7…, però només fins que el divisor per ell mateix sigui més gran que el nombre.

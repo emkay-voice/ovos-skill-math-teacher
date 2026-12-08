@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mattelärare",
+ "description": "En tålmodig mattelärare som du pratar med, från att räkna till ekvationer: den visar hur man gör, räknar ett tal tillsammans med dig och låter dig sedan öva själv.",
+ "examples": [
+  "Lär mig matte",
+  "Lär mig multiplikationstabellen",
+  "Ge mig 10 uppgifter i plus",
+  "Nu är det Sofies tur",
+  "Hur går det för mig i matte?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}

@@ -1,0 +1,9 @@
+ayúdame con (la cuenta|esta cuenta|esta operación|mis deberes|los deberes de matemáticas|los deberes de mates) {problem}
+cómo (se calcula|se resuelve|se hace|calculo|resuelvo|hago) {problem}
+ayuda con los deberes (con|de|para) {problem}
+(explícame|enséñame) cómo (se calcula|se resuelve) {problem}
+resuelve (la ecuación|) {problem}
+redondea {problem} a la (decena|centena|unidad de millar) más cercana
+cómo calculo (la media|el promedio|la mediana|el área|el perímetro) de {problem}
+simplifica la razón {problem}
+reparte {problem} en la razón {other}

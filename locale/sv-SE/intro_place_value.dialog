@@ -1,0 +1,1 @@
+Ett tal består av siffror, och varje siffras plats säger vad den är värd. Läs platserna från höger: först entalen, sedan tiotalen, sedan hundratalen. Varje plats är värd tio gånger så mycket som platsen till höger.

@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Rekenleraar",
+ "description": "Een geduldige rekenleraar met een stem, van tellen tot vergelijkingen: hij laat het je zien, rekent er samen met jou één uit en laat je daarna zelf oefenen.",
+ "examples": [
+  "Leer me rekenen",
+  "Leer me de tafels",
+  "Geef me 10 plussommen",
+  "Nu is Sofie aan de beurt",
+  "Hoe gaat het met mijn rekenen?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}

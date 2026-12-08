@@ -1,0 +1,6 @@
+dammi {count} (esercizi|domande|operazioni|conti) (di|su|con) {topic}
+esercizio veloce (di|su|con|) {topic}
+fammi delle domande su {topic}
+interrogami su {topic}
+{count} veloci (di|su|con) {topic}
+matematica veloce

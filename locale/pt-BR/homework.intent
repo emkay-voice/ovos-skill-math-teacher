@@ -1,0 +1,10 @@
+(me|) ajuda (com|na|a fazer) (a conta|esta conta|essa conta|minha lição|minha lição de matemática|meu dever de casa|minha tarefa) {problem}
+como (eu|você|se) (calculo|calcula|resolvo|resolve|faço|faz) {problem}
+ajuda na lição (com|de|para) {problem}
+(me explica|me mostra|explica|mostra) como (calcular|resolver|fazer) {problem}
+resolve (a equação|) {problem}
+arredonda {problem} para a (dezena|centena|unidade de milhar) mais próxima
+como (eu|) (acho|calculo|encontro) a (média|mediana|área) de {problem}
+como (eu|) (acho|calculo|encontro) o perímetro de {problem}
+simplifica a razão {problem}
+divide {problem} na razão {other}

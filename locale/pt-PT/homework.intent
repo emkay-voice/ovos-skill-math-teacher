@@ -1,0 +1,9 @@
+ajuda-me com (a conta|esta conta|o meu tpc|os meus trabalhos de casa|o meu tpc de matemática) {problem}
+como (é que|) (eu|) (calculo|resolvo|faço|se calcula|se resolve|se faz) {problem}
+ajuda (com|para) o tpc {problem}
+(explica-me|mostra-me) como (calcular|resolver|fazer) {problem}
+resolve (a equação|) {problem}
+arredonda {problem} à (dezena|centena|unidade de milhar) mais próxima
+como (é que|) (eu|) (calculo|descubro) (a média|a mediana|a área|o perímetro) de {problem}
+simplifica a razão {problem}
+(divide|reparte) {problem} na razão {other}

@@ -17,7 +17,7 @@ from ovos_skill_math_teacher.speech import MathSpeech, parse_answer
 
 ROOT = dirname(dirname(__file__))
 LOCALE, CURRICULUM = join(ROOT, "locale"), join(ROOT, "curriculum")
-LANGS = ["en-US", "da-DK", "de-DE"]
+LANGS = ["en-US", "da-DK", "de-DE", "ca-ES", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
 
 
 def engines():
@@ -88,7 +88,7 @@ def said_answer(lang):
         if isinstance(a, list):
             return ", ".join(str(n) for n in a)
         if lesson.last_problem.question == "ratio_simplify":       # "2 til 3"
-            return a.replace(":", " til " if lang.startswith("da") else " to ")
+            return a.replace(":", " til " if lang[:2] in ("da", "nb") else " to ")
         if isinstance(a, str) and ":" in a:          # a time, said in words: "kvart over tre"
             return speech(lang).clock_words(a)
         if isinstance(a, str) and "/" in a:          # a fraction, said in words: "tre fjerdedele"
@@ -347,6 +347,22 @@ def test_the_time_is_said_and_heard_the_way_people_say_it(lang, time, words):
     from ovos_skill_math_teacher.speech import clock_in
     assert speech(lang).clock_words(time) == words
     assert clock_in(words, lang) == time
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_every_language_hears_the_time_it_says(lang):
+    from ovos_skill_math_teacher.speech import clock_in
+    for time in (f"{h}:{m:02d}" for h in range(1, 13) for m in range(60)):
+        assert clock_in(speech(lang).clock_words(time), lang) == time
+
+
+@pytest.mark.parametrize("lang, time, words", [
+    ("es-ES", "1:15", "la una y cuarto"), ("es-ES", "3:15", "las tres y cuarto"),
+    ("fr-FR", "1:30", "une heure et demie"), ("it-IT", "12:45", "l'una meno un quarto"),
+    ("de-DE", "1:00", "ein Uhr"), ("pt-BR", "12:50", "dez para a uma"),
+])
+def test_one_o_clock_is_said_its_own_way(lang, time, words):
+    assert speech(lang).clock_words(time) == words
 
 
 def test_reading_the_clock_draws_one_big_face(tmp_path):

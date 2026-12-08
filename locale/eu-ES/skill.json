@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Matematika irakaslea",
+ "description": "Ahotsez lan egiten duen matematika irakasle pazientea, zenbatzetik ekuazioetara: erakutsi egiten dizu, adibide bat zurekin batera egiten du, eta gero praktikatzen uzten dizu.",
+ "examples": [
+  "Irakatsi matematika",
+  "Irakatsi biderketa-taulak",
+  "Eman 10 batuketa-ariketa",
+  "Aneren txanda da",
+  "Nola noa matematikan?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}

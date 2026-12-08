@@ -138,7 +138,23 @@ that way).
 
 ## Languages
 
-English and Danish written by hand. German **machine translated**, and only loosely read through – corrections from native speakers are very welcome. The other Emkay languages follow the same way. Each language also has its own way of reading a time out loud ("halb vier", "kvart over tre") in `speech.py`.
+The teacher speaks all 14 Emkay languages: English, Danish, German, Swedish,
+Norwegian, Dutch, French, Spanish, Catalan, Galician, Basque, Italian and
+Portuguese (Portugal and Brazil).
+
+English and Danish are written by hand. All the others are **machine
+translated** and only loosely read through – corrections from native speakers
+are very welcome, as issues or pull requests. Things I know could be better:
+
+- Basque: the hour endings ("hirurak eta laurden") – the clock says "hiru eta laurden".
+- Basque: unit fractions without their own line (1/7, 1/9 …) come out as "bat zazpiren".
+- French: digital times are read "trois quinze", not "trois heures quinze".
+
+Each language has its own way of saying and hearing a time ("halb vier",
+"kvart over tre", "la una y cuarto", "tres quarts de cinc") in `speech.py`,
+and one o'clock can have its own line (`clock_say_*_one`, `clock_whole_one`)
+where the language says it differently – as can any hour (`clock_hour_2` is
+"duas" in Portuguese).
 
 ## Thanks
 

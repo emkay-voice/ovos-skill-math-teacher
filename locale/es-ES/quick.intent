@@ -1,0 +1,5 @@
+dame {count} (problemas|preguntas|cuentas|ejercicios) (de|sobre|con) {topic}
+práctica rápida de {topic}
+pregúntame (sobre|de) {topic}
+{count} rápidas de {topic}
+(mates|matemáticas) rápidas

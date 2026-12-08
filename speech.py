@@ -93,8 +93,13 @@ class MathSpeech:
     def clock(self, text: str) -> str:
         """14:35 -> "fjorten femogtredive", 9:00 -> "ni", 9:05 -> "ni nul fem"."""
         h, m = (int(x) for x in text.split(":"))
-        if not m:
-            return self.number(h) + self.line("clock_whole")   # dialog "{h} o'clock"; "{h}" in Danish
+        if not m:   # dialog "{h} o'clock"; "{h}" in Danish
+            if h == 1:          # "ein Uhr", "une heure": a language may say one o'clock its own way
+                try:
+                    return self.line("clock_whole_one", {"h": self.number(h)})
+                except KeyError:
+                    pass
+            return self.line("clock_whole", {"h": self.number(h)})
         zero = self.line("clock_zero") + " " if m < 10 else ""
         return f"{self.number(h)} {zero}{self.number(m)}"
 
@@ -103,19 +108,40 @@ class MathSpeech:
         fire" – the way the time is said (``clock_say_*`` dialogs)."""
         h, m = (int(x) for x in text.split(":"))
         nxt = h % 12 + 1
-        name = lambda n: self.line("clock_one") if n == 1 else self.number(n)   # Danish "halv et"
+        def name(n):    # Danish "halv et"; Portuguese "duas", not "dois", as hours are feminine
+            if n == 1:
+                return self.line("clock_one")
+            try:
+                return self.line(f"clock_hour_{n}")
+            except KeyError:
+                return self.number(n)
+        half = nxt if self.line("clock_half_counts_next").strip() == "1" else h
         if m == 0:
-            key, data = "clock_say_whole", {"h": name(h)}
+            key, data, said = "clock_say_whole", {"h": name(h)}, {"h": h}
         elif m == 30:      # "half past three" – but Danish says "halv fire": the next hour
-            half = nxt if self.line("clock_half_counts_next").strip() == "1" else h
-            key, data = "clock_say_30", {"h": name(half)}
+            key, data, said = "clock_say_30", {"h": name(half)}, {"h": half}
         elif m in (15, 45):
             key, data = f"clock_say_{m}", {"h": name(h), "next": name(nxt)}
+            said = {"h": h, "next": nxt}
         elif m < 30:
             key, data = "clock_say_past", {"m": name(m), "h": name(h), "next": name(nxt)}
+            said = {"h": h, "next": nxt}
         else:
             key, data = "clock_say_to", {"to": name(60 - m), "h": name(h), "next": name(nxt)}
-        return self.line(key, data)
+            said = {"h": h, "next": nxt}
+        # "la una y cuarto", not "las una": a language may say one o'clock its own
+        # way. Which hour the sentence says is whichever field it uses, so mark
+        # the hours, look, and fill them in after.
+        marks = {f: f"\x01{f}\x01" for f in said}
+        text = self.line(key, {**data, **marks})
+        if any(said[f] % 12 == 1 and marks[f] in text for f in said):
+            try:
+                return self.line(key + "_one", data)
+            except KeyError:
+                pass
+        for f, mark in marks.items():
+            text = text.replace(mark, data[f])
+        return text
 
     def expression(self, tokens) -> str:
         return " ".join(self.number(t) if isinstance(t, (int, float)) else
@@ -256,7 +282,8 @@ def numbers_in(utterance: str, lang: str) -> list:
     return [n for n in found if n is not None]
 
 
-DECIMAL_SAID = re.compile(r"(\d+) (?:komma|point|comma|punkt) ((?:\d+ ?)+)")
+DECIMAL_WORDS = "komma|point|comma|punkt|coma|koma|virgola|virgule|vírgula|virgula"
+DECIMAL_SAID = re.compile(rf"(\d+) (?:{DECIMAL_WORDS}) ((?:\d+ ?)+)")
 
 
 def decimals_in(utterance: str, lang: str) -> str:
@@ -293,7 +320,7 @@ def parse_answer(utterance: str, problem, lang: str, phrases):
                 if re.search(rf"\b{re.escape(phrase.lower())}\b", text) and len(phrase) > best_len:
                     best, best_len = choice, len(phrase)
         return best
-    if re.search(r"\b(komma|point|comma|punkt)\b", (utterance or "").lower()):
+    if re.search(rf"\b({DECIMAL_WORDS})\b", (utterance or "").lower()):
         return default_parse(decimals_in(utterance, lang), problem, lang)
     return default_parse(utterance, problem, lang)
 
@@ -331,21 +358,172 @@ CLOCK_RULES = {
         (r"(\d+) o ?clock", lambda g: (g[0], 0)),
         (r"(\d+) oh (\d)", lambda g: (g[0], g[1])),
     ],
+    "ca": [
+        (r"(\d+) quarts? i (\d+) (?:minuts? )?de (\d+)", lambda g: (g[2] - 1, g[0] * 15 + g[1])),
+        (r"(\d+) quarts? menys (\d+) (?:minuts? )?de (\d+)", lambda g: (g[2] - 1, g[0] * 15 - g[1])),
+        (r"un quart i (\d+) (?:minuts? )?de (\d+)", lambda g: (g[1] - 1, 15 + g[0])),
+        (r"un quart menys (\d+) (?:minuts? )?de (\d+)", lambda g: (g[1] - 1, 15 - g[0])),
+        (r"(\d+) quarts? i (\d+) (?:minuts? )?duna", lambda g: (12, g[0] * 15 + g[1])),
+        (r"(\d+) quarts? menys (\d+) (?:minuts? )?duna", lambda g: (12, g[0] * 15 - g[1])),
+        (r"(\d+) quarts? i (\d+) (?:minuts? )?donze", lambda g: (10, g[0] * 15 + g[1])),
+        (r"(\d+) quarts? menys (\d+) (?:minuts? )?donze", lambda g: (10, g[0] * 15 - g[1])),
+        (r"(\d+) quarts? de (\d+)", lambda g: (g[1] - 1, g[0] * 15)),
+        (r"un quart de (\d+)", lambda g: (g[0] - 1, 15)),
+        (r"(\d+) quarts? duna", lambda g: (12, g[0] * 15)),
+        (r"(\d+) quarts? donze", lambda g: (10, g[0] * 15)),
+        (r"un quart duna", lambda g: (12, 15)),
+        (r"un quart donze", lambda g: (10, 15)),
+        (r"(\d+) i quart", lambda g: (g[0], 15)),
+        (r"(\d+) i mitja", lambda g: (g[0], 30)),
+        (r"(\d+) menys quart", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) menys (\d+)", lambda g: (g[0] - 1, 60 - g[1])),
+        (r"(\d+) i (\d+)", lambda g: (g[0], g[1])),
+        (r"(\d+) en punt", lambda g: (g[0], 0)),
+        (r"una en punt", lambda g: (1, 0)),
+    ],
+    "es": [
+        (r"(\d+) y cuarto", lambda g: (g[0], 15)),
+        (r"(\d+) menos cuarto", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) y media", lambda g: (g[0], 30)),
+        (r"(\d+) menos (\d+)(?: minutos?)?", lambda g: (g[0] - 1, 60 - g[1])),
+        (r"(\d+) y (\d+)(?: minutos?)?", lambda g: (g[0], g[1])),
+        (r"(\d+) en punto", lambda g: (g[0], 0)),
+    ],
+    "eu": [
+        (r"(?:ordu )?(\d+)\w* eta laurden", lambda g: (g[0], 15)),
+        (r"(?:ordu )?(\d+)\w* laurden gutxi", lambda g: (g[0] - 1, 45)),
+        (r"(?:ordu )?(\d+)\w* eta erdi\w*", lambda g: (g[0], 30)),
+        (r"(?:ordu )?(\d+)\w* (\d+) (?:minutu )?gutxi", lambda g: (g[0] - 1, 60 - g[1])),
+        (r"(?:ordu )?(\d+)\w* eta (\d+)", lambda g: (g[0], g[1])),
+        (r"(?:ordu )?(\d+)\w* puntuan", lambda g: (g[0], 0)),
+        (r"(?:ordu )?(\d+)\w* (?:dira|da)\b", lambda g: (g[0], 0)),
+        (r"^(?:ordu )?(\d+)\w*$", lambda g: (g[0], 0)),
+    ],
+    "fr": [
+        (r"midi et quart", lambda g: (12, 15)),
+        (r"midi et demie?", lambda g: (12, 30)),
+        (r"midi moins (?:le )?quart", lambda g: (11, 45)),
+        (r"minuit et quart", lambda g: (12, 15)),
+        (r"minuit et demie?", lambda g: (12, 30)),
+        (r"minuit moins (?:le )?quart", lambda g: (11, 45)),
+        (r"(\d+) heures? et quart", lambda g: (g[0], 15)),
+        (r"(\d+) heures? et demie?", lambda g: (g[0], 30)),
+        (r"(\d+) heures? moins (?:le )?quart", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) heures? moins (\d+)", lambda g: (g[0] - 1, 60 - g[1])),
+        (r"(\d+) heures? 0 (\d)", lambda g: (g[0], g[1])),
+        (r"(\d+) heures? (\d+)", lambda g: (g[0], g[1])),
+        (r"(\d+) et quart", lambda g: (g[0], 15)),
+        (r"(\d+) et demie?", lambda g: (g[0], 30)),
+        (r"(\d+) moins (?:le )?quart", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) heures?", lambda g: (g[0], 0)),
+        (r"midi", lambda g: (12, 0)),
+        (r"minuit", lambda g: (12, 0)),
+    ],
+    "gl": [
+        (r"(?:(?:as|a) )?(\d+) e cuarto", lambda g: (g[0], 15)),
+        (r"(?:(?:as|a) )?(\d+) menos cuarto", lambda g: (g[0] - 1, 45)),
+        (r"(?:(?:as|a) )?(\d+) e media", lambda g: (g[0], 30)),
+        (r"(?:(?:as|a) )?(\d+) menos (\d+)(?: minutos?)?", lambda g: (g[0] - 1, 60 - g[1])),
+        (r"(?:(?:as|a) )?(\d+) e (\d+)(?: minutos?)?", lambda g: (g[0], g[1])),
+        (r"(?:(?:as|a) )?(\d+) (?:horas? )?en punto", lambda g: (g[0], 0)),
+        (r"(?:as|a) (\d+)", lambda g: (g[0], 0)),
+    ],
+    "it": [
+        (r"(\d+) e tre quarti", lambda g: (g[0], 45)),
+        (r"(\d+) meno (?:un|1) quarto", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) e (?:un|1) quarto", lambda g: (g[0], 15)),
+        (r"(\d+) e (?:mezza|mezzo)", lambda g: (g[0], 30)),
+        (r"(\d+) meno (\d+)(?: minuti?)?", lambda g: (g[0] - 1, 60 - g[1])),
+        (r"(\d+) e (\d+)(?: minuti?)?", lambda g: (g[0], g[1])),
+        (r"(\d+) in punto", lambda g: (g[0], 0)),
+        (r"(?:le ore|ore) (\d+)", lambda g: (g[0], 0)),
+    ],
+    "nb": [
+        (r"kvart over (\d+)", lambda g: (g[0], 15)),
+        (r"kvart på (\d+)", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) (?:minutt(?:er)? )?på halv (\d+)", lambda g: (g[1] - 1, 30 - g[0])),
+        (r"(\d+) (?:minutt(?:er)? )?over halv (\d+)", lambda g: (g[1] - 1, 30 + g[0])),
+        (r"halv (\d+)", lambda g: (g[0] - 1, 30)),
+        (r"(\d+) (?:minutt(?:er)? )?over (\d+)", lambda g: (g[1], g[0])),
+        (r"(\d+) (?:minutt(?:er)? )?på (\d+)", lambda g: (g[1] - 1, 60 - g[0])),
+        (r"(?:klokka|klokken|kl\.?) (?:er )?(\d+)[ .:](\d+)", lambda g: (g[0], g[1])),
+        (r"(?:klokka|klokken|kl\.?) (?:er )?(\d+)", lambda g: (g[0], 0)),
+    ],
+    "nl": [
+        (r"kwart over (\d+)", lambda g: (g[0], 15)),
+        (r"kwart voor (\d+)", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) (?:minuten? )?voor half (\d+)", lambda g: (g[1] - 1, 30 - g[0])),
+        (r"(\d+) (?:minuten? )?over half (\d+)", lambda g: (g[1] - 1, 30 + g[0])),
+        (r"half (\d+)", lambda g: (g[0] - 1, 30)),
+        (r"(\d+) (?:minuten? )?over (\d+)", lambda g: (g[1], g[0])),
+        (r"(\d+) (?:minuten? )?voor (\d+)", lambda g: (g[1] - 1, 60 - g[0])),
+        (r"(\d+) uur (\d+)", lambda g: (g[0], g[1])),
+        (r"(\d+) uur", lambda g: (g[0], 0)),
+    ],
+    "pt-br": [
+        (r"(\d+) e quinze", lambda g: (g[0], 15)),
+        (r"(\d+) e meia", lambda g: (g[0], 30)),
+        (r"(?:um )?quarto para as (\d+)", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) (?:minutos? )?para as (\d+)", lambda g: (g[1] - 1, 60 - g[0])),
+        (r"(\d+) (?:minutos? )?para a (\d+)", lambda g: (g[1] - 1, 60 - g[0])),
+        (r"(\d+) (?:horas? )?e (\d+)(?: minutos?)?", lambda g: (g[0], g[1])),
+        (r"(\d+) em ponto", lambda g: (g[0], 0)),
+        (r"(\d+) horas?", lambda g: (g[0], 0)),
+        (r"meio dia e meia", lambda g: (12, 30)),
+        (r"meio dia", lambda g: (12, 0)),
+    ],
+    "pt-pt": [
+        (r"meio[- ]dia e meia", lambda g: (12, 30)),
+        (r"meio[- ]dia", lambda g: (12, 0)),
+        (r"meia[- ]noite", lambda g: (12, 0)),
+        (r"(?:um|1) quarto para (?:as |a )?(\d+)", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) (?:horas? )?menos (?:um|1) quarto", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) (?:horas? )?e (?:um|1) quarto", lambda g: (g[0], 15)),
+        (r"(\d+) (?:horas? )?e meia", lambda g: (g[0], 30)),
+        (r"(\d+) (?:minutos? )?para (?:as |a )?(\d+)", lambda g: (g[1] - 1, 60 - g[0])),
+        (r"(\d+) (?:horas? )?menos (\d+)", lambda g: (g[0] - 1, 60 - g[1])),
+        (r"(\d+) (?:horas? )?e (\d+)", lambda g: (g[0], g[1])),
+        (r"(\d+) (?:horas? )?em ponto", lambda g: (g[0], 0)),
+        (r"(\d+) horas?", lambda g: (g[0], 0)),
+    ],
+    "sv": [
+        (r"kvart över (\d+)", lambda g: (g[0], 15)),
+        (r"kvart i (\d+)", lambda g: (g[0] - 1, 45)),
+        (r"(\d+) (?:minut(?:er)? )?i halv (\d+)", lambda g: (g[1] - 1, 30 - g[0])),
+        (r"(\d+) (?:minut(?:er)? )?över halv (\d+)", lambda g: (g[1] - 1, 30 + g[0])),
+        (r"halv (\d+)", lambda g: (g[0] - 1, 30)),
+        (r"(\d+) (?:minut(?:er)? )?över (\d+)", lambda g: (g[1], g[0])),
+        (r"(\d+) (?:minut(?:er)? )?i (\d+)", lambda g: (g[1] - 1, 60 - g[0])),
+        (r"klockan (?:är )?(\d+) (\d+)", lambda g: (g[0], g[1])),
+        (r"klockan (?:är )?(\d+)", lambda g: (g[0], 0)),
+        (r"(\d+) prick", lambda g: (g[0], 0)),
+    ],
 }
 
 
 def _as_digits(text: str, lang: str) -> str:
     """Every number word as digits: "kvart over tre" -> "kvart over 3"."""
     from ovos_teacher_core.skill import default_parse
-    words = []
-    for word in re.findall(r"[\w']+|[.:/]", text.lower().replace("'", "")):
+    def as_digit(word):
         n = None if word.isdigit() or word in ".:/" else default_parse(word, None, lang)
-        words.append(str(int(n)) if isinstance(n, (int, float)) and float(n).is_integer() and n >= 0 else word)
-    merged = []                                    # English "twenty four" -> 24
+        return str(int(n)) if isinstance(n, (int, float)) and float(n).is_integer() and n >= 0 else None
+    words = []
+    for word in re.findall(r"[\w'-]+|[.:/]", text.lower().replace("'", "")):
+        whole = as_digit(word.strip("-")) if "-" in word else None   # French "dix-sept" is 17, not 10 7
+        if whole is not None:
+            words.append(whole)
+            continue
+        words += [as_digit(w) or w for w in word.split("-") if w]
+    merged = []        # English "twenty four", Catalan "vint-i-cinc", Portuguese "vinte e cinco" -> 24, 25
     for w in words:
-        if (w.isdigit() and merged and merged[-1].isdigit() and int(merged[-1]) in range(20, 100, 10)
-                and 0 < int(w) < 10):
+        tens = lambda t: t.isdigit() and int(t) in range(20, 100, 10)
+        if lang.lower().startswith("fr") and w.isdigit() and 6 < int(w) < 10 and merged and merged[-1] == "10":  # "dix sept"
+            merged[-1] = str(10 + int(w))
+        elif w.isdigit() and 0 < int(w) < 10 and merged and tens(merged[-1]):
             merged[-1] = str(int(merged[-1]) + int(w))
+        elif (w.isdigit() and 0 < int(w) < 10 and len(merged) > 1 and merged[-1] in ("i", "e", "y", "et")
+                and tens(merged[-2])):
+            merged[-2:] = [str(int(merged[-2]) + int(w))]
         else:
             merged.append(w)
     return " ".join(merged).replace(" . ", ".").replace(" : ", ":")
@@ -355,11 +533,15 @@ def clock_in(utterance: str, lang: str) -> Optional[str]:
     """The time said, as "h:mm" on a 12-hour clock: "kvart over tre",
     "halv fire" (3.30), "ti minutter i fem", "tre femten", "3.15",
     "quarter to five", "seven o'clock". None if no time was said."""
-    text = _as_digits(utterance or "", lang)
+    said = utterance or ""
+    if lang.lower().startswith("it"):     # "l'una" is "la una", not "luna"
+        said = re.sub(r"\bl'", "la ", said, flags=re.I)
+    text = _as_digits(said, lang)
     m = re.search(r"(\d{1,2})[.:](\d{2})", text)
     found = (int(m.group(1)), int(m.group(2))) if m else None
     if not found:
-        for pattern, make in CLOCK_RULES.get(lang.split("-")[0].lower(), []):
+        rules = CLOCK_RULES.get(lang.lower()) or CLOCK_RULES.get(lang.split("-")[0].lower(), [])
+        for pattern, make in rules:      # pt-PT and pt-BR say the time each their way
             m = re.search(rf"\b{pattern}\b", text)
             if m:
                 found = make([int(x) for x in m.groups()])

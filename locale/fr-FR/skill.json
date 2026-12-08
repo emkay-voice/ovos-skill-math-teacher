@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professeur de maths",
+ "description": "Un professeur de maths patient, à la voix, du comptage aux équations : il te montre comment faire, en fait un avec toi, puis te laisse t'entraîner.",
+ "examples": [
+  "Apprends-moi les maths",
+  "Apprends-moi les tables de multiplication",
+  "Donne-moi 10 calculs avec plus",
+  "C'est au tour de Sofie",
+  "Où j'en suis en maths ?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}

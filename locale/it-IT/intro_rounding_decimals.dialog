@@ -1,0 +1,1 @@
+Per arrotondare un numero decimale, trova l'ultima cifra che tieni e guarda quella subito dopo: da 5 in su si arrotonda per eccesso, sotto il 5 la lasci com'è.

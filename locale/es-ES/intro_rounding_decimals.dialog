@@ -1,0 +1,1 @@
+Para redondear un número decimal, busca la última cifra que te quedas y mira la que va justo detrás: si es 5 o más, redondeas hacia arriba; si es menos, se queda como está.

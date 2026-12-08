@@ -1,0 +1,25 @@
+{
+ "skill_id": "ovos-skill-math-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
+ "package_name": "ovos-skill-math-teacher",
+ "pip_spec": "ovos-skill-math-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Insegnante di matematica",
+ "description": "Un'insegnante di matematica paziente, a voce, dal contare alle equazioni: ti mostra come si fa, fa un esercizio insieme a te, e poi ti lascia esercitare.",
+ "examples": [
+  "Insegnami la matematica",
+  "Insegnami le tabelline",
+  "Dammi 10 esercizi con il più",
+  "Tocca a Sofia",
+  "Come sto andando in matematica?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "math",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png"
+}

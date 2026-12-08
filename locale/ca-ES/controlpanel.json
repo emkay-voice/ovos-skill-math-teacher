@@ -1,0 +1,8 @@
+{
+"math.title": "Professor de matemàtiques",
+"math.intro": "Un professor de matemàtiques pacient, des de comptar fins a les equacions. Digues «ensenya'm matemàtiques», o digues un tema: sumes, parelles de nombres, la suma en columna, les taules de multiplicar, les equacions. Pel camí pots dir «pista», «no ho sé» o «para».",
+"math.numbers_as_words": "Diu els nombres en paraules",
+"math.numbers_as_words.hint": "La majoria de veus llegeixen millor els nombres escrits en paraules. Desactiva-ho si la teva veu llegeix bé les xifres.",
+"math.replace_skills": "Substitueix la calculadora i les habilitats de pràctica",
+"math.replace_skills.hint": "El professor respon ell mateix «quant fa 47 per 23?», i s'ofereix a ensenyar com es fa; per això la calculadora de l'Emkay, i les habilitats de pràctica de matemàtiques i de geometria, que el professor ja cobreix, es desactiven mentre el professor està instal·lat. Desactiva aquesta opció per recuperar-les."
+}

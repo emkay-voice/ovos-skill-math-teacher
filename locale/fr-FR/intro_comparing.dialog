@@ -1,0 +1,1 @@
+Pour savoir quel nombre est le plus grand, compte d'abord les chiffres – plus de chiffres, c'est plus grand. Le même nombre de chiffres ? Alors compare en partant de la gauche, rang par rang.
