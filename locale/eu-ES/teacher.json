@@ -1,0 +1,6422 @@
+{
+ "a_shape_circle": [
+  "zirkulu bat"
+ ],
+ "a_shape_cone": [
+  "kono bat"
+ ],
+ "a_shape_cube": [
+  "kubo bat"
+ ],
+ "a_shape_cuboid": [
+  "ortoedro bat"
+ ],
+ "a_shape_cylinder": [
+  "zilindro bat"
+ ],
+ "a_shape_hexagon": [
+  "hexagono bat"
+ ],
+ "a_shape_octagon": [
+  "oktogono bat"
+ ],
+ "a_shape_pentagon": [
+  "pentagono bat"
+ ],
+ "a_shape_prism": [
+  "prisma triangeluar bat"
+ ],
+ "a_shape_pyramid": [
+  "piramide bat"
+ ],
+ "a_shape_rectangle": [
+  "laukizuzen bat"
+ ],
+ "a_shape_sphere": [
+  "esfera bat"
+ ],
+ "a_shape_square": [
+  "karratu bat"
+ ],
+ "a_shape_triangle": [
+  "triangelu bat"
+ ],
+ "activity_count_things": [
+  "Zenbatu gauzak etxean elkarrekin: tiradera barruko koilarak, sarrerako zapatak, igotzean eskailera-mailak."
+ ],
+ "activity_explain_steps": [
+  "Eskatu zure haurrari ekuazio baten urrats bakoitza ozen azaltzeko – zergatik urrats hori, eta zer egiten duen."
+ ],
+ "activity_more_fewer": [
+  "Jarri gauzen bi pila – zeinek ditu gehiago, zeinek gutxiago, eta zenbat gehiago?"
+ ],
+ "activity_shop": [
+  "Jolastu dendetara benetako txanponekin: utzi zure haurrari ordaintzen eta kanbioa ematen."
+ ],
+ "answer_angle_name": [
+  "{a} graduko angelua {kind} da."
+ ],
+ "answer_angle_point": [
+  "Falta den angelua {answer} gradukoa da."
+ ],
+ "answer_angle_right": [
+  "Falta den angelua {answer} gradukoa da."
+ ],
+ "answer_angle_straight": [
+  "Falta den angelua {answer} gradukoa da."
+ ],
+ "answer_angle_triangle": [
+  "Falta den angelua {answer} gradukoa da."
+ ],
+ "answer_arr_count": [
+  "{Answer} puntu."
+ ],
+ "answer_arr_rows": [
+  "{Answer} errenkada."
+ ],
+ "answer_arr_turn": [
+  "Oraindik ere {answer}."
+ ],
+ "answer_cal_days_in_month": [
+  "{Month}: {answer} egun."
+ ],
+ "answer_cal_month_after": [
+  "{Answer}."
+ ],
+ "answer_cal_months_after": [
+  "{Answer}."
+ ],
+ "answer_cal_weekday_after": [
+  "{Answer} da."
+ ],
+ "answer_chart_least": [
+  "Haur gutxienek aukeratu zutena: {item}."
+ ],
+ "answer_chart_most": [
+  "Haur gehienek aukeratu zutena: {item}."
+ ],
+ "answer_clock_reading": [
+  "{time} dira."
+ ],
+ "answer_cnt_count": [
+  "{Answer} daude."
+ ],
+ "answer_cnt_make_ten": [
+  "{Answer} gehiago."
+ ],
+ "answer_cnt_one_less": [
+  "{Answer}."
+ ],
+ "answer_cnt_one_more": [
+  "{Answer}."
+ ],
+ "answer_dec_to_pct": [
+  "{Dec} = ehuneko {answer}."
+ ],
+ "answer_division": [
+  "{A} zati {b} berdin {answer}."
+ ],
+ "answer_equation": [
+  "x berdin {answer}.",
+  "Beraz, x berdin {answer}."
+ ],
+ "answer_frac_to_pct": [
+  "{Frac} = ehuneko {answer}."
+ ],
+ "answer_fraction_compare": [
+  "Handiena hau da: {big}."
+ ],
+ "answer_fraction_shape": [
+  "Koloreztatuta dagoena: {frac}."
+ ],
+ "answer_odd_even": [
+  "{N} {kind} da."
+ ],
+ "answer_pct_to_frac": [
+  "Ehuneko {pct} = {answer}."
+ ],
+ "answer_pie_biggest": [
+  "{Item}."
+ ],
+ "answer_pie_fraction": [
+  "{Answer} haurrek aukeratu zuten hau: {item}."
+ ],
+ "answer_pie_missing": [
+  "{Item}: ehuneko {answer}."
+ ],
+ "answer_pie_percent": [
+  "{Answer} haurrek aukeratu zuten hau: {item}."
+ ],
+ "answer_power_signed": [
+  "{Answer}."
+ ],
+ "answer_power_signed_bracket": [
+  "{Answer}."
+ ],
+ "answer_prime_no": [
+  "Ez – {n} ez da zenbaki lehena."
+ ],
+ "answer_prime_yes": [
+  "Bai – {n} zenbaki lehena da."
+ ],
+ "answer_probability_bag": [
+  "Probabilitatea {answer} da."
+ ],
+ "answer_probability_dice": [
+  "Probabilitatea {answer} da."
+ ],
+ "answer_rate_distance": [
+  "{Answer} kilometro."
+ ],
+ "answer_rate_for_many": [
+  "Guztira {answer} balio dute."
+ ],
+ "answer_rate_per_one": [
+  "Batek {answer} balio du."
+ ],
+ "answer_rate_time": [
+  "{Answer} ordu."
+ ],
+ "answer_ratio_scale": [
+  "{Answer} {thing}, {m} pertsonarentzat."
+ ],
+ "answer_ratio_share": [
+  "Emmari {answer} dagozkio, eta Noahri {other}."
+ ],
+ "answer_ratio_simplify": [
+  "{A}:{b} eta {sa}:{sb} gauza bera dira."
+ ],
+ "answer_root_cbrt": [
+  "{Value} zenbakiaren erro kubikoa {answer} da."
+ ],
+ "answer_root_sqrt": [
+  "{Value} zenbakiaren erro karratua {answer} da."
+ ],
+ "answer_round_decimal_hundredth": [
+  "{X} biribilduta: {answer}."
+ ],
+ "answer_round_decimal_tenth": [
+  "{X} biribilduta: {answer}."
+ ],
+ "answer_round_decimal_whole": [
+  "{X} biribilduta: {answer}."
+ ],
+ "answer_sc_back": [
+  "{Answer} zentimetro mapan."
+ ],
+ "answer_sc_enlarge": [
+  "{Answer} milimetro."
+ ],
+ "answer_sc_map": [
+  "{Answer} {unit}."
+ ],
+ "answer_sc_model": [
+  "{Answer} zentimetro."
+ ],
+ "answer_shape_name": [
+  "{A_shape} da."
+ ],
+ "answer_solid_name": [
+  "{A_shape} da."
+ ],
+ "answer_sym_complete": [
+  "{Answer} lauki gehiago."
+ ],
+ "answer_sym_lines": [
+  "Irudi hau {a_shape} da, eta {answer} simetria-ardatz ditu."
+ ],
+ "answer_sym_mirror": [
+  "Ispilu-irudia hemen dago: {answer}."
+ ],
+ "answer_venn_both": [
+  "{Answer} haurri biak gustatzen zaizkie."
+ ],
+ "answer_venn_neither": [
+  "{Answer} haurri bat ere ez zaie gustatzen."
+ ],
+ "answer_venn_only": [
+  "{Answer} haurri hau bakarrik gustatzen zaie: {item}."
+ ],
+ "answer_venn_ring": [
+  "{Answer} haurri hau gustatzen zaie: {item}."
+ ],
+ "answer_volume_box": [
+  "Bolumena {answer} zentimetro kubiko da."
+ ],
+ "answer_volume_count": [
+  "{Answer} kubo txiki."
+ ],
+ "answer_volume_litres": [
+  "{Answer} litro sartzen dira."
+ ],
+ "answer_volume_missing": [
+  "{Answer} cm-ko altuera du."
+ ],
+ "answer_volume_surface": [
+  "{Answer} zentimetro karratu."
+ ],
+ "answer_what_percent": [
+  "{Part} = {whole} zenbakiaren ehuneko {answer}."
+ ],
+ "answer_word_problem_homework": [
+  "Erantzuna {answer} da. Egiaztatu istorioarekin bat datorrela!"
+ ],
+ "ask_add_ones": [
+  "Hasi batekoekin: zenbat da {big_ones} gehi {small}?"
+ ],
+ "ask_add_ones_ab": [
+  "Eta {ones_a} gehi {ones_b}?"
+ ],
+ "ask_add_tens": [
+  "Hasi hamarrekoekin: zenbat da {tens_a} gehi {tens_b}?"
+ ],
+ "ask_an_add_known": [
+  "Lehenengo, ezagutzen ditugun biak. Zenbat da {a} gehi {b}?"
+ ],
+ "ask_an_left_point": [
+  "Bira osoa 360 gradu da. Zenbat da 360 ken {used}?"
+ ],
+ "ask_an_left_right": [
+  "Angelu zuzena 90 gradu da. Zenbat da 90 ken {used}?"
+ ],
+ "ask_an_left_straight": [
+  "Lerro zuzena 180 gradu da. Zenbat da 180 ken {used}?"
+ ],
+ "ask_an_left_triangle": [
+  "Triangelu baten angeluek 180 gradu egiten dute. Zenbat da 180 ken {used}?"
+ ],
+ "ask_ap_area": [
+  "Luzera bider zabalera. Zenbat da {w} bider {h}?"
+ ],
+ "ask_ap_grid_rows": [
+  "{h} errenkada daude, eta bakoitzean {w} lauki. Zenbat dira?"
+ ],
+ "ask_ap_missing_side": [
+  "{W} bider zenbat da {area}? Zenbat da {area} zati {w}?"
+ ],
+ "ask_ap_perimeter_double": [
+  "Bakoitzetik bi daude. Zenbat da {half} bider bi?"
+ ],
+ "ask_ap_perimeter_half": [
+  "Lehenengo, alde luze bat eta alde labur bat. Zenbat da {w} gehi {h}?"
+ ],
+ "ask_ap_tri_half": [
+  "Triangelua laukizuzenaren erdia da. Zenbat da {rect} zenbakiaren erdia?"
+ ],
+ "ask_ap_tri_rect": [
+  "Lehenengo, inguruko laukizuzena. Zenbat da {w} bider {h}?"
+ ],
+ "ask_arith": [
+  "Zenbat da {ask_expr}?"
+ ],
+ "ask_arr_share": [
+  "Zenbat aldiz sartzen da {cols} zenbakia {total} zenbakian?"
+ ],
+ "ask_arr_times": [
+  "Zenbat da {rows} bider {cols}?"
+ ],
+ "ask_av_middle": [
+  "Ordenan, hauek dira: {sorted}. Zein dago erdian?"
+ ],
+ "ask_av_middle_two": [
+  "Bi daude erdian: {lo} eta {hi}. Zein dago bien erdi-erdian?"
+ ],
+ "ask_av_most": [
+  "Ordenan, hauek dira: {sorted}. Zein zenbaki agertzen da gehien?"
+ ],
+ "ask_av_range": [
+  "Zenbat da {big} ken {small}?"
+ ],
+ "ask_av_share": [
+  "{count} zenbaki daude. Zenbat da {total} zati {count}?"
+ ],
+ "ask_av_sum": [
+  "Lehenengo, batu denak. Zenbat ateratzen zaizu?"
+ ],
+ "ask_back_to_ten": [
+  "Zenbat kendu behar diogu {a} zenbakiari hamarrera jaisteko?"
+ ],
+ "ask_cal_between": [
+  "Zenbat da {b} ken {a}?"
+ ],
+ "ask_cal_seven": [
+  "Aste batek 7 egun ditu. Zenbat zazpiko sartzen dira {days} zenbakian?"
+ ],
+ "ask_ch_difference": [
+  "{Item}: {a}. {Item2}: {b}. Zenbat da {a} ken {b}?"
+ ],
+ "ask_ch_read": [
+  "Joan barra honen goialdetik zuzen-zuzen alboetara: {item}. Zein zenbakitaraino iristen da?"
+ ],
+ "ask_ch_read_scale": [
+  "Lerro bakoitzak {scale} balio du. Zenbat haurrek aukeratu zuten hau: {item}?"
+ ],
+ "ask_ch_total": [
+  "Barrak hauek dira: {nums}. Zenbat egiten dute guztira?"
+ ],
+ "ask_cnt_empty": [
+  "Zenbat kutxa daude hutsik?"
+ ],
+ "ask_column_sum": [
+  "{Place} zutabean: zenbat da {x} gehi {y}?"
+ ],
+ "ask_column_with_carry": [
+  "Zenbat da {x} gehi {y}, gehi eraman dugun {carry_in}?"
+ ],
+ "ask_cr_minutes": [
+  "Zenbat minutu erakusten ditu orratz handiak? Zenbaki bakoitza bost minutu da."
+ ],
+ "ask_dc_comma_back": [
+  "Orain jarri koma berriro, eskuinetik {places} leku. Zer ateratzen zaizu?"
+ ],
+ "ask_dc_divide": [
+  "{f} zati: koma {moves} leku mugitzen da ezkerrera. Zer ateratzen zaizu?"
+ ],
+ "ask_dc_times": [
+  "{f} bider: koma {moves} leku mugitzen da eskuinera. Zer ateratzen zaizu?"
+ ],
+ "ask_dc_whole_add": [
+  "Komarik gabe: zenbat da {ai} gehi {bi}?"
+ ],
+ "ask_dc_whole_sub": [
+  "Komarik gabe: zenbat da {ai} ken {bi}?"
+ ],
+ "ask_div_think_table": [
+  "Pentsatu {b} zenbakiaren biderketa-taulan: zenbat bider {b} da {a}?"
+ ],
+ "ask_double_n": [
+  "Zenbat da {n} zenbakiaren bikoitza?"
+ ],
+ "ask_double_ones": [
+  "Eta {ones} zenbakiaren bikoitza?"
+ ],
+ "ask_double_tens": [
+  "Hasi hamarrekoekin: zenbat da {tens} zenbakiaren bikoitza?"
+ ],
+ "ask_es_calc": [
+  "Orain zenbaki biribilekin: zenbat da {sum_r}?"
+ ],
+ "ask_es_round": [
+  "Zenbat da {n}, {to} hurbilenera biribilduta?"
+ ],
+ "ask_fill_to_ten": [
+  "Bete dezagun hamarrera arte lehenengo. Zenbat falta zaizkio {big} zenbakiari?"
+ ],
+ "ask_five_times_n": [
+  "Zenbat da bost bider {n}?"
+ ],
+ "ask_fo_add_tops": [
+  "Izendatzaileak berdinak dira. Zenbat da {a} gehi {b}?"
+ ],
+ "ask_fo_add_tops_related": [
+  "Orain izendatzaileak berdinak dira. Zenbat da {a2} gehi {b}?"
+ ],
+ "ask_fo_common_bottom": [
+  "Lehenengo, tamaina bereko zatiak. Zein da {d1} eta {d2} zenbakien multiplo txikiena?"
+ ],
+ "ask_fo_factor": [
+  "Zenbatez biderkatu behar dugu {b} zenbakia {c} lortzeko?"
+ ],
+ "ask_fo_same_parts": [
+  "Lehenengo, tamaina bereko zatiak: {frac1} – zenbat dira {d2} zatitan?"
+ ],
+ "ask_fo_sub_tops": [
+  "Izendatzaileak berdinak dira. Zenbat da {a} ken {b}?"
+ ],
+ "ask_fo_times": [
+  "Zenbatzailea ere {k} bider egiten da. Zenbat da {a} bider {k}?"
+ ],
+ "ask_fo_times_bottoms": [
+  "Izendatzailea bider izendatzailea. Zenbat da {d1} bider {d2}?"
+ ],
+ "ask_fo_times_tops": [
+  "Zenbatzailea bider zenbatzailea. Zenbat da {n1} bider {n2}?"
+ ],
+ "ask_fo_times_whole_top": [
+  "Zenbatzailea bakarrik biderkatzen da. Zenbat da {n1} bider {n2}?"
+ ],
+ "ask_four_times_n": [
+  "Zenbat da lau bider {n}?"
+ ],
+ "ask_fr_share": [
+  "Zenbat da {amount}, {den} zati berdinetan banatuta?"
+ ],
+ "ask_fr_take": [
+  "{num} zati nahi ditugu. Beraz, zenbat da {num} bider {part}?"
+ ],
+ "ask_fs_coloured": [
+  "Eta zenbat zati daude koloreztatuta?"
+ ],
+ "ask_fs_parts": [
+  "Zenbat zati berdinetan dago zatituta irudia?"
+ ],
+ "ask_half_ones": [
+  "Eta {ones} zenbakiaren erdia?"
+ ],
+ "ask_half_tens": [
+  "Hasi hamarrekoekin: zenbat da {tens} zenbakiaren erdia?"
+ ],
+ "ask_join_parts": [
+  "Zenbat da {to_ten} gehi {tens}?"
+ ],
+ "ask_mn_turn_add_first": [
+  "Eman buelta: zenbat da {c} ken {b}?"
+ ],
+ "ask_mn_turn_add_second": [
+  "Eman buelta: zenbat da {c} ken {a}?"
+ ],
+ "ask_mn_turn_mult_first": [
+  "Zenbat aldiz {b} behar dira {c} egiteko?"
+ ],
+ "ask_mn_turn_mult_second": [
+  "Zenbat aldiz {a} behar dira {c} egiteko?"
+ ],
+ "ask_mn_turn_sub_first": [
+  "{b} kendu, eta {c} geratu zitzaigun. Beraz, zenbat da {c} gehi {b}?"
+ ],
+ "ask_mn_turn_sub_second": [
+  "Zenbat dago {a} zenbakitik {c} zenbakira jaisteko? Zenbat da {a} ken {c}?"
+ ],
+ "ask_mo_join": [
+  "Orain batu jauziak: zenbat da {jumps}?"
+ ],
+ "ask_mo_jump": [
+  "Zenbat dago {up_from} zenbakitik {up_to} zenbakira igotzeko?"
+ ],
+ "ask_mul2_add": [
+  "Azkenik, bi lerroak batzen ditugu. Zenbat da {p1} gehi {p2}?"
+ ],
+ "ask_mul2_ones": [
+  "Lehenengo, batekoekin biderkatu. Zenbat da {a} bider {ones}?"
+ ],
+ "ask_mul2_tens": [
+  "Orain hamarrekoak: {tens} hori benetan {tens_value} da. Zenbat da {a} bider {tens_value}?"
+ ],
+ "ask_mul_column": [
+  "{Place} zutabean: zenbat da {x} bider {b}?"
+ ],
+ "ask_mul_with_carry": [
+  "{Place} zutabean: {x} bider {b} – eta gogoratu eraman dugun {carry_in}. Zer ateratzen zaizu?"
+ ],
+ "ask_neg_rest_down": [
+  "Zerotik beherantz {rest} jaitsi behar dugu oraindik. Non geratzen gara?"
+ ],
+ "ask_neg_rest_up": [
+  "Zerotik gorantz {rest} igo behar dugu oraindik. Non geratzen gara?"
+ ],
+ "ask_neg_to_zero": [
+  "Zenbat dago {a} zenbakitik zerora?"
+ ],
+ "ask_nl_add": [
+  "Beraz, zenbat da {a} gehi {half}?"
+ ],
+ "ask_nl_count": [
+  "Egin {k} jauzi, bakoitza {step}, {start} zenbakitik hasita. Non dago gezia?"
+ ],
+ "ask_nl_gap": [
+  "Zenbat dago {a} zenbakitik {b} zenbakira?"
+ ],
+ "ask_nl_half": [
+  "Zenbat da {gap} zenbakiaren erdia?"
+ ],
+ "ask_nl_step": [
+  "{start} zenbakitik {end} zenbakira {jumps} jauzitan – zenbatekoa da jauzi bakoitza?"
+ ],
+ "ask_np_fill_down": [
+  "Beraz, zenbat da {prev} ken {step}?"
+ ],
+ "ask_np_fill_up": [
+  "Beraz, zenbat da {prev} gehi {step}?"
+ ],
+ "ask_np_step": [
+  "Zenbat dago {a} zenbakitik {b} zenbakira?"
+ ],
+ "ask_oo_brackets": [
+  "Parentesiak lehenengo: zenbat da {part}?"
+ ],
+ "ask_oo_last": [
+  "Azkenik: zenbat da {part}?"
+ ],
+ "ask_oo_left_to_right": [
+  "Batuketak eta kenketak ezkerretik hasita: zenbat da {part}?"
+ ],
+ "ask_oo_times_first": [
+  "Biderketak eta zatiketak lehenengo: zenbat da {part}?"
+ ],
+ "ask_pb_all": [
+  "Zenbat bola daude guztira, {n} gehi {m}?"
+ ],
+ "ask_pb_dice_good": [
+  "Zein zenbaki dira onak – zenbat dira?"
+ ],
+ "ask_pb_good": [
+  "Zenbat bola {colour} daude?"
+ ],
+ "ask_pc_divide_hundred": [
+  "Ehunekoak ehunenak dira. Zenbat da {pct} zati 100?"
+ ],
+ "ask_pc_divide_times_hundred": [
+  "Zenbat da {part} zati {whole}, bider 100?"
+ ],
+ "ask_pc_five": [
+  "Ehuneko 5 ehuneko 10en erdia da. Zenbat da {ten} zenbakiaren erdia?"
+ ],
+ "ask_pc_half": [
+  "Ehuneko 50 erdia da. Zenbat da {amount} zenbakiaren erdia?"
+ ],
+ "ask_pc_hundredths": [
+  "{N} bider {k} = {pct} ehunen. Nola idazten da hori zenbaki hamartar gisa?"
+ ],
+ "ask_pc_join": [
+  "Batu biak: zenbat da {tens} gehi {five}?"
+ ],
+ "ask_pc_one": [
+  "Hasi ehuneko 1ekin: zenbat da {amount} zati 100?"
+ ],
+ "ask_pc_part_to_hundred": [
+  "Bihurtu izendatzailea 100: {sd} bider {k} = 100. Zenbat da {sn} bider {k}?"
+ ],
+ "ask_pc_quarter": [
+  "Ehuneko 25 erdiaren erdia da. Zenbat da {half} zenbakiaren erdia?"
+ ],
+ "ask_pc_shorten": [
+  "{Pct}/100 – biak zati daitezke {g} zenbakiaz. Nola geratzen da sinplifikatuta?"
+ ],
+ "ask_pc_ten": [
+  "Hasi ehuneko 10ekin: zenbat da {amount} zati 10?"
+ ],
+ "ask_pc_three_quarters": [
+  "Ehuneko 75 hiru laurden da. Zenbat da 3 bider {quarter}?"
+ ],
+ "ask_pc_times_hundred": [
+  "Bider 100 – koma bi leku mugitzen da. Zenbat da {dec} bider 100?"
+ ],
+ "ask_pc_times_one": [
+  "Ehuneko {P} = {p} bider ehuneko 1. Zenbat da {p} bider {one}?"
+ ],
+ "ask_pc_times_ten": [
+  "Ehuneko {P} = {k} bider ehuneko 10. Zenbat da {k} bider {ten}?"
+ ],
+ "ask_pc_to_hundred": [
+  "Ehunekoa ehuneko da. Zenbatez biderkatu behar dugu {d} 100 lortzeko?"
+ ],
+ "ask_pc_top_too": [
+  "Zenbatzailea ere {k} bider egiten da. Zenbat da {n} bider {k}?"
+ ],
+ "ask_pie_add_others": [
+  "Batu beste zatiak: {nums}. Zenbat egiten dute?"
+ ],
+ "ask_pie_percent_of": [
+  "Zenbat da {total} zenbakiaren ehuneko {pc}?"
+ ],
+ "ask_pie_rest": [
+  "Zirkulu osoa ehuneko 100 da. Zenbat da 100 ken {sum}?"
+ ],
+ "ask_pie_share": [
+  "Zirkulua {total} haur guztiak dira. Izendatzaileak esaten duen beste zatitan banatzen badituzu, zenbat dira zati bakoitzean?"
+ ],
+ "ask_pie_take": [
+  "Zati bat {part} da. Zenbat haur dira {frac}?"
+ ],
+ "ask_pr_found": [
+  "Saiatu {d} zenbakiaz zatitzen: zenbat da {n} zati {d}?"
+ ],
+ "ask_pv_which_digit": [
+  "Zein zifra doa {place} zutabean, {part} egiteko?"
+ ],
+ "ask_pw_last": [
+  "Beste behin: zenbat da {last} bider {a}?"
+ ],
+ "ask_pw_square": [
+  "{A} ber bi = {a} bider {a}. Zenbat da hori?"
+ ],
+ "ask_ra_common": [
+  "Zein zenbakik zatitzen ditu bai {a} bai {b}?"
+ ],
+ "ask_ra_first_gets": [
+  "Emmari {a} zati dagozkio. Zenbat da {a} bider {one}?"
+ ],
+ "ask_ra_for_m": [
+  "{m} pertsonarentzat: zenbat da {m} bider {per}?"
+ ],
+ "ask_ra_one_part": [
+  "Zenbat da zati bat: {total} zati {parts}?"
+ ],
+ "ask_ra_parts": [
+  "Zenbat zati daude guztira, {a} gehi {b}?"
+ ],
+ "ask_ra_per_one": [
+  "Lehenengo, pertsona batentzat. Zenbat da {amount} zati {n}?"
+ ],
+ "ask_rd_look": [
+  "Zein zifra dago {next_place} zutabean?"
+ ],
+ "ask_rdd_down": [
+  "{Next} 5 baino txikiagoa da, beraz beherantz biribiltzen dugu. Zer ateratzen zaigu?"
+ ],
+ "ask_rdd_up": [
+  "{Next} 5 edo handiagoa da, beraz gorantz biribiltzen dugu. Zer ateratzen zaigu?"
+ ],
+ "ask_rt_cbrt": [
+  "Zein zenbaki, bere buruarekin hiru aldiz biderkatuta, da {value}?"
+ ],
+ "ask_rt_distance": [
+  "Zenbat da {hours} bider {speed}?"
+ ],
+ "ask_rt_many": [
+  "Zenbat da {n} bider {one}?"
+ ],
+ "ask_rt_share": [
+  "Zenbat da {total} zati {n}?"
+ ],
+ "ask_rt_sqrt": [
+  "Zein zenbaki, bere buruarekin biderkatuta, da {value}?"
+ ],
+ "ask_rt_time": [
+  "Zenbat aldiz sartzen da {speed} zenbakia {km} zenbakian?"
+ ],
+ "ask_sc_divide": [
+  "Zenbat aldiz sartzen da {per} zenbakia {real} zenbakian?"
+ ],
+ "ask_sc_enlarge": [
+  "Zenbat da {mm} bider {s}?"
+ ],
+ "ask_sc_model": [
+  "Zenbat da {cm} bider {s}?"
+ ],
+ "ask_sc_times": [
+  "Zenbat da {cm} bider {per}?"
+ ],
+ "ask_sd_digit": [
+  "Zenbat aldiz sartzen da {b} zenbakia {cur} zenbakian?"
+ ],
+ "ask_sg_value": [
+  "Lehenengo, minus gabe: zenbat da {a} ber {nth}?"
+ ],
+ "ask_sh_count_corners": [
+  "Zenbatu erpinak. Zenbat daude?"
+ ],
+ "ask_sh_count_sides": [
+  "Zenbatu aldeak. Zenbat daude?"
+ ],
+ "ask_sh_faces": [
+  "Zenbatu aurpegiak – alde lauak, atzekoak ere bai. Zenbat dira?"
+ ],
+ "ask_split_rest": [
+  "{b} zenbakitik {first} hartu ditugu jada. Zenbat falta dira?"
+ ],
+ "ask_sub_column": [
+  "{Place} zutabean: zenbat da {x} ken {y}?"
+ ],
+ "ask_sub_column_borrowed": [
+  "Orain, zenbat da {x10} ken {y}?"
+ ],
+ "ask_sub_down_to_ten": [
+  "Lehenengo, hamarreko osora jaitsi: zenbat da {mid} ken {part}?"
+ ],
+ "ask_sub_ones": [
+  "Eta {mid} ken {ones_b}?"
+ ],
+ "ask_sub_rest": [
+  "Eta gero beste {rest}: zenbat da {down} ken {rest}?"
+ ],
+ "ask_sub_tens": [
+  "Hasi hamarrekoekin: zenbat da {a} ken {tens_b}?"
+ ],
+ "ask_sym_far": [
+  "Zenbat laukitara dago puntua lerrotik?"
+ ],
+ "ask_sym_missing": [
+  "Zenbat da {left} ken {right}?"
+ ],
+ "ask_teen_back_ones": [
+  "Kendu batekoei: zenbat da {a_ones} ken {b}?"
+ ],
+ "ask_ten_minus": [
+  "Zenbat da hamar ken {rest}?"
+ ],
+ "ask_ten_plus": [
+  "Zenbat da hamar gehi {rest}?"
+ ],
+ "ask_ten_times_n": [
+  "Zenbat da hamar bider {n}?"
+ ],
+ "ask_ten_to_whole": [
+  "Eta {next_ten} zenbakitik {whole} zenbakira?"
+ ],
+ "ask_tens_to_whole": [
+  "Zenbat gehitu behar diozu {part} zenbakiari {whole} egiteko?"
+ ],
+ "ask_tm_hours": [
+  "Gero ordu osoak: zenbat minutu daude {hour} eta {last_hour} artean?"
+ ],
+ "ask_tm_join": [
+  "Zenbat minutu dira guztira {parts}?"
+ ],
+ "ask_tm_rest": [
+  "Eta gainerakoa: zenbat minutu daude {last_hour} eta {end} artean?"
+ ],
+ "ask_tm_to_hour": [
+  "Lehenengo, ordu osora arte: zenbat minutu daude {start} eta {hour} artean?"
+ ],
+ "ask_tm_within": [
+  "Zenbat minutu daude {start} eta {end} artean?"
+ ],
+ "ask_to_next_ten": [
+  "Zenbat dago {part} zenbakitik {next_ten} zenbakira igotzeko?"
+ ],
+ "ask_two_times_n": [
+  "Zenbat da bi bider {n}?"
+ ],
+ "ask_un_add": [
+  "Eta orain gainerako {rest} {small}: zenbat da {m} gehi {rest}?"
+ ],
+ "ask_un_divide": [
+  "Beraz, zenbat da {m} zati {factor}?"
+ ],
+ "ask_un_how_many": [
+  "1 {big1} = zenbat {small}?"
+ ],
+ "ask_un_times": [
+  "Beraz, zenbat da {n} bider {factor}?"
+ ],
+ "ask_venn_in_rings": [
+  "Zenbat da {a_only} gehi {both} gehi {b_only}?"
+ ],
+ "ask_venn_only": [
+  "Zenbat da {in_a} ken {both}?"
+ ],
+ "ask_venn_outside": [
+  "Zenbat da {total} ken {in_rings}?"
+ ],
+ "ask_venn_ring": [
+  "Zenbat da {a_only} gehi {both}?"
+ ],
+ "ask_venn_twice": [
+  "Zenbat da {sum} ken {in_rings}?"
+ ],
+ "ask_vo_layer": [
+  "Lehenengo, behealdeko geruza bat. Zenbat da {l} bider {w}?"
+ ],
+ "ask_vo_layers": [
+  "{h} geruza daude. Zenbat da {h} bider {layer}?"
+ ],
+ "ask_vo_layers_needed": [
+  "Geruza bakoitza {layer} kubo da. Zenbat geruza behar dira {vol} egiteko? Zenbat da {vol} zati {layer}?"
+ ],
+ "ask_vo_litres": [
+  "Litro bat 1000 zentimetro kubiko da. Zenbat da {vol} zati 1000?"
+ ],
+ "ask_vo_surface": [
+  "{Lw} gehi {lh} gehi {wh} = {sum}. Zenbat da bi bider {sum}?"
+ ],
+ "ask_what_is_left": [
+  "{small} zenbakiari {fill} kentzen badiogu, zenbat geratzen dira?"
+ ],
+ "ask_wp_calc": [
+  "Beraz, zenbat da {sum}?"
+ ],
+ "ask_wph_sum_add": [
+  "Beraz, eragiketa hau da: {a} gehi {b}. Zenbat da?"
+ ],
+ "ask_wph_sum_div": [
+  "Beraz, eragiketa hau da: {a} zati {b}. Zenbat da?"
+ ],
+ "ask_wph_sum_mult": [
+  "Beraz, eragiketa hau da: {a} bider {b}. Zenbat da?"
+ ],
+ "ask_wph_sum_sub": [
+  "Beraz, eragiketa hau da: {a} ken {b}. Zenbat da?"
+ ],
+ "choice_acute": [
+  "zorrotza"
+ ],
+ "choice_apples": [
+  "sagarrak"
+ ],
+ "choice_april": [
+  "apirila"
+ ],
+ "choice_august": [
+  "abuztua"
+ ],
+ "choice_bananas": [
+  "bananak"
+ ],
+ "choice_cats": [
+  "katuak"
+ ],
+ "choice_circle": [
+  "zirkulua"
+ ],
+ "choice_cone": [
+  "konoa"
+ ],
+ "choice_cube": [
+  "kuboa"
+ ],
+ "choice_cuboid": [
+  "ortoedroa"
+ ],
+ "choice_cylinder": [
+  "zilindroa"
+ ],
+ "choice_dancing": [
+  "dantza"
+ ],
+ "choice_december": [
+  "abendua"
+ ],
+ "choice_dogs": [
+  "txakurrak"
+ ],
+ "choice_even": [
+  "bikoitia"
+ ],
+ "choice_february": [
+  "otsaila"
+ ],
+ "choice_fish": [
+  "arrainak"
+ ],
+ "choice_football": [
+  "futbola"
+ ],
+ "choice_friday": [
+  "ostirala"
+ ],
+ "choice_hamsters": [
+  "hamsterrak"
+ ],
+ "choice_handball": [
+  "eskubaloia"
+ ],
+ "choice_hexagon": [
+  "hexagonoa"
+ ],
+ "choice_january": [
+  "urtarrila"
+ ],
+ "choice_july": [
+  "uztaila"
+ ],
+ "choice_june": [
+  "ekaina"
+ ],
+ "choice_march": [
+  "martxoa"
+ ],
+ "choice_may": [
+  "maiatza"
+ ],
+ "choice_monday": [
+  "astelehena"
+ ],
+ "choice_no": [
+  "ez"
+ ],
+ "choice_november": [
+  "azaroa"
+ ],
+ "choice_obtuse": [
+  "kamutsa"
+ ],
+ "choice_octagon": [
+  "oktogonoa"
+ ],
+ "choice_october": [
+  "urria"
+ ],
+ "choice_odd": [
+  "bakoitia"
+ ],
+ "choice_oranges": [
+  "laranjak"
+ ],
+ "choice_pears": [
+  "udareak"
+ ],
+ "choice_pentagon": [
+  "pentagonoa"
+ ],
+ "choice_plums": [
+  "arananak"
+ ],
+ "choice_prism": [
+  "prisma triangeluarra"
+ ],
+ "choice_pyramid": [
+  "piramidea"
+ ],
+ "choice_rabbits": [
+  "untxiak"
+ ],
+ "choice_rectangle": [
+  "laukizuzena"
+ ],
+ "choice_reflex": [
+  "ahurra"
+ ],
+ "choice_riding": [
+  "zaldiz ibiltzea"
+ ],
+ "choice_right": [
+  "zuzena"
+ ],
+ "choice_saturday": [
+  "larunbata"
+ ],
+ "choice_september": [
+  "iraila"
+ ],
+ "choice_sphere": [
+  "esfera"
+ ],
+ "choice_square": [
+  "karratua"
+ ],
+ "choice_straight": [
+  "laua"
+ ],
+ "choice_sunday": [
+  "igandea"
+ ],
+ "choice_swimming": [
+  "igeriketa"
+ ],
+ "choice_thursday": [
+  "osteguna"
+ ],
+ "choice_triangle": [
+  "triangelua"
+ ],
+ "choice_tuesday": [
+  "asteartea"
+ ],
+ "choice_wednesday": [
+  "asteazkena"
+ ],
+ "choice_yes": [
+  "bai"
+ ],
+ "clock_half_counts_next": [
+  "0"
+ ],
+ "clock_one": [
+  "bat"
+ ],
+ "clock_say_15": [
+  "{h} eta laurden"
+ ],
+ "clock_say_30": [
+  "{h} eta erdiak"
+ ],
+ "clock_say_45": [
+  "{next} laurden gutxi"
+ ],
+ "clock_say_past": [
+  "{h} eta {m}"
+ ],
+ "clock_say_to": [
+  "{next} {to} gutxi"
+ ],
+ "clock_say_whole": [
+  "{h} puntuan"
+ ],
+ "clock_whole": [
+  "{h}"
+ ],
+ "clock_zero": [
+  "zero"
+ ],
+ "colour1_blue": [
+  "urdina"
+ ],
+ "colour1_green": [
+  "berdea"
+ ],
+ "colour1_red": [
+  "gorria"
+ ],
+ "colour1_yellow": [
+  "horia"
+ ],
+ "colour_blue": [
+  "urdin"
+ ],
+ "colour_green": [
+  "berde"
+ ],
+ "colour_red": [
+  "gorri"
+ ],
+ "colour_yellow": [
+  "hori"
+ ],
+ "concept_acute": [
+  "Angelu zorrotza 90 gradu baino txikiagoa da – liburu baten ertza baino zorrotzagoa."
+ ],
+ "concept_angle": [
+  "Angelua beso bat bestearekiko zenbat biratuta dagoen da, gradutan neurtuta. Angelu zuzena 90 gradu da, eta lerro zuzena 180."
+ ],
+ "concept_area": [
+  "Azalera irudi baten barruko lekua da – zenbat lauki sartzen diren bertan. Laukizuzen baten azalera luzera bider zabalera da, zentimetro karratutan edo metro karratutan."
+ ],
+ "concept_bar_chart": [
+  "Barra-diagramak barrekin erakusten du gauza bakoitzetik zenbat dauden. Irakurtzeko, joan barraren goialdetik zuzen zenbakietara – eta begiratu lehenengo zenbat balio duen lerro bakoitzak."
+ ],
+ "concept_borrow": [
+  "Goiko zifra beheko zifra baino txikiagoa denean, hamarreko bat hartzen duzu maileguan hurrengo zutabetik: hurrengo zifra bat jaisten da, eta honek hamar gehiago ditu."
+ ],
+ "concept_brackets": [
+  "Parentesiek esaten dute: hau lehenengo egin. (3 + 4) × 2 eragiketan, 3 + 4 egiten da lehenengo."
+ ],
+ "concept_carry": [
+  "Zutabe batek 10 edo gehiago ematen duenean, batekoak idazten dituzu eta hamarrekoa eramaten duzu – 1 txiki bat hurrengo zutabearen gainean – eta han batzen duzu."
+ ],
+ "concept_common_denominator": [
+  "Izendatzaile komuna bi zatikiek izan dezaketen izendatzailea da – bi izendatzaileen multiploa den zenbaki bat. Horrela zatiak tamaina berekoak dira, eta batu daitezke."
+ ],
+ "concept_decimal": [
+  "Zenbaki hamartar batek koma du – komaren ondorengo zifrak hamarrenak, ehunenak eta milarenak dira. 3,5 hiru eta bost hamarren da."
+ ],
+ "concept_denominator": [
+  "Izendatzailea zatiki baten beheko zenbakia da. Osoa zenbat zati berdinetan banatuta dagoen esaten du – hiru laurdenetan, 4a."
+ ],
+ "concept_difference": [
+  "Kendura zenbaki bati beste bat kentzean lortzen duzuna da – zenbat urrun dauden. 12 eta 7ren arteko kendura 5 da."
+ ],
+ "concept_equation": [
+  "Ekuazio batek bi gauza berdinak direla dio, eta ezezagun bat du – adibidez 3x + 5 = 20. Ebazteko, aurkitu x zein zenbaki den, bi aldeetan gauza bera eginez."
+ ],
+ "concept_estimate": [
+  "Estimatzea gutxi gorabehera kalkulatzea da – lehenengo zenbakiak biribildu, eta gero buruz kalkulatu. Erantzun bat gutxi gorabehera zuzena den jakiteko balio du."
+ ],
+ "concept_even_odd": [
+  "Zenbaki bikoitiak bi talde berdinetan bana daitezke – 0, 2, 4, 6 edo 8an amaitzen dira. Zenbaki bakoitiak 1, 3, 5, 7 edo 9an amaitzen dira."
+ ],
+ "concept_factor": [
+  "Faktoreak biderkatzen diren zenbakiak dira. 6 bider 7 eragiketan, 6 eta 7 dira faktoreak."
+ ],
+ "concept_fraction": [
+  "Zatikia oso baten zati bat da, zenbaki bat beste baten gainean idatzita: behekoak (izendatzaileak) esaten du osoa zenbat zati berdinetan banatzen den, eta goikoak (zenbatzaileak) zenbat ditugun."
+ ],
+ "concept_mean": [
+  "Batez bestekoa zenbaki guztiak batu, eta zenbat diren adina zatitan banatzea da."
+ ],
+ "concept_median": [
+  "Mediana erdiko zenbakia da, zenbakiak ordenan jartzen direnean. Erdian bi badaude, bien erdi-erdian dagoena da."
+ ],
+ "concept_mode": [
+  "Moda gehien agertzen den zenbakia da."
+ ],
+ "concept_negative": [
+  "Zenbaki negatiboak zero baino txikiagoak dira, eta aurrean minus bat dute: minus 3 zerotik hiru behera da – egun hotz bateko tenperatura bezala."
+ ],
+ "concept_number_line": [
+  "Zenbaki-zuzena zenbakiak ordenan dituen lerroa da, txikiena ezkerrean. Eskuinera jauzi egitea batzea da, ezkerrera jauzi egitea kentzea."
+ ],
+ "concept_numerator": [
+  "Zenbatzailea zatiki baten goiko zenbakia da. Zenbat zati ditugun esaten du – hiru laurdenetan, 3a."
+ ],
+ "concept_obtuse": [
+  "Angelu kamutsa 90 gradu baino handiagoa da, baina 180 baino txikiagoa – liburu baten ertza baino zabalagoa."
+ ],
+ "concept_order_of_operations": [
+  "Eragiketen ordena: lehenengo parentesiak, gero biderketak eta zatiketak, eta azkenik batuketak eta kenketak ezkerretik hasita."
+ ],
+ "concept_percent": [
+  "Ehunekoak ehunetik esan nahi du. Ehuneko 25 ehunetik 25 da – laurden baten berdina."
+ ],
+ "concept_perimeter": [
+  "Perimetroa irudi baten ertz osoaren inguruko bidea da – batu alde guztiak."
+ ],
+ "concept_pie_chart": [
+  "Sektore-diagrama zatitan banatutako zirkulu bat da. Zirkulu osoa dena da – ehuneko 100 –, eta zati bakoitzak erakusten du zati bat zein handia den."
+ ],
+ "concept_place_value": [
+  "Zifra bat non dagoen, horrek esaten du zenbat balio duen: batekoak, hamarrekoak, ehunekoak, milakoak. 352an, 3a 3 ehuneko da, 5a 5 hamarreko, eta 2a 2 bateko."
+ ],
+ "concept_power": [
+  "Berretura zenbaki bat bere buruarekin hainbat aldiz biderkatzea da. 2 ber 3 = 2 bider 2 bider 2, hau da, 8 – goian dagoen zenbaki txikiak (berretzaileak) esaten du zenbat aldiz."
+ ],
+ "concept_prime": [
+  "Zenbaki lehena 1ez eta bere buruaz bakarrik zatitu daiteke – adibidez 2, 3, 5, 7, 11 eta 13. 1 ez da lehena."
+ ],
+ "concept_product": [
+  "Biderkadura biderkatzean lortzen duzuna da. 6 bider 7 = 42 – 42 da biderkadura."
+ ],
+ "concept_quotient": [
+  "Zatidura zatitzean lortzen duzuna da. 20 zati 4 = 5 – 5 da zatidura."
+ ],
+ "concept_range": [
+  "Heina zenbaki handiena ken txikiena da – zenbakiak zenbat sakabanatuta dauden."
+ ],
+ "concept_remainder": [
+  "Hondarra zatiketa bat zehatza ez denean soberan geratzen dena da. 17 zati 5 = 3, eta 2 soberan – 2 da hondarra."
+ ],
+ "concept_right_angle": [
+  "Angelu zuzena 90 gradu zehatz da – liburu baten ertza bezala. Karratu txiki batekin markatzen da."
+ ],
+ "concept_rounding": [
+  "Biribiltzea zenbaki bat errazago egitea da: hamarreko, ehuneko edo milako hurbilenera. Begiratu ondoko zifrari – 5 edo gehiago bada, gora; gutxiago bada, behera."
+ ],
+ "concept_scale": [
+  "Eskalak esaten du marrazki bat errealitatean baino zenbat txikiagoa edo handiagoa den. 1:100 eskalak esan nahi du paperean zentimetro 1 errealitatean 100 zentimetro direla – metro bat."
+ ],
+ "concept_simplify": [
+  "Zatiki bat sinplifikatzeko, zenbatzailea eta izendatzailea zenbaki berarekin zatitzen dituzu. Zatikiak tamaina bera du – zatiak bakarrik handitzen dira: sei zortziren hiru laurden da."
+ ],
+ "concept_square_number": [
+  "Zenbaki karratua zenbaki bat bider bera da: 7 bider 7 = 49, beraz 49 zenbaki karratua da. 1, 4, 9, 16 eta 25 dira lehenengoak."
+ ],
+ "concept_square_root": [
+  "Erro karratuak galdetzen du: zein zenbaki, bider bera, da hau? 49ren erro karratua 7 da, 7 bider 7 = 49 delako."
+ ],
+ "concept_sum": [
+  "Batura batzean lortzen duzuna da. 8 gehi 5 = 13 – 13 da batura."
+ ],
+ "concept_symmetry": [
+  "Irudi bat simetrikoa da lerro batean tolestu eta bi erdiek elkar zehatz-mehatz estaltzen dutenean. Lerro hori simetria-ardatza da – karratu batek 4 ditu, laukizuzen batek 2."
+ ],
+ "concept_unknown": [
+  "Ezezaguna oraindik ezagutzen ez dugun zenbakia da, askotan x idatzita. x + 7 = 12 ekuazioan, x 5 da."
+ ],
+ "concept_venn_diagram": [
+  "Venn diagramak taldeak eraztun gisa erakusten ditu. Eraztunak gainjartzen diren lekuan bi taldeetakoak daude; eraztunetatik kanpo, bietako batean ere ez daudenak."
+ ],
+ "decimals_as_number": [
+  "1"
+ ],
+ "den_word_10": [
+  "hamarren"
+ ],
+ "den_word_100": [
+  "ehunen"
+ ],
+ "den_word_11": [
+  "hamaikaren"
+ ],
+ "den_word_12": [
+  "hamabiren"
+ ],
+ "den_word_15": [
+  "hamabosten"
+ ],
+ "den_word_16": [
+  "hamaseiren"
+ ],
+ "den_word_2": [
+  "erdi"
+ ],
+ "den_word_20": [
+  "hogeiren"
+ ],
+ "den_word_24": [
+  "hogeita lauren"
+ ],
+ "den_word_25": [
+  "hogeita bosten"
+ ],
+ "den_word_3": [
+  "heren"
+ ],
+ "den_word_4": [
+  "laurden"
+ ],
+ "den_word_5": [
+  "bosten"
+ ],
+ "den_word_50": [
+  "berrogeita hamarren"
+ ],
+ "den_word_6": [
+  "seiren"
+ ],
+ "den_word_7": [
+  "zazpiren"
+ ],
+ "den_word_8": [
+  "zortziren"
+ ],
+ "den_word_9": [
+  "bederatziren"
+ ],
+ "den_words_10": [
+  "hamarren"
+ ],
+ "den_words_100": [
+  "ehunen"
+ ],
+ "den_words_11": [
+  "hamaikaren"
+ ],
+ "den_words_12": [
+  "hamabiren"
+ ],
+ "den_words_15": [
+  "hamabosten"
+ ],
+ "den_words_16": [
+  "hamaseiren"
+ ],
+ "den_words_2": [
+  "erdi"
+ ],
+ "den_words_20": [
+  "hogeiren"
+ ],
+ "den_words_24": [
+  "hogeita lauren"
+ ],
+ "den_words_25": [
+  "hogeita bosten"
+ ],
+ "den_words_3": [
+  "heren"
+ ],
+ "den_words_4": [
+  "laurden"
+ ],
+ "den_words_5": [
+  "bosten"
+ ],
+ "den_words_50": [
+  "berrogeita hamarren"
+ ],
+ "den_words_6": [
+  "seiren"
+ ],
+ "den_words_7": [
+  "zazpiren"
+ ],
+ "den_words_8": [
+  "zortziren"
+ ],
+ "den_words_9": [
+  "bederatziren"
+ ],
+ "event_even": [
+  "zenbaki bikoiti bat"
+ ],
+ "event_odd": [
+  "zenbaki bakoiti bat"
+ ],
+ "event_one_or_two": [
+  "bat edo bi"
+ ],
+ "event_over_four": [
+  "lau baino gehiago"
+ ],
+ "event_six": [
+  "sei bat"
+ ],
+ "event_three": [
+  "hiru bat"
+ ],
+ "event_under_three": [
+  "hiru baino gutxiago"
+ ],
+ "frac_1_10": [
+  "hamarren bat"
+ ],
+ "frac_1_2": [
+  "erdi bat"
+ ],
+ "frac_1_3": [
+  "heren bat"
+ ],
+ "frac_1_4": [
+  "laurden bat"
+ ],
+ "frac_1_5": [
+  "bosten bat"
+ ],
+ "frac_1_6": [
+  "seiren bat"
+ ],
+ "frac_1_8": [
+  "zortziren bat"
+ ],
+ "frac_2_10": [
+  "bi hamarren"
+ ],
+ "frac_2_3": [
+  "bi heren"
+ ],
+ "frac_2_4": [
+  "bi laurden"
+ ],
+ "frac_2_5": [
+  "bi bosten"
+ ],
+ "frac_2_6": [
+  "bi seiren"
+ ],
+ "frac_2_8": [
+  "bi zortziren"
+ ],
+ "frac_3_10": [
+  "hiru hamarren"
+ ],
+ "frac_3_4": [
+  "hiru laurden"
+ ],
+ "frac_3_5": [
+  "hiru bosten"
+ ],
+ "frac_3_6": [
+  "hiru seiren"
+ ],
+ "frac_3_8": [
+  "hiru zortziren"
+ ],
+ "frac_4_10": [
+  "lau hamarren"
+ ],
+ "frac_4_5": [
+  "lau bosten"
+ ],
+ "frac_4_6": [
+  "lau seiren"
+ ],
+ "frac_4_8": [
+  "lau zortziren"
+ ],
+ "frac_5_10": [
+  "bost hamarren"
+ ],
+ "frac_5_6": [
+  "bost seiren"
+ ],
+ "frac_5_8": [
+  "bost zortziren"
+ ],
+ "frac_6_10": [
+  "sei hamarren"
+ ],
+ "frac_6_8": [
+  "sei zortziren"
+ ],
+ "frac_7_10": [
+  "zazpi hamarren"
+ ],
+ "frac_7_8": [
+  "zazpi zortziren"
+ ],
+ "frac_8_10": [
+  "zortzi hamarren"
+ ],
+ "frac_9_10": [
+  "bederatzi hamarren"
+ ],
+ "frac_one": [
+  "bat"
+ ],
+ "frac_over": [
+  "zati"
+ ],
+ "hint_an_name": [
+  "90 baino txikiagoa da, 90 zehatz, ala handiagoa?"
+ ],
+ "hint_an_point": [
+  "Bira osoa 360 gradu da."
+ ],
+ "hint_an_right": [
+  "Biek batera angelu zuzena egiten dute – 90 gradu."
+ ],
+ "hint_an_straight": [
+  "Biek batera lerro zuzena egiten dute – 180 gradu."
+ ],
+ "hint_an_triangle": [
+  "Triangelu baten hiru angeluek 180 gradu egiten dute."
+ ],
+ "hint_ap_area": [
+  "Zenbat lauki sartuko lirateke, bakoitza 1 {unit} aldekoa? Errenkadak bider errenkada bateko kopurua."
+ ],
+ "hint_ap_grid": [
+  "Zenbatu errenkada bat, eta gero zenbat errenkada dauden."
+ ],
+ "hint_ap_missing_side": [
+  "Azalera alde bat bider bestea da – beraz, zatitu."
+ ],
+ "hint_ap_perimeter": [
+  "Egin bira osoa: {w}, {h}, {w} eta {h}."
+ ],
+ "hint_ap_triangle": [
+  "Oinarria bider altuera, eta gero erdia."
+ ],
+ "hint_arr_count": [
+  "Zenbatu errenkada bat, eta gero zenbatu errenkadak."
+ ],
+ "hint_arr_rows": [
+  "Zenbatu jauzika, jauzi bakoitza {cols}, {total} lortu arte."
+ ],
+ "hint_arr_turn": [
+  "Punturen bat desagertu al da biratzean?"
+ ],
+ "hint_av_mean": [
+  "Batu denak, eta gero zatitu zenbat diren."
+ ],
+ "hint_av_median": [
+  "Jarri ordenan lehenengo, eta gero bilatu erdikoa."
+ ],
+ "hint_av_mode": [
+  "Zein zenbaki entzuten duzu behin baino gehiagotan?"
+ ],
+ "hint_av_range": [
+  "Bilatu handiena eta txikiena, eta kendu bata bestetik."
+ ],
+ "hint_back_to_ten": [
+  "Jaitsi hamarrera lehenengo, eta gero kendu gainerakoa."
+ ],
+ "hint_bond_part": [
+  "Hasi {part} zenbakitik eta zenbatu gora {whole} arte."
+ ],
+ "hint_bond_whole": [
+  "Jarri bi zatiak elkarrekin."
+ ],
+ "hint_cal_between": [
+  "Kendu lehenengo eguna azkenekoari."
+ ],
+ "hint_cal_knuckles": [
+  "Erabili ukabileko koskorrak: urtarrila lehenengo koskorrean."
+ ],
+ "hint_cal_months": [
+  "Esan hilabeteak ordenan, hasi hemendik: {month}."
+ ],
+ "hint_cal_seven": [
+  "Erabili zazpiko biderketa-taula."
+ ],
+ "hint_cal_week": [
+  "Hasi biharkoarekin, bat bezala."
+ ],
+ "hint_ch_difference": [
+  "Irakurri bi barrak, eta kendu txikia handiari."
+ ],
+ "hint_ch_least": [
+  "Zein barra da baxuena?"
+ ],
+ "hint_ch_most": [
+  "Zein barra da altuena?"
+ ],
+ "hint_ch_read": [
+  "Jarri hatza barra honen goialdean – {item} – eta irristatu zenbakietaraino."
+ ],
+ "hint_ch_total": [
+  "Irakurri barra guztiak eta batu denak."
+ ],
+ "hint_cmp": [
+  "Zenbatu zifrak lehenengo. Kopuru bera? Orduan begiratu ezkerretik."
+ ],
+ "hint_cnt_back": [
+  "Esan {n}, eta zenbatu bat atzera."
+ ],
+ "hint_cnt_frame": [
+  "Zenbatu kutxa hutsak."
+ ],
+ "hint_cnt_on": [
+  "Esan {n}, eta zenbatu bat aurrera."
+ ],
+ "hint_cnt_touch": [
+  "Seinalatu puntu bakoitza eta zenbatu behin bakarrik."
+ ],
+ "hint_column_carry": [
+  "Gogoratu: zutabe batek hamar edo gehiago ematen badu, idatzi batekoak eta eraman hamarrekoa."
+ ],
+ "hint_column_start": [
+  "Hasi batekoekin: {x} gehi {y}."
+ ],
+ "hint_count_back": [
+  "Hasi {a} zenbakitik eta zenbatu atzera."
+ ],
+ "hint_count_on": [
+  "Hasi zenbaki handienetik, {big}, eta zenbatu aurrera."
+ ],
+ "hint_cr": [
+  "Orratz txikiak ordua erakusten du. Non dago orratz handia? Zenbaki bakoitza bost minutu da."
+ ],
+ "hint_dc_line_up": [
+  "Jarri komak bata bestearen azpian – eman bi zenbakiei komaren ondoren zifra kopuru bera."
+ ],
+ "hint_dc_move": [
+  "Bider 10 egiteak handiagotu egiten du, zati 10 egiteak txikiagotu. Zenbat zero ditu {f} zenbakiak?"
+ ],
+ "hint_div_count": [
+  "Zenbatu jauzika, jauzi bakoitza {b}, {a} lortu arte: {count}."
+ ],
+ "hint_div_table": [
+  "Pentsatu {b} zenbakiaren biderketa-taulan. Zein biderketak ematen du {a}?"
+ ],
+ "hint_double": [
+  "Bikoitza zenbakia gehi bera da."
+ ],
+ "hint_eq_goal": [
+  "Helburua x bakarrik uztea da. Egin gauza bera bi aldeetan."
+ ],
+ "hint_es": [
+  "Biribildu bi zenbakiak lehenengo – gero erraza da buruz."
+ ],
+ "hint_fo_any": [
+  "Egin zatiak tamaina berekoak lehenengo: bilatu bi izendatzaileen multiploa den zenbaki bat."
+ ],
+ "hint_fo_compare": [
+  "Egin zatiak tamaina berekoak lehenengo, eta gero alderatu zenbatzaileak."
+ ],
+ "hint_fo_equivalent": [
+  "Zenbatez biderkatzen dugu izendatzailea? Egin gauza bera zenbatzailearekin."
+ ],
+ "hint_fo_related": [
+  "{D1} zenbakia {d2} zenbakiaren zatitzailea da: bihurtu {frac1} {d2} zatiko zatiki lehenengo."
+ ],
+ "hint_fo_same": [
+  "Zatiak tamaina berekoak dira – batu zenbatzaileak bakarrik."
+ ],
+ "hint_fo_simplify": [
+  "Zein zenbakik zatitzen ditu bai {n} bai {d}?"
+ ],
+ "hint_fo_times": [
+  "Zenbatzailea bider zenbatzailea, izendatzailea bider izendatzailea – zenbaki oso batek 1 du azpian."
+ ],
+ "hint_fr": [
+  "Lehenengo, banatu {amount} {den} zati berdinetan."
+ ],
+ "hint_fs": [
+  "Zenbatu zati berdin guztiak lehenengo – gero koloreztatuak."
+ ],
+ "hint_half": [
+  "Zein zenbaki, gehi bera, da {n}?"
+ ],
+ "hint_make_ten_fill": [
+  "Bete hamarrera arte lehenengo. Zenbat falta zaizkio {big} zenbakiari?"
+ ],
+ "hint_mn_add": [
+  "Batuketak eta kenketak elkar desegiten dute – erabili kenketa falta den zatia aurkitzeko."
+ ],
+ "hint_mn_mult": [
+  "{known} zenbakiaren biderketa-taulako zein zenbakik ematen du {c}?"
+ ],
+ "hint_mn_sub": [
+  "Pentsatu zenbaki-zuzenean: zenbat urrun daude zenbakiak?"
+ ],
+ "hint_mo": [
+  "Zenbatu gora {price} zenbakitik, dendari batek bezala – lehenengo {first} arte."
+ ],
+ "hint_mul": [
+  "Hasi batekoekin: zenbat da batekoen zifra bider {b}? Gogoratu eramatea."
+ ],
+ "hint_mul2": [
+  "Bi lerro: {a} bider {ones}, eta {a} bider {tens_value}. Gero batu."
+ ],
+ "hint_neg": [
+  "Irudikatu termometro bat. Joan zerora lehenengo, eta gero gainerako bidea."
+ ],
+ "hint_nl_arrow": [
+  "Zenbatekoa da jauzi bat? Distantzia zati {jumps}."
+ ],
+ "hint_nl_half": [
+  "Bilatu distantzia lehenengo, eta gero haren erdia."
+ ],
+ "hint_np_step": [
+  "Zenbat dago {a} zenbakitik {b} zenbakira? Urrats guztiak berdinak dira."
+ ],
+ "hint_oe": [
+  "Begiratu azken zifrari bakarrik. Bitan zuzen bana daiteke?"
+ ],
+ "hint_oo": [
+  "Parentesiak lehenengo, gero biderketak eta zatiketak, eta gero batuketak eta kenketak."
+ ],
+ "hint_ord_biggest_first": [
+  "Handiena {first} da. Zein dator ondoren?"
+ ],
+ "hint_ord_smallest_first": [
+  "Txikiena {first} da. Zein dator ondoren?"
+ ],
+ "hint_pb": [
+  "Kasu onak goian, kasu guztiak behean."
+ ],
+ "hint_pc": [
+  "Ehunekoak ehunetik esan nahi du."
+ ],
+ "hint_pc_what": [
+  "Idatzi zatiki gisa, {part} zati {whole}, eta bihurtu izendatzailea 100."
+ ],
+ "hint_pie_biggest": [
+  "Bilatu zatirik handiena."
+ ],
+ "hint_pie_fraction": [
+  "Bilatu zati bat lehenengo: zatitu izendatzailearekin."
+ ],
+ "hint_pie_missing": [
+  "Zati guztiek batera ehuneko 100 egiten dute."
+ ],
+ "hint_pie_percent": [
+  "Bilatu ehuneko bat lehenengo, edo ehuneko hamar."
+ ],
+ "hint_pr": [
+  "2, 3, 5 edo 7 zenbakiek zatitzen al dute {n}?"
+ ],
+ "hint_pv_build": [
+  "Idatzi handiena lehenengo, eta jarri zifra bakoitza bere lekuan."
+ ],
+ "hint_pv_digit": [
+  "Zenbatu lekuak eskuinetik – batekoak dira azkenak."
+ ],
+ "hint_pv_value": [
+  "Bilatu {digit} zifra zein lekutan dagoen. Zenbatu eskuinetik: batekoak, hamarrekoak, ehunekoak."
+ ],
+ "hint_pw": [
+  "Biderkatu {a} bere buruarekin – guztira {n} aldiz {a}."
+ ],
+ "hint_ra_scale": [
+  "Zenbat pertsona batentzat?"
+ ],
+ "hint_ra_share": [
+  "Batu zatiak lehenengo, eta gero bilatu zati bat zenbat den."
+ ],
+ "hint_ra_simplify": [
+  "Zatiki batean bezala: zein zenbakik zatitzen ditu biak?"
+ ],
+ "hint_rd": [
+  "Begiratu gordetzen duzun azken zifraren ondoko zifrari."
+ ],
+ "hint_rd_between": [
+  "{N} zenbakia {low} eta {high} artean dago. Zeinetik dago hurbilago?"
+ ],
+ "hint_rd_rule": [
+  "Begiratu {next_place} zutabeko zifrari: bost edo gehiago bada, gora biribiltzen da."
+ ],
+ "hint_rt_cbrt": [
+  "Saiatu 2, 3, 4 …: zein zenbaki, bider bera, bider bera, da {value}?"
+ ],
+ "hint_rt_hour": [
+  "Zenbat aurreratzen du ordu batean? Eta {hours} ordutan?"
+ ],
+ "hint_rt_how_many": [
+  "Orduko {speed} kilometro eginda, zenbat ordu behar dira {km} egiteko?"
+ ],
+ "hint_rt_one": [
+  "Zenbat balio du batek?"
+ ],
+ "hint_rt_sqrt": [
+  "Pentsatu biderketa-tauletan: zein zenbaki, bider bera, da {value}?"
+ ],
+ "hint_sc_back": [
+  "Mapako zentimetro 1 = {per} {unit}. Zenbat behar dira {real} egiteko?"
+ ],
+ "hint_sc_enlarge": [
+  "{S}:1 – marrazkia inurria baino {s} aldiz handiagoa da."
+ ],
+ "hint_sc_model": [
+  "1:{s} – benetakoa {s} aldiz handiagoa da."
+ ],
+ "hint_sc_one_cm": [
+  "Lehenengo, bilatu mapako zentimetro 1 zenbat den errealitatean – unitatea: {unit}."
+ ],
+ "hint_sd": [
+  "Hasi ezkerretik: zenbat aldiz sartzen da {b} zenbakia lehenengo zifran?"
+ ],
+ "hint_sd_table": [
+  "Erabili {b} zenbakiaren biderketa-taula: {table} …"
+ ],
+ "hint_sg_bracket": [
+  "Begiratu parentesiari: minusa barruan al dago?"
+ ],
+ "hint_sh_corners": [
+  "Erpina bi alde elkartzen diren lekua da."
+ ],
+ "hint_sh_faces": [
+  "Ez ahaztu ikusten ez dituzun aurpegiak – marra etenak atzealdean daude."
+ ],
+ "hint_sh_sides": [
+  "Zenbatu aldeak. Luzera berekoak al dira denak?"
+ ],
+ "hint_sh_solid": [
+  "Begiratu bere aurpegiei: lauak ala kurbatuak dira?"
+ ],
+ "hint_sub_borrow": [
+  "Goiko zifra txikiegia bada, hartu hamarreko bat maileguan hurrengo zutabetik."
+ ],
+ "hint_sub_start": [
+  "Hasi batekoekin: {x} ken {y}."
+ ],
+ "hint_sub_tens": [
+  "Kendu hamarrekoak lehenengo, eta gero batekoak."
+ ],
+ "hint_sym_complete": [
+  "Ezkerreko lauki bakoitzak bikote bat behar du eskuinean."
+ ],
+ "hint_sym_far": [
+  "Zenbatu lehenengo puntua lerrotik zenbat urrun dagoen."
+ ],
+ "hint_sym_fold": [
+  "Saiatu tolesten: goitik behera, alboz albo eta izkinatik izkinara."
+ ],
+ "hint_teen_back_ones": [
+  "Begiratu batekoei. Utzi hamarrekoa bere horretan."
+ ],
+ "hint_teen_ones": [
+  "Begiratu batekoei. Utzi hamarrekoa bere horretan."
+ ],
+ "hint_tens_add": [
+  "Egin hamarrekoak bakarrik eta batekoak bakarrik."
+ ],
+ "hint_tm": [
+  "Joan hurrengo ordu osora lehenengo."
+ ],
+ "hint_tt_factor": [
+  "Zenbatu jauzika, jauzi bakoitza {table}, {product} lortu arte."
+ ],
+ "hint_tt_turn": [
+  "Buelta eman diezaiokezu: {b} bider {a} gauza bera da."
+ ],
+ "hint_un": [
+  "1 {big1} = zenbat {small}?"
+ ],
+ "hint_venn_middle": [
+  "Ez ahaztu erdikoak – haiei ere gustatzen zaie hau: {item}."
+ ],
+ "hint_venn_only": [
+  "Kendu erdian daudenak."
+ ],
+ "hint_venn_outside": [
+  "Bilatu zenbat dauden eraztunetan, eta kendu klaseko guztiei."
+ ],
+ "hint_venn_twice": [
+  "Batu bi eraztunak – bietan daudenak bi aldiz zenbatzen dira."
+ ],
+ "hint_vo": [
+  "Geruza bat lehenengo: luzera bider zabalera. Gero bider altuera."
+ ],
+ "hint_wp_add": [
+  "Gehiago egiten da? Orduan batuketa da."
+ ],
+ "hint_wp_div": [
+  "Zuzen banatzen da? Orduan zatiketa da."
+ ],
+ "hint_wp_mult": [
+  "Talde berdinak? Orduan biderketa da."
+ ],
+ "hint_wp_sub": [
+  "Gutxiago egiten da, edo aldea nahi dugu? Orduan kenketa da."
+ ],
+ "intro_addition_facts": [
+  "Orain buruz batuko dugu. Eragiketa lerro bakarrean geratzen da, eta trikimailu azkarrak erabiltzen ditugu – hamarrera arte betetzea, edo hamarrekoak lehenengo eta batekoak gero."
+ ],
+ "intro_angles": [
+  "Angelua beso bat bestearekiko zenbat biratuta dagoen da, gradutan neurtuta. Angelu zuzena 90 gradu da – liburu baten ertza bezala. Txikiagoa bada, zorrotza da; handiagoa bada, kamutsa; lerro zuzena 180 gradu da, eta bira osoa 360. Triangelu baten hiru angeluek beti 180 egiten dute."
+ ],
+ "intro_area_perimeter": [
+  "Perimetroa ertz osoaren inguruko bidea da – batu alde guztiak. Azalera barruko lekua da: zenbat lauki sartzen diren. Laukizuzen batean, luzera bider zabalera da. Triangelua inguruko laukizuzenaren erdia da."
+ ],
+ "intro_arrays": [
+  "Errenkadatan jarritako puntuak biderketa baten irudia dira: zenbatu errenkada bat, eta gero zenbatu errenkadak. Lauko hiru errenkada hiru bider lau da."
+ ],
+ "intro_averages": [
+  "Batez bestekoa: batu denak eta zatitu zenbat diren. Mediana: jarri ordenan eta hartu erdikoa. Moda: gehien agertzen dena. Heina: handiena ken txikiena."
+ ],
+ "intro_calendar": [
+  "Aste batek zazpi egun ditu, eta urte batek hamabi hilabete. Zenbatu aurrera egutegian – eta ukabileko koskorrek esaten dizute zein hilabetek dituzten 31 egun: koskor gainean dagoen hilabeteak 31 ditu, zuloan dagoenak 30, edo otsailak 28."
+ ],
+ "intro_charts": [
+  "Barra-diagramak gauza bakoitzetik zenbat dauden erakusten du. Irakurtzeko, joan barraren goialdetik zuzen alboko zenbakietara. Lehenengo, begiratu zenbat balio duen lerro bakoitzak – ez da beti bat."
+ ],
+ "intro_clock_reading": [
+  "Orratz txikiak ordua erakusten du, eta orratz handiak minutuak. Erlojuko zenbaki bakoitza bost minutu da orratz handiarentzat: 3an, eta laurden; 6an, eta erdiak; 9an, laurden gutxi."
+ ],
+ "intro_clock_time": [
+  "Zerbaitek zenbat irauten duen jakiteko, joan hurrengo ordu osora lehenengo, gero ordu osoak, eta gero gainerakoa – eta batu minutuak. Gogoratu: ordu batek 60 minutu ditu."
+ ],
+ "intro_column_addition": [
+  "Orain zutabeka jarriko dugu, koadernoan idazten duzun bezala: zenbakiak bata bestearen azpian, batekoak batekoen azpian, hamarrekoak hamarrekoen azpian. Beti batekoekin hasten gara, eta zutabe batek hamar edo gehiago ematen badu, hamarrekoa hurrengo zutabera eramaten da."
+ ],
+ "intro_column_subtraction": [
+  "Orain zutabeka jarriko dugu: zenbaki handiena goian, batekoak batekoen azpian. Batekoekin hasten gara. Goiko zifra txikiegia bada, hamarreko bat hartzen dugu maileguan hurrengo zutabetik: haren zifra ezabatu, bat gutxiago idatzi gainean, eta 1 txiki bat jarri maileguan hartu duen zifraren aurrean."
+ ],
+ "intro_comparing": [
+  "Zein zenbaki den handiagoa jakiteko, zenbatu zifrak lehenengo – zifra gehiago, handiagoa. Zifra kopuru bera? Orduan alderatu ezkerretik, lekuz leku."
+ ],
+ "intro_counting": [
+  "Ukitu bakoitza behin zenbatzen duzun bitartean. Esaten duzun azken zenbakia da zenbat dauden."
+ ],
+ "intro_decimals": [
+  "Zenbaki hamartarrek koma dute: komaren ondorengo zifrak hamarrenak, ehunenak eta milarenak dira. Batzeko edo kentzeko, jarri komak lerrokatuta – eta gero zenbaki osoekin bezala da. Bider 10 eginda, zifra bakoitza leku bat mugitzen da ezkerrera."
+ ],
+ "intro_division_facts": [
+  "Zatiketa biderketa-taula atzekoz aurrera da: 56 zati 8 galdetzen du zenbat zortziko behar diren 56 egiteko."
+ ],
+ "intro_doubles_halves": [
+  "Bikoitza zenbakia gehi bera da. Erdia bitan zuzen banatzea da."
+ ],
+ "intro_estimating": [
+  "Estimazioa erantzun azkar eta gutxi gorabeherakoa da. Zenbakiak biribiltzen ditugu, lan egiteko errazak izan daitezen, eta zenbaki biribilekin kalkulatzen dugu. Erantzun bat zuzena izan daitekeen egiaztatzeko modu ona da."
+ ],
+ "intro_fraction_ops": [
+  "Izendatzaileak esaten du osoa zenbat zatitan banatuta dagoen, eta zenbatzaileak zenbat ditugun. Beste zati batzuk lortzeko, biderkatu zenbatzailea eta izendatzailea zenbaki berarekin. Batzeko, zatiek tamaina berekoak izan behar dute – izendatzaile bera – eta gero zenbatzaileak batzen ditugu."
+ ],
+ "intro_fraction_shapes": [
+  "Zatiki batek esaten du zerbaitetik zenbat dugun. Marraren azpiko zenbakia (izendatzailea) osoa zenbat zati berdinetan banatuta dagoen da; marraren gaineko zenbakia (zenbatzailea), horietatik zenbat ditugun."
+ ],
+ "intro_fractions_of_amounts": [
+  "Zenbaki baten zatiki bat aurkitzeko, lehenengo zati berdinetan banatzen dugu – izendatzaileak esaten du zenbatetan. Gero, zenbatzaileak esaten duen adina zati hartzen ditugu."
+ ],
+ "intro_linear_equations": [
+  "Ekuazio bat balantza bat bezalakoa da: bi aldeek pisu bera dute. Nahi duguna egin dezakegu, bi aldeetan gauza bera egiten badugu – x bakarrik geratu arte."
+ ],
+ "intro_long_multiplication": [
+  "Orain biderketa koadernoan idazten duzun bezala jarriko dugu. Batekoekin hasten gara: zifra bakoitza bider zenbaki txikia. Batekoen zifra idazten da, eta hamarrekoak eraman egiten dira – txiki idatzita hurrengo zutabearen gainean – eta hurrengoari batzen zaizkio."
+ ],
+ "intro_missing_numbers": [
+  "Zenbaki bat falta denean, eragiketari buelta ematen diogu: batuketa batean falta den zatia kenketarekin aurkitzen da, eta falta den faktorea zatiketarekin. Gero, bere lekuan jarriz egiaztatzen dugu."
+ ],
+ "intro_money": [
+  "Ordaintzen duzunean, dendariak prezioari gora zenbatzen dio ordaindu duzun arte – lehenengo hamarreko oso batera, gero ehuneko oso batera. Horrela aurkitzen dugu kanbioa."
+ ],
+ "intro_negatives": [
+  "Zerotik behera zenbakiek jarraitu egiten dute: minus bat, minus bi – neguan termometroan bezala. Beti zerora joaten gara lehenengo, eta gero gainerako bidea."
+ ],
+ "intro_number_bonds": [
+  "Zenbaki-bikoteak elkarrekin oso bat egiten duten bi zenbaki dira – 7 eta 3 bezala, 10 egiten dutenak. Buruz jakiteak batuketak eta kenketak askoz errazagoak egiten ditu."
+ ],
+ "intro_number_line": [
+  "Zenbaki-zuzenean zenbakiak ilaran daude, jauzi berdinekin. Lehenengo, aurkitu jauzi batek zenbat balio duen, eta gero zenbatu jauziak."
+ ],
+ "intro_number_patterns": [
+  "Zenbaki-segida batean zenbaki bakoitza urrats berean handitzen edo txikitzen da. Aurkitu urratsa, eta falta den edozein zenbaki aurki dezakezu."
+ ],
+ "intro_odd_even": [
+  "Zenbaki bikoitiak bitan zuzen bana daitezke. Azken zifrak bakarrik erabakitzen du: 0, 2, 4, 6 eta 8 bikoitiak dira – 1, 3, 5, 7 eta 9 bakoitiak."
+ ],
+ "intro_order_of_operations": [
+  "Zeinu bat baino gehiago dagoenean, ordena bat dago: lehenengo parentesiak, gero biderketak eta zatiketak, eta gero batuketak eta kenketak ezkerretik hasita."
+ ],
+ "intro_ordering": [
+  "Orain zenbakiak ordenatuko ditugu. Bilatu txikiena lehenengo, gero hurrengoa, eta horrela – bi aldi berean alderatzea bezala."
+ ],
+ "intro_percent_conversions": [
+  "Zatiki bat, zenbaki hamartar bat eta ehuneko bat kopuru bera izan daitezke. Ehunekoak ehuneko esan nahi du – bihurtu izendatzailea 100, eta zenbatzailea da ehunekoa. Hamartar gisa ehunenak dira: bi zifra komaren ondoren."
+ ],
+ "intro_percentages": [
+  "Ehunekoak ehunetik esan nahi du. Ehuneko 50 erdia da, ehuneko 10 hamarren bat – eta bi horietatik ia edozein ehuneko aurki dezakegu."
+ ],
+ "intro_pie_charts": [
+  "Sektore-diagrama zatitan banatutako zirkulu bat da. Zirkulu osoa denak dira – guztia, ehuneko ehun – eta zati bakoitza horren zati bat da."
+ ],
+ "intro_place_value": [
+  "Zenbaki bat zifraz osatuta dago, eta zifra bakoitzaren lekuak esaten dizu zenbat balio duen. Irakurri lekuak eskuinetik: lehenengo batekoak, gero hamarrekoak, gero ehunekoak. Leku bakoitzak bere eskuinekoak baino hamar aldiz gehiago balio du."
+ ],
+ "intro_powers_roots": [
+  "Goian dagoen zenbaki txikiak (berretzaileak) esaten du zenbakia zenbat aldiz biderkatzen den bere buruarekin. 7 ber bi = 7 bider 7. 2 ber 3 = 2 bider 2 bider 2. Erro karratuak alderantziz galdetzen du: zein zenbaki, bider bera, da hau?"
+ ],
+ "intro_primes": [
+  "Zenbaki lehena 1ez eta bere buruaz bakarrik zatitu daiteke – 2, 3, 5, 7 eta 11 bezala. Egiaztatzeko, saiatu 2z, 3z, 5ez, 7z zatitzen … baina zatitzailea bider bera zenbakia baino handiagoa izan arte bakarrik."
+ ],
+ "intro_probability": [
+  "Probabilitatea zerbait gertatzeko aukera da. Zatiki gisa idazten da: goian, zenbat modutan gerta daitekeen; behean, zenbat modu dauden guztira."
+ ],
+ "intro_rates": [
+  "Abiadura edo prezio unitarioa bakoitzeko zenbat den da – ordu bakoitzeko, pieza bakoitzeko. Aurkitu bat lehenengo, eta gero biderkatu edo zatitu."
+ ],
+ "intro_ratios": [
+  "Arrazoi batek esaten du bakoitzak zenbat zati jasotzen dituen – 2:3 esan nahi du bi zati hiru bakoitzeko. Zatiki bat bezala sinplifikatzen da. Arrazoi batean banatzeko, batu zatiak, aurkitu zati batek zenbat balio duen, eta hartu bakoitzari dagozkion adina zati."
+ ],
+ "intro_rounding": [
+  "Biribiltzea hamarreko, ehuneko edo milako oso hurbilena aurkitzea da. Zein biren artean dagoen aurkitzen dugu, eta ondoko zifrari begiratzen diogu: bost edo gehiago, gora; gutxiago, behera."
+ ],
+ "intro_rounding_decimals": [
+  "Zenbaki hamartar bat biribiltzeko, aurkitu gordetzen duzun azken zifra eta begiratu ondokoari: 5 edo gehiago bada, gora biribiltzen da; gutxiago bada, dagoen bezala uzten da."
+ ],
+ "intro_scale": [
+  "Eskalak esaten du marrazki bat errealitatean baino zenbat txikiagoa – edo handiagoa – den. 1:1000 eskalak esan nahi du paperean zentimetro 1 errealitatean 1000 zentimetro direla."
+ ],
+ "intro_shapes": [
+  "Irudi lauek aldeak dituzte – lerro zuzenak – eta erpinak, bi alde elkartzen diren lekuak. Triangelu batek hiru alde ditu, karratu batek lau, luzera berekoak. Gorputz geometrikoak eskuan har daitezkeen irudiak dira: aurpegiak – alde lauak –, ertzak eta erpinak dituzte."
+ ],
+ "intro_short_division": [
+  "Orain zatiketa jarriko dugu. Ezkerretik hasten gara: zenbat aldiz sartzen da zatitzailea lehenengo zifran? Soberan geratzen dena txiki idazten da hurrengo zifraren aurrean, eta harekin joaten da."
+ ],
+ "intro_subtraction_facts": [
+  "Orain buruz kenduko dugu. Eragiketa lerro bakarrean geratzen da, eta trikimailuak erabiltzen ditugu – atzera zenbatzea, edo hamarrera jaistea lehenengo."
+ ],
+ "intro_symmetry": [
+  "Irudi bat simetrikoa da lerro batean tolestu eta bi erdiek elkar zehatz-mehatz estaltzen dutenean. Tolesa simetria-ardatza da – ispilu bat bezala."
+ ],
+ "intro_times_tables": [
+  "Biderketa hainbat aldiz gauza bera da: 3 bider 4 hiru aldiz lau da. Taula bakoitza dagoeneko dakigunetik ikasten dugu – bikoiztuz, hamarren taularen erdia hartuz, eta abar."
+ ],
+ "intro_units": [
+  "Unitateak aldatzeko, aurkitu zenbat unitate txiki behar diren handi bat egiteko. Unitate txikiagora joatean, zenbakia handitu egiten da – beraz, biderkatu. Unitate handiagora joatean, zatitu."
+ ],
+ "intro_venn": [
+  "Venn diagramak gainjartzen diren bi eraztun ditu. Erdikoa bi eraztunena da – zenbatu behin. Eraztunetatik kanpo daudenak bietako batean ere ez daude."
+ ],
+ "intro_volume": [
+  "Bolumena zerbaitek zenbat leku hartzen duen da – barruan zenbat kubo txiki sartzen diren. Lehenengo geruza bat: luzera bider zabalera kubo behealdean. Gero altuera adina geruza. 10 × 10 × 10 zentimetroko kutxa batean litro bat sartzen da."
+ ],
+ "intro_word_problems": [
+  "Buruketa batean, istorioak esaten digu zein eragiketa egin. Gehiago egiten da? Batuketa. Gutxiago? Kenketa. Talde berdinak? Biderketa. Banatu? Zatiketa. Lehenengo eragiketa, gero erantzuna."
+ ],
+ "label_hundred_thousands": [
+  "EM"
+ ],
+ "label_hundreds": [
+  "E"
+ ],
+ "label_ones": [
+  "B"
+ ],
+ "label_ten_thousands": [
+  "HM"
+ ],
+ "label_tens": [
+  "H"
+ ],
+ "label_thousands": [
+  "M"
+ ],
+ "measure_cm": [
+  "zentimetro"
+ ],
+ "measure_dl": [
+  "dezilitro"
+ ],
+ "measure_g": [
+  "gramo"
+ ],
+ "measure_h": [
+  "ordu"
+ ],
+ "measure_kg": [
+  "kilogramo"
+ ],
+ "measure_km": [
+  "kilometro"
+ ],
+ "measure_l": [
+  "litro"
+ ],
+ "measure_m": [
+  "metro"
+ ],
+ "measure_min": [
+  "minutu"
+ ],
+ "measure_ml": [
+  "mililitro"
+ ],
+ "measure_mm": [
+  "milimetro"
+ ],
+ "measure_one_cm": [
+  "zentimetro bat"
+ ],
+ "measure_one_dl": [
+  "dezilitro bat"
+ ],
+ "measure_one_g": [
+  "gramo bat"
+ ],
+ "measure_one_h": [
+  "ordu bat"
+ ],
+ "measure_one_kg": [
+  "kilogramo bat"
+ ],
+ "measure_one_km": [
+  "kilometro bat"
+ ],
+ "measure_one_l": [
+  "litro bat"
+ ],
+ "measure_one_m": [
+  "metro bat"
+ ],
+ "measure_one_min": [
+  "minutu bat"
+ ],
+ "measure_one_ml": [
+  "mililitro bat"
+ ],
+ "measure_one_mm": [
+  "milimetro bat"
+ ],
+ "mistake_acute_is_small": [
+  "Angelu kamutsa 90 baino handiagoa da. Hau txikiagoa da – zorrotza."
+ ],
+ "mistake_added": [
+  "Badirudi zenbakiak batu dituzula."
+ ],
+ "mistake_added_as_is": [
+  "Ezin ditugu {big} eta {small} zuzenean batu – bihurtu lehenengo {big} unitateak {small} unitate."
+ ],
+ "mistake_added_digits": [
+  "Kontuz – ez ditugu zifrak elkarrekin batzen, bakoitza bere lekuan jartzen dugu."
+ ],
+ "mistake_added_instead": [
+  "Batu egin duzu – baina falta den zenbakia txikiagoa da. Saiatu kenketarekin."
+ ],
+ "mistake_added_not_multiplied": [
+  "Batu egin duzu – baina zenbatzailea eta izendatzailea zenbaki berarekin biderkatzen dira."
+ ],
+ "mistake_added_not_took": [
+  "Batu egin dituzu – baina «zenbat gehiago» kenketa da."
+ ],
+ "mistake_added_one": [
+  "Bikoitza zenbakia gehi bera da, ez gehi bat."
+ ],
+ "mistake_added_the_bottoms": [
+  "Kontuz – izendatzailea ez da batzen. Zatiek tamaina bera dute."
+ ],
+ "mistake_added_the_sides": [
+  "Aldeak ez dira batzen – bolumena luzera bider zabalera bider altuera da."
+ ],
+ "mistake_added_the_small_number": [
+  "Zenbaki txikia ez da batzen – zenbat aldiz biderkatu esaten du."
+ ],
+ "mistake_answered_the_percent": [
+  "Hori ehunekoa bera da – nik {amount} zenbakiaren ehuneko {p} nahi dut."
+ ],
+ "mistake_area_not_perimeter": [
+  "Hori azalera da – barruko lekua. Perimetroa ertzaren inguruko bidea da."
+ ],
+ "mistake_arr_added": [
+  "Hori batuketa da – {rows} errenkada dira, bakoitzean {cols}, beraz biderketa da."
+ ],
+ "mistake_arr_took_away": [
+  "Errenkada bat kendu duzu – {cols} puntuko zenbat errenkadak egiten dute {total}?"
+ ],
+ "mistake_bigger_bottom_smaller_parts": [
+  "Kontuz – izendatzaile handiagoak zati txikiagoak esan nahi du. Egin tamaina berekoak lehenengo."
+ ],
+ "mistake_cal_both_days": [
+  "Bi egunak zenbatu dituzu – lehenengo eguna ez da zenbatzen."
+ ],
+ "mistake_cal_counted_back": [
+  "Hori atzera joatea da – zenbatu aurrera."
+ ],
+ "mistake_cal_counted_today": [
+  "Gaurkoa ez da zenbatzen – hasi biharkoarekin, bat bezala."
+ ],
+ "mistake_cnt_counted_full": [
+  "Horiek kutxa beteak dira – zenbatu hutsak."
+ ],
+ "mistake_cnt_missed": [
+  "Ia-ia – bat ahaztu zaizu. Zenbatu berriro poliki."
+ ],
+ "mistake_cnt_twice": [
+  "Ia-ia – bat bi aldiz zenbatu duzu. Ukitu bakoitza behin."
+ ],
+ "mistake_comma_wrong_way": [
+  "Koma alderantzizko norabidean mugitu da – bider eginda zenbakia handitu egiten da, zati eginda txikitu."
+ ],
+ "mistake_commas_not_lined_up": [
+  "Uste dut komak ez zeudela bata bestearen azpian. Eman lehenengo bi zenbakiei komaren ondoren zifra kopuru bera."
+ ],
+ "mistake_counted_a_ten_too_many": [
+  "Ia-ia – begiratu berriro hamarrekoei."
+ ],
+ "mistake_counted_corners": [
+  "Horiek erpinak dira – aurpegiak alde lauak dira."
+ ],
+ "mistake_counted_edges": [
+  "Horiek ertzak dira – aurpegiak alde lauak dira."
+ ],
+ "mistake_counted_from_left": [
+  "Gogoratu lekuak eskuinetik zenbatzea."
+ ],
+ "mistake_counted_in_ones": [
+  "Banaka zenbatu duzu – baina segida honek jauzi bakoitzean {step} aldatzen da."
+ ],
+ "mistake_counted_like_hundreds": [
+  "Kontuz – ordu batek 60 minutu ditu, ez 100."
+ ],
+ "mistake_counted_ones": [
+  "Jauzi bakoitza bat bezala zenbatu duzu – baina hemen jauzi bakoitza {step} da."
+ ],
+ "mistake_counted_start": [
+  "Kontuz, ez zenbatu hasierako zenbakia."
+ ],
+ "mistake_counted_the_edge": [
+  "Ertzaren inguruan ibili zara – azalera barruko lauki guztiak dira."
+ ],
+ "mistake_counted_the_lines": [
+  "Lerroak zenbatu dituzu – baina lerro bakoitzak {scale} balio du."
+ ],
+ "mistake_counted_the_white": [
+  "Zati zuriak zenbatu dituzu – zein zati daude koloreztatuta?"
+ ],
+ "mistake_did_not_sort": [
+  "Jarri ordenan lehenengo – gero bilatu erdikoa."
+ ],
+ "mistake_digit_not_value": [
+  "Hori zifra da – baina zenbat balio du bere lekuan?"
+ ],
+ "mistake_divided_by_one_part": [
+  "Emmaren zatiekin zatitu duzu – lehenengo batu zati guztiak."
+ ],
+ "mistake_divided_by_three": [
+  "Hori {value} zati 3 da. Erro kubikoak, bider bera, bider bera, {value} eman behar du."
+ ],
+ "mistake_divided_by_top": [
+  "Banatu {den} zatitan lehenengo, eta gero hartu horietako {num}."
+ ],
+ "mistake_doubled_instead": [
+  "Hori bikoitza da – nik erdia eskatu dut."
+ ],
+ "mistake_even_is_not_prime": [
+  "{N} bikoitia da, beraz 2k zatitzen du – ez da lehena. 2 bera da lehen bikoiti bakarra."
+ ],
+ "mistake_exact_not_estimate": [
+  "Hori erantzun zehatza da – oso ondo! Baina estimazioak zenbaki biribilekin egiten da: biribildu lehenengo."
+ ],
+ "mistake_extra_ten": [
+  "Kontuz hamarrekoekin: batekoak hamarrera betetzen direnean, hamarreko bat gutxiago geratzen da."
+ ],
+ "mistake_forgot_carry": [
+  "Uste dut eramandakoa ahaztu zaizula."
+ ],
+ "mistake_forgot_carry_mul": [
+  "Ia-ia! Baina uste dut eraman duzuna batzea ahaztu zaizula."
+ ],
+ "mistake_forgot_divide": [
+  "Erdibidean zaude! Orain zatitu ere bai."
+ ],
+ "mistake_forgot_first_jump": [
+  "Ia-ia – gogoratu lehenengo jauzi txikia."
+ ],
+ "mistake_forgot_rest": [
+  "Ia-ia – baina uste dut soberan geratu zena ahaztu zaizula. Hurrengo zifrarekin doa."
+ ],
+ "mistake_forgot_the_half": [
+  "Hori laukizuzen osoa da – triangelua haren erdia baino ez da."
+ ],
+ "mistake_forgot_the_rest": [
+  "Ia-ia – gogoratu gainerako {rest} {small} ere."
+ ],
+ "mistake_forgot_the_top": [
+  "Hori zati bat da – horietako {num} behar ditugu."
+ ],
+ "mistake_forgot_the_zero": [
+  "Ia-ia – baina hamarrekoen lerroak bere 0 behar du: {a} bider {tens_value} da, ez {a} bider {tens}."
+ ],
+ "mistake_forgot_to_pay_back": [
+  "Ia-ia! Gogoratu hurrengo zutabeak bat utzi duela maileguan."
+ ],
+ "mistake_forgot_to_share": [
+  "Hori guztien batura da – orain zatitu {count} zenbakiaz."
+ ],
+ "mistake_gave_half_the_gap": [
+  "Hori distantziaren erdia da – orain zenbatu aurrera {a} zenbakitik."
+ ],
+ "mistake_gave_the_biggest": [
+  "Hori handiena da – heina handiena ken txikiena da."
+ ],
+ "mistake_gave_the_gap": [
+  "Hori distantzia osoa da – erdikoa nahi dugu."
+ ],
+ "mistake_gave_the_total": [
+  "Hori zenbaki osoa da – falta dena galdetzen ari naiz."
+ ],
+ "mistake_good_over_bad": [
+  "Behean kasu guztiak doaz – ez besteak bakarrik."
+ ],
+ "mistake_half_the_wrong_hour": [
+  "Ia-ia! Orratz txikiak {h} pasa du, eta {next_h} aldera doa."
+ ],
+ "mistake_halved_instead": [
+  "Hori erdia da – nik bikoitza eskatu dut."
+ ],
+ "mistake_halved_not_root": [
+  "Hori {value} zenbakiaren erdia da. Erroak, bider bera, {value} eman behar du."
+ ],
+ "mistake_hands_swapped": [
+  "Orratzak trukatu dituzu – txikia ordua da, handia minutuak."
+ ],
+ "mistake_kept_the_bottom": [
+  "Zatikiak biderkatzean, izendatzaileak ere biderkatzen dira."
+ ],
+ "mistake_kept_the_top": [
+  "Zatiak txikiagoak egiten direnean, gehiago behar ditugu – biderkatu zenbatzailea ere."
+ ],
+ "mistake_left_to_right": [
+  "Hori ateratzen da ezkerretik eskuinera zuzenean joanda – baina biderketak eta zatiketak lehenengo doaz."
+ ],
+ "mistake_most_and_least": [
+  "Hori diagramaren beste muturra da – begiratu berriro barrei."
+ ],
+ "mistake_moved_x_wrong": [
+  "x beste aldera pasatzen denean, kendu egiten da – ez batu."
+ ],
+ "mistake_multiplied": [
+  "Hori biderketa da – hemen zatitu egiten dugu."
+ ],
+ "mistake_multiplied_instead": [
+  "Biderkatzeak handiagotu egiten du – oraingoan zatitu egiten dugu."
+ ],
+ "mistake_multiplied_the_bottom_too": [
+  "Zenbaki oso batez biderkatzean, zenbatzailea bakarrik biderkatzen da."
+ ],
+ "mistake_neighbour_fact": [
+  "Hori ondoko biderketaren erantzuna da."
+ ],
+ "mistake_not_all_the_way": [
+  "Ondo orain arte – baina gehiago sinplifika daiteke."
+ ],
+ "mistake_obtuse_is_big": [
+  "Zorrotza 90 baino txikiagoa da – hau 90 baino handiagoa da."
+ ],
+ "mistake_obtuse_under_180": [
+  "Ahurra 180 baino handiagoa da – hau txikiagoa da."
+ ],
+ "mistake_odd_is_not_always_prime": [
+  "Kontuz – zenbaki bakoiti guztiak ez dira lehenak. {N} zenbakia {d} zenbakiaz zati daiteke."
+ ],
+ "mistake_one_layer_only": [
+  "Hori geruza bat da – zenbat geruza daude?"
+ ],
+ "mistake_one_part_only": [
+  "Hori zati bat da – zenbat zati daude?"
+ ],
+ "mistake_one_place_only": [
+  "Ia-ia – koma bi leku mugitzen da, ez bat."
+ ],
+ "mistake_only_ten_percent": [
+  "Hori ehuneko 10 da – orain hartu {k} aldiz."
+ ],
+ "mistake_only_two_sides": [
+  "Hori bi alde baino ez dira – lau daude."
+ ],
+ "mistake_other_one": [
+  "Hori bestea da – entzun handiagoa ala txikiagoa eskatu dudan."
+ ],
+ "mistake_part_to_part": [
+  "Marraren azpian zati guztiak doaz, ez zuriak bakarrik."
+ ],
+ "mistake_perimeter_not_area": [
+  "Hori perimetroa da – inguruko bidea. Azalera barruko lekua da: biderketa."
+ ],
+ "mistake_pie_added_others": [
+  "Hori beste zatiak elkarrekin dira – zenbat geratzen da ehuneko 100etik?"
+ ],
+ "mistake_pie_one_part": [
+  "Hori zati bat da – hartu zenbatzaileak esaten duen adina zati."
+ ],
+ "mistake_pie_percent_is_not_count": [
+  "Hori ehunekoa da – zenbat haur dira, guztira {total} badira?"
+ ],
+ "mistake_pie_smallest": [
+  "Hori zatirik txikiena da – bilatu handiena."
+ ],
+ "mistake_prime_said_no": [
+  "Probatu: 1ek eta {n} zenbakiak ez beste zenbakiren batek zatitzen al du {n}?"
+ ],
+ "mistake_ratio_one_part": [
+  "Hori zati bat da – Emmari {a} zati dagozkio."
+ ],
+ "mistake_recipe_added": [
+  "Jende gehiago izateak ez du esan nahi gauza bera batzea – aurkitu pertsona batek zer behar duen, eta gero biderkatu."
+ ],
+ "mistake_rectangle_not_square": [
+  "Bi alde besteak baino luzeagoak dira – beraz, laukizuzena da."
+ ],
+ "mistake_reflex_over_180": [
+  "Kamutsa 180an amaitzen da – hau gehiago biratzen da."
+ ],
+ "mistake_right_is_90": [
+  "Hori angelu zuzen batentzat litzateke, 90 gradu. Hemen {whole} da."
+ ],
+ "mistake_round_is_360": [
+  "Bira osoa bakarrik da 360 gradu. Hemen {whole} da."
+ ],
+ "mistake_rounded_the_wrong_way": [
+  "Begiratu berriro ondoko zifrari: 5 edo gehiago, gora; gutxiago, behera."
+ ],
+ "mistake_rounded_to_ten": [
+  "Hori hamarreko hurbilena da – nik {to} hurbilena eskatu dut."
+ ],
+ "mistake_rounded_wrong_way": [
+  "Ia-ia – baina begiratu berriro {next_place} zutabeko zifrari: bost edo gehiago, gora; gutxiago, behera."
+ ],
+ "mistake_rt_added": [
+  "Hori batuketa da – kopuru bera behin eta berriz da, beraz biderketa da."
+ ],
+ "mistake_rt_multiplied": [
+  "Bidaia hori baino laburragoa da – zatitu, ez biderkatu."
+ ],
+ "mistake_rt_took_away": [
+  "Hori kenketa da – banatu prezioa haien artean."
+ ],
+ "mistake_said_the_part": [
+  "Hori zatia da – osoaren ehuneko zenbat da?"
+ ],
+ "mistake_said_the_price": [
+  "Hori prezioa da – zenbat itzultzen dizute?"
+ ],
+ "mistake_same_number": [
+  "Unitatea txikiagoa egiten denean, zenbakia handiagoa egiten da."
+ ],
+ "mistake_sc_added": [
+  "Eskalak biderketa esan nahi du – ez batuketa."
+ ],
+ "mistake_sc_divided": [
+  "{S}:1 eskalak handiagotu egiten du – biderkatu."
+ ],
+ "mistake_sc_forgot_units": [
+  "Hori zentimetrotan dago – aldatu unitate honetara: {unit}."
+ ],
+ "mistake_sc_multiplied": [
+  "Mapa errealitatea baino txikiagoa da – zatitu, ez biderkatu."
+ ],
+ "mistake_sg_wrong_sign": [
+  "Begiratu zeinuari – minusa parentesi barruan al dago?"
+ ],
+ "mistake_sign_error": [
+  "Begiratu zeinuari – gehi ala ken?"
+ ],
+ "mistake_sign_wrong": [
+  "Ia-ia – baina zeroaren zein aldetan geratzen gara?"
+ ],
+ "mistake_smaller_from_bigger": [
+  "Kontuz – zutabe bakoitzean goiko zifra ken behekoa da. Goikoa txikiagoa denean, maileguan hartzen dugu."
+ ],
+ "mistake_square_is_special": [
+  "Ia-ia – baina lau aldeak luzera berekoak dira, beraz karratua da."
+ ],
+ "mistake_straight_is_180": [
+  "Hori lerro zuzen batentzat litzateke, 180 gradu. Hemen {whole} da."
+ ],
+ "mistake_subtracted": [
+  "Badirudi kendu egin duzula. Hemen batu egiten dugu."
+ ],
+ "mistake_subtracted_instead": [
+  "Saiatu batuketarekin: kendu diogun zenbakiak handiagoa izan behar du."
+ ],
+ "mistake_sym_added_line": [
+  "Zenbatu distantzia lerrotik, ez ertzetik."
+ ],
+ "mistake_sym_corner_lines": [
+  "Tolestu laukizuzen bat izkinatik izkinara – erdiek ez dute elkar estaltzen, beraz diagonalak ez dira zenbatzen."
+ ],
+ "mistake_sym_counted_line": [
+  "Ia-ia – hasi zenbatzen lerrotik bertatik."
+ ],
+ "mistake_sym_diagonals": [
+  "Ez ahaztu diagonalak – karratua izkinatik izkinara ere tolesten da."
+ ],
+ "mistake_sym_forgot_coloured": [
+  "Horietako batzuk eskuinean koloreztatuta daude jada – kendu horiek."
+ ],
+ "mistake_the_rest": [
+  "Hori geratzen dena da – nik ehuneko {p} eskatu dut."
+ ],
+ "mistake_the_top_is_not_percent": [
+  "Zenbatzailea ez da ehunekoa – lehenengo bihurtu izendatzailea 100."
+ ],
+ "mistake_times_the_small_number": [
+  "Hori {a} bider {n} da – baina zenbaki txikiak esaten du zenbat aldiz biderkatu {a} bere buruarekin."
+ ],
+ "mistake_took_away_not_divided": [
+  "Azalera ez da alde bat gehi bestea – biderketa da, beraz zatitu egiten dugu."
+ ],
+ "mistake_took_the_middle": [
+  "Hori erdikoa da – mediana. Batez bestekoa denak batu eta zatitzea da."
+ ],
+ "mistake_top_after_comma": [
+  "Ez guztiz – bihurtu ehunen lehenengo."
+ ],
+ "mistake_upside_down": [
+  "Buruz behera dago – koloreztatutako zatiak marraren gainean doaz, zati guztiak azpian."
+ ],
+ "mistake_value_not_digit": [
+  "Zifra bera galdetzen ari naiz, ez zenbat balio duen."
+ ],
+ "mistake_venn_added_rings": [
+  "Horrela erdikoak bi aldiz zenbatzen dira – zenbat haur daude eraztunetan?"
+ ],
+ "mistake_venn_answered_rings": [
+  "Horiek eraztunetan daudenak dira – zenbat daude kanpoan?"
+ ],
+ "mistake_venn_counted_middle": [
+  "Horrek erdikoak barne hartzen ditu – kendu horiek."
+ ],
+ "mistake_venn_forgot_middle": [
+  "Ia-ia – erdian daudenei ere gustatzen zaie hau: {item}."
+ ],
+ "mistake_vo_gave_volume": [
+  "Hori barruan sartzen dena da – papera kanpoko aurpegiak dira."
+ ],
+ "mistake_vo_half_faces": [
+  "Ia-ia – hori hiru aurpegi dira. Bakoitzetik bi daude."
+ ],
+ "mistake_wrong_direction": [
+  "Kontuz – begiratu zenbakiak handitzen ala txikitzen diren."
+ ],
+ "mistake_wrong_factor": [
+  "Egiaztatu: 1 {big1} = zenbat {small}?"
+ ],
+ "mistake_wrong_inverse": [
+  "Gogoratu kontrakoa egitea: gehi dioen lekuan, kendu bi aldeetan."
+ ],
+ "mistake_wrong_operation": [
+  "Begiratu istorioari berriro – zer gertatzen da: gehiago, gutxiago, taldeak, ala banatzea?"
+ ],
+ "mistake_wrong_place": [
+  "Ia-ia – egiaztatu zein lekutan dagoen."
+ ],
+ "mistake_wrong_way": [
+  "Unitate handiagora joatean, zenbakia txikiagoa egiten da – zatitu."
+ ],
+ "mistake_wrote_whole_column": [
+  "Zutabe bakoitzean zifra bakarra doa – gainerakoa eraman egiten da."
+ ],
+ "name_n1": [
+  "Ane"
+ ],
+ "name_n2": [
+  "Unai"
+ ],
+ "name_n3": [
+  "Irati"
+ ],
+ "name_n4": [
+  "Jon"
+ ],
+ "name_n5": [
+  "Maialen"
+ ],
+ "name_n6": [
+  "Ander"
+ ],
+ "nth_n10": [
+  "hamar"
+ ],
+ "nth_n2": [
+  "bi"
+ ],
+ "nth_n3": [
+  "hiru"
+ ],
+ "nth_n4": [
+  "lau"
+ ],
+ "nth_n5": [
+  "bost"
+ ],
+ "nth_n6": [
+  "sei"
+ ],
+ "nth_n7": [
+  "zazpi"
+ ],
+ "nth_n8": [
+  "zortzi"
+ ],
+ "nth_n9": [
+  "bederatzi"
+ ],
+ "pattern_counted_start": [
+  "Askotan lehenengo zenbakia ere zenbatzen duzu. Hasi zenbatzen hurrengotik."
+ ],
+ "pattern_forgot_carry": [
+  "Konturatu naiz eramandakoa ihes egiten ari zaizula. Hurrengoan, hori bakarrik landuko dugu?"
+ ],
+ "pattern_neighbour_fact": [
+  "Askotan urrats bat aldentzen zara tauletan. Taula bat ozen esateak gogoan hartzen laguntzen du."
+ ],
+ "pattern_rounded_wrong_way": [
+  "Konturatu naiz gora eta behera nahasten direla. Hurrengoan bosten araua landuko dugu."
+ ],
+ "place_hundred_thousands": [
+  "ehun milakoen"
+ ],
+ "place_hundreds": [
+  "ehunekoen"
+ ],
+ "place_ones": [
+  "batekoen"
+ ],
+ "place_ten_thousands": [
+  "hamar milakoen"
+ ],
+ "place_tens": [
+  "hamarrekoen"
+ ],
+ "place_thousands": [
+  "milakoen"
+ ],
+ "q_addition": [
+  "Zenbat da {a} gehi {b}?",
+  "{A} gehi {b} – zenbat egiten du?",
+  "Zenbat egiten du {a} gehi {b}?"
+ ],
+ "q_angle_name": [
+  "{a} graduko angelua – zer motatako angelua da?"
+ ],
+ "q_angle_point": [
+  "Puntu baten inguruan hiru angelu daude. Horietako bi {a} eta {b} gradukoak dira. Zenbatekoa da hirugarrena?"
+ ],
+ "q_angle_right": [
+  "Angelu zuzen bat bitan zatituta dago. Zati bat {a} gradukoa da. Zenbatekoa da bestea?"
+ ],
+ "q_angle_straight": [
+  "Lerro zuzen batean, angelu bat {a} gradukoa da. Zenbatekoa da ondoko angelua?"
+ ],
+ "q_angle_triangle": [
+  "Triangelu batean bi angelu {a} eta {b} gradukoak dira. Zenbatekoa da hirugarrena?"
+ ],
+ "q_area": [
+  "Laukizuzen batek {w} {unit} luze eta {h} {unit} zabal ditu. Zein da bere azalera?"
+ ],
+ "q_area_grid": [
+  "Zenbat lauki daude irudian?"
+ ],
+ "q_area_missing_side": [
+  "Laukizuzen baten azalera {area} {sq_unit} da. Alde bat {w} {unit} da. Zenbat neurtzen du besteak?"
+ ],
+ "q_area_triangle": [
+  "Triangelu baten oinarria {w} {unit} da, eta altuera {h} {unit}. Zein da bere azalera?"
+ ],
+ "q_arr_count": [
+  "{rows} errenkada daude, eta bakoitzean {cols} puntu. Zenbat puntu daude guztira?"
+ ],
+ "q_arr_rows": [
+  "{Total} puntu daude, {cols} errenkada bakoitzean. Zenbat errenkada daude?"
+ ],
+ "q_arr_turn": [
+  "{Rows} errenkada, bakoitzean {cols} puntu: {answer}. Orain puntuak biratu egin dira: {cols} errenkada, bakoitzean {rows}. Zenbat puntu daude orain?"
+ ],
+ "q_av_mean": [
+  "Zein da zenbaki hauen batez bestekoa: {nums}?"
+ ],
+ "q_av_median": [
+  "Zein da zenbaki hauen mediana: {nums}?"
+ ],
+ "q_av_mode": [
+  "Zein da zenbaki hauen moda – gehien agertzen den zenbakia: {nums}?"
+ ],
+ "q_av_range": [
+  "Zein da zenbaki hauen heina: {nums}?"
+ ],
+ "q_bond_part": [
+  "{Whole} = {part} gehi zenbat?",
+  "Zenbat gehitu behar diozu {part} zenbakiari {whole} egiteko?"
+ ],
+ "q_bond_whole": [
+  "Zenbat egiten dute {part} eta {other} zenbakiek elkarrekin?",
+  "Zenbat da {part} gehi {other}?"
+ ],
+ "q_cal_days_between": [
+  "Hilabetea: {month}. Zenbat egun daude {a} eta {b} egunen artean?"
+ ],
+ "q_cal_days_in_month": [
+  "Zenbat egun ditu hilabete honek: {month}?"
+ ],
+ "q_cal_month_after": [
+  "Zein hilabete dator honen ondoren: {month}?"
+ ],
+ "q_cal_months_after": [
+  "Hilabetea: {month}. Zein hilabete izango da {n} hilabete geroago?"
+ ],
+ "q_cal_weekday_after": [
+  "Gaur {day} bada, zein egun izango da {n} egun barru?"
+ ],
+ "q_cal_weeks": [
+  "Zenbat aste oso dira {days} egun?"
+ ],
+ "q_chart_difference": [
+  "Diagramak haurren {theme} gogokoenak erakusten ditu. Zenbat haur gehiagok aukeratu zuten {item}, {item2} baino?"
+ ],
+ "q_chart_least": [
+  "Diagramak haurren {theme} gogokoenak erakusten ditu. Zein aukeratu zuten haur gutxienek?"
+ ],
+ "q_chart_most": [
+  "Diagramak haurren {theme} gogokoenak erakusten ditu. Zein aukeratu zuten haur gehienek?"
+ ],
+ "q_chart_read": [
+  "Diagramak haurren {theme} gogokoenak erakusten ditu. Zenbat haurrek aukeratu zuten hau: {item}?"
+ ],
+ "q_chart_total": [
+  "Diagramak haurren {theme} gogokoenak erakusten ditu. Zenbat haur daude guztira?"
+ ],
+ "q_clock_reading": [
+  "Zer ordu da erlojuan?",
+  "Begiratu erlojuari. Zer ordu da?"
+ ],
+ "q_cmp_biggest": [
+  "Zein da handiagoa: {a} ala {b}?"
+ ],
+ "q_cmp_smallest": [
+  "Zein da txikiagoa: {a} ala {b}?"
+ ],
+ "q_cnt_count": [
+  "Zenbat puntu {colour} daude?"
+ ],
+ "q_cnt_make_ten": [
+  "{n} puntu daude hamarreko markoan. Zenbat falta dira hamar egiteko?"
+ ],
+ "q_cnt_one_less": [
+  "{n} puntu {colour} daude. Bat joan egiten da. Zenbat geratzen dira?"
+ ],
+ "q_cnt_one_more": [
+  "{n} puntu {colour} daude. Beste bat dator. Zenbat daude orain?"
+ ],
+ "q_column_addition": [
+  "Jarri zutabeka: {a} gehi {b}.",
+  "Zutabeka: zenbat da {a} gehi {b}?"
+ ],
+ "q_column_subtraction": [
+  "Jarri zutabeka: {a} ken {b}.",
+  "Zutabeka: zenbat da {a} ken {b}?"
+ ],
+ "q_dec_to_pct": [
+  "Ehuneko zenbat da {dec}?"
+ ],
+ "q_decimals_add": [
+  "Zenbat da {a} gehi {b}?"
+ ],
+ "q_decimals_divide": [
+  "Zenbat da {a} zati {f}?"
+ ],
+ "q_decimals_sub": [
+  "Zenbat da {a} ken {b}?"
+ ],
+ "q_decimals_times": [
+  "Zenbat da {a} bider {f}?"
+ ],
+ "q_division": [
+  "Zenbat da {a} zati {b}?",
+  "Zenbat aldiz {b} behar dira {a} egiteko?"
+ ],
+ "q_double": [
+  "Zenbat da {n} zenbakiaren bikoitza?",
+  "{n} zenbakiaren bikoitza – zenbat da?"
+ ],
+ "q_equation": [
+  "Ebatzi ekuazio hau: {eq}. Zenbat da x?",
+  "Hona hemen ekuazio bat: {eq}. Zenbat da x?"
+ ],
+ "q_estimate": [
+  "Gutxi gorabehera, zenbat da {sum}? Egin estimazio bat.",
+  "Egin estimazio bat: gutxi gorabehera zenbat da {sum}?"
+ ],
+ "q_frac_to_dec": [
+  "Nola idazten da {frac} zenbaki hamartar gisa?"
+ ],
+ "q_frac_to_pct": [
+  "Ehuneko zenbat da {frac}?"
+ ],
+ "q_fraction_add": [
+  "Zenbat da {frac1} gehi {frac2}?"
+ ],
+ "q_fraction_add_any": [
+  "Zenbat da {frac1} gehi {frac2}?"
+ ],
+ "q_fraction_add_related": [
+  "Zenbat da {frac1} gehi {frac2}?"
+ ],
+ "q_fraction_compare": [
+  "Zein da handiagoa: {frac1} ala {frac2}?"
+ ],
+ "q_fraction_equivalent": [
+  "{Frac} – zenbat zati dira, izendatzailea {c} bada? Zer doa goian?"
+ ],
+ "q_fraction_of": [
+  "Zenbat da {amount} zenbakiaren {frac}?"
+ ],
+ "q_fraction_shape": [
+  "Irudiaren zenbat dago koloreztatuta?",
+  "Begiratu irudiari. Zer zatiki dago koloreztatuta?"
+ ],
+ "q_fraction_simplify": [
+  "Sinplifikatu {frac} ahal den guztia."
+ ],
+ "q_fraction_sub": [
+  "Zenbat da {frac1} ken {frac2}?"
+ ],
+ "q_fraction_sub_any": [
+  "Zenbat da {frac1} ken {frac2}?"
+ ],
+ "q_fraction_times": [
+  "Zenbat da {frac1} bider {frac2}?"
+ ],
+ "q_fraction_times_whole": [
+  "Zenbat da {frac1} bider {n2}?"
+ ],
+ "q_half": [
+  "Zenbat da {n} zenbakiaren erdia?",
+  "{n} zenbakiaren erdia – zenbat da?"
+ ],
+ "q_long_multiplication": [
+  "Zenbat da {a} bider {b}? Jar dezagun koadernoan bezala.",
+  "Jarri koadernoan bezala: {a} bider {b}."
+ ],
+ "q_missing_add_first": [
+  "Zenbat gehi {b} da {c}?"
+ ],
+ "q_missing_add_second": [
+  "{A} gehi zenbat da {c}?"
+ ],
+ "q_missing_mult_first": [
+  "Zenbat bider {b} da {c}?"
+ ],
+ "q_missing_mult_second": [
+  "{A} bider zenbat da {c}?"
+ ],
+ "q_missing_sub_first": [
+  "Zenbat ken {b} da {c}?"
+ ],
+ "q_missing_sub_second": [
+  "{A} ken zenbat da {c}?"
+ ],
+ "q_money_change": [
+  "Komiki batek {price} euro balio du, eta {paid} euro emanda ordaintzen duzu. Zenbat kanbio ematen dizute?",
+  "Izozki batek {price} euro balio du. {paid} euro ematen dituzu. Zenbat itzultzen dizute?"
+ ],
+ "q_neg_sum": [
+  "Zenbat da {sum}?"
+ ],
+ "q_neg_temp_fall": [
+  "{a} gradu daude. Tenperatura {d} gradu jaisten da. Zenbat gradu daude orain?"
+ ],
+ "q_neg_temp_rise": [
+  "{a} gradu daude. Tenperatura {d} gradu igotzen da. Zenbat gradu daude orain?"
+ ],
+ "q_number_line_arrow": [
+  "Zenbaki-zuzena {start} zenbakitik {end} zenbakira doa, {jumps} jauzi berdinetan. Gezia marka honetan dago: {k}. Zein zenbaki da hori?"
+ ],
+ "q_number_line_halfway": [
+  "Zein zenbaki dago zehazki {a} eta {b} zenbakien erdi-erdian?"
+ ],
+ "q_odd_even": [
+  "{n} bakoitia ala bikoitia da?"
+ ],
+ "q_ord_biggest_first": [
+  "Ordenatu hauek, handienetik hasita: {nums}."
+ ],
+ "q_ord_smallest_first": [
+  "Ordenatu hauek, txikienetik hasita: {nums}."
+ ],
+ "q_order_of_operations": [
+  "Zenbat da {expr}?"
+ ],
+ "q_pattern": [
+  "Zer falta da: {seq}?",
+  "Zein zenbaki falta da hemen: {seq}?"
+ ],
+ "q_pct_to_dec": [
+  "Nola idazten da ehuneko {pct} zenbaki hamartar gisa?"
+ ],
+ "q_pct_to_frac": [
+  "Nola idazten da ehuneko {pct} zatiki gisa, ahalik eta sinpleena?"
+ ],
+ "q_percent_of": [
+  "Zenbat da {amount} zenbakiaren ehuneko {p}?"
+ ],
+ "q_perimeter": [
+  "Laukizuzen batek {w} {unit} luze eta {h} {unit} zabal ditu. Zein da bere perimetroa?"
+ ],
+ "q_pie_biggest": [
+  "Sektore-diagramak haurren {theme} gogokoenak erakusten ditu. Zein aukeratu zuten haur gehienek?"
+ ],
+ "q_pie_fraction": [
+  "{Total} haurrek beren {theme} gogokoena aukeratu zuten. Zirkuluaren {frac} hau da: {item}. Zenbat haurrek aukeratu zuten hori?"
+ ],
+ "q_pie_missing": [
+  "{theme} gogokoenen sektore-diagraman, zati batek zenbakia galdu du: {item}. Ehuneko zenbat da?"
+ ],
+ "q_pie_percent": [
+  "{Total} haurrek beren {theme} gogokoena aukeratu zuten, eta ehuneko {pc} haurrek hau aukeratu zuten: {item}. Zenbat haur dira hori?"
+ ],
+ "q_power_cube": [
+  "Zenbat da {a} ber hiru?"
+ ],
+ "q_power_n": [
+  "Zenbat da {a} ber {nth}?"
+ ],
+ "q_power_signed": [
+  "Zenbat da minus {a} ber {nth} – parentesirik gabe?"
+ ],
+ "q_power_signed_bracket": [
+  "Zenbat da (minus {a}) ber {nth} – minusa parentesi barruan dagoela?"
+ ],
+ "q_power_square": [
+  "Zenbat da {a} ber bi?"
+ ],
+ "q_prime_no": [
+  "{n} zenbaki lehena al da?"
+ ],
+ "q_prime_yes": [
+  "{n} zenbaki lehena al da?"
+ ],
+ "q_probability_bag": [
+  "Poltsa batean {n} bola {colour} eta {m} bola {other} daude. Bat hartzen duzu begiratu gabe. Zein da {colour1} izateko probabilitatea?"
+ ],
+ "q_probability_dice": [
+  "Dado bat botatzen duzu. Zein da {event} ateratzeko probabilitatea?"
+ ],
+ "q_pv_build": [
+  "Zein zenbaki da {parts}?",
+  "Jarri elkarrekin: {parts}. Zein zenbaki da hori?"
+ ],
+ "q_pv_digit": [
+  "Zenbaki hau: {number}. Zein zifra dago {place} zutabean?"
+ ],
+ "q_pv_value": [
+  "Zenbaki hau: {number}. Zenbat balio du {digit} zifrak?",
+  "{number} zenbakian, zenbat balio du {digit} zifrak?"
+ ],
+ "q_rate_distance": [
+  "Auto batek orduko {speed} kilometro egiten ditu. Zenbat kilometro egiten ditu {hours} ordutan?"
+ ],
+ "q_rate_for_many": [
+  "Opil batek {one} balio du. Zenbat balio dute {n} opilek?"
+ ],
+ "q_rate_per_one": [
+  "{N} opilek {total} balio dute guztira. Zenbat balio du opil batek?"
+ ],
+ "q_rate_time": [
+  "Bizikleta-ibilaldi bat {km} kilometrokoa da, eta orduko {speed} kilometro egiten dituzu. Zenbat ordu behar dira?"
+ ],
+ "q_ratio_scale": [
+  "{n} pertsonarentzako errezeta batek {amount} {thing} erabiltzen ditu. Zenbat behar dira {m} pertsonarentzat?"
+ ],
+ "q_ratio_share": [
+  "{Total} goxoki Emmaren eta Noahren artean banatzen dira, {a}:{b} arrazoian. Zenbat jasotzen ditu Emmak?"
+ ],
+ "q_ratio_simplify": [
+  "Sinplifikatu {a}:{b} arrazoia ahal den guztia."
+ ],
+ "q_root_cbrt": [
+  "Zein da {value} zenbakiaren erro kubikoa?"
+ ],
+ "q_root_sqrt": [
+  "Zein da {value} zenbakiaren erro karratua?"
+ ],
+ "q_round_decimal_hundredth": [
+  "Biribildu {x} bi hamartarrera."
+ ],
+ "q_round_decimal_tenth": [
+  "Biribildu {x} hamartar batera."
+ ],
+ "q_round_decimal_whole": [
+  "Biribildu {x} zenbaki oso hurbilenera."
+ ],
+ "q_rounding": [
+  "Zenbat da {n}, {to} hurbilenera biribilduta?",
+  "Biribildu {n} {to} hurbilenera."
+ ],
+ "q_sc_back": [
+  "1:{s} eskalako mapa batean, zenbat zentimetro dira errealitateko {real} {unit}?"
+ ],
+ "q_sc_enlarge": [
+  "Inurri batek {mm} milimetro neurtzen ditu. {s}:1 eskalan marrazten da. Zenbat neurtzen du marrazkiak, milimetrotan?"
+ ],
+ "q_sc_map": [
+  "1:{s} eskalako mapa batean, errepide batek {cm} zentimetro neurtzen ditu. Zenbat neurtzen du errealitatean? Unitatea: {unit}."
+ ],
+ "q_sc_model": [
+  "Auto-eredu bat 1:{s} eskalan egina dago. Ereduak {cm} zentimetro neurtzen ditu. Zenbat neurtzen du benetako autoak, zentimetrotan?"
+ ],
+ "q_shape_corners": [
+  "Irudi hau {a_shape} da. Zenbat erpin ditu?"
+ ],
+ "q_shape_name": [
+  "Nola deitzen da irudi hau?"
+ ],
+ "q_shape_sides": [
+  "Irudi hau {a_shape} da. Zenbat alde ditu?"
+ ],
+ "q_short_division": [
+  "Zenbat da {a} zati {b}? Jar dezagun koadernoan bezala.",
+  "Jarri koadernoan bezala: {a} zati {b}."
+ ],
+ "q_solid_faces": [
+  "Gorputz hau {a_shape} da. Zenbat aurpegi ditu?"
+ ],
+ "q_solid_name": [
+  "Nola deitzen da gorputz geometriko hau?"
+ ],
+ "q_subtraction": [
+  "Zenbat da {a} ken {b}?",
+  "{A} ken {b} – zenbat geratzen da?",
+  "Zenbat egiten du {a} ken {b}?"
+ ],
+ "q_sym_complete": [
+  "Irudiaren erdia ispilu-lerroaren ezkerrean marraztuta dago. Zenbat lauki gehiago koloreztatu behar dituzu eskuinean, simetrikoa izan dadin?"
+ ],
+ "q_sym_lines": [
+  "Irudi hau {a_shape} da. Zenbat simetria-ardatz ditu?"
+ ],
+ "q_sym_mirror": [
+  "Ispilu-lerroa hemen dago: {line}. Puntu bat hemen dago: {x}. Non dago bere ispilu-irudia?"
+ ],
+ "q_time_between": [
+  "Filma ordu honetan hasten da: {start}, eta ordu honetan amaitzen da: {end}. Zenbat minutu irauten du?",
+  "{start} eta {end} artean – zenbat minutu dira?"
+ ],
+ "q_times": [
+  "Zenbat da {a} bider {b}?",
+  "{A} bider {b}?",
+  "Zenbat egiten du {a} bider {b}?"
+ ],
+ "q_times_factor": [
+  "{Table} bider zenbat da {product}?",
+  "Zenbat aldiz sartzen da {table} zenbakia {product} zenbakian?"
+ ],
+ "q_units_to_big": [
+  "{m} {small} – zenbat {big} dira?"
+ ],
+ "q_units_to_small": [
+  "{n} {big} – zenbat {small} dira?"
+ ],
+ "q_units_two": [
+  "{n} {big} eta {rest} {small} – zenbat {small} dira?"
+ ],
+ "q_venn_both": [
+  "{total} haurreko klase batean, {in_a} haurri hau gustatzen zaie: {item}; {in_b} haurri hau: {item2}; eta {neither} haurri bat ere ez. Zenbati gustatzen zaizkie biak?"
+ ],
+ "q_venn_neither": [
+  "Klasean {total} haur daude. {A_only} haurri hau bakarrik gustatzen zaie: {item}; {both} haurri biak; eta {b_only} haurri hau bakarrik: {item2}. Zenbati ez zaie bat ere gustatzen?"
+ ],
+ "q_venn_only": [
+  "{In_a} haurri hau gustatzen zaie: {item}, eta horietako {both} haurri hau ere bai: {item2}. Zenbati gustatzen zaie lehenengoa bakarrik?"
+ ],
+ "q_venn_ring": [
+  "Diagramak haurrei zer gustatzen zaien erakusten du: {a_only} haurri hau bakarrik: {item}; {both} haurri biak; eta {b_only} haurri hau bakarrik: {item2}. Zenbat haurri gustatzen zaie lehenengoa: {item}?"
+ ],
+ "q_volume_box": [
+  "Kutxa batek {l} cm luze, {w} cm zabal eta {h} cm altu ditu. Zein da bere bolumena?"
+ ],
+ "q_volume_count": [
+  "Zenbat kubo txikiz osatuta dago kutxa?"
+ ],
+ "q_volume_litres": [
+  "Ur-ontzi batek {l} cm luze, {w} cm zabal eta {h} cm altu ditu. Zenbat litro sartzen dira?"
+ ],
+ "q_volume_missing": [
+  "Kutxa batean {vol} zentimetro kubiko sartzen dira. {l} cm luze eta {w} cm zabal da. Zenbat altu da?"
+ ],
+ "q_volume_surface": [
+  "Kutxa batek {l} × {w} × {h} zentimetro neurtzen ditu. Zenbat zentimetro karratu paper behar dira inguru osoa estaltzeko?"
+ ],
+ "q_what_percent": [
+  "{whole} zenbakiaren ehuneko zenbat da {part}?"
+ ],
+ "q_word_problem_homework": [
+  "Bila dezagun zure istorioko eragiketa."
+ ],
+ "q_wp_add_1": [
+  "{Kid} izeneko haurrak {a} kanika ditu, eta beste {b} lortzen ditu. Zenbat kanika ditu orain?"
+ ],
+ "q_wp_add_2": [
+  "Jolastokian {a} haur daude. Beste {b} etortzen dira. Zenbat haur daude orain?"
+ ],
+ "q_wp_add_3": [
+  "{Kid} izeneko haurrak atzo {a} orrialde irakurri zituen, eta gaur {b}. Zenbat orrialde dira guztira?"
+ ],
+ "q_wp_div_1": [
+  "{Kid} izeneko haurrak {a} goxoki banatzen ditu zuzen {b} lagunen artean. Zenbat jasotzen ditu lagun bakoitzak?"
+ ],
+ "q_wp_div_2": [
+  "{A} haurrek {b} laguneko taldeak egiten dituzte. Zenbat talde dira?"
+ ],
+ "q_wp_div_3": [
+  "{A} arrautza {b} arrautzako kutxetan sartzen dira. Zenbat kutxa behar ditugu?"
+ ],
+ "q_wp_mult_1": [
+  "{a} poltsa daude, eta bakoitzean {b} sagar. Zenbat sagar dira?"
+ ],
+ "q_wp_mult_2": [
+  "{Kid} izeneko haurrak {a} kromo-pakete erosten ditu, eta pakete bakoitzean {b} kromo daude. Zenbat kromo dira?"
+ ],
+ "q_wp_mult_3": [
+  "Areto batean {a} errenkada daude, eta bakoitzean {b} aulki. Zenbat aulki daude?"
+ ],
+ "q_wp_sub_1": [
+  "{Kid} izeneko haurrak {a} goxoki ditu, eta {b} jaten ditu. Zenbat geratzen zaizkio?"
+ ],
+ "q_wp_sub_2": [
+  "Teilatuan {a} txori daude. {B} hegan joaten dira. Zenbat geratzen dira han?"
+ ],
+ "q_wp_sub_3": [
+  "{Kid} izeneko haurrak {a} pegatina ditu. Lagun batek {b} ditu. Zenbat gehiago ditu lehenengoak?"
+ ],
+ "sign_decimal": [
+  ","
+ ],
+ "sign_divide": [
+  ":"
+ ],
+ "sign_time": [
+  ":"
+ ],
+ "square_cm": [
+  "zentimetro karratu"
+ ],
+ "square_m": [
+  "metro karratu"
+ ],
+ "step_an_add_known": [
+  "Lehenengo, ezagutzen ditugun biak: {a} gehi {b} = {used} gradu."
+ ],
+ "step_an_is_acute": [
+  "{A} gradu 90 baino gutxiago da, beraz angelu zorrotza da."
+ ],
+ "step_an_is_obtuse": [
+  "{A} gradu 90 baino gehiago da, baina 180 baino gutxiago, beraz angelu kamutsa da."
+ ],
+ "step_an_is_reflex": [
+  "{A} gradu 180 baino gehiago da, beraz angelu ahurra da."
+ ],
+ "step_an_is_right": [
+  "90 gradu zehatz angelu zuzena da – karratu txiki batekin markatzen dugu."
+ ],
+ "step_an_is_straight": [
+  "180 gradu angelu laua da – besoek lerro zuzen bat egiten dute."
+ ],
+ "step_an_left_point": [
+  "Bira osoa 360 gradu da, beraz 360 ken {used} = {answer} gradu."
+ ],
+ "step_an_left_right": [
+  "Angelu zuzena 90 gradu da, beraz 90 ken {used} = {answer} gradu."
+ ],
+ "step_an_left_straight": [
+  "Lerro zuzena 180 gradu da, beraz 180 ken {used} = {answer} gradu."
+ ],
+ "step_an_left_triangle": [
+  "Triangelu baten angeluek 180 gradu egiten dute, beraz 180 ken {used} = {answer} gradu."
+ ],
+ "step_ap_area": [
+  "Luzera bider zabalera: {w} bider {h} = {answer} {sq_unit}."
+ ],
+ "step_ap_grid_rows": [
+  "{h} errenkada daude, eta bakoitzean {w} lauki: {h} bider {w} = {answer} lauki."
+ ],
+ "step_ap_missing_side": [
+  "{W} bider zenbat da {area}? {Area} zati {w} = {answer}, beraz aldea {answer} {unit} da."
+ ],
+ "step_ap_perimeter_double": [
+  "Bakoitzetik bi daude, beraz {half} bider bi = {answer} {unit}."
+ ],
+ "step_ap_perimeter_half": [
+  "Alde luze bat eta alde labur bat: {w} gehi {h} = {half}."
+ ],
+ "step_ap_tri_half": [
+  "Triangelua haren erdia da: {rect} zenbakiaren erdia {answer} {sq_unit} da."
+ ],
+ "step_ap_tri_rect": [
+  "Inguruko laukizuzena {w} bider {h} da, hau da, {rect} {sq_unit}."
+ ],
+ "step_arr_one_row": [
+  "Errenkada batek {cols} puntu ditu."
+ ],
+ "step_arr_same": [
+  "Beraz, {cols} bider {rows} ere {answer} da."
+ ],
+ "step_arr_share": [
+  "{Total} zati {cols} = {answer} errenkada."
+ ],
+ "step_arr_times": [
+  "{Rows} errenkada, bakoitzean {cols}: {rows} bider {cols} = {answer}."
+ ],
+ "step_arr_turned": [
+  "Biratzeak ez du punturik gehitzen ez kentzen."
+ ],
+ "step_av_ends": [
+  "Handiena {big} da, eta txikiena {small}."
+ ],
+ "step_av_middle": [
+  "Erdian dagoena {answer} da – zerrendako posizioa: {place}."
+ ],
+ "step_av_middle_two": [
+  "Kopuru bikoitia denez, bi daude erdian: {lo} eta {hi}. Mediana bien erdi-erdian dago: {answer}."
+ ],
+ "step_av_most": [
+  "{Answer} {times} aldiz agertzen da – beste edozein baino gehiago."
+ ],
+ "step_av_range": [
+  "{Big} ken {small} = {answer}."
+ ],
+ "step_av_share": [
+  "{count} zenbaki daude, beraz {total} zati {count} = {answer}."
+ ],
+ "step_av_sort": [
+  "Ordenan: {sorted}."
+ ],
+ "step_av_sum": [
+  "Denak batera: {total}."
+ ],
+ "step_back_to_ten": [
+  "Lehenengo hamarrera jaitsi: {a} ken {first} = hamar."
+ ],
+ "step_bond_count_down": [
+  "Azkarragoa da atzera zenbatzea: hasi {whole} zenbakitik eta zenbatu {part} atzera: {count}."
+ ],
+ "step_bond_count_up": [
+  "Zenbatu gora {part} zenbakitik {whole} arte: {count}."
+ ],
+ "step_bond_done": [
+  "{Part} gehi {other} = {whole}."
+ ],
+ "step_bond_join": [
+  "{To_ten} gehi {tens} = {other}."
+ ],
+ "step_bond_ten_to_whole": [
+  "{next_ten} zenbakitik {whole} zenbakira: {tens}."
+ ],
+ "step_bond_tens": [
+  "{Part} hamarreko osoak dira, beraz erraza da: {part} gehi {other} = {whole}."
+ ],
+ "step_bond_to_next_ten": [
+  "{part} zenbakitik {next_ten} zenbakira: {to_ten}."
+ ],
+ "step_bond_whole": [
+  "{Part} eta {other} elkarrekin {whole} dira."
+ ],
+ "step_cal_between": [
+  "{B} ken {a} = {answer} egun."
+ ],
+ "step_cal_count_days": [
+  "Zenbatu {n} egun aurrera, hemendik hasita: {day}. Emaitza: {answer}."
+ ],
+ "step_cal_count_months": [
+  "Hemendik hasita: {month}, {n} hilabete aurrera: {answer}."
+ ],
+ "step_cal_day_is": [
+  "{Answer} da."
+ ],
+ "step_cal_days_are": [
+  "{Month}: {answer} egun."
+ ],
+ "step_cal_knuckles": [
+  "Zenbatu ukabileko koskorretan: koskorra 31 da, zuloa 30 – otsailak 28 ditu."
+ ],
+ "step_cal_next_month": [
+  "Hilabete honen ondoren: {month}, hau dator: {answer}."
+ ],
+ "step_cal_rest": [
+  "Eta {r} egun soberan."
+ ],
+ "step_cal_seven": [
+  "Aste bat 7 egun da: {days} zati 7 = {w}."
+ ],
+ "step_cal_week_round": [
+  "Zazpi egun aste oso bat da – berriro egun berera: {day}. Gero beste {rest} egun: {answer}."
+ ],
+ "step_ch_difference": [
+  "{A} ken {b} = {answer}, beraz {answer} haur gehiagok aukeratu zuten hau: {item}."
+ ],
+ "step_ch_least": [
+  "Barra baxuena hau da: {item} – {value} haur bakarrik."
+ ],
+ "step_ch_most": [
+  "Barra altuena hau da: {item} – {value} haur."
+ ],
+ "step_ch_read": [
+  "Barra honen goialdetik zuzen goaz alboetara: {item}. {Answer} zenbakiraino iristen da."
+ ],
+ "step_ch_read_all": [
+  "Barrak hauek dira: {nums}."
+ ],
+ "step_ch_read_scale": [
+  "Lerro bakoitzak {scale} balio du. Barra honek – {item} – {lines} lerro hartzen ditu, beraz {answer} da."
+ ],
+ "step_ch_read_two": [
+  "{Item}: {a}. {Item2}: {b}."
+ ],
+ "step_ch_total": [
+  "Guztira {answer} haur dira."
+ ],
+ "step_cmp_done_biggest": [
+  "Beraz, {answer} da handiagoa."
+ ],
+ "step_cmp_done_smallest": [
+  "Beraz, {answer} da txikiagoa."
+ ],
+ "step_cmp_more_digits": [
+  "{Big} zenbakiak {small} zenbakiak baino zifra gehiago ditu, beraz handiagoa da."
+ ],
+ "step_cmp_place": [
+  "Zifra kopuru bera. {Place} zutabean, {big} zenbakiak {x} du eta {small} zenbakiak {y}; beraz, {big} handiagoa da."
+ ],
+ "step_cnt_empty": [
+  "Zenbatu kutxa hutsak: {answer} gehiago behar dira hamar egiteko."
+ ],
+ "step_cnt_last": [
+  "Esan duzun azken zenbakia {answer} da – {answer} daude."
+ ],
+ "step_cnt_one_less": [
+  "{N} eta bat gutxiago = {answer}."
+ ],
+ "step_cnt_one_more": [
+  "{N} eta bat gehiago = {answer}."
+ ],
+ "step_cnt_touch": [
+  "Ukitu puntu bakoitza behin zenbatzen duzun bitartean: bat, bi, hiru …"
+ ],
+ "step_column": [
+  "{Place} zutabean: {x} gehi {y} = {col}."
+ ],
+ "step_column_carry_in": [
+  "{Place} zutabean: {x} gehi {y} gehi eraman dugun {carry_in} = {col}."
+ ],
+ "step_column_done": [
+  "{A} gehi {b} = {sum}."
+ ],
+ "step_column_final_carry": [
+  "Azkenik, eramandakoa aurrean jartzen da."
+ ],
+ "step_column_write_carry": [
+  "Idatzi {write} eta eraman {carry_out}."
+ ],
+ "step_count_back": [
+  "Hasi {a} zenbakitik eta zenbatu {b} atzera: {count}."
+ ],
+ "step_count_on": [
+  "Hasi {big} zenbakitik eta zenbatu {small} aurrera: {count}."
+ ],
+ "step_cr_hour_after": [
+  "Orratz txikiak {h} zenbakia pasa berri du."
+ ],
+ "step_cr_hour_between": [
+  "Orratz txikia {h} eta {next_h} artean dago – oraindik ez da {next_h} zenbakira iritsi, beraz ordua {h} da oraindik."
+ ],
+ "step_cr_hour_on": [
+  "Orratz txikia {h} zenbakiaren gainean dago."
+ ],
+ "step_cr_minutes_any": [
+  "Orratz handia hamabietatik {m} marka txiki aurrerago dago: {m} minutu."
+ ],
+ "step_cr_minutes_fives": [
+  "Orratz handia {mark} zenbakiaren gainean dago. Zenbaki bakoitza bost minutu da: {mark} bider 5 = {m} minutu."
+ ],
+ "step_cr_say": [
+  "Beraz, ordua hau da: {time}."
+ ],
+ "step_dc_comma_back": [
+  "Koma bere lekura itzultzen da, eskuinetik {places} leku: {answer}."
+ ],
+ "step_dc_divide": [
+  "{f} zati eginda, zifra bakoitza {moves} leku mugitzen da eskuinera – koma {moves} leku ezkerrera: {answer}."
+ ],
+ "step_dc_line_up": [
+  "Lerrokatu komak: bi zenbakiek {places} zifra izango dituzte komaren ondoren."
+ ],
+ "step_dc_times": [
+  "{f} bider eginda, zifra bakoitza {moves} leku mugitzen da ezkerrera – koma {moves} leku eskuinera: {answer}."
+ ],
+ "step_dc_whole_add": [
+  "Komarik gabe {ai} gehi {bi} da, hau da, {si}."
+ ],
+ "step_dc_whole_sub": [
+  "Komarik gabe {ai} ken {bi} da, hau da, {si}."
+ ],
+ "step_div_check": [
+  "Egiaztatu: {q} bider {b} = {a}. Beraz, {a} zati {b} = {q}."
+ ],
+ "step_div_think_table": [
+  "Pentsatu {b} zenbakiaren biderketa-taulan: zenbat bider {b} da {a}? {Q} da."
+ ],
+ "step_double_join": [
+  "{Dt} gehi {do} = {answer}."
+ ],
+ "step_double_ones": [
+  "Bikoiztu batekoak: {ones} zenbakiaren bikoitza {do} da."
+ ],
+ "step_double_plus_itself": [
+  "{n} zenbakiaren bikoitza {n} gehi {n} da: {answer}."
+ ],
+ "step_double_tens": [
+  "Bikoiztu hamarrekoak: {tens} zenbakiaren bikoitza {dt} da."
+ ],
+ "step_eq_add": [
+  "Gehitu {n} bi aldeetan: {eq_after}."
+ ],
+ "step_eq_check": [
+  "Egiaztatu: jarri x = {x} bere lekuan, eta ezkerreko aldeak {left} ematen du, behar den bezala."
+ ],
+ "step_eq_divide": [
+  "Zatitu bi aldeak {n} zenbakiaz: {eq_after}."
+ ],
+ "step_eq_move_x": [
+  "Kendu {n} x bi aldeetatik. Orduan hau geratzen da: {eq_after}."
+ ],
+ "step_eq_subtract": [
+  "Kendu {n} bi aldeetatik: {eq_after}."
+ ],
+ "step_es_calc": [
+  "Orain zenbaki biribilekin: {sum_r} = {answer}."
+ ],
+ "step_es_round": [
+  "{N}, {to} hurbilenera biribilduta, {r} da."
+ ],
+ "step_fo_add_tops": [
+  "Izendatzaileak berdinak dira, beraz zenbatzaileak batzen ditugu: {a} gehi {b} = {top}."
+ ],
+ "step_fo_add_tops_related": [
+  "Orain izendatzaileak berdinak dira: {a2} gehi {b} = {top}."
+ ],
+ "step_fo_both_into": [
+  "Beraz, {frac1} = {frac1b}, eta {frac2} = {frac2b}."
+ ],
+ "step_fo_common": [
+  "{n} eta {d} biak zati daitezke {g} zenbakiaz."
+ ],
+ "step_fo_common_bottom": [
+  "Lehenengo, tamaina bereko zatiak: {d1} eta {d2} zenbakien multiplo komun txikiena {d} da."
+ ],
+ "step_fo_compare_tops": [
+  "Orain zatiak tamaina berekoak dira: {a} zati {b} zatiren aurka – beraz, {big} handiagoa da."
+ ],
+ "step_fo_divide": [
+  "{N} zati {g} = {sn}, eta {d} zati {g} = {sd}: {frac} = {answer}."
+ ],
+ "step_fo_factor": [
+  "{B} bider {k} = {c}, beraz zatiak {k} aldiz txikiagoak egiten dira."
+ ],
+ "step_fo_result": [
+  "Izendatzailea {d} izaten jarraitzen du: {result}."
+ ],
+ "step_fo_same_parts": [
+  "Lehenengo, tamaina bereko zatiak: {d1} bider {k} = {d2}, beraz {frac1} = {frac1b}."
+ ],
+ "step_fo_shorten": [
+  "Eta {frac} sinplifikatuta: {answer}."
+ ],
+ "step_fo_sub_tops": [
+  "Izendatzaileak berdinak dira, beraz zenbatzaileak kentzen ditugu: {a} ken {b} = {top}."
+ ],
+ "step_fo_times": [
+  "Beraz, zenbatzailea ere {k} bider egiten da: {a} bider {k} = {answer}."
+ ],
+ "step_fo_times_bottoms": [
+  "Izendatzailea bider izendatzailea: {d1} bider {d2} = {bottom}. Emaitza: {result}."
+ ],
+ "step_fo_times_shorten": [
+  "Eta {frac} = {answer}."
+ ],
+ "step_fo_times_tops": [
+  "Zenbatzailea bider zenbatzailea: {n1} bider {n2} = {top}."
+ ],
+ "step_fo_times_whole_top": [
+  "Zenbatzailea bakarrik biderkatzen da: {n1} bider {n2} = {top}, beraz emaitza {result} da."
+ ],
+ "step_fr_share": [
+  "Banatu {amount} {den} zati berdinetan: zati bakoitza {part} da."
+ ],
+ "step_fr_take": [
+  "{num} zati nahi ditugu: {num} bider {part} = {answer}."
+ ],
+ "step_fs_coloured": [
+  "Horietatik {k} daude koloreztatuta. Hori da marraren gaineko zenbakia, zenbatzailea."
+ ],
+ "step_fs_parts": [
+  "Irudia {n} zati berdinetan dago zatituta. Hori da marraren azpiko zenbakia, izendatzailea."
+ ],
+ "step_fs_same_as": [
+  "Hori eta {simple} gauza bera dira – kopuru bera, beste modu batera zatituta."
+ ],
+ "step_fs_say": [
+  "Beraz, irudiaren {frac} dago koloreztatuta."
+ ],
+ "step_half_join": [
+  "{Ht} gehi {ho} = {answer}."
+ ],
+ "step_half_ones": [
+  "Batekoen erdia: {ones} zenbakiaren erdia {ho} da."
+ ],
+ "step_half_tens": [
+  "Hamarrekoen erdia: {tens} zenbakiaren erdia {ht} da."
+ ],
+ "step_half_what_doubled": [
+  "{n} zenbakiaren erdia: zein zenbaki, gehi bera, da {n}? {Answer} da."
+ ],
+ "step_make_ten_done": [
+  "Hamar gehi {rest} = {sum}."
+ ],
+ "step_make_ten_fill": [
+  "{Big} zenbakiari {fill} falta zaizkio hamar egiteko."
+ ],
+ "step_make_ten_split": [
+  "Beraz, {small} zatitu egiten dugu: {fill} eta {rest}. {rest} geratzen dira."
+ ],
+ "step_mn_check_add": [
+  "Egiaztatu: {a} gehi {b} = {c}."
+ ],
+ "step_mn_check_mult": [
+  "Egiaztatu: {a} bider {b} = {c}."
+ ],
+ "step_mn_check_sub": [
+  "Egiaztatu: {a} ken {b} = {c}."
+ ],
+ "step_mn_turn_add_first": [
+  "Eman buelta: {c} ken {b} = {answer}."
+ ],
+ "step_mn_turn_add_second": [
+  "Eman buelta: {c} ken {a} = {answer}."
+ ],
+ "step_mn_turn_mult_first": [
+  "{C} zati {b} = {answer}."
+ ],
+ "step_mn_turn_mult_second": [
+  "{C} zati {a} = {answer}."
+ ],
+ "step_mn_turn_sub_first": [
+  "{b} kendu eta {c} geratu zitzaigun, beraz hasieran {c} gehi {b} genituen, hau da, {answer}."
+ ],
+ "step_mn_turn_sub_second": [
+  "{a} zenbakitik {c} zenbakira jaisteko {a} ken {c} behar da, hau da, {answer}."
+ ],
+ "step_mo_join": [
+  "Batu jauziak: {sum}."
+ ],
+ "step_mo_jump": [
+  "{up_from} zenbakitik {up_to} zenbakira: {jump}."
+ ],
+ "step_mul2_add": [
+  "Azkenik, bi lerroak batzen ditugu: {p1} gehi {p2} = {answer}."
+ ],
+ "step_mul2_ones": [
+  "Lehenengo, batekoekin biderkatu: {a} bider {ones} = {p1}. Hori da lehenengo lerroa."
+ ],
+ "step_mul2_tens": [
+  "Gero hamarrekoak: {tens} hori benetan {tens_value} da, beraz lehenengo 0 bat idazten dugu eta gero {a} bider {tens}, hau da, {q}: {p2}."
+ ],
+ "step_mul_column": [
+  "{Place} zutabean: {x} bider {b} = {col}."
+ ],
+ "step_mul_column_carry_in": [
+  "{Place} zutabean: {x} bider {b} = {product}, gehi eraman dugun {carry_in} = {col}."
+ ],
+ "step_mul_done": [
+  "{A} bider {b} = {product_all}."
+ ],
+ "step_mul_last": [
+  "Hori azken zifra zen, beraz {col} osorik idazten dugu."
+ ],
+ "step_mul_write_carry": [
+  "{write} idazten dugu eta {carry_out} eramaten dugu – txiki idatzita {next_place} zutabearen gainean."
+ ],
+ "step_neg_rest_down": [
+  "{rest} geratzen dira, zerotik behera: {answer}."
+ ],
+ "step_neg_rest_up": [
+  "{rest} geratzen dira, zerotik gora: {answer}."
+ ],
+ "step_neg_to_zero_down": [
+  "{a} zenbakitik zerora jaisteko: {first}."
+ ],
+ "step_neg_to_zero_up": [
+  "{a} zenbakitik zerora igotzeko: {first}."
+ ],
+ "step_nl_add": [
+  "{A} gehi {half} = {answer} – erdi-erdian."
+ ],
+ "step_nl_count": [
+  "{K} jauzi, bakoitza {step}, {start} zenbakitik hasita: gezia {answer} zenbakian dago."
+ ],
+ "step_nl_gap": [
+  "{a} zenbakitik {b} zenbakira: {gap}."
+ ],
+ "step_nl_half": [
+  "{gap} zenbakiaren erdia {half} da."
+ ],
+ "step_nl_step": [
+  "{start} zenbakitik {end} zenbakira {jumps} jauzitan: jauzi bakoitza {step} da."
+ ],
+ "step_np_fill_down": [
+  "{Prev} ken {step} = {answer}."
+ ],
+ "step_np_fill_up": [
+  "{Prev} gehi {step} = {answer}."
+ ],
+ "step_np_step_down": [
+  "{a} zenbakitik {b} zenbakira {step} gutxiago da. Zenbaki bakoitza {step} txikitzen da."
+ ],
+ "step_np_step_up": [
+  "{a} zenbakitik {b} zenbakira {step} gehiago da. Zenbaki bakoitza {step} handitzen da."
+ ],
+ "step_oe_done": [
+  "{Last} {kind} da, beraz {n} {kind} da."
+ ],
+ "step_oe_look": [
+  "Azken zifrak bakarrik balio du: {last} da."
+ ],
+ "step_ones_add": [
+  "Gero batekoak: {ones_a} gehi {ones_b} = {ones}."
+ ],
+ "step_oo_brackets": [
+  "Parentesiak lehenengo: {part} = {value}. Hau geratzen da: {now}."
+ ],
+ "step_oo_last": [
+  "Azkenik: {part} = {value}."
+ ],
+ "step_oo_left_to_right": [
+  "Batuketak eta kenketak ezkerretik hasita: {part} = {value}. Hau geratzen da: {now}."
+ ],
+ "step_oo_times_first": [
+  "Biderketak eta zatiketak batuketen eta kenketen aurretik doaz: {part} = {value}. Hau geratzen da: {now}."
+ ],
+ "step_ord_done_biggest_first": [
+  "Handienetik hasita: {sorted}."
+ ],
+ "step_ord_done_smallest_first": [
+  "Txikienetik hasita: {sorted}."
+ ],
+ "step_pb_all": [
+  "Guztira {n} gehi {m} daude, hau da, {total} bola."
+ ],
+ "step_pb_chance": [
+  "Beraz, probabilitatea {frac} da: kasu onak zati kasu guztiak."
+ ],
+ "step_pb_dice_all": [
+  "Dado batek 6 aurpegi ditu."
+ ],
+ "step_pb_dice_good": [
+  "Kasu onak hauek dira: {good} – hau da, {n}."
+ ],
+ "step_pb_good": [
+  "Kasu onak: {n} bola {colour} daude."
+ ],
+ "step_pb_shorten": [
+  "{Frac} eta {answer} gauza bera dira."
+ ],
+ "step_pc_as_fraction": [
+  "{whole} zenbakitik {part} – zatiki gisa: {frac}."
+ ],
+ "step_pc_divide_hundred": [
+  "Ehunekoak ehunenak dira: {pct} zati 100 = {dec}."
+ ],
+ "step_pc_divide_times_hundred": [
+  "{Part} zati {whole}, bider 100, ehuneko {answer} da."
+ ],
+ "step_pc_five": [
+  "Ehuneko 5 ehuneko 10en erdia da: {ten} zenbakiaren erdia {five} da."
+ ],
+ "step_pc_half": [
+  "Ehuneko 50 erdia da: {amount} zenbakiaren erdia {half} da."
+ ],
+ "step_pc_hundredths": [
+  "{Pct} ehunen = {dec}."
+ ],
+ "step_pc_join": [
+  "Elkarrekin: {tens} gehi {five} = {answer}."
+ ],
+ "step_pc_one": [
+  "Ehuneko 1 ehunen bat da: {amount} zati 100 = {one}."
+ ],
+ "step_pc_part_to_hundred": [
+  "Bihurtu izendatzailea 100: {sd} bider {k} = 100, eta {sn} bider {k} = {answer}. Beraz, ehuneko {answer}."
+ ],
+ "step_pc_per_hundred": [
+  "Ehuneko {pct} = 100etik {pct}."
+ ],
+ "step_pc_quarter": [
+  "Ehuneko 25 erdiaren erdia da: {half} zenbakiaren erdia {quarter} da."
+ ],
+ "step_pc_shorten": [
+  "Biak zati daitezke {g} zenbakiaz: {simple}."
+ ],
+ "step_pc_simplest": [
+  "Sinplifikatuta: {simple}."
+ ],
+ "step_pc_ten": [
+  "Ehuneko 10 hamarren bat da: {amount} zati 10 = {ten}."
+ ],
+ "step_pc_three_quarters": [
+  "Ehuneko 75 hiru laurden da: 3 bider {quarter} = {answer}."
+ ],
+ "step_pc_times_hundred": [
+  "Bider 100 – koma bi leku mugitzen da: {dec} = ehuneko {pct}."
+ ],
+ "step_pc_times_one": [
+  "Ehuneko {P} = {p} bider ehuneko 1: {p} bider {one} = {answer}."
+ ],
+ "step_pc_times_ten": [
+  "Ehuneko {P} = {k} bider ehuneko 10: {k} bider {ten} = {tens}."
+ ],
+ "step_pc_to_hundred": [
+  "Ehunekoa ehuneko da: {d} bider {k} = 100."
+ ],
+ "step_pc_top_too": [
+  "Zenbatzailea ere bai: {n} bider {k} = {pct} – beraz, 100etik {pct}, ehuneko {pct}."
+ ],
+ "step_pie_add_others": [
+  "Batu beste zatiak: {nums} – guztira ehuneko {sum}."
+ ],
+ "step_pie_biggest": [
+  "Zatirik handiena hau da: {item}."
+ ],
+ "step_pie_hundred": [
+  "Zirkulu osoa ehuneko ehun da – {total} haur guztiak."
+ ],
+ "step_pie_look": [
+  "Zatirik handiena haur gehien dituena da."
+ ],
+ "step_pie_percent_of": [
+  "{total} zenbakiaren ehuneko {pc} = {answer}."
+ ],
+ "step_pie_rest": [
+  "Osoa ehuneko 100 da: 100 ken {sum} = ehuneko {answer}."
+ ],
+ "step_pie_share": [
+  "Banatu {total} zatitan: {part} bakoitzean."
+ ],
+ "step_pie_take": [
+  "{Frac} – zenbatzaileak esaten duen adina zati: {answer} haur."
+ ],
+ "step_pie_whole": [
+  "Zirkulu osoa {total} haur guztiak dira."
+ ],
+ "step_pr_found": [
+  "{D} zenbakiak {n} zatitzen du: {d} bider {q} = {n}. Beraz, {n} ez da lehena."
+ ],
+ "step_pr_none_go": [
+  "Probatzen ditugu: {tried}. Horietako batek ere ez du {n} zatitzen – eta {limit} zenbakian gelditu gaitezke, {limit} bider {limit} {n} baino handiagoa delako."
+ ],
+ "step_pr_small_prime": [
+  "{N} 1ez eta bere buruaz bakarrik zatitu daiteke."
+ ],
+ "step_pv_build_done": [
+  "Beraz, zenbakia {number} da."
+ ],
+ "step_pv_name_places": [
+  "Irakurri lekuak eskuinetik: lehenengo batekoak, gero hamarrekoak, gero ehunekoak, eta abar."
+ ],
+ "step_pv_part": [
+  "{Part}: {digit} zifra, {place} zutabean."
+ ],
+ "step_pv_place": [
+  "{digit} zifra {place} zutabean dago."
+ ],
+ "step_pv_value": [
+  "Beraz, {value} balio du."
+ ],
+ "step_pv_zero": [
+  "Ezer ez dagoen lekuan zero bat idazten dugu, beste zifrek beren lekua gorde dezaten."
+ ],
+ "step_pw_chain": [
+  "{a} zenbakiarekin biderkatzen dugu behin eta berriz: {chain} …"
+ ],
+ "step_pw_last": [
+  "… eta beste behin: {last} bider {a} = {answer}."
+ ],
+ "step_pw_square": [
+  "{A} ber bi = {a} bider {a}, eta hori {answer} da."
+ ],
+ "step_ra_common": [
+  "{a} eta {b} biak zati daitezke {g} zenbakiaz."
+ ],
+ "step_ra_divide": [
+  "{A} zati {g} = {sa}, eta {b} zati {g} = {sb}: arrazoia {sa}:{sb} da."
+ ],
+ "step_ra_first_gets": [
+  "Emmari {a} zati dagozkio: {a} bider {one} = {answer}. Noahri gainerako {other} dagozkio."
+ ],
+ "step_ra_for_m": [
+  "{m} pertsonarentzat: {m} bider {per} = {answer} {thing}."
+ ],
+ "step_ra_one_part": [
+  "Zati bat {total} zati {parts} da, hau da, {one}."
+ ],
+ "step_ra_parts": [
+  "{A} zati eta {b} zati: guztira {parts} zati."
+ ],
+ "step_ra_per_one": [
+  "Pertsona batentzat: {amount} zati {n} = {per}."
+ ],
+ "step_rd_between": [
+  "{N} zenbakia {low} eta {high} artean dago."
+ ],
+ "step_rd_down": [
+  "{Digit} bost baino txikiagoa da, beraz beherantz biribiltzen dugu: {answer}."
+ ],
+ "step_rd_keep_hundredth": [
+  "Bi hamartar gordetzen ditugu, eta hirugarrenari begiratzen diogu: {next}."
+ ],
+ "step_rd_keep_tenth": [
+  "Hamartar bat gordetzen dugu, eta bigarrenari begiratzen diogu: {next}."
+ ],
+ "step_rd_keep_whole": [
+  "Zenbaki osoa gordetzen dugu, eta komaren ondorengo lehenengo zifrari begiratzen diogu: {next}."
+ ],
+ "step_rd_look": [
+  "Begiratu {next_place} zutabeari: zifra {digit} da."
+ ],
+ "step_rd_up": [
+  "{Digit} bost edo handiagoa da, beraz gorantz biribiltzen dugu: {answer}."
+ ],
+ "step_rdd_down": [
+  "{Next} 5 baino txikiagoa da, beraz dagoen bezala geratzen da: {answer}."
+ ],
+ "step_rdd_up": [
+  "{Next} 5 edo handiagoa da, beraz gorantz biribiltzen dugu: {answer}."
+ ],
+ "step_rt_cbrt": [
+  "{Answer} bider {answer} bider {answer} = {value}, beraz {value} zenbakiaren erro kubikoa {answer} da."
+ ],
+ "step_rt_distance": [
+  "{Hours} ordu, orduko {speed}: {hours} bider {speed} = {answer} kilometro."
+ ],
+ "step_rt_each_hour": [
+  "Ordu bakoitzean {speed} kilometro egiten ditu."
+ ],
+ "step_rt_many": [
+  "{N} bider {one} = {answer}."
+ ],
+ "step_rt_share": [
+  "Banatu {total} {n} zatitan: {answer} bakoitzeko."
+ ],
+ "step_rt_sqrt": [
+  "{Answer} bider {answer} = {value}, beraz {value} zenbakiaren erro karratua {answer} da."
+ ],
+ "step_rt_time": [
+  "Zenbat aldiz sartzen da {speed} zenbakia {km} zenbakian? {Answer} – beraz, {answer} ordu."
+ ],
+ "step_sc_divide": [
+  "{Real} zati {per} = {answer} zentimetro mapan."
+ ],
+ "step_sc_enlarge": [
+  "Marrazkia {s} aldiz handiagoa da: {mm} bider {s} = {answer} milimetro."
+ ],
+ "step_sc_model": [
+  "Errealitatea {s} aldiz handiagoa da: {cm} bider {s} = {answer} zentimetro."
+ ],
+ "step_sc_one_cm": [
+  "Mapako zentimetro 1 errealitatean {s} zentimetro da – hau da, {per} {unit}."
+ ],
+ "step_sc_times": [
+  "{Cm} bider {per} = {answer} {unit}."
+ ],
+ "step_sd_carry": [
+  "Soberan geratzen dena txiki idazten da hurrengo zifraren aurrean, beraz orain {next_cur} da."
+ ],
+ "step_sd_digit": [
+  "{B} zenbakia {q} aldiz sartzen da {cur} zenbakian – {q} bider {b} = {used}, eta {rest} geratzen da soberan."
+ ],
+ "step_sd_digit_even": [
+  "{B} zenbakia {q} aldiz sartzen da {cur} zenbakian – {q} bider {b} = {used}, ezer ez soberan."
+ ],
+ "step_sd_done": [
+  "{A} zati {b} = {answer}."
+ ],
+ "step_sd_too_small": [
+  "{B} ez da sartzen {digit} zenbakian, beraz {digit} hurrengo zifrarekin batera hartzen dugu: {cur_next}."
+ ],
+ "step_sg_even": [
+  "Parentesiarekin, minusa ere biderkatzen da: minus bider minus gehi da, beraz {answer} da."
+ ],
+ "step_sg_no_bracket": [
+  "Parentesirik gabe, {a} bakarrik berretzen da (ber {nth}), eta minusa gero dator: {answer}."
+ ],
+ "step_sg_odd": [
+  "Parentesiarekin, minusa {n} aldiz biderkatzen da: minus kopuru bakoiti batek minus ematen du, beraz {answer} da."
+ ],
+ "step_sg_value": [
+  "{A} ber {nth} = {value}."
+ ],
+ "step_sh_count_corners": [
+  "Irudi hau {a_shape} da, eta {n} erpin ditu – alde adina."
+ ],
+ "step_sh_count_sides": [
+  "{n} alde ditu."
+ ],
+ "step_sh_count_sides_ask": [
+  "Irudi hau {a_shape} da, eta {n} alde ditu."
+ ],
+ "step_sh_faces": [
+  "Gorputz hau {a_shape} da, eta {faces} aurpegi ditu."
+ ],
+ "step_sh_is": [
+  "{A_shape} da."
+ ],
+ "step_sh_round": [
+  "Guztiz biribila da – ez du alderik ez erpinik."
+ ],
+ "step_sh_solid_is": [
+  "{A_shape} da."
+ ],
+ "step_split_rest": [
+  "{B} = {first} eta {rest}, beraz beste {rest} kendu behar dira."
+ ],
+ "step_sub_borrow": [
+  "{Place} zutabean: {x} ken {y} ezin da. Hamarreko bat hartzen dugu maileguan {next_place} zutabetik: {next_top} {next_new} bihurtzen da, eta {x} {x10} bihurtzen da."
+ ],
+ "step_sub_column": [
+  "{Place} zutabean: {x} ken {y} = {col}."
+ ],
+ "step_sub_column_after_borrow": [
+  "{Place} zutabean: bat utzi dugu maileguan, beraz {was} orain {x} da. {x} ken {y} = {col}."
+ ],
+ "step_sub_column_borrowed": [
+  "{X10} ken {y} = {col}."
+ ],
+ "step_sub_done": [
+  "{A} ken {b} = {diff}."
+ ],
+ "step_sub_down_to_ten": [
+  "Gero hamarreko osora jaitsi: {mid} ken {part} = {down}."
+ ],
+ "step_sub_ones": [
+  "Gero batekoak: {mid} ken {ones_b} = {diff}."
+ ],
+ "step_sub_rest": [
+  "Eta beste {rest}: {down} ken {rest} = {diff}."
+ ],
+ "step_sub_tens": [
+  "Lehenengo hamarrekoak: {a} ken {tens_b} = {mid}."
+ ],
+ "step_sym_count_left": [
+  "Ezkerrean {left} lauki daude, eskuinean {right}."
+ ],
+ "step_sym_far": [
+  "Puntua lerrotik {far} laukira dago."
+ ],
+ "step_sym_fold": [
+  "Tolestu buruan: non estaltzen dute elkar bi erdiek?"
+ ],
+ "step_sym_lines_hexagon": [
+  "Hexagono erregular batek 6 ditu: hiru aurkako erpinetatik, eta hiru aurkako aldeen erditik."
+ ],
+ "step_sym_lines_octagon": [
+  "Oktogono erregular batek 8 ditu: lau aurkako erpinetatik, eta lau aurkako aldeen erditik."
+ ],
+ "step_sym_lines_pentagon": [
+  "Pentagono erregular batek 5 ditu – bat erpin bakoitzetik."
+ ],
+ "step_sym_lines_rectangle": [
+  "Laukizuzen batek 2 ditu: bat goitik behera eta bat alboz albo. Diagonalek ez dute balio – erdiek ez dute elkar estaltzen."
+ ],
+ "step_sym_lines_square": [
+  "Karratu batek 4 ditu: bat goitik behera, bat alboz albo, eta bi diagonalak."
+ ],
+ "step_sym_lines_triangle": [
+  "Alde berdineko triangelu batek 3 ditu: bat erpin bakoitzetik aurkako aldearen erdiraino."
+ ],
+ "step_sym_missing": [
+  "{Left} ken {right} = {answer} lauki gehiago."
+ ],
+ "step_sym_other_side": [
+  "Ispilu-irudia beste aldean distantzia berean dago: {line} gehi {far} = {answer}."
+ ],
+ "step_teen_back_done": [
+  "Hamarrekoa bere horretan geratzen da, beraz erantzuna {diff} da."
+ ],
+ "step_teen_back_ones": [
+  "Kendu batekoei: {a_ones} ken {b} = {ones}."
+ ],
+ "step_teen_done": [
+  "Hamarrekoa bere horretan geratzen da, beraz erantzuna {sum} da."
+ ],
+ "step_teen_ones": [
+  "Batu batekoak: {big_ones} gehi {small} = {ones}."
+ ],
+ "step_ten_minus": [
+  "Hamar ken {rest} = {diff}."
+ ],
+ "step_tens_add": [
+  "Lehenengo hamarrekoak: {tens_a} gehi {tens_b} = {tens}."
+ ],
+ "step_tens_ones_done": [
+  "{Tens} gehi {ones} = {sum}."
+ ],
+ "step_tm_hours": [
+  "{hour} eta {last_hour} artean {hour_minutes} minutu daude."
+ ],
+ "step_tm_join": [
+  "Batu denak: {sum} minutu."
+ ],
+ "step_tm_rest": [
+  "{last_hour} eta {end} artean {last} minutu daude."
+ ],
+ "step_tm_to_hour": [
+  "{start} eta {hour} artean {first} minutu daude."
+ ],
+ "step_tm_within": [
+  "{start} eta {end} artean {answer} minutu daude."
+ ],
+ "step_tt_done": [
+  "{A} bider {b} = {product}."
+ ],
+ "step_tt_double": [
+  "Bi bider {n} = {n} zenbakiaren bikoitza: {product}."
+ ],
+ "step_tt_double_double": [
+  "Lau bider bikoiztu eta berriro bikoiztu da: {n} zenbakiaren bikoitza {double} da, eta horren bikoitza {product}."
+ ],
+ "step_tt_double_four": [
+  "Zortzi bider lau bider-en bikoitza da: lau bider {n} = {four}, eta horren bikoitza {product}."
+ ],
+ "step_tt_factor_count": [
+  "Zenbatu jauzika, jauzi bakoitza {table}, {product} arte: {count}."
+ ],
+ "step_tt_factor_done": [
+  "{n} aldiz da. {table} bider {n} = {product}."
+ ],
+ "step_tt_five_plus_one": [
+  "Sei bider bost bider gehi beste behin da: {five} gehi {n} = {product}."
+ ],
+ "step_tt_five_plus_two": [
+  "Zazpi bider bost bider gehi bi bider da: {five} gehi {two} = {product}."
+ ],
+ "step_tt_half_ten": [
+  "Bost bider hamar bider-en erdia da: hamar bider {n} = {ten}, eta horren erdia {product}."
+ ],
+ "step_tt_one": [
+  "Bat bider zenbaki bat zenbakia bera da: {product}."
+ ],
+ "step_tt_ten": [
+  "Hamar bider {n}: jarri zero bat amaieran. {Product} da."
+ ],
+ "step_tt_ten_minus": [
+  "Bederatzi bider hamar bider ken behin da: hamar bider {n} = {ten}, kendu {n} eta {product} lortzen duzu."
+ ],
+ "step_tt_ten_plus": [
+  "{Table} bider = hamar bider gehi {rest} bider: {ten} gehi {rest_product} = {product}."
+ ],
+ "step_tt_two_plus_one": [
+  "Hiru bider bi bider gehi beste behin da: {two} gehi {n} = {product}."
+ ],
+ "step_un_add": [
+  "Gehi gainerako {rest} {small}: {m} gehi {rest} = {answer}."
+ ],
+ "step_un_divide": [
+  "{M} zati {factor} = {answer}."
+ ],
+ "step_un_how_many": [
+  "1 {big1} = {factor} {small}."
+ ],
+ "step_un_times": [
+  "{N} bider {factor} = {answer}."
+ ],
+ "step_venn_add_rings": [
+  "{In_a} gehi {in_b} = {sum}. Baina {in_rings} haur bakarrik daude eraztunetan – {total} ken {neither}."
+ ],
+ "step_venn_in_rings": [
+  "Eraztunetan: {a_only} gehi {both} gehi {b_only} = {in_rings}."
+ ],
+ "step_venn_only": [
+  "{In_a} ken erdiko {both} = {answer}."
+ ],
+ "step_venn_outside": [
+  "{Total} ken {in_rings} = {answer} eraztunetatik kanpo."
+ ],
+ "step_venn_ring": [
+  "Eraztun osoa – {item}: {a_only} gehi erdiko {both} = {answer}."
+ ],
+ "step_venn_twice": [
+  "{Sum} ken {in_rings} = {answer}: bi aldiz zenbatu dira, beraz biak gustatzen zaizkie."
+ ],
+ "step_vo_faces": [
+  "Kutxa batek sei aurpegi ditu, bakoitzetik bi: goikoa eta behekoa {l} bider {w}, {lw}; aurrekoa eta atzekoa {l} bider {h}, {lh}; alboetakoak {w} bider {h}, {wh}."
+ ],
+ "step_vo_layer": [
+  "Behealdeko geruza bat: {l} bider {w} = {layer} kubo."
+ ],
+ "step_vo_layers": [
+  "{H} geruza, bakoitza {layer} kubo: {h} bider {layer} = {vol}."
+ ],
+ "step_vo_layers_needed": [
+  "Geruza bakoitza {layer} kubo da. Zenbat geruza behar dira {vol} egiteko? {Vol} zati {layer} = {answer}, beraz altuera {answer} cm da."
+ ],
+ "step_vo_litres": [
+  "Litro bat 1000 zentimetro kubiko da: {vol} zati 1000 = {answer} litro."
+ ],
+ "step_vo_surface": [
+  "{Lw} gehi {lh} gehi {wh} = {sum}, eta bakoitzetik bi: {answer} zentimetro karratu."
+ ],
+ "step_wp_calc": [
+  "{Sum} = {answer}."
+ ],
+ "step_wp_which_add": [
+  "Zerbait gehitzen da, beraz batuketa da: {sum}."
+ ],
+ "step_wp_which_div": [
+  "Zati berdinetan banatzen da, beraz zatiketa da: {sum}."
+ ],
+ "step_wp_which_mult": [
+  "Talde berdinak, beraz biderketa da: {sum}."
+ ],
+ "step_wp_which_sub": [
+  "Zerbait joaten da – edo aldea nahi dugu – beraz kenketa da: {sum}."
+ ],
+ "step_wph_cue_add": [
+  "«{cue}» esateak gehiago datozela esan nahi du – hori batuketa da."
+ ],
+ "step_wph_cue_div": [
+  "«{cue}» esateak zati berdinetan banatzen direla esan nahi du – hori zatiketa da."
+ ],
+ "step_wph_cue_mult": [
+  "«{cue}» esateak talde berdinak daudela esan nahi du – hori biderketa da."
+ ],
+ "step_wph_cue_sub": [
+  "«{cue}» esateak batzuk joaten direla esan nahi du – hori kenketa da."
+ ],
+ "step_wph_numbers": [
+  "Bertako zenbakiak {a} eta {b} dira."
+ ],
+ "step_wph_sum_add": [
+  "Beraz, eragiketa {a} gehi {b} da, hau da, {answer}."
+ ],
+ "step_wph_sum_div": [
+  "Beraz, eragiketa {a} zati {b} da, hau da, {answer}."
+ ],
+ "step_wph_sum_mult": [
+  "Beraz, eragiketa {a} bider {b} da, hau da, {answer}."
+ ],
+ "step_wph_sum_sub": [
+  "Beraz, eragiketa {a} ken {b} da, hau da, {answer}."
+ ],
+ "subject": [
+  "Matematika"
+ ],
+ "symbol_cm": [
+  "cm"
+ ],
+ "symbol_dl": [
+  "dl"
+ ],
+ "symbol_g": [
+  "g"
+ ],
+ "symbol_h": [
+  "h"
+ ],
+ "symbol_kg": [
+  "kg"
+ ],
+ "symbol_km": [
+  "km"
+ ],
+ "symbol_l": [
+  "l"
+ ],
+ "symbol_m": [
+  "m"
+ ],
+ "symbol_min": [
+  "min"
+ ],
+ "symbol_ml": [
+  "ml"
+ ],
+ "symbol_mm": [
+  "mm"
+ ],
+ "theme_fruit": [
+  "fruta"
+ ],
+ "theme_pets": [
+  "maskota"
+ ],
+ "theme_sports": [
+  "kirol"
+ ],
+ "thing_t1": [
+  "arrautza"
+ ],
+ "thing_t2": [
+  "dezilitro esne"
+ ],
+ "thing_t3": [
+  "patata"
+ ],
+ "topic_addition_facts": [
+  "buruzko batuketak"
+ ],
+ "topic_angles": [
+  "angeluak"
+ ],
+ "topic_area_perimeter": [
+  "perimetroa eta azalera"
+ ],
+ "topic_arrays": [
+  "errenkadetako puntuak"
+ ],
+ "topic_averages": [
+  "batez bestekoak"
+ ],
+ "topic_calendar": [
+  "egutegia"
+ ],
+ "topic_charts": [
+  "barra-diagramak"
+ ],
+ "topic_clock_reading": [
+  "ordua irakurtzea"
+ ],
+ "topic_clock_time": [
+  "zenbat irauten duen"
+ ],
+ "topic_column_addition": [
+  "zutabekako batuketa"
+ ],
+ "topic_column_subtraction": [
+  "zutabekako kenketa"
+ ],
+ "topic_comparing": [
+  "zenbakiak alderatzea"
+ ],
+ "topic_counting": [
+  "zenbatzea"
+ ],
+ "topic_decimals": [
+  "zenbaki hamartarrak"
+ ],
+ "topic_division_facts": [
+  "zatiketa"
+ ],
+ "topic_doubles_halves": [
+  "bikoitzak eta erdiak"
+ ],
+ "topic_estimating": [
+  "estimazioa"
+ ],
+ "topic_fraction_ops": [
+  "zatikiekin lan egitea"
+ ],
+ "topic_fraction_shapes": [
+  "irudien zatikiak"
+ ],
+ "topic_fractions_of_amounts": [
+  "kopuruen zatikiak"
+ ],
+ "topic_linear_equations": [
+  "ekuazioak"
+ ],
+ "topic_long_multiplication": [
+  "biderketa idatzia"
+ ],
+ "topic_missing_numbers": [
+  "falta diren zenbakiak"
+ ],
+ "topic_money": [
+  "dirua eta kanbioa"
+ ],
+ "topic_negatives": [
+  "zero azpiko zenbakiak"
+ ],
+ "topic_number_bonds": [
+  "zenbaki-bikoteak"
+ ],
+ "topic_number_line": [
+  "zenbaki-zuzena"
+ ],
+ "topic_number_patterns": [
+  "zenbaki-segidak"
+ ],
+ "topic_odd_even": [
+  "bakoitiak eta bikoitiak"
+ ],
+ "topic_order_of_operations": [
+  "eragiketen ordena"
+ ],
+ "topic_ordering": [
+  "zenbakiak ordenatzea"
+ ],
+ "topic_percent_conversions": [
+  "zatikiak, hamartarrak eta ehunekoak"
+ ],
+ "topic_percentages": [
+  "ehunekoak"
+ ],
+ "topic_pie_charts": [
+  "sektore-diagramak"
+ ],
+ "topic_place_value": [
+  "batekoak, hamarrekoak eta ehunekoak"
+ ],
+ "topic_powers_roots": [
+  "berreturak eta erroak"
+ ],
+ "topic_primes": [
+  "zenbaki lehenak"
+ ],
+ "topic_probability": [
+  "probabilitatea"
+ ],
+ "topic_rates": [
+  "abiadura eta pieza bakoitzeko prezioa"
+ ],
+ "topic_ratios": [
+  "arrazoiak"
+ ],
+ "topic_rounding": [
+  "biribiltzea"
+ ],
+ "topic_rounding_decimals": [
+  "hamartarrak biribiltzea"
+ ],
+ "topic_scale": [
+  "eskala"
+ ],
+ "topic_shapes": [
+  "irudi geometrikoak"
+ ],
+ "topic_short_division": [
+  "zatiketa idatzia"
+ ],
+ "topic_subtraction_facts": [
+  "buruzko kenketak"
+ ],
+ "topic_symmetry": [
+  "simetria"
+ ],
+ "topic_times_tables": [
+  "biderketa-taulak"
+ ],
+ "topic_units": [
+  "neurri-unitateak"
+ ],
+ "topic_venn": [
+  "Venn diagramak"
+ ],
+ "topic_volume": [
+  "bolumena"
+ ],
+ "topic_word_problems": [
+  "buruketak"
+ ],
+ "unit_10": [
+  "hamarreko"
+ ],
+ "unit_100": [
+  "ehuneko"
+ ],
+ "unit_1000": [
+  "milako"
+ ],
+ "which_fractions": [
+  "Irudien zatikiak landuko ditugu, zenbaki baten zatikia aurkitu, ala zatikiekin lan egin – batu eta sinplifikatu?"
+ ],
+ "which_minus": [
+  "Buruz kendu nahi duzu, ala zutabeka jarri?"
+ ],
+ "which_plus": [
+  "Buruz batu nahi duzu, ala zutabeka jarri?"
+ ],
+ "word_blank": [
+  "zer"
+ ],
+ "word_close_bracket": [
+  "parentesia itxi"
+ ],
+ "word_comma": [
+  "koma"
+ ],
+ "word_divided_by": [
+  "zati"
+ ],
+ "word_equals": [
+  "berdin"
+ ],
+ "word_minus": [
+  "ken"
+ ],
+ "word_open_bracket": [
+  "parentesia ireki"
+ ],
+ "word_plus": [
+  "gehi"
+ ],
+ "word_times": [
+  "bider"
+ ],
+ "word_x": [
+  "x"
+ ],
+ "write_answer_angle_name": [
+  "{a}°: {kind}"
+ ],
+ "write_answer_arr_count": [
+  "{answer}"
+ ],
+ "write_answer_arr_rows": [
+  "{answer}"
+ ],
+ "write_answer_arr_turn": [
+  "{answer}"
+ ],
+ "write_answer_cal_days_in_month": [
+  "{month}: {answer}"
+ ],
+ "write_answer_cal_month_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_months_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_weekday_after": [
+  "{answer}"
+ ],
+ "write_answer_chart_least": [
+  "{item}"
+ ],
+ "write_answer_chart_most": [
+  "{item}"
+ ],
+ "write_answer_clock_reading": [
+  "{time}"
+ ],
+ "write_answer_cnt_count": [
+  "{answer}"
+ ],
+ "write_answer_cnt_make_ten": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_less": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_more": [
+  "{answer}"
+ ],
+ "write_answer_dec_to_pct": [
+  "{dec} = {answer} %"
+ ],
+ "write_answer_division": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_answer_equation": [
+  "x = {answer}"
+ ],
+ "write_answer_frac_to_pct": [
+  "{frac} = {answer} %"
+ ],
+ "write_answer_fraction_compare": [
+  "{big}"
+ ],
+ "write_answer_fraction_shape": [
+  "{frac}"
+ ],
+ "write_answer_pct_to_frac": [
+  "{pct} % = {answer}"
+ ],
+ "write_answer_pie_biggest": [
+  "{answer}"
+ ],
+ "write_answer_pie_fraction": [
+  "{item}: {answer}"
+ ],
+ "write_answer_pie_missing": [
+  "{item}: {answer} %"
+ ],
+ "write_answer_pie_percent": [
+  "{item}: {answer}"
+ ],
+ "write_answer_power_signed": [
+  "−{a}{up} = {answer}"
+ ],
+ "write_answer_power_signed_bracket": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_answer_prime_no": [
+  "{n}: ez da lehena"
+ ],
+ "write_answer_prime_yes": [
+  "{n}: lehena"
+ ],
+ "write_answer_probability_bag": [
+  "P = {answer}"
+ ],
+ "write_answer_probability_dice": [
+  "P = {answer}"
+ ],
+ "write_answer_rate_distance": [
+  "{answer} km"
+ ],
+ "write_answer_rate_for_many": [
+  "{answer}"
+ ],
+ "write_answer_rate_per_one": [
+  "{answer}"
+ ],
+ "write_answer_rate_time": [
+  "{answer} h"
+ ],
+ "write_answer_ratio_scale": [
+  "{m} → {answer}"
+ ],
+ "write_answer_ratio_share": [
+  "{answer} – {other}"
+ ],
+ "write_answer_ratio_simplify": [
+  "{sa} : {sb}"
+ ],
+ "write_answer_root_cbrt": [
+  "∛{value} = {answer}"
+ ],
+ "write_answer_root_sqrt": [
+  "√{value} = {answer}"
+ ],
+ "write_answer_round_decimal_hundredth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_tenth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_whole": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_sc_back": [
+  "{answer} cm"
+ ],
+ "write_answer_sc_enlarge": [
+  "{answer} mm"
+ ],
+ "write_answer_sc_map": [
+  "{answer} {unit}"
+ ],
+ "write_answer_sc_model": [
+  "{answer} cm"
+ ],
+ "write_answer_shape_name": [
+  "{shape}"
+ ],
+ "write_answer_solid_name": [
+  "{shape}"
+ ],
+ "write_answer_sym_complete": [
+  "{answer}"
+ ],
+ "write_answer_sym_lines": [
+  "{shape}: {answer}"
+ ],
+ "write_answer_sym_mirror": [
+  "{answer}"
+ ],
+ "write_answer_venn_both": [
+  "{answer}"
+ ],
+ "write_answer_venn_neither": [
+  "{answer}"
+ ],
+ "write_answer_venn_only": [
+  "{answer}"
+ ],
+ "write_answer_venn_ring": [
+  "{item}: {answer}"
+ ],
+ "write_answer_volume_box": [
+  "{answer} cm³"
+ ],
+ "write_answer_volume_count": [
+  "{answer}"
+ ],
+ "write_answer_volume_litres": [
+  "{answer} l"
+ ],
+ "write_answer_volume_missing": [
+  "{answer} cm"
+ ],
+ "write_answer_volume_surface": [
+  "{answer} cm²"
+ ],
+ "write_answer_what_percent": [
+  "{answer} %"
+ ],
+ "write_ask_add_ones": [
+  "{big_ones} + {small} = ?"
+ ],
+ "write_ask_add_ones_ab": [
+  "{ones_a} + {ones_b} = ?"
+ ],
+ "write_ask_add_tens": [
+  "{tens_a} + {tens_b} = ?"
+ ],
+ "write_ask_an_add_known": [
+  "{a}° + {b}° = ?"
+ ],
+ "write_ask_an_left_point": [
+  "360° − {used}° = ?"
+ ],
+ "write_ask_an_left_right": [
+  "90° − {used}° = ?"
+ ],
+ "write_ask_an_left_straight": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_an_left_triangle": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_ap_area": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_ap_grid_rows": [
+  "{h} × {w} = ?"
+ ],
+ "write_ask_ap_missing_side": [
+  "{area} ÷ {w} = ?"
+ ],
+ "write_ask_ap_perimeter_double": [
+  "2 × {half} = ?"
+ ],
+ "write_ask_ap_perimeter_half": [
+  "{w} + {h} = ?"
+ ],
+ "write_ask_ap_tri_half": [
+  "{rect} ÷ 2 = ?"
+ ],
+ "write_ask_ap_tri_rect": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_arith": [
+  "{ask_expr} = ?"
+ ],
+ "write_ask_arr_share": [
+  "{total} : {cols} = ?"
+ ],
+ "write_ask_arr_times": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_ask_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = ?"
+ ],
+ "write_ask_av_range": [
+  "{big} − {small} = ?"
+ ],
+ "write_ask_av_share": [
+  "{total} ÷ {count} = ?"
+ ],
+ "write_ask_back_to_ten": [
+  "{a} − ? = 10"
+ ],
+ "write_ask_cal_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_cal_seven": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_ask_ch_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_ch_read": [
+  "{item}: ?"
+ ],
+ "write_ask_ch_read_scale": [
+  "{item}: ?  (lerro 1 = {scale})"
+ ],
+ "write_ask_ch_total": [
+  "Guztira: ?"
+ ],
+ "write_ask_cnt_empty": [
+  "{n} + ? = 10"
+ ],
+ "write_ask_column_sum": [
+  "{Place}: {x} + {y} = ?"
+ ],
+ "write_ask_column_with_carry": [
+  "{x} + {y} + {carry_in} = ?"
+ ],
+ "write_ask_cr_minutes": [
+  "? min"
+ ],
+ "write_ask_dc_comma_back": [
+  "{si} → ?"
+ ],
+ "write_ask_dc_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_ask_dc_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_ask_dc_whole_add": [
+  "{ai} + {bi} = ?"
+ ],
+ "write_ask_dc_whole_sub": [
+  "{ai} − {bi} = ?"
+ ],
+ "write_ask_div_think_table": [
+  "? × {b} = {a}"
+ ],
+ "write_ask_double_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_double_ones": [
+  "2 × {ones} = ?"
+ ],
+ "write_ask_double_tens": [
+  "2 × {tens} = ?"
+ ],
+ "write_ask_es_calc": [
+  "{sum_r} = ?"
+ ],
+ "write_ask_es_round": [
+  "{n} ≈ ?"
+ ],
+ "write_ask_fill_to_ten": [
+  "{big} + ? = 10"
+ ],
+ "write_ask_five_times_n": [
+  "5 × {n} = ?"
+ ],
+ "write_ask_fo_add_tops": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_fo_add_tops_related": [
+  "{a2} + {b} = ?"
+ ],
+ "write_ask_fo_common_bottom": [
+  "{d1}, {d2}  →  ?"
+ ],
+ "write_ask_fo_factor": [
+  "{b} × ? = {c}"
+ ],
+ "write_ask_fo_same_parts": [
+  "{frac1} = ?/{d2}"
+ ],
+ "write_ask_fo_sub_tops": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_fo_times": [
+  "{a} × {k} = ?"
+ ],
+ "write_ask_fo_times_bottoms": [
+  "{d1} × {d2} = ?"
+ ],
+ "write_ask_fo_times_tops": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_fo_times_whole_top": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_four_times_n": [
+  "4 × {n} = ?"
+ ],
+ "write_ask_fr_share": [
+  "{amount} ÷ {den} = ?"
+ ],
+ "write_ask_fr_take": [
+  "{num} × {part} = ?"
+ ],
+ "write_ask_fs_coloured": [
+  "? koloreztatuta"
+ ],
+ "write_ask_fs_parts": [
+  "? zati"
+ ],
+ "write_ask_half_ones": [
+  "{ones} ÷ 2 = ?"
+ ],
+ "write_ask_half_tens": [
+  "{tens} ÷ 2 = ?"
+ ],
+ "write_ask_join_parts": [
+  "{to_ten} + {tens} = ?"
+ ],
+ "write_ask_mn_turn_add_first": [
+  "{c} − {b} = ?"
+ ],
+ "write_ask_mn_turn_add_second": [
+  "{c} − {a} = ?"
+ ],
+ "write_ask_mn_turn_mult_first": [
+  "{c} ÷ {b} = ?"
+ ],
+ "write_ask_mn_turn_mult_second": [
+  "{c} ÷ {a} = ?"
+ ],
+ "write_ask_mn_turn_sub_first": [
+  "{c} + {b} = ?"
+ ],
+ "write_ask_mn_turn_sub_second": [
+  "{a} − {c} = ?"
+ ],
+ "write_ask_mo_join": [
+  "{jumps} = ?"
+ ],
+ "write_ask_mo_jump": [
+  "{up_from} → {up_to}:  ?"
+ ],
+ "write_ask_mul2_add": [
+  "{p1} + {p2} = ?"
+ ],
+ "write_ask_mul2_ones": [
+  "{a} × {ones} = ?"
+ ],
+ "write_ask_mul2_tens": [
+  "{a} × {tens_value} = ?"
+ ],
+ "write_ask_mul_column": [
+  "{x} × {b} = ?"
+ ],
+ "write_ask_mul_with_carry": [
+  "{x} × {b} + {carry_in} = ?"
+ ],
+ "write_ask_neg_rest_down": [
+  "0 − {rest} = ?"
+ ],
+ "write_ask_neg_rest_up": [
+  "0 + {rest} = ?"
+ ],
+ "write_ask_neg_to_zero": [
+  "{a} → 0:  ?"
+ ],
+ "write_ask_nl_add": [
+  "{a} + {half} = ?"
+ ],
+ "write_ask_nl_count": [
+  "{start} + {k} × {step} = ?"
+ ],
+ "write_ask_nl_gap": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_nl_half": [
+  "{gap} ÷ 2 = ?"
+ ],
+ "write_ask_nl_step": [
+  "({end} − {start}) ÷ {jumps} = ?"
+ ],
+ "write_ask_np_fill_down": [
+  "{prev} − {step} = ?"
+ ],
+ "write_ask_np_fill_up": [
+  "{prev} + {step} = ?"
+ ],
+ "write_ask_np_step": [
+  "{a} → {b}:  ?"
+ ],
+ "write_ask_oo_brackets": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_last": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_left_to_right": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_times_first": [
+  "{part} = ?"
+ ],
+ "write_ask_pb_all": [
+  "{n} + {m} = ?"
+ ],
+ "write_ask_pb_dice_good": [
+  "?"
+ ],
+ "write_ask_pb_good": [
+  "?"
+ ],
+ "write_ask_pc_divide_hundred": [
+  "{pct} ÷ 100 = ?"
+ ],
+ "write_ask_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = ?"
+ ],
+ "write_ask_pc_five": [
+  "{ten} ÷ 2 = ?"
+ ],
+ "write_ask_pc_half": [
+  "{amount} ÷ 2 = ?"
+ ],
+ "write_ask_pc_hundredths": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_join": [
+  "{tens} + {five} = ?"
+ ],
+ "write_ask_pc_one": [
+  "{amount} ÷ 100 = ?"
+ ],
+ "write_ask_pc_part_to_hundred": [
+  "{sn} × {k} = ?"
+ ],
+ "write_ask_pc_quarter": [
+  "{half} ÷ 2 = ?"
+ ],
+ "write_ask_pc_shorten": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_ten": [
+  "{amount} ÷ 10 = ?"
+ ],
+ "write_ask_pc_three_quarters": [
+  "3 × {quarter} = ?"
+ ],
+ "write_ask_pc_times_hundred": [
+  "{dec} × 100 = ?"
+ ],
+ "write_ask_pc_times_one": [
+  "{p} × {one} = ?"
+ ],
+ "write_ask_pc_times_ten": [
+  "{k} × {ten} = ?"
+ ],
+ "write_ask_pc_to_hundred": [
+  "{d} × ? = 100"
+ ],
+ "write_ask_pc_top_too": [
+  "{n} × {k} = ?"
+ ],
+ "write_ask_pie_add_others": [
+  "{nums} → ?"
+ ],
+ "write_ask_pie_percent_of": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_ask_pie_rest": [
+  "100 % − {sum} % = ?"
+ ],
+ "write_ask_pie_take": [
+  "{frac} · {total} = ?"
+ ],
+ "write_ask_pr_found": [
+  "{n} ÷ {d} = ?"
+ ],
+ "write_ask_pw_last": [
+  "{last} × {a} = ?"
+ ],
+ "write_ask_pw_square": [
+  "{a} × {a} = ?"
+ ],
+ "write_ask_ra_common": [
+  "{a}, {b}: ÷ ?"
+ ],
+ "write_ask_ra_first_gets": [
+  "{a} × {one} = ?"
+ ],
+ "write_ask_ra_for_m": [
+  "{m} × {per} = ?"
+ ],
+ "write_ask_ra_one_part": [
+  "{total} ÷ {parts} = ?"
+ ],
+ "write_ask_ra_parts": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_ra_per_one": [
+  "{amount} ÷ {n} = ?"
+ ],
+ "write_ask_rd_look": [
+  "{n}:  {next_place} zifra = ?"
+ ],
+ "write_ask_rdd_down": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rdd_up": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rt_cbrt": [
+  "? × ? × ? = {value}"
+ ],
+ "write_ask_rt_distance": [
+  "{hours} · {speed} = ?"
+ ],
+ "write_ask_rt_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_ask_rt_share": [
+  "{total} : {n} = ?"
+ ],
+ "write_ask_rt_sqrt": [
+  "? × ? = {value}"
+ ],
+ "write_ask_rt_time": [
+  "{km} : {speed} = ?"
+ ],
+ "write_ask_sc_divide": [
+  "{real} : {per} = ?"
+ ],
+ "write_ask_sc_enlarge": [
+  "{mm} · {s} = ?"
+ ],
+ "write_ask_sc_model": [
+  "{cm} · {s} = ?"
+ ],
+ "write_ask_sc_times": [
+  "{cm} · {per} = ?"
+ ],
+ "write_ask_sd_digit": [
+  "{cur} ÷ {b} = ?"
+ ],
+ "write_ask_sg_value": [
+  "{a}{up} = ?"
+ ],
+ "write_ask_sh_count_corners": [
+  "?"
+ ],
+ "write_ask_sh_count_sides": [
+  "?"
+ ],
+ "write_ask_sh_faces": [
+  "?"
+ ],
+ "write_ask_split_rest": [
+  "{b} = {first} + ?"
+ ],
+ "write_ask_sub_column": [
+  "{Place}: {x} − {y} = ?"
+ ],
+ "write_ask_sub_column_borrowed": [
+  "{x10} − {y} = ?"
+ ],
+ "write_ask_sub_down_to_ten": [
+  "{mid} − {part} = ?"
+ ],
+ "write_ask_sub_ones": [
+  "{mid} − {ones_b} = ?"
+ ],
+ "write_ask_sub_rest": [
+  "{down} − {rest} = ?"
+ ],
+ "write_ask_sub_tens": [
+  "{a} − {tens_b} = ?"
+ ],
+ "write_ask_sym_far": [
+  "{line} − {x} = ?"
+ ],
+ "write_ask_sym_missing": [
+  "{left} − {right} = ?"
+ ],
+ "write_ask_teen_back_ones": [
+  "{a_ones} − {b} = ?"
+ ],
+ "write_ask_ten_minus": [
+  "10 − {rest} = ?"
+ ],
+ "write_ask_ten_plus": [
+  "10 + {rest} = ?"
+ ],
+ "write_ask_ten_times_n": [
+  "10 × {n} = ?"
+ ],
+ "write_ask_ten_to_whole": [
+  "{next_ten} → {whole} = ?"
+ ],
+ "write_ask_tens_to_whole": [
+  "{part} + ? = {whole}"
+ ],
+ "write_ask_tm_hours": [
+  "{hour} → {last_hour}:  ? min"
+ ],
+ "write_ask_tm_join": [
+  "{parts} = ? min"
+ ],
+ "write_ask_tm_rest": [
+  "{last_hour} → {end}:  ? min"
+ ],
+ "write_ask_tm_to_hour": [
+  "{start} → {hour}:  ? min"
+ ],
+ "write_ask_tm_within": [
+  "{start} → {end}:  ? min"
+ ],
+ "write_ask_to_next_ten": [
+  "{part} → {next_ten} = ?"
+ ],
+ "write_ask_two_times_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_un_add": [
+  "{m} + {rest} = ?"
+ ],
+ "write_ask_un_divide": [
+  "{m} ÷ {factor} = ?"
+ ],
+ "write_ask_un_how_many": [
+  "1 {big} = ? {small}"
+ ],
+ "write_ask_un_times": [
+  "{n} × {factor} = ?"
+ ],
+ "write_ask_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = ?"
+ ],
+ "write_ask_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_ask_venn_outside": [
+  "{total} − {in_rings} = ?"
+ ],
+ "write_ask_venn_ring": [
+  "{a_only} + {both} = ?"
+ ],
+ "write_ask_venn_twice": [
+  "{sum} − {in_rings} = ?"
+ ],
+ "write_ask_vo_layer": [
+  "{l} × {w} = ?"
+ ],
+ "write_ask_vo_layers": [
+  "{h} × {layer} = ?"
+ ],
+ "write_ask_vo_layers_needed": [
+  "{vol} ÷ {layer} = ?"
+ ],
+ "write_ask_vo_litres": [
+  "{vol} ÷ 1000 = ?"
+ ],
+ "write_ask_vo_surface": [
+  "2 · {sum} = ?"
+ ],
+ "write_ask_what_is_left": [
+  "{small} − {fill} = ?"
+ ],
+ "write_ask_wp_calc": [
+  "{sum} = ?"
+ ],
+ "write_ask_wph_sum_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_wph_sum_div": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_ask_wph_sum_mult": [
+  "{a} × {b} = ?"
+ ],
+ "write_ask_wph_sum_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_angle_name": [
+  "{a}° ?"
+ ],
+ "write_q_angle_point": [
+  "360° − {a}° − {b}° = ?"
+ ],
+ "write_q_angle_right": [
+  "90° − {a}° = ?"
+ ],
+ "write_q_angle_straight": [
+  "180° − {a}° = ?"
+ ],
+ "write_q_angle_triangle": [
+  "180° − {a}° − {b}° = ?"
+ ],
+ "write_q_area": [
+  "Azalera = ?"
+ ],
+ "write_q_area_grid": [
+  "Zenbat lauki?"
+ ],
+ "write_q_area_missing_side": [
+  "{w} × ? = {area}"
+ ],
+ "write_q_area_triangle": [
+  "Azalera = ?"
+ ],
+ "write_q_arr_count": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_q_arr_rows": [
+  "{total} : {cols} = ?"
+ ],
+ "write_q_arr_turn": [
+  "{cols} · {rows} = ?"
+ ],
+ "write_q_av_mean": [
+  "{nums}"
+ ],
+ "write_q_av_median": [
+  "{nums}"
+ ],
+ "write_q_av_mode": [
+  "{nums}"
+ ],
+ "write_q_av_range": [
+  "{nums}"
+ ],
+ "write_q_bond_part": [
+  "{whole} = {part} + ?"
+ ],
+ "write_q_bond_whole": [
+  "? = {part} + {other}"
+ ],
+ "write_q_cal_days_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_q_cal_days_in_month": [
+  "{month}: ?"
+ ],
+ "write_q_cal_month_after": [
+  "{month} → ?"
+ ],
+ "write_q_cal_months_after": [
+  "{month} + {n} → ?"
+ ],
+ "write_q_cal_weekday_after": [
+  "{day} + {n} → ?"
+ ],
+ "write_q_cal_weeks": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_q_chart_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_chart_least": [
+  "Zein aukeratu zuten gutxienek?"
+ ],
+ "write_q_chart_most": [
+  "Zein aukeratu zuten gehienek?"
+ ],
+ "write_q_chart_read": [
+  "{item}: zenbat?"
+ ],
+ "write_q_chart_total": [
+  "Zenbat guztira?"
+ ],
+ "write_q_clock_reading": [
+  "Zer ordu da?"
+ ],
+ "write_q_cmp_biggest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cmp_smallest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cnt_count": [
+  "?"
+ ],
+ "write_q_cnt_make_ten": [
+  "{n} + ? = 10"
+ ],
+ "write_q_cnt_one_less": [
+  "{n} − 1 = ?"
+ ],
+ "write_q_cnt_one_more": [
+  "{n} + 1 = ?"
+ ],
+ "write_q_column_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_column_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_dec_to_pct": [
+  "{dec} = ? %"
+ ],
+ "write_q_decimals_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_decimals_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_q_decimals_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_decimals_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_q_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_double": [
+  "2 × {n} = ?"
+ ],
+ "write_q_equation": [
+  "{eq}"
+ ],
+ "write_q_estimate": [
+  "{sum} ≈ ?"
+ ],
+ "write_q_frac_to_dec": [
+  "{frac} = ?"
+ ],
+ "write_q_frac_to_pct": [
+  "{frac} = ? %"
+ ],
+ "write_q_fraction_add": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_any": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_related": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_compare": [
+  "{frac1}  ?  {frac2}"
+ ],
+ "write_q_fraction_equivalent": [
+  "{frac} = ?/{c}"
+ ],
+ "write_q_fraction_of": [
+  "{amount} · {frac} = ?"
+ ],
+ "write_q_fraction_shape": [
+  "Zenbat dago koloreztatuta?"
+ ],
+ "write_q_fraction_simplify": [
+  "{frac} = ?"
+ ],
+ "write_q_fraction_sub": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_sub_any": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_times": [
+  "{frac1} × {frac2} = ?"
+ ],
+ "write_q_fraction_times_whole": [
+  "{frac1} × {n2} = ?"
+ ],
+ "write_q_half": [
+  "{n} ÷ 2 = ?"
+ ],
+ "write_q_long_multiplication": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_missing_add_first": [
+  "? + {b} = {c}"
+ ],
+ "write_q_missing_add_second": [
+  "{a} + ? = {c}"
+ ],
+ "write_q_missing_mult_first": [
+  "? × {b} = {c}"
+ ],
+ "write_q_missing_mult_second": [
+  "{a} × ? = {c}"
+ ],
+ "write_q_missing_sub_first": [
+  "? − {b} = {c}"
+ ],
+ "write_q_missing_sub_second": [
+  "{a} − ? = {c}"
+ ],
+ "write_q_money_change": [
+  "{paid} − {price} = ?"
+ ],
+ "write_q_neg_sum": [
+  "{sum} = ?"
+ ],
+ "write_q_neg_temp_fall": [
+  "{a}° − {d}° = ?"
+ ],
+ "write_q_neg_temp_rise": [
+  "{a}° + {d}° = ?"
+ ],
+ "write_q_number_line_arrow": [
+  "{start} → {end}:  ?"
+ ],
+ "write_q_number_line_halfway": [
+  "{a} … ? … {b}"
+ ],
+ "write_q_odd_even": [
+  "{n}"
+ ],
+ "write_q_ord_biggest_first": [
+  "{nums}"
+ ],
+ "write_q_ord_smallest_first": [
+  "{nums}"
+ ],
+ "write_q_order_of_operations": [
+  "{expr} = ?"
+ ],
+ "write_q_pattern": [
+  "{seq}"
+ ],
+ "write_q_pct_to_dec": [
+  "{pct} % = ?"
+ ],
+ "write_q_pct_to_frac": [
+  "{pct} % = ?"
+ ],
+ "write_q_percent_of": [
+  "% {p} · {amount} = ?"
+ ],
+ "write_q_perimeter": [
+  "Perimetroa = ?"
+ ],
+ "write_q_pie_biggest": [
+  "?"
+ ],
+ "write_q_pie_fraction": [
+  "{frac} · {total} = ?"
+ ],
+ "write_q_pie_missing": [
+  "100 % − … = ?"
+ ],
+ "write_q_pie_percent": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_q_power_cube": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_n": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_signed": [
+  "−{a}{up} = ?"
+ ],
+ "write_q_power_signed_bracket": [
+  "(−{a}){up} = ?"
+ ],
+ "write_q_power_square": [
+  "{a}{up} = ?"
+ ],
+ "write_q_prime_no": [
+  "{n}"
+ ],
+ "write_q_prime_yes": [
+  "{n}"
+ ],
+ "write_q_probability_bag": [
+  "P = ?"
+ ],
+ "write_q_probability_dice": [
+  "P = ?"
+ ],
+ "write_q_pv_build": [
+  "{parts} = ?"
+ ],
+ "write_q_rate_distance": [
+  "{speed} km/h · {hours} h = ?"
+ ],
+ "write_q_rate_for_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_q_rate_per_one": [
+  "{total} : {n} = ?"
+ ],
+ "write_q_rate_time": [
+  "{km} km : {speed} km/h = ?"
+ ],
+ "write_q_ratio_scale": [
+  "{n} → {amount}    {m} → ?"
+ ],
+ "write_q_ratio_share": [
+  "{total} → {a} : {b}"
+ ],
+ "write_q_ratio_simplify": [
+  "{a} : {b} = ?"
+ ],
+ "write_q_root_cbrt": [
+  "∛{value} = ?"
+ ],
+ "write_q_root_sqrt": [
+  "√{value} = ?"
+ ],
+ "write_q_round_decimal_hundredth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_tenth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_whole": [
+  "{x} ≈ ?"
+ ],
+ "write_q_rounding": [
+  "{n} ≈ ?"
+ ],
+ "write_q_sc_back": [
+  "{real} {unit} → ? cm"
+ ],
+ "write_q_sc_enlarge": [
+  "{mm} mm · {s} = ?"
+ ],
+ "write_q_sc_map": [
+  "1 : {s} · {cm} cm = ? {unit}"
+ ],
+ "write_q_sc_model": [
+  "{cm} cm · {s} = ?"
+ ],
+ "write_q_shape_corners": [
+  "{shape}: ?"
+ ],
+ "write_q_shape_name": [
+  "?"
+ ],
+ "write_q_shape_sides": [
+  "{shape}: ?"
+ ],
+ "write_q_short_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_solid_faces": [
+  "{shape}: ?"
+ ],
+ "write_q_solid_name": [
+  "?"
+ ],
+ "write_q_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_sym_complete": [
+  "?"
+ ],
+ "write_q_sym_lines": [
+  "{shape}: ?"
+ ],
+ "write_q_sym_mirror": [
+  "{line} | {x} → ?"
+ ],
+ "write_q_time_between": [
+  "{start} → {end}"
+ ],
+ "write_q_times": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_times_factor": [
+  "{table} × ? = {product}"
+ ],
+ "write_q_units_to_big": [
+  "{m} {small} = ? {big}"
+ ],
+ "write_q_units_to_small": [
+  "{n} {big} = ? {small}"
+ ],
+ "write_q_units_two": [
+  "{n} {big} {rest} {small} = ? {small}"
+ ],
+ "write_q_venn_both": [
+  "{total} · {in_a} · {in_b} · {neither}"
+ ],
+ "write_q_venn_neither": [
+  "{total} − ?"
+ ],
+ "write_q_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_q_venn_ring": [
+  "{item}: ?"
+ ],
+ "write_q_volume_box": [
+  "{l} × {w} × {h} = ?"
+ ],
+ "write_q_volume_count": [
+  "?"
+ ],
+ "write_q_volume_litres": [
+  "{l} × {w} × {h} cm³ = ? l"
+ ],
+ "write_q_volume_missing": [
+  "{l} × {w} × ? = {vol}"
+ ],
+ "write_q_volume_surface": [
+  "2 · ({l}·{w} + {l}·{h} + {w}·{h}) = ?"
+ ],
+ "write_q_what_percent": [
+  "{part} / {whole} = ? %"
+ ],
+ "write_q_word_problem_homework": [
+  "Zure istorioa"
+ ],
+ "write_step_an_add_known": [
+  "{a}° + {b}° = {used}°"
+ ],
+ "write_step_an_is_acute": [
+  "{a}° < 90°: zorrotza"
+ ],
+ "write_step_an_is_obtuse": [
+  "90° < {a}° < 180°: kamutsa"
+ ],
+ "write_step_an_is_reflex": [
+  "{a}° > 180°: ahurra"
+ ],
+ "write_step_an_is_right": [
+  "90°: zuzena"
+ ],
+ "write_step_an_is_straight": [
+  "180°: laua"
+ ],
+ "write_step_an_left_point": [
+  "360° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_right": [
+  "90° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_straight": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_triangle": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_ap_area": [
+  "{w} × {h} = {answer} {sq_unit}"
+ ],
+ "write_step_ap_grid_rows": [
+  "{h} × {w} = {answer}"
+ ],
+ "write_step_ap_missing_side": [
+  "{area} ÷ {w} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_double": [
+  "2 × {half} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_half": [
+  "{w} + {h} = {half}"
+ ],
+ "write_step_ap_tri_half": [
+  "{rect} ÷ 2 = {answer} {sq_unit}"
+ ],
+ "write_step_ap_tri_rect": [
+  "{w} × {h} = {rect} {sq_unit}"
+ ],
+ "write_step_arr_one_row": [
+  "{cols}"
+ ],
+ "write_step_arr_same": [
+  "{cols} · {rows} = {answer}"
+ ],
+ "write_step_arr_share": [
+  "{total} : {cols} = {answer}"
+ ],
+ "write_step_arr_times": [
+  "{rows} · {cols} = {answer}"
+ ],
+ "write_step_av_ends": [
+  "{small} … {big}"
+ ],
+ "write_step_av_middle": [
+  "mediana = {answer}"
+ ],
+ "write_step_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = {answer}"
+ ],
+ "write_step_av_most": [
+  "moda = {answer}"
+ ],
+ "write_step_av_range": [
+  "{big} − {small} = {answer}"
+ ],
+ "write_step_av_share": [
+  "{total} ÷ {count} = {answer}"
+ ],
+ "write_step_av_sort": [
+  "{sorted}"
+ ],
+ "write_step_av_sum": [
+  "{nums} → {total}"
+ ],
+ "write_step_back_to_ten": [
+  "{a} − {first} = 10"
+ ],
+ "write_step_bond_count_down": [
+  "{whole} → {count}"
+ ],
+ "write_step_bond_count_up": [
+  "{part} → {count}"
+ ],
+ "write_step_bond_done": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_join": [
+  "{to_ten} + {tens} = {other}"
+ ],
+ "write_step_bond_ten_to_whole": [
+  "{next_ten} → {whole}: {tens}"
+ ],
+ "write_step_bond_tens": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_to_next_ten": [
+  "{part} → {next_ten}: {to_ten}"
+ ],
+ "write_step_bond_whole": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_cal_between": [
+  "{b} − {a} = {answer}"
+ ],
+ "write_step_cal_count_days": [
+  "{day} + {n} → {answer}"
+ ],
+ "write_step_cal_count_months": [
+  "{month} + {n} → {answer}"
+ ],
+ "write_step_cal_day_is": [
+  "{answer}"
+ ],
+ "write_step_cal_days_are": [
+  "{month}: {answer}"
+ ],
+ "write_step_cal_knuckles": [
+  "31 · 30 · 28"
+ ],
+ "write_step_cal_next_month": [
+  "{month} → {answer}"
+ ],
+ "write_step_cal_rest": [
+  "{w} aste + {r}"
+ ],
+ "write_step_cal_seven": [
+  "{days} ÷ 7 = {w}"
+ ],
+ "write_step_ch_difference": [
+  "{a} − {b} = {answer}"
+ ],
+ "write_step_ch_least": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_most": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_read": [
+  "{item}: {answer}"
+ ],
+ "write_step_ch_read_all": [
+  "{nums}"
+ ],
+ "write_step_ch_read_scale": [
+  "{lines} × {scale} = {answer}"
+ ],
+ "write_step_ch_read_two": [
+  "{a}, {b}"
+ ],
+ "write_step_ch_total": [
+  "Guztira: {answer}"
+ ],
+ "write_step_cmp_done_biggest": [
+  "{answer}"
+ ],
+ "write_step_cmp_done_smallest": [
+  "{answer}"
+ ],
+ "write_step_cnt_empty": [
+  "{n} + {answer} = 10"
+ ],
+ "write_step_cnt_last": [
+  "{answer}"
+ ],
+ "write_step_cnt_one_less": [
+  "{n} − 1 = {answer}"
+ ],
+ "write_step_cnt_one_more": [
+  "{n} + 1 = {answer}"
+ ],
+ "write_step_column": [
+  "{Place}: {x} + {y} = {col}"
+ ],
+ "write_step_column_carry_in": [
+  "{Place}: {x} + {y} + {carry_in} = {col}"
+ ],
+ "write_step_column_done": [
+  "{a} + {b} = {sum}"
+ ],
+ "write_step_count_back": [
+  "{a} → {count}"
+ ],
+ "write_step_count_on": [
+  "{big} → {count}"
+ ],
+ "write_step_cr_minutes_any": [
+  "{m} min"
+ ],
+ "write_step_cr_minutes_fives": [
+  "{mark} × 5 = {m} min"
+ ],
+ "write_step_cr_say": [
+  "{time}"
+ ],
+ "write_step_dc_comma_back": [
+  "{si} → {answer}"
+ ],
+ "write_step_dc_divide": [
+  "{a} ÷ {f} = {answer}"
+ ],
+ "write_step_dc_line_up": [
+  "{a_w}  {b_w}"
+ ],
+ "write_step_dc_times": [
+  "{a} × {f} = {answer}"
+ ],
+ "write_step_dc_whole_add": [
+  "{ai} + {bi} = {si}"
+ ],
+ "write_step_dc_whole_sub": [
+  "{ai} − {bi} = {si}"
+ ],
+ "write_step_div_check": [
+  "{q} × {b} = {a},  beraz  {a} : {b} = {q}"
+ ],
+ "write_step_div_think_table": [
+  "? × {b} = {a}  →  {q}"
+ ],
+ "write_step_double_join": [
+  "{dt} + {do} = {answer}"
+ ],
+ "write_step_double_ones": [
+  "2 × {ones} = {do}"
+ ],
+ "write_step_double_plus_itself": [
+  "2 × {n} = {n} + {n} = {answer}"
+ ],
+ "write_step_double_tens": [
+  "2 × {tens} = {dt}"
+ ],
+ "write_step_eq_add": [
+  "+ {n}:   {eq_after}"
+ ],
+ "write_step_eq_check": [
+  "x = {x}:   {eq}  ✓"
+ ],
+ "write_step_eq_divide": [
+  "÷ {n}:   {eq_after}"
+ ],
+ "write_step_eq_move_x": [
+  "− {n}x:   {eq_after}"
+ ],
+ "write_step_eq_subtract": [
+  "− {n}:   {eq_after}"
+ ],
+ "write_step_es_calc": [
+  "{sum_r} = {answer}"
+ ],
+ "write_step_es_round": [
+  "{n} ≈ {r}"
+ ],
+ "write_step_fo_add_tops": [
+  "{a} + {b} = {top}"
+ ],
+ "write_step_fo_add_tops_related": [
+  "{frac1b} + {frac2} = {result}"
+ ],
+ "write_step_fo_both_into": [
+  "{frac1} = {frac1b}    {frac2} = {frac2b}"
+ ],
+ "write_step_fo_common": [
+  "{n} eta {d}: biak : {g}"
+ ],
+ "write_step_fo_common_bottom": [
+  "{d1}, {d2}  →  {d}"
+ ],
+ "write_step_fo_compare_tops": [
+  "{frac1b}  ,  {frac2b}  →  {big}"
+ ],
+ "write_step_fo_divide": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_factor": [
+  "{b} × {k} = {c}"
+ ],
+ "write_step_fo_result": [
+  "{result}"
+ ],
+ "write_step_fo_same_parts": [
+  "{frac1} = {frac1b}"
+ ],
+ "write_step_fo_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_sub_tops": [
+  "{a} − {b} = {top}"
+ ],
+ "write_step_fo_times": [
+  "{a} × {k} = {answer}"
+ ],
+ "write_step_fo_times_bottoms": [
+  "{d1} × {d2} = {bottom}  →  {result}"
+ ],
+ "write_step_fo_times_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_times_tops": [
+  "{n1} × {n2} = {top}"
+ ],
+ "write_step_fo_times_whole_top": [
+  "{n1} × {n2} = {top}  →  {result}"
+ ],
+ "write_step_fr_share": [
+  "{amount} ÷ {den} = {part}"
+ ],
+ "write_step_fr_take": [
+  "{num} × {part} = {answer}"
+ ],
+ "write_step_fs_coloured": [
+  "{k}/{n}"
+ ],
+ "write_step_fs_parts": [
+  "{n} zati berdin"
+ ],
+ "write_step_fs_same_as": [
+  "{frac} = {simple}"
+ ],
+ "write_step_fs_say": [
+  "{frac}"
+ ],
+ "write_step_half_join": [
+  "{ht} + {ho} = {answer}"
+ ],
+ "write_step_half_ones": [
+  "{ones} ÷ 2 = {ho}"
+ ],
+ "write_step_half_tens": [
+  "{tens} ÷ 2 = {ht}"
+ ],
+ "write_step_half_what_doubled": [
+  "{n} ÷ 2 = {answer},  {answer} + {answer} = {n}"
+ ],
+ "write_step_make_ten_done": [
+  "10 + {rest} = {sum}"
+ ],
+ "write_step_make_ten_fill": [
+  "{big} + {fill} = 10"
+ ],
+ "write_step_make_ten_split": [
+  "{small} = {fill} + {rest}"
+ ],
+ "write_step_mn_check_add": [
+  "{a} + {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_mult": [
+  "{a} × {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_sub": [
+  "{a} − {b} = {c}  ✓"
+ ],
+ "write_step_mn_turn_add_first": [
+  "{c} − {b} = {answer}"
+ ],
+ "write_step_mn_turn_add_second": [
+  "{c} − {a} = {answer}"
+ ],
+ "write_step_mn_turn_mult_first": [
+  "{c} ÷ {b} = {answer}"
+ ],
+ "write_step_mn_turn_mult_second": [
+  "{c} ÷ {a} = {answer}"
+ ],
+ "write_step_mn_turn_sub_first": [
+  "{c} + {b} = {answer}"
+ ],
+ "write_step_mn_turn_sub_second": [
+  "{a} − {c} = {answer}"
+ ],
+ "write_step_mo_join": [
+  "{sum}"
+ ],
+ "write_step_mo_jump": [
+  "{up_from} → {up_to}:  {jump}"
+ ],
+ "write_step_mul2_add": [
+  "{p1} + {p2} = {answer}"
+ ],
+ "write_step_mul2_ones": [
+  "{a} × {ones} = {p1}"
+ ],
+ "write_step_mul2_tens": [
+  "{a} × {tens_value} = {p2}"
+ ],
+ "write_step_mul_column": [
+  "{x} × {b} = {col}"
+ ],
+ "write_step_mul_column_carry_in": [
+  "{x} × {b} + {carry_in} = {col}"
+ ],
+ "write_step_mul_done": [
+  "{a} × {b} = {product_all}"
+ ],
+ "write_step_neg_rest_down": [
+  "0 − {rest} = {answer}"
+ ],
+ "write_step_neg_rest_up": [
+  "0 + {rest} = {answer}"
+ ],
+ "write_step_neg_to_zero_down": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_neg_to_zero_up": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_nl_add": [
+  "{a} + {half} = {answer}"
+ ],
+ "write_step_nl_count": [
+  "{start} + {k} × {step} = {answer}"
+ ],
+ "write_step_nl_gap": [
+  "{b} − {a} = {gap}"
+ ],
+ "write_step_nl_half": [
+  "{gap} ÷ 2 = {half}"
+ ],
+ "write_step_nl_step": [
+  "({end} − {start}) ÷ {jumps} = {step}"
+ ],
+ "write_step_np_fill_down": [
+  "{prev} − {step} = {answer}"
+ ],
+ "write_step_np_fill_up": [
+  "{prev} + {step} = {answer}"
+ ],
+ "write_step_np_step_down": [
+  "{a} − {step} = {b}"
+ ],
+ "write_step_np_step_up": [
+  "{a} + {step} = {b}"
+ ],
+ "write_step_oe_look": [
+  "{n}  →  {last}"
+ ],
+ "write_step_ones_add": [
+  "{ones_a} + {ones_b} = {ones}"
+ ],
+ "write_step_oo_brackets": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_last": [
+  "{part} = {value}"
+ ],
+ "write_step_oo_left_to_right": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_times_first": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_ord_done_biggest_first": [
+  "{sorted}"
+ ],
+ "write_step_ord_done_smallest_first": [
+  "{sorted}"
+ ],
+ "write_step_pb_all": [
+  "{n} + {m} = {total}"
+ ],
+ "write_step_pb_chance": [
+  "P = {frac}"
+ ],
+ "write_step_pb_dice_all": [
+  "6"
+ ],
+ "write_step_pb_dice_good": [
+  "{good}"
+ ],
+ "write_step_pb_good": [
+  "{n}"
+ ],
+ "write_step_pb_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_pc_as_fraction": [
+  "{part} / {whole} = {frac}"
+ ],
+ "write_step_pc_divide_hundred": [
+  "{pct} ÷ 100 = {dec}"
+ ],
+ "write_step_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = {answer} %"
+ ],
+ "write_step_pc_five": [
+  "5 % = {ten} ÷ 2 = {five}"
+ ],
+ "write_step_pc_half": [
+  "50 % = {amount} ÷ 2 = {half}"
+ ],
+ "write_step_pc_hundredths": [
+  "{pct100} = {dec}"
+ ],
+ "write_step_pc_join": [
+  "{tens} + {five} = {answer}"
+ ],
+ "write_step_pc_one": [
+  "1 % = {amount} ÷ 100 = {one}"
+ ],
+ "write_step_pc_part_to_hundred": [
+  "{simple} = {answer}/100 = {answer} %"
+ ],
+ "write_step_pc_per_hundred": [
+  "{pct} % = {pct100}"
+ ],
+ "write_step_pc_quarter": [
+  "25 % = {half} ÷ 2 = {quarter}"
+ ],
+ "write_step_pc_shorten": [
+  "{pct100} = {simple}"
+ ],
+ "write_step_pc_simplest": [
+  "{frac} = {simple}"
+ ],
+ "write_step_pc_ten": [
+  "10 % = {amount} ÷ 10 = {ten}"
+ ],
+ "write_step_pc_three_quarters": [
+  "75 % = 3 × {quarter} = {answer}"
+ ],
+ "write_step_pc_times_hundred": [
+  "{dec} × 100 = {pct} %"
+ ],
+ "write_step_pc_times_one": [
+  "{p} % = {p} × {one} = {answer}"
+ ],
+ "write_step_pc_times_ten": [
+  "{p} % = {k} × {ten} = {tens}"
+ ],
+ "write_step_pc_to_hundred": [
+  "{d} × {k} = 100"
+ ],
+ "write_step_pc_top_too": [
+  "{n} × {k} = {pct}  →  {pct} %"
+ ],
+ "write_step_pie_add_others": [
+  "{nums} → {sum} %"
+ ],
+ "write_step_pie_biggest": [
+  "{item}"
+ ],
+ "write_step_pie_hundred": [
+  "100 % = {total}"
+ ],
+ "write_step_pie_percent_of": [
+  "{pc} % · {total} = {answer}"
+ ],
+ "write_step_pie_rest": [
+  "100 % − {sum} % = {answer} %"
+ ],
+ "write_step_pie_share": [
+  "{total} : □ = {part}"
+ ],
+ "write_step_pie_take": [
+  "{frac} · {total} = {answer}"
+ ],
+ "write_step_pie_whole": [
+  "{total}"
+ ],
+ "write_step_pr_found": [
+  "{n} = {d} × {q}"
+ ],
+ "write_step_pr_none_go": [
+  "{tried} ✗"
+ ],
+ "write_step_pr_small_prime": [
+  "{n} = 1 × {n}"
+ ],
+ "write_step_pw_chain": [
+  "{times}"
+ ],
+ "write_step_pw_last": [
+  "{a}{up} = {last} × {a} = {answer}"
+ ],
+ "write_step_pw_square": [
+  "{a}{up} = {a} × {a} = {answer}"
+ ],
+ "write_step_ra_common": [
+  "{a}, {b}: ÷ {g}"
+ ],
+ "write_step_ra_divide": [
+  "{a} : {b} = {sa} : {sb}"
+ ],
+ "write_step_ra_first_gets": [
+  "{a} × {one} = {answer}"
+ ],
+ "write_step_ra_for_m": [
+  "{m} × {per} = {answer}"
+ ],
+ "write_step_ra_one_part": [
+  "{total} ÷ {parts} = {one}"
+ ],
+ "write_step_ra_parts": [
+  "{a} + {b} = {parts}"
+ ],
+ "write_step_ra_per_one": [
+  "{amount} ÷ {n} = {per}"
+ ],
+ "write_step_rd_between": [
+  "{low} < {n} < {high}"
+ ],
+ "write_step_rd_down": [
+  "{digit} < 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rd_keep_hundredth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_tenth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_whole": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_look": [
+  "{n}:  {next_place} zifra = {digit}"
+ ],
+ "write_step_rd_up": [
+  "{digit} ≥ 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rdd_down": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rdd_up": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rt_cbrt": [
+  "{answer} × {answer} × {answer} = {value}"
+ ],
+ "write_step_rt_distance": [
+  "{hours} · {speed} = {answer} km"
+ ],
+ "write_step_rt_each_hour": [
+  "1 h → {speed} km"
+ ],
+ "write_step_rt_many": [
+  "{n} · {one} = {answer}"
+ ],
+ "write_step_rt_share": [
+  "{total} : {n} = {answer}"
+ ],
+ "write_step_rt_sqrt": [
+  "{answer} × {answer} = {value}"
+ ],
+ "write_step_rt_time": [
+  "{km} : {speed} = {answer} h"
+ ],
+ "write_step_sc_divide": [
+  "{real} : {per} = {answer} cm"
+ ],
+ "write_step_sc_enlarge": [
+  "{mm} · {s} = {answer} mm"
+ ],
+ "write_step_sc_model": [
+  "{cm} · {s} = {answer} cm"
+ ],
+ "write_step_sc_one_cm": [
+  "1 cm → {per} {unit}"
+ ],
+ "write_step_sc_times": [
+  "{cm} · {per} = {answer} {unit}"
+ ],
+ "write_step_sd_carry": [
+  "{rest} → {next_cur}"
+ ],
+ "write_step_sd_digit": [
+  "{cur} = {q} × {b} + {rest}"
+ ],
+ "write_step_sd_digit_even": [
+  "{cur} = {q} × {b}"
+ ],
+ "write_step_sd_done": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_sd_too_small": [
+  "{digit} < {b}  →  {cur_next}"
+ ],
+ "write_step_sg_even": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_no_bracket": [
+  "−{a}{up} = −({a}{up}) = {answer}"
+ ],
+ "write_step_sg_odd": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_value": [
+  "{a}{up} = {value}"
+ ],
+ "write_step_sh_count_corners": [
+  "{n}"
+ ],
+ "write_step_sh_count_sides": [
+  "{n}"
+ ],
+ "write_step_sh_faces": [
+  "{faces}"
+ ],
+ "write_step_sh_is": [
+  "{shape}"
+ ],
+ "write_step_sh_round": [
+  "0"
+ ],
+ "write_step_sh_solid_is": [
+  "{shape}"
+ ],
+ "write_step_split_rest": [
+  "{b} = {first} + {rest}"
+ ],
+ "write_step_sub_borrow": [
+  "{Place} zutabea: {x} − {y} ezin da.  Hamarreko 1 maileguan:  {next_top} → {next_new},  {x} → {x10}"
+ ],
+ "write_step_sub_column": [
+  "{Place}: {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_after_borrow": [
+  "{Place}: {was} → {x},  {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_borrowed": [
+  "{x10} − {y} = {col}"
+ ],
+ "write_step_sub_done": [
+  "{a} − {b} = {diff}"
+ ],
+ "write_step_sub_down_to_ten": [
+  "{mid} − {part} = {down}"
+ ],
+ "write_step_sub_ones": [
+  "{mid} − {ones_b} = {diff}"
+ ],
+ "write_step_sub_rest": [
+  "{down} − {rest} = {diff}"
+ ],
+ "write_step_sub_tens": [
+  "{a} − {tens_b} = {mid}"
+ ],
+ "write_step_sym_count_left": [
+  "{left} | {right}"
+ ],
+ "write_step_sym_far": [
+  "{line} − {x} = {far}"
+ ],
+ "write_step_sym_missing": [
+  "{left} − {right} = {answer}"
+ ],
+ "write_step_sym_other_side": [
+  "{line} + {far} = {answer}"
+ ],
+ "write_step_teen_back_done": [
+  "= {diff}"
+ ],
+ "write_step_teen_back_ones": [
+  "{a_ones} − {b} = {ones}"
+ ],
+ "write_step_teen_done": [
+  "= {sum}"
+ ],
+ "write_step_teen_ones": [
+  "{big_ones} + {small} = {ones}"
+ ],
+ "write_step_ten_minus": [
+  "10 − {rest} = {diff}"
+ ],
+ "write_step_tens_add": [
+  "{tens_a} + {tens_b} = {tens}"
+ ],
+ "write_step_tens_ones_done": [
+  "{tens} + {ones} = {sum}"
+ ],
+ "write_step_tm_hours": [
+  "{hour} → {last_hour}:  {hour_minutes} min"
+ ],
+ "write_step_tm_join": [
+  "{sum} min"
+ ],
+ "write_step_tm_rest": [
+  "{last_hour} → {end}:  {last} min"
+ ],
+ "write_step_tm_to_hour": [
+  "{start} → {hour}:  {first} min"
+ ],
+ "write_step_tm_within": [
+  "{start} → {end}:  {answer} min"
+ ],
+ "write_step_tt_done": [
+  "{a} × {b} = {product}"
+ ],
+ "write_step_tt_double": [
+  "2 × {n} = {n} + {n} = {product}"
+ ],
+ "write_step_tt_double_double": [
+  "2 × {n} = {double},  2 × {double} = {product}"
+ ],
+ "write_step_tt_double_four": [
+  "4 × {n} = {four},  2 × {four} = {product}"
+ ],
+ "write_step_tt_factor_count": [
+  "{count}"
+ ],
+ "write_step_tt_factor_done": [
+  "{table} × {n} = {product}"
+ ],
+ "write_step_tt_five_plus_one": [
+  "5 × {n} + {n} = {five} + {n} = {product}"
+ ],
+ "write_step_tt_five_plus_two": [
+  "5 × {n} + 2 × {n} = {five} + {two} = {product}"
+ ],
+ "write_step_tt_one": [
+  "1 × {n} = {product}"
+ ],
+ "write_step_tt_ten": [
+  "10 × {n} = {product}"
+ ],
+ "write_step_tt_ten_minus": [
+  "10 × {n} − {n} = {ten} − {n} = {product}"
+ ],
+ "write_step_tt_ten_plus": [
+  "10 × {n} + {rest} × {n} = {ten} + {rest_product} = {product}"
+ ],
+ "write_step_tt_two_plus_one": [
+  "2 × {n} + {n} = {two} + {n} = {product}"
+ ],
+ "write_step_un_add": [
+  "{m} + {rest} = {answer}"
+ ],
+ "write_step_un_divide": [
+  "{m} ÷ {factor} = {answer}"
+ ],
+ "write_step_un_how_many": [
+  "1 {big} = {factor} {small}"
+ ],
+ "write_step_un_times": [
+  "{n} × {factor} = {answer}"
+ ],
+ "write_step_venn_add_rings": [
+  "{in_a} + {in_b} = {sum} | {total} − {neither} = {in_rings}"
+ ],
+ "write_step_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = {in_rings}"
+ ],
+ "write_step_venn_only": [
+  "{in_a} − {both} = {answer}"
+ ],
+ "write_step_venn_outside": [
+  "{total} − {in_rings} = {answer}"
+ ],
+ "write_step_venn_ring": [
+  "{a_only} + {both} = {answer}"
+ ],
+ "write_step_venn_twice": [
+  "{sum} − {in_rings} = {answer}"
+ ],
+ "write_step_vo_faces": [
+  "{lw} + {lh} + {wh}"
+ ],
+ "write_step_vo_layer": [
+  "{l} × {w} = {layer}"
+ ],
+ "write_step_vo_layers": [
+  "{h} × {layer} = {vol}"
+ ],
+ "write_step_vo_layers_needed": [
+  "{vol} ÷ {layer} = {answer}"
+ ],
+ "write_step_vo_litres": [
+  "{vol} cm³ = {answer} l"
+ ],
+ "write_step_vo_surface": [
+  "2 · {sum} = {answer} cm²"
+ ],
+ "write_step_wp_calc": [
+  "{sum} = {answer}"
+ ],
+ "write_step_wp_which_add": [
+  "{sum}"
+ ],
+ "write_step_wp_which_div": [
+  "{sum}"
+ ],
+ "write_step_wp_which_mult": [
+  "{sum}"
+ ],
+ "write_step_wp_which_sub": [
+  "{sum}"
+ ],
+ "write_step_wph_cue_add": [
+  "\"{cue}\" → +"
+ ],
+ "write_step_wph_cue_div": [
+  "\"{cue}\" → ÷"
+ ],
+ "write_step_wph_cue_mult": [
+  "\"{cue}\" → ×"
+ ],
+ "write_step_wph_cue_sub": [
+  "\"{cue}\" → −"
+ ],
+ "write_step_wph_numbers": [
+  "{a}, {b}"
+ ],
+ "write_step_wph_sum_add": [
+  "{a} + {b} = {answer}"
+ ],
+ "write_step_wph_sum_div": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_wph_sum_mult": [
+  "{a} × {b} = {answer}"
+ ],
+ "write_step_wph_sum_sub": [
+  "{a} − {b} = {answer}"
+ ]
+}

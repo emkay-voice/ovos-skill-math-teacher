@@ -1,1 +1,0 @@
-Para arredondar um número decimal, procura o último algarismo que ficas e olha para o que vem logo a seguir: 5 ou mais arredonda para cima, menos deixa-o como está.

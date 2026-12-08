@@ -1,0 +1,6428 @@
+{
+ "a_shape_circle": [
+  "ein Kreis"
+ ],
+ "a_shape_cone": [
+  "ein Kegel"
+ ],
+ "a_shape_cube": [
+  "ein Würfel"
+ ],
+ "a_shape_cuboid": [
+  "ein Quader"
+ ],
+ "a_shape_cylinder": [
+  "ein Zylinder"
+ ],
+ "a_shape_hexagon": [
+  "ein Sechseck"
+ ],
+ "a_shape_octagon": [
+  "ein Achteck"
+ ],
+ "a_shape_pentagon": [
+  "ein Fünfeck"
+ ],
+ "a_shape_prism": [
+  "ein dreiseitiges Prisma"
+ ],
+ "a_shape_pyramid": [
+  "eine Pyramide"
+ ],
+ "a_shape_rectangle": [
+  "ein Rechteck"
+ ],
+ "a_shape_sphere": [
+  "eine Kugel"
+ ],
+ "a_shape_square": [
+  "ein Quadrat"
+ ],
+ "a_shape_triangle": [
+  "ein Dreieck"
+ ],
+ "activity_count_things": [
+  "Zählt zu Hause zusammen Dinge: Löffel in der Schublade, Schuhe im Flur, Stufen auf dem Weg nach oben."
+ ],
+ "activity_explain_steps": [
+  "Bitten Sie Ihr Kind, jeden Schritt einer Gleichung laut zu erklären – warum dieser Schritt, und was er bewirkt."
+ ],
+ "activity_more_fewer": [
+  "Legt zwei Haufen mit Dingen hin – welcher hat mehr, welcher weniger, und wie viele mehr?"
+ ],
+ "activity_shop": [
+  "Spielt Kaufladen mit echten Münzen: Lassen Sie Ihr Kind bezahlen und Wechselgeld geben."
+ ],
+ "answer_angle_name": [
+  "Ein Winkel von {a} Grad ist {kind}."
+ ],
+ "answer_angle_point": [
+  "Der fehlende Winkel ist {answer} Grad."
+ ],
+ "answer_angle_right": [
+  "Der fehlende Winkel ist {answer} Grad."
+ ],
+ "answer_angle_straight": [
+  "Der fehlende Winkel ist {answer} Grad."
+ ],
+ "answer_angle_triangle": [
+  "Der fehlende Winkel ist {answer} Grad."
+ ],
+ "answer_arr_count": [
+  "{Answer} Punkte."
+ ],
+ "answer_arr_rows": [
+  "{Answer} Reihen."
+ ],
+ "answer_arr_turn": [
+  "Immer noch {answer}."
+ ],
+ "answer_cal_days_in_month": [
+  "Der {month} hat {answer} Tage."
+ ],
+ "answer_cal_month_after": [
+  "{Answer}."
+ ],
+ "answer_cal_months_after": [
+  "{Answer}."
+ ],
+ "answer_cal_weekday_after": [
+  "Es ist {answer}."
+ ],
+ "answer_chart_least": [
+  "Die wenigsten Kinder haben {item} gewählt."
+ ],
+ "answer_chart_most": [
+  "Die meisten Kinder haben {item} gewählt."
+ ],
+ "answer_clock_reading": [
+  "Es ist {time}."
+ ],
+ "answer_cnt_count": [
+  "Es sind {answer}."
+ ],
+ "answer_cnt_make_ten": [
+  "{Answer} mehr."
+ ],
+ "answer_cnt_one_less": [
+  "{Answer}."
+ ],
+ "answer_cnt_one_more": [
+  "{Answer}."
+ ],
+ "answer_dec_to_pct": [
+  "{Dec} sind {answer} Prozent."
+ ],
+ "answer_division": [
+  "{A} geteilt durch {b} ist {answer}."
+ ],
+ "answer_equation": [
+  "x ist {answer}.",
+  "Also ist x {answer}."
+ ],
+ "answer_frac_to_pct": [
+  "{Frac} sind {answer} Prozent."
+ ],
+ "answer_fraction_compare": [
+  "{Big} ist der größere."
+ ],
+ "answer_fraction_shape": [
+  "{Frac} ist gefärbt."
+ ],
+ "answer_odd_even": [
+  "{N} ist {kind}."
+ ],
+ "answer_pct_to_frac": [
+  "{Pct} Prozent sind {answer}."
+ ],
+ "answer_pie_biggest": [
+  "{Item}."
+ ],
+ "answer_pie_fraction": [
+  "{Answer} Kinder haben {item} gewählt."
+ ],
+ "answer_pie_missing": [
+  "{Item} sind {answer} Prozent."
+ ],
+ "answer_pie_percent": [
+  "{Answer} Kinder haben {item} gewählt."
+ ],
+ "answer_power_signed": [
+  "{Answer}."
+ ],
+ "answer_power_signed_bracket": [
+  "{Answer}."
+ ],
+ "answer_prime_no": [
+  "Nein – {n} ist keine Primzahl."
+ ],
+ "answer_prime_yes": [
+  "Ja – {n} ist eine Primzahl."
+ ],
+ "answer_probability_bag": [
+  "Die Wahrscheinlichkeit ist {answer}."
+ ],
+ "answer_probability_dice": [
+  "Die Wahrscheinlichkeit ist {answer}."
+ ],
+ "answer_rate_distance": [
+  "{Answer} Kilometer."
+ ],
+ "answer_rate_for_many": [
+  "Sie kosten {answer}."
+ ],
+ "answer_rate_per_one": [
+  "Eins kostet {answer}."
+ ],
+ "answer_rate_time": [
+  "{Answer} Stunden."
+ ],
+ "answer_ratio_scale": [
+  "{Answer} {thing} für {m} Personen."
+ ],
+ "answer_ratio_share": [
+  "Emma bekommt {answer}, und Noah {other}."
+ ],
+ "answer_ratio_simplify": [
+  "{A} zu {b} ist {sa} zu {sb}."
+ ],
+ "answer_root_cbrt": [
+  "Die Kubikwurzel aus {value} ist {answer}."
+ ],
+ "answer_root_sqrt": [
+  "Die Quadratwurzel aus {value} ist {answer}."
+ ],
+ "answer_round_decimal_hundredth": [
+  "{X} gerundet ist {answer}."
+ ],
+ "answer_round_decimal_tenth": [
+  "{X} gerundet ist {answer}."
+ ],
+ "answer_round_decimal_whole": [
+  "{X} gerundet ist {answer}."
+ ],
+ "answer_sc_back": [
+  "{Answer} Zentimeter auf der Karte."
+ ],
+ "answer_sc_enlarge": [
+  "{Answer} Millimeter."
+ ],
+ "answer_sc_map": [
+  "{Answer} {unit}."
+ ],
+ "answer_sc_model": [
+  "{Answer} Zentimeter."
+ ],
+ "answer_shape_name": [
+  "Das ist {a_shape}."
+ ],
+ "answer_solid_name": [
+  "Das ist {a_shape}."
+ ],
+ "answer_sym_complete": [
+  "{Answer} Kästchen mehr."
+ ],
+ "answer_sym_lines": [
+  "{A_shape} hat {answer} Symmetrieachsen."
+ ],
+ "answer_sym_mirror": [
+  "Das Spiegelbild ist bei {answer}."
+ ],
+ "answer_venn_both": [
+  "{Answer} mögen beides."
+ ],
+ "answer_venn_neither": [
+  "{Answer} mögen keins von beiden."
+ ],
+ "answer_venn_only": [
+  "{Answer} mögen nur {item}."
+ ],
+ "answer_venn_ring": [
+  "{Answer} Kinder mögen {item}."
+ ],
+ "answer_volume_box": [
+  "Das Volumen ist {answer} Kubikzentimeter."
+ ],
+ "answer_volume_count": [
+  "{Answer} kleine Würfel."
+ ],
+ "answer_volume_litres": [
+  "Sie fasst {answer} Liter."
+ ],
+ "answer_volume_missing": [
+  "Sie ist {answer} cm hoch."
+ ],
+ "answer_volume_surface": [
+  "{Answer} Quadratzentimeter."
+ ],
+ "answer_what_percent": [
+  "{Part} sind {answer} Prozent von {whole}."
+ ],
+ "answer_word_problem_homework": [
+  "Die Antwort ist {answer}. Prüf, ob sie zur Geschichte passt!"
+ ],
+ "ask_add_ones": [
+  "Fang mit den Einern an: Was ist {big_ones} plus {small}?"
+ ],
+ "ask_add_ones_ab": [
+  "Und {ones_a} plus {ones_b}?"
+ ],
+ "ask_add_tens": [
+  "Fang mit den Zehnern an: Was ist {tens_a} plus {tens_b}?"
+ ],
+ "ask_an_add_known": [
+  "Erst die beiden, die wir kennen. Was ist {a} plus {b}?"
+ ],
+ "ask_an_left_point": [
+  "Einmal ganz herum sind 360 Grad. Was ist 360 minus {used}?"
+ ],
+ "ask_an_left_right": [
+  "Ein rechter Winkel hat 90 Grad. Was ist 90 minus {used}?"
+ ],
+ "ask_an_left_straight": [
+  "Eine gerade Linie hat 180 Grad. Was ist 180 minus {used}?"
+ ],
+ "ask_an_left_triangle": [
+  "Die Winkel in einem Dreieck ergeben 180 Grad. Was ist 180 minus {used}?"
+ ],
+ "ask_ap_area": [
+  "Länge mal Breite. Was ist {w} mal {h}?"
+ ],
+ "ask_ap_grid_rows": [
+  "Es sind {h} Reihen mit je {w} Kästchen. Wie viele sind das?"
+ ],
+ "ask_ap_missing_side": [
+  "{W} mal was ist {area}? Was ist {area} geteilt durch {w}?"
+ ],
+ "ask_ap_perimeter_double": [
+  "Es gibt von jeder zwei. Was ist zweimal {half}?"
+ ],
+ "ask_ap_perimeter_half": [
+  "Erst eine lange und eine kurze Seite. Was ist {w} plus {h}?"
+ ],
+ "ask_ap_tri_half": [
+  "Das Dreieck ist die Hälfte des Rechtecks. Was ist die Hälfte von {rect}?"
+ ],
+ "ask_ap_tri_rect": [
+  "Erst das Rechteck drumherum. Was ist {w} mal {h}?"
+ ],
+ "ask_arith": [
+  "Was ist {ask_expr}?"
+ ],
+ "ask_arr_share": [
+  "Wie oft passt {cols} in {total}?"
+ ],
+ "ask_arr_times": [
+  "Was ist {rows} mal {cols}?"
+ ],
+ "ask_av_middle": [
+  "Der Reihe nach sind es {sorted}. Welche steht in der Mitte?"
+ ],
+ "ask_av_middle_two": [
+  "In der Mitte stehen zwei, {lo} und {hi}. Was liegt genau dazwischen?"
+ ],
+ "ask_av_most": [
+  "Der Reihe nach sind es {sorted}. Welche Zahl kommt am häufigsten vor?"
+ ],
+ "ask_av_range": [
+  "Was ist {big} minus {small}?"
+ ],
+ "ask_av_share": [
+  "Es sind {count} Zahlen. Was ist {total} geteilt durch {count}?"
+ ],
+ "ask_av_sum": [
+  "Erst alle zusammenzählen. Was bekommst du?"
+ ],
+ "ask_back_to_ten": [
+  "Wie viel nehmen wir von {a} weg, um auf zehn zu kommen?"
+ ],
+ "ask_cal_between": [
+  "Was ist {b} minus {a}?"
+ ],
+ "ask_cal_seven": [
+  "Eine Woche hat 7 Tage. Wie oft passt 7 in {days}?"
+ ],
+ "ask_ch_difference": [
+  "{Item} sind {a} und {item2} sind {b}. Was ist {a} minus {b}?"
+ ],
+ "ask_ch_read": [
+  "Geh von oben auf dem Balken für {item} gerade hinüber. Bei welcher Zahl kommst du an?"
+ ],
+ "ask_ch_read_scale": [
+  "Jeder Strich zählt {scale}. Wie viele haben {item} gewählt?"
+ ],
+ "ask_ch_total": [
+  "Die Balken sind {nums}. Was ergeben sie zusammen?"
+ ],
+ "ask_cnt_empty": [
+  "Wie viele Kästchen sind leer?"
+ ],
+ "ask_column_sum": [
+  "Bei {place}: Was ist {x} plus {y}?"
+ ],
+ "ask_column_with_carry": [
+  "Was ist {x} plus {y}, plus die {carry_in} vom Übertrag?"
+ ],
+ "ask_cr_minutes": [
+  "Wie viele Minuten zeigt der große Zeiger? Jede Zahl sind fünf Minuten."
+ ],
+ "ask_dc_comma_back": [
+  "Jetzt setz das Komma wieder, {places} Stellen von rechts. Was bekommst du?"
+ ],
+ "ask_dc_divide": [
+  "Geteilt durch {f}: Das Komma rückt {moves} Stellen nach links. Was bekommst du?"
+ ],
+ "ask_dc_times": [
+  "Mal {f}: Das Komma rückt {moves} Stellen nach rechts. Was bekommst du?"
+ ],
+ "ask_dc_whole_add": [
+  "Ohne das Komma: Was ist {ai} plus {bi}?"
+ ],
+ "ask_dc_whole_sub": [
+  "Ohne das Komma: Was ist {ai} minus {bi}?"
+ ],
+ "ask_div_think_table": [
+  "Denk an die {b}er-Reihe: Was mal {b} ergibt {a}?"
+ ],
+ "ask_double_n": [
+  "Was ist das Doppelte von {n}?"
+ ],
+ "ask_double_ones": [
+  "Und das Doppelte von {ones}?"
+ ],
+ "ask_double_tens": [
+  "Fang mit den Zehnern an: Was ist das Doppelte von {tens}?"
+ ],
+ "ask_es_calc": [
+  "Jetzt mit den runden Zahlen: Was ist {sum_r}?"
+ ],
+ "ask_es_round": [
+  "Was ist {n}, gerundet auf {to}?"
+ ],
+ "ask_fill_to_ten": [
+  "Füllen wir erst bis zehn auf. Wie viele braucht {big} noch?"
+ ],
+ "ask_five_times_n": [
+  "Was ist fünf mal {n}?"
+ ],
+ "ask_fo_add_tops": [
+  "Die Nenner sind gleich. Was ist {a} plus {b}?"
+ ],
+ "ask_fo_add_tops_related": [
+  "Jetzt sind die Nenner gleich. Was ist {a2} plus {b}?"
+ ],
+ "ask_fo_common_bottom": [
+  "Erst gleich große Teile. Was ist die kleinste Zahl, in die {d1} und {d2} beide passen?"
+ ],
+ "ask_fo_factor": [
+  "Womit multiplizieren wir {b}, um {c} zu bekommen?"
+ ],
+ "ask_fo_same_parts": [
+  "Erst gleich große Teile: {frac1} sind wie viele von {d2}?"
+ ],
+ "ask_fo_sub_tops": [
+  "Die Nenner sind gleich. Was ist {a} minus {b}?"
+ ],
+ "ask_fo_times": [
+  "Der Zähler wird auch mit {k} multipliziert. Was ist {a} mal {k}?"
+ ],
+ "ask_fo_times_bottoms": [
+  "Nenner mal Nenner. Was ist {d1} mal {d2}?"
+ ],
+ "ask_fo_times_tops": [
+  "Zähler mal Zähler. Was ist {n1} mal {n2}?"
+ ],
+ "ask_fo_times_whole_top": [
+  "Nur der Zähler wird multipliziert. Was ist {n1} mal {n2}?"
+ ],
+ "ask_four_times_n": [
+  "Was ist vier mal {n}?"
+ ],
+ "ask_fr_share": [
+  "Was ist {amount}, aufgeteilt in {den} gleiche Teile?"
+ ],
+ "ask_fr_take": [
+  "Wir wollen {num} Teile. Was ist also {num} mal {part}?"
+ ],
+ "ask_fs_coloured": [
+  "Und wie viele der Teile sind gefärbt?"
+ ],
+ "ask_fs_parts": [
+  "In wie viele gleiche Teile ist die Figur geteilt?"
+ ],
+ "ask_half_ones": [
+  "Und die Hälfte von {ones}?"
+ ],
+ "ask_half_tens": [
+  "Fang mit den Zehnern an: Was ist die Hälfte von {tens}?"
+ ],
+ "ask_join_parts": [
+  "Was ist {to_ten} plus {tens}?"
+ ],
+ "ask_mn_turn_add_first": [
+  "Dreh es um: Was ist {c} minus {b}?"
+ ],
+ "ask_mn_turn_add_second": [
+  "Dreh es um: Was ist {c} minus {a}?"
+ ],
+ "ask_mn_turn_mult_first": [
+  "Wie viele {b}er ergeben {c}?"
+ ],
+ "ask_mn_turn_mult_second": [
+  "Wie viele {a}er ergeben {c}?"
+ ],
+ "ask_mn_turn_sub_first": [
+  "Wir haben {b} weggenommen und {c} bekommen. Was ist also {c} plus {b}?"
+ ],
+ "ask_mn_turn_sub_second": [
+  "Wie weit ist es von {a} hinunter zu {c}? Was ist {a} minus {c}?"
+ ],
+ "ask_mo_join": [
+  "Jetzt zähl die Sprünge zusammen: Was ist {jumps}?"
+ ],
+ "ask_mo_jump": [
+  "Wie viel ist es von {up_from} hinauf zu {up_to}?"
+ ],
+ "ask_mul2_add": [
+  "Zuletzt zählen wir die beiden Zeilen zusammen. Was ist {p1} plus {p2}?"
+ ],
+ "ask_mul2_ones": [
+  "Erst mal die Einer. Was ist {a} mal {ones}?"
+ ],
+ "ask_mul2_tens": [
+  "Jetzt die Zehner: Die {tens} ist eigentlich {tens_value}. Was ist {a} mal {tens_value}?"
+ ],
+ "ask_mul_column": [
+  "Bei {place}: Was ist {x} mal {b}?"
+ ],
+ "ask_mul_with_carry": [
+  "Bei {place}: {x} mal {b} – und denk an die {carry_in} vom Übertrag. Was bekommst du?"
+ ],
+ "ask_neg_rest_down": [
+  "Wir müssen noch {rest} unter null gehen. Wo landen wir?"
+ ],
+ "ask_neg_rest_up": [
+  "Wir müssen noch {rest} über null gehen. Wo landen wir?"
+ ],
+ "ask_neg_to_zero": [
+  "Wie weit ist es von {a} bis null?"
+ ],
+ "ask_nl_add": [
+  "Was ist also {a} plus {half}?"
+ ],
+ "ask_nl_count": [
+  "Zähl {k} Sprünge von {step} ab {start}. Wo ist der Pfeil?"
+ ],
+ "ask_nl_gap": [
+  "Wie weit ist es von {a} bis {b}?"
+ ],
+ "ask_nl_half": [
+  "Was ist die Hälfte von {gap}?"
+ ],
+ "ask_nl_step": [
+  "Von {start} bis {end} in {jumps} Sprüngen – wie groß ist jeder Sprung?"
+ ],
+ "ask_np_fill_down": [
+  "Was ist also {prev} minus {step}?"
+ ],
+ "ask_np_fill_up": [
+  "Was ist also {prev} plus {step}?"
+ ],
+ "ask_np_step": [
+  "Wie viel ist es von {a} bis {b}?"
+ ],
+ "ask_oo_brackets": [
+  "Klammern zuerst: Was ist {part}?"
+ ],
+ "ask_oo_last": [
+  "Ganz zum Schluss: Was ist {part}?"
+ ],
+ "ask_oo_left_to_right": [
+  "Plus und minus von links: Was ist {part}?"
+ ],
+ "ask_oo_times_first": [
+  "Mal und geteilt kommen zuerst: Was ist {part}?"
+ ],
+ "ask_pb_all": [
+  "Wie viele Kugeln sind es insgesamt, {n} plus {m}?"
+ ],
+ "ask_pb_dice_good": [
+  "Welche Zahlen sind gut – wie viele davon gibt es?"
+ ],
+ "ask_pb_good": [
+  "Wie viele {colour} Kugeln gibt es?"
+ ],
+ "ask_pc_divide_hundred": [
+  "Prozent sind Hundertstel. Was ist {pct} geteilt durch 100?"
+ ],
+ "ask_pc_divide_times_hundred": [
+  "Was ist {part} geteilt durch {whole}, mal 100?"
+ ],
+ "ask_pc_five": [
+  "5 Prozent sind die Hälfte von 10 Prozent. Was ist die Hälfte von {ten}?"
+ ],
+ "ask_pc_half": [
+  "50 Prozent ist die Hälfte. Was ist die Hälfte von {amount}?"
+ ],
+ "ask_pc_hundredths": [
+  "{N} mal {k} sind {pct} Hundertstel. Wie schreibt man das als Dezimalzahl?"
+ ],
+ "ask_pc_join": [
+  "Zusammen: Was ist {tens} plus {five}?"
+ ],
+ "ask_pc_one": [
+  "Fang mit 1 Prozent an: Was ist {amount} geteilt durch 100?"
+ ],
+ "ask_pc_part_to_hundred": [
+  "Mach den Nenner zu 100: {sd} mal {k} ist 100. Was ist {sn} mal {k}?"
+ ],
+ "ask_pc_quarter": [
+  "25 Prozent ist die Hälfte der Hälfte. Was ist die Hälfte von {half}?"
+ ],
+ "ask_pc_shorten": [
+  "{Pct} von 100 – beide lassen sich durch {g} teilen. Wie heißt es gekürzt?"
+ ],
+ "ask_pc_ten": [
+  "Fang mit 10 Prozent an: Was ist {amount} geteilt durch 10?"
+ ],
+ "ask_pc_three_quarters": [
+  "75 Prozent sind drei Viertel. Was ist 3 mal {quarter}?"
+ ],
+ "ask_pc_times_hundred": [
+  "Mal 100 – das Komma rückt zwei Stellen. Was ist {dec} mal 100?"
+ ],
+ "ask_pc_times_one": [
+  "{P} Prozent sind {p} mal 1 Prozent. Was ist {p} mal {one}?"
+ ],
+ "ask_pc_times_ten": [
+  "{P} Prozent sind {k} mal 10 Prozent. Was ist {k} mal {ten}?"
+ ],
+ "ask_pc_to_hundred": [
+  "Prozent heißt pro Hundert. Womit multiplizieren wir {d}, um 100 zu bekommen?"
+ ],
+ "ask_pc_top_too": [
+  "Der Zähler wird auch mit {k} multipliziert. Was ist {n} mal {k}?"
+ ],
+ "ask_pie_add_others": [
+  "Zähl die anderen Stücke zusammen: {nums}. Was ergibt das?"
+ ],
+ "ask_pie_percent_of": [
+  "Was sind {pc} Prozent von {total}?"
+ ],
+ "ask_pie_rest": [
+  "Der ganze Kreis sind 100 Prozent. Was ist 100 minus {sum}?"
+ ],
+ "ask_pie_share": [
+  "Der Kreis sind alle {total} Kinder. Wie viele sind ein Teil, wenn du sie in so viele Teile teilst, wie die untere Zahl sagt?"
+ ],
+ "ask_pie_take": [
+  "Ein Teil sind {part}. Wie viele Kinder sind {frac}?"
+ ],
+ "ask_pr_found": [
+  "Versuch, durch {d} zu teilen: Was ist {n} geteilt durch {d}?"
+ ],
+ "ask_pv_which_digit": [
+  "Welche Ziffer kommt bei {part} an die Stelle bei {place}?"
+ ],
+ "ask_pw_last": [
+  "Noch einmal: Was ist {last} mal {a}?"
+ ],
+ "ask_pw_square": [
+  "{A} hoch zwei ist {a} mal {a}. Was ist das?"
+ ],
+ "ask_ra_common": [
+  "Welche Zahl passt in {a} und in {b}?"
+ ],
+ "ask_ra_first_gets": [
+  "Emma bekommt {a} Teile. Was ist {a} mal {one}?"
+ ],
+ "ask_ra_for_m": [
+  "Für {m} Personen: Was ist {m} mal {per}?"
+ ],
+ "ask_ra_one_part": [
+  "Was ist ein Teil: {total} geteilt durch {parts}?"
+ ],
+ "ask_ra_parts": [
+  "Wie viele Teile sind es insgesamt, {a} plus {b}?"
+ ],
+ "ask_ra_per_one": [
+  "Erst für eine Person. Was ist {amount} geteilt durch {n}?"
+ ],
+ "ask_rd_look": [
+  "Welche Ziffer steht bei {next_place}?"
+ ],
+ "ask_rdd_down": [
+  "{Next} ist kleiner als 5, also runden wir ab. Was bekommen wir?"
+ ],
+ "ask_rdd_up": [
+  "{Next} ist 5 oder mehr, also runden wir auf. Was bekommen wir?"
+ ],
+ "ask_rt_cbrt": [
+  "Welche Zahl, dreimal mit sich selbst malgenommen, ergibt {value}?"
+ ],
+ "ask_rt_distance": [
+  "Was ist {hours} mal {speed}?"
+ ],
+ "ask_rt_many": [
+  "Was ist {n} mal {one}?"
+ ],
+ "ask_rt_share": [
+  "Was ist {total} geteilt durch {n}?"
+ ],
+ "ask_rt_sqrt": [
+  "Welche Zahl mal sich selbst ergibt {value}?"
+ ],
+ "ask_rt_time": [
+  "Wie oft passt {speed} in {km}?"
+ ],
+ "ask_sc_divide": [
+  "Wie oft passt {per} in {real}?"
+ ],
+ "ask_sc_enlarge": [
+  "Was ist {mm} mal {s}?"
+ ],
+ "ask_sc_model": [
+  "Was ist {cm} mal {s}?"
+ ],
+ "ask_sc_times": [
+  "Was ist {cm} mal {per}?"
+ ],
+ "ask_sd_digit": [
+  "Wie oft passt {b} in {cur}?"
+ ],
+ "ask_sg_value": [
+  "Erst ohne das Minus: Was ist {a} hoch {nth}?"
+ ],
+ "ask_sh_count_corners": [
+  "Zähl die Ecken. Wie viele sind es?"
+ ],
+ "ask_sh_count_sides": [
+  "Zähl die Seiten. Wie viele sind es?"
+ ],
+ "ask_sh_faces": [
+  "Zähl die Flächen – die flachen Seiten, auch die hinten. Wie viele?"
+ ],
+ "ask_split_rest": [
+  "Wir haben {first} von den {b} genommen. Wie viele noch?"
+ ],
+ "ask_sub_column": [
+  "Bei {place}: Was ist {x} minus {y}?"
+ ],
+ "ask_sub_column_borrowed": [
+  "Was ist jetzt {x10} minus {y}?"
+ ],
+ "ask_sub_down_to_ten": [
+  "Erst hinunter zum ganzen Zehner: Was ist {mid} minus {part}?"
+ ],
+ "ask_sub_ones": [
+  "Und {mid} minus {ones_b}?"
+ ],
+ "ask_sub_rest": [
+  "Und dann noch {rest}: Was ist {down} minus {rest}?"
+ ],
+ "ask_sub_tens": [
+  "Fang mit den Zehnern an: Was ist {a} minus {tens_b}?"
+ ],
+ "ask_sym_far": [
+  "Wie viele Kästchen ist der Punkt von der Linie entfernt?"
+ ],
+ "ask_sym_missing": [
+  "Was ist {left} minus {right}?"
+ ],
+ "ask_teen_back_ones": [
+  "Nimm von den Einern weg: Was ist {a_ones} minus {b}?"
+ ],
+ "ask_ten_minus": [
+  "Was ist zehn minus {rest}?"
+ ],
+ "ask_ten_plus": [
+  "Was ist zehn plus {rest}?"
+ ],
+ "ask_ten_times_n": [
+  "Was ist zehn mal {n}?"
+ ],
+ "ask_ten_to_whole": [
+  "Und von {next_ten} hinauf zu {whole}?"
+ ],
+ "ask_tens_to_whole": [
+  "Was musst du zu {part} dazutun, um {whole} zu bekommen?"
+ ],
+ "ask_tm_hours": [
+  "Dann ganze Stunden: Wie viele Minuten von {hour} bis {last_hour}?"
+ ],
+ "ask_tm_join": [
+  "Wie viele Minuten sind {parts} zusammen?"
+ ],
+ "ask_tm_rest": [
+  "Und der Rest: Wie viele Minuten von {last_hour} bis {end}?"
+ ],
+ "ask_tm_to_hour": [
+  "Erst bis zur vollen Stunde: Wie viele Minuten von {start} bis {hour}?"
+ ],
+ "ask_tm_within": [
+  "Wie viele Minuten sind es von {start} bis {end}?"
+ ],
+ "ask_to_next_ten": [
+  "Wie weit ist es von {part} hinauf zu {next_ten}?"
+ ],
+ "ask_two_times_n": [
+  "Was ist zwei mal {n}?"
+ ],
+ "ask_un_add": [
+  "Und jetzt die {rest} {small}: Was ist {m} plus {rest}?"
+ ],
+ "ask_un_divide": [
+  "Was ist also {m} geteilt durch {factor}?"
+ ],
+ "ask_un_how_many": [
+  "Wie viele {small} sind in {big1}?"
+ ],
+ "ask_un_times": [
+  "Was ist also {n} mal {factor}?"
+ ],
+ "ask_venn_in_rings": [
+  "Was ist {a_only} plus {both} plus {b_only}?"
+ ],
+ "ask_venn_only": [
+  "Was ist {in_a} minus {both}?"
+ ],
+ "ask_venn_outside": [
+  "Was ist {total} minus {in_rings}?"
+ ],
+ "ask_venn_ring": [
+  "Was ist {a_only} plus {both}?"
+ ],
+ "ask_venn_twice": [
+  "Was ist {sum} minus {in_rings}?"
+ ],
+ "ask_vo_layer": [
+  "Erst eine Schicht auf dem Boden. Was ist {l} mal {w}?"
+ ],
+ "ask_vo_layers": [
+  "Es sind {h} Schichten. Was ist {h} mal {layer}?"
+ ],
+ "ask_vo_layers_needed": [
+  "Wie viele Schichten mit {layer} ergeben {vol}? Was ist {vol} geteilt durch {layer}?"
+ ],
+ "ask_vo_litres": [
+  "Ein Liter sind 1000 Kubikzentimeter. Was ist {vol} geteilt durch 1000?"
+ ],
+ "ask_vo_surface": [
+  "{Lw} plus {lh} plus {wh} ist {sum}. Was ist zwei mal {sum}?"
+ ],
+ "ask_what_is_left": [
+  "Wenn wir {fill} von {small} wegnehmen, wie viele bleiben übrig?"
+ ],
+ "ask_wp_calc": [
+  "Was ist also {sum}?"
+ ],
+ "ask_wph_sum_add": [
+  "Die Rechnung ist also {a} plus {b}. Was ist das?"
+ ],
+ "ask_wph_sum_div": [
+  "Die Rechnung ist also {a} geteilt durch {b}. Was ist das?"
+ ],
+ "ask_wph_sum_mult": [
+  "Die Rechnung ist also {a} mal {b}. Was ist das?"
+ ],
+ "ask_wph_sum_sub": [
+  "Die Rechnung ist also {a} minus {b}. Was ist das?"
+ ],
+ "choice_acute": [
+  "spitz"
+ ],
+ "choice_apples": [
+  "Äpfel"
+ ],
+ "choice_april": [
+  "April"
+ ],
+ "choice_august": [
+  "August"
+ ],
+ "choice_bananas": [
+  "Bananen"
+ ],
+ "choice_cats": [
+  "Katzen"
+ ],
+ "choice_circle": [
+  "Kreis"
+ ],
+ "choice_cone": [
+  "Kegel"
+ ],
+ "choice_cube": [
+  "Würfel"
+ ],
+ "choice_cuboid": [
+  "Quader"
+ ],
+ "choice_cylinder": [
+  "Zylinder"
+ ],
+ "choice_dancing": [
+  "Tanzen"
+ ],
+ "choice_december": [
+  "Dezember"
+ ],
+ "choice_dogs": [
+  "Hunde"
+ ],
+ "choice_even": [
+  "gerade"
+ ],
+ "choice_february": [
+  "Februar"
+ ],
+ "choice_fish": [
+  "Fische"
+ ],
+ "choice_football": [
+  "Fußball"
+ ],
+ "choice_friday": [
+  "Freitag"
+ ],
+ "choice_hamsters": [
+  "Hamster"
+ ],
+ "choice_handball": [
+  "Handball"
+ ],
+ "choice_hexagon": [
+  "Sechseck"
+ ],
+ "choice_january": [
+  "Januar"
+ ],
+ "choice_july": [
+  "Juli"
+ ],
+ "choice_june": [
+  "Juni"
+ ],
+ "choice_march": [
+  "März"
+ ],
+ "choice_may": [
+  "Mai"
+ ],
+ "choice_monday": [
+  "Montag"
+ ],
+ "choice_no": [
+  "nein"
+ ],
+ "choice_november": [
+  "November"
+ ],
+ "choice_obtuse": [
+  "stumpf"
+ ],
+ "choice_octagon": [
+  "Achteck"
+ ],
+ "choice_october": [
+  "Oktober"
+ ],
+ "choice_odd": [
+  "ungerade"
+ ],
+ "choice_oranges": [
+  "Orangen"
+ ],
+ "choice_pears": [
+  "Birnen"
+ ],
+ "choice_pentagon": [
+  "Fünfeck"
+ ],
+ "choice_plums": [
+  "Pflaumen"
+ ],
+ "choice_prism": [
+  "dreiseitiges Prisma"
+ ],
+ "choice_pyramid": [
+  "Pyramide"
+ ],
+ "choice_rabbits": [
+  "Kaninchen"
+ ],
+ "choice_rectangle": [
+  "Rechteck"
+ ],
+ "choice_reflex": [
+  "überstumpf"
+ ],
+ "choice_riding": [
+  "Reiten"
+ ],
+ "choice_right": [
+  "recht"
+ ],
+ "choice_saturday": [
+  "Samstag"
+ ],
+ "choice_september": [
+  "September"
+ ],
+ "choice_sphere": [
+  "Kugel"
+ ],
+ "choice_square": [
+  "Quadrat"
+ ],
+ "choice_straight": [
+  "gestreckt"
+ ],
+ "choice_sunday": [
+  "Sonntag"
+ ],
+ "choice_swimming": [
+  "Schwimmen"
+ ],
+ "choice_thursday": [
+  "Donnerstag"
+ ],
+ "choice_triangle": [
+  "Dreieck"
+ ],
+ "choice_tuesday": [
+  "Dienstag"
+ ],
+ "choice_wednesday": [
+  "Mittwoch"
+ ],
+ "choice_yes": [
+  "ja"
+ ],
+ "clock_half_counts_next": [
+  "1"
+ ],
+ "clock_one": [
+  "eins"
+ ],
+ "clock_say_15": [
+  "Viertel nach {h}"
+ ],
+ "clock_say_30": [
+  "halb {h}"
+ ],
+ "clock_say_45": [
+  "Viertel vor {next}"
+ ],
+ "clock_say_past": [
+  "{m} Minuten nach {h}"
+ ],
+ "clock_say_to": [
+  "{to} Minuten vor {next}"
+ ],
+ "clock_say_whole": [
+  "{h} Uhr"
+ ],
+ "clock_say_whole_one": [
+  "ein Uhr"
+ ],
+ "clock_whole": [
+  "{h} Uhr"
+ ],
+ "clock_whole_one": [
+  "ein Uhr"
+ ],
+ "clock_zero": [
+  "null"
+ ],
+ "colour1_blue": [
+  "blaue"
+ ],
+ "colour1_green": [
+  "grüne"
+ ],
+ "colour1_red": [
+  "rote"
+ ],
+ "colour1_yellow": [
+  "gelbe"
+ ],
+ "colour_blue": [
+  "blaue"
+ ],
+ "colour_green": [
+  "grüne"
+ ],
+ "colour_red": [
+  "rote"
+ ],
+ "colour_yellow": [
+  "gelbe"
+ ],
+ "concept_acute": [
+  "Ein spitzer Winkel ist kleiner als 90 Grad – spitzer als die Ecke eines Buches."
+ ],
+ "concept_angle": [
+  "Ein Winkel sagt, wie weit ein Schenkel gegen den anderen gedreht ist, gemessen in Grad. Ein rechter Winkel hat 90 Grad, eine gerade Linie 180."
+ ],
+ "concept_area": [
+  "Der Flächeninhalt ist der Platz in einer Figur – wie viele Kästchen hineinpassen. Beim Rechteck ist er Länge mal Breite, in Quadratzentimetern oder Quadratmetern."
+ ],
+ "concept_bar_chart": [
+  "Ein Säulendiagramm zeigt mit Balken, wie viele es von jeder Sache gibt. Man liest es ab, indem man von oben auf einem Balken gerade hinüber zu den Zahlen geht – und prüft zuerst, was ein Strich zählt."
+ ],
+ "concept_borrow": [
+  "Wenn die obere Ziffer kleiner ist als die darunter, borgst du einen Zehner aus der nächsten Spalte: Die nächste Ziffer wird um eins kleiner, und diese bekommt zehn mehr."
+ ],
+ "concept_brackets": [
+  "Klammern sagen: Rechne das zuerst aus. Bei (3 + 4) × 2 kommt 3 + 4 zuerst."
+ ],
+ "concept_carry": [
+  "Wenn eine Spalte 10 oder mehr ergibt, schreibst du die Einer hin und nimmst den Zehner mit – eine kleine 1 über die nächste Spalte – und zählst ihn dort dazu."
+ ],
+ "concept_common_denominator": [
+  "Ein gemeinsamer Nenner ist ein Nenner, den beide Brüche haben können – eine Zahl, in die beide Nenner passen. Damit sind die Teile gleich groß und lassen sich addieren."
+ ],
+ "concept_decimal": [
+  "Eine Dezimalzahl hat ein Komma – die Ziffern dahinter sind Zehntel, Hundertstel und Tausendstel. 3,5 ist drei und fünf Zehntel."
+ ],
+ "concept_denominator": [
+  "Der Nenner ist die untere Zahl eines Bruchs. Er sagt, in wie viele gleiche Teile das Ganze geteilt ist – bei drei Vierteln die 4."
+ ],
+ "concept_difference": [
+  "Die Differenz ist das, was herauskommt, wenn man eine Zahl von einer anderen abzieht – wie weit sie auseinander liegen. Die Differenz von 12 und 7 ist 5."
+ ],
+ "concept_equation": [
+  "Eine Gleichung sagt, dass zwei Dinge gleich sind, und es steckt eine Unbekannte darin – wie 3x + 5 = 20. Lösen heißt, die Zahl für x zu finden, indem man auf beiden Seiten dasselbe macht."
+ ],
+ "concept_estimate": [
+  "Schätzen heißt ungefähr rechnen – erst die Zahlen runden, dann im Kopf rechnen. So weißt du, ob eine Antwort ungefähr stimmt."
+ ],
+ "concept_even_odd": [
+  "Gerade Zahlen lassen sich in zwei gleich große Gruppen teilen – sie enden auf 0, 2, 4, 6 oder 8. Ungerade Zahlen enden auf 1, 3, 5, 7 oder 9."
+ ],
+ "concept_factor": [
+  "Die Faktoren sind die Zahlen, die man malnimmt. Bei 6 mal 7 sind 6 und 7 die Faktoren."
+ ],
+ "concept_fraction": [
+  "Ein Bruch ist ein Teil eines Ganzen, geschrieben als eine Zahl über einer anderen: Die untere sagt, in wie viele gleiche Teile das Ganze geteilt ist, die obere, wie viele wir haben."
+ ],
+ "concept_mean": [
+  "Der Mittelwert – der Durchschnitt – ist die Summe aller Zahlen, geteilt durch ihre Anzahl."
+ ],
+ "concept_median": [
+  "Der Median ist die mittlere Zahl, wenn die Zahlen der Reihe nach stehen. Stehen zwei in der Mitte, liegt er genau dazwischen."
+ ],
+ "concept_mode": [
+  "Der Modalwert ist die Zahl, die am häufigsten vorkommt."
+ ],
+ "concept_negative": [
+  "Negative Zahlen sind kleiner als null und haben ein Minus davor: Minus 3 ist drei unter null – wie die Temperatur an einem kalten Tag."
+ ],
+ "concept_number_line": [
+  "Ein Zahlenstrahl ist eine Linie mit den Zahlen der Reihe nach, die kleinsten links. Ein Sprung nach rechts ist plus, ein Sprung nach links ist minus."
+ ],
+ "concept_numerator": [
+  "Der Zähler ist die obere Zahl eines Bruchs. Er sagt, wie viele Teile wir haben – bei drei Vierteln die 3."
+ ],
+ "concept_obtuse": [
+  "Ein stumpfer Winkel ist größer als 90 Grad, aber kleiner als 180 – weiter als die Ecke eines Buches."
+ ],
+ "concept_order_of_operations": [
+  "Die Rechenreihenfolge: erst Klammern, dann mal und geteilt, dann plus und minus von links."
+ ],
+ "concept_percent": [
+  "Prozent heißt von hundert. 25 Prozent sind 25 von je 100 – dasselbe wie ein Viertel."
+ ],
+ "concept_perimeter": [
+  "Der Umfang ist der Weg einmal ganz um den Rand einer Figur – alle Seiten zusammengezählt."
+ ],
+ "concept_pie_chart": [
+  "Ein Kreisdiagramm ist ein Kreis, der in Stücke geteilt ist. Der ganze Kreis ist alles – 100 Prozent – und jedes Stück zeigt, wie groß ein Teil ist."
+ ],
+ "concept_place_value": [
+  "Wo eine Ziffer steht, sagt, was sie wert ist: Einer, Zehner, Hunderter, Tausender. In 352 ist die 3 drei Hunderter, die 5 fünf Zehner und die 2 zwei Einer."
+ ],
+ "concept_power": [
+  "Eine Potenz ist eine Zahl, die mehrmals mit sich selbst malgenommen wird. 2 hoch 3 ist 2 mal 2 mal 2, also 8 – die kleine Zahl oben sagt, wie oft."
+ ],
+ "concept_prime": [
+  "Eine Primzahl lässt sich nur durch 1 und sich selbst teilen – wie 2, 3, 5, 7, 11 und 13. 1 ist keine Primzahl."
+ ],
+ "concept_product": [
+  "Das Produkt ist das, was beim Malnehmen herauskommt. 6 mal 7 ist 42 – 42 ist das Produkt."
+ ],
+ "concept_quotient": [
+  "Der Quotient ist das, was beim Teilen herauskommt. 20 geteilt durch 4 ist 5 – 5 ist der Quotient."
+ ],
+ "concept_range": [
+  "Die Spannweite ist die größte Zahl minus die kleinste – wie weit die Zahlen auseinander liegen."
+ ],
+ "concept_remainder": [
+  "Der Rest ist das, was übrig bleibt, wenn eine Division nicht aufgeht. 17 geteilt durch 5 ist 3, Rest 2 – 2 ist der Rest."
+ ],
+ "concept_right_angle": [
+  "Ein rechter Winkel hat genau 90 Grad – wie die Ecke eines Buches. Er wird mit einem kleinen Quadrat markiert."
+ ],
+ "concept_rounding": [
+  "Runden macht eine Zahl einfacher: auf Zehner, Hunderter oder Tausender. Schau auf die Ziffer direkt dahinter – ab 5 wird aufgerundet, darunter abgerundet."
+ ],
+ "concept_scale": [
+  "Der Maßstab sagt, wie viel kleiner oder größer eine Zeichnung ist als die Wirklichkeit. 1 zu 100 heißt, 1 Zentimeter auf dem Papier sind 100 Zentimeter – ein Meter – in Wirklichkeit."
+ ],
+ "concept_simplify": [
+  "Einen Bruch kürzen heißt, Zähler und Nenner durch dieselbe Zahl zu teilen. Er bleibt genauso groß – nur die Teile werden größer: sechs Achtel sind drei Viertel."
+ ],
+ "concept_square_number": [
+  "Eine Quadratzahl ist eine Zahl mal sich selbst: 7 mal 7 ist 49, also ist 49 eine Quadratzahl. 1, 4, 9, 16 und 25 sind die ersten."
+ ],
+ "concept_square_root": [
+  "Die Quadratwurzel fragt: Welche Zahl mal sich selbst ergibt das? Die Quadratwurzel aus 49 ist 7, weil 7 mal 7 49 ist."
+ ],
+ "concept_sum": [
+  "Die Summe ist das, was beim Addieren herauskommt. 8 plus 5 ist 13 – 13 ist die Summe."
+ ],
+ "concept_symmetry": [
+  "Eine Figur ist symmetrisch, wenn man sie an einer Linie falten kann, sodass die beiden Hälften genau aufeinanderliegen. Diese Linie ist die Symmetrieachse – ein Quadrat hat 4, ein Rechteck 2."
+ ],
+ "concept_unknown": [
+  "Die Unbekannte ist die Zahl, die wir noch nicht kennen, oft x geschrieben. Bei x + 7 = 12 ist x 5."
+ ],
+ "concept_venn_diagram": [
+  "Ein Venn-Diagramm zeigt Gruppen als Ringe. Wo die Ringe sich überschneiden, ist das, was zu beiden Gruppen gehört; außerhalb der Ringe ist, was zu keiner gehört."
+ ],
+ "decimals_as_number": [
+  "0"
+ ],
+ "den_word_10": [
+  "Zehntel"
+ ],
+ "den_word_100": [
+  "Hundertstel"
+ ],
+ "den_word_11": [
+  "Elftel"
+ ],
+ "den_word_12": [
+  "Zwölftel"
+ ],
+ "den_word_15": [
+  "Fünfzehntel"
+ ],
+ "den_word_16": [
+  "Sechzehntel"
+ ],
+ "den_word_2": [
+  "Halb"
+ ],
+ "den_word_20": [
+  "Zwanzigstel"
+ ],
+ "den_word_24": [
+  "Vierundzwanzigstel"
+ ],
+ "den_word_25": [
+  "Fünfundzwanzigstel"
+ ],
+ "den_word_3": [
+  "Drittel"
+ ],
+ "den_word_4": [
+  "Viertel"
+ ],
+ "den_word_5": [
+  "Fünftel"
+ ],
+ "den_word_50": [
+  "Fünfzigstel"
+ ],
+ "den_word_6": [
+  "Sechstel"
+ ],
+ "den_word_7": [
+  "Siebtel"
+ ],
+ "den_word_8": [
+  "Achtel"
+ ],
+ "den_word_9": [
+  "Neuntel"
+ ],
+ "den_words_10": [
+  "Zehntel"
+ ],
+ "den_words_100": [
+  "Hundertstel"
+ ],
+ "den_words_11": [
+  "Elftel"
+ ],
+ "den_words_12": [
+  "Zwölftel"
+ ],
+ "den_words_15": [
+  "Fünfzehntel"
+ ],
+ "den_words_16": [
+  "Sechzehntel"
+ ],
+ "den_words_2": [
+  "Halbe"
+ ],
+ "den_words_20": [
+  "Zwanzigstel"
+ ],
+ "den_words_24": [
+  "Vierundzwanzigstel"
+ ],
+ "den_words_25": [
+  "Fünfundzwanzigstel"
+ ],
+ "den_words_3": [
+  "Drittel"
+ ],
+ "den_words_4": [
+  "Viertel"
+ ],
+ "den_words_5": [
+  "Fünftel"
+ ],
+ "den_words_50": [
+  "Fünfzigstel"
+ ],
+ "den_words_6": [
+  "Sechstel"
+ ],
+ "den_words_7": [
+  "Siebtel"
+ ],
+ "den_words_8": [
+  "Achtel"
+ ],
+ "den_words_9": [
+  "Neuntel"
+ ],
+ "event_even": [
+  "eine gerade Zahl"
+ ],
+ "event_odd": [
+  "eine ungerade Zahl"
+ ],
+ "event_one_or_two": [
+  "eine Eins oder eine Zwei"
+ ],
+ "event_over_four": [
+  "mehr als vier"
+ ],
+ "event_six": [
+  "eine Sechs"
+ ],
+ "event_three": [
+  "eine Drei"
+ ],
+ "event_under_three": [
+  "weniger als drei"
+ ],
+ "frac_1_10": [
+  "ein Zehntel"
+ ],
+ "frac_1_2": [
+  "ein Halb"
+ ],
+ "frac_1_3": [
+  "ein Drittel"
+ ],
+ "frac_1_4": [
+  "ein Viertel"
+ ],
+ "frac_1_5": [
+  "ein Fünftel"
+ ],
+ "frac_1_6": [
+  "ein Sechstel"
+ ],
+ "frac_1_8": [
+  "ein Achtel"
+ ],
+ "frac_2_10": [
+  "zwei Zehntel"
+ ],
+ "frac_2_3": [
+  "zwei Drittel"
+ ],
+ "frac_2_4": [
+  "zwei Viertel"
+ ],
+ "frac_2_5": [
+  "zwei Fünftel"
+ ],
+ "frac_2_6": [
+  "zwei Sechstel"
+ ],
+ "frac_2_8": [
+  "zwei Achtel"
+ ],
+ "frac_3_10": [
+  "drei Zehntel"
+ ],
+ "frac_3_4": [
+  "drei Viertel"
+ ],
+ "frac_3_5": [
+  "drei Fünftel"
+ ],
+ "frac_3_6": [
+  "drei Sechstel"
+ ],
+ "frac_3_8": [
+  "drei Achtel"
+ ],
+ "frac_4_10": [
+  "vier Zehntel"
+ ],
+ "frac_4_5": [
+  "vier Fünftel"
+ ],
+ "frac_4_6": [
+  "vier Sechstel"
+ ],
+ "frac_4_8": [
+  "vier Achtel"
+ ],
+ "frac_5_10": [
+  "fünf Zehntel"
+ ],
+ "frac_5_6": [
+  "fünf Sechstel"
+ ],
+ "frac_5_8": [
+  "fünf Achtel"
+ ],
+ "frac_6_10": [
+  "sechs Zehntel"
+ ],
+ "frac_6_8": [
+  "sechs Achtel"
+ ],
+ "frac_7_10": [
+  "sieben Zehntel"
+ ],
+ "frac_7_8": [
+  "sieben Achtel"
+ ],
+ "frac_8_10": [
+  "acht Zehntel"
+ ],
+ "frac_9_10": [
+  "neun Zehntel"
+ ],
+ "frac_one": [
+  "ein"
+ ],
+ "frac_over": [
+  "über"
+ ],
+ "hint_an_name": [
+  "Ist er kleiner als 90, genau 90 oder größer?"
+ ],
+ "hint_an_point": [
+  "Einmal ganz herum sind 360 Grad."
+ ],
+ "hint_an_right": [
+  "Zusammen ergeben sie einen rechten Winkel – 90 Grad."
+ ],
+ "hint_an_straight": [
+  "Zusammen ergeben sie eine gerade Linie – 180 Grad."
+ ],
+ "hint_an_triangle": [
+  "Die drei Winkel in einem Dreieck ergeben 180 Grad."
+ ],
+ "hint_ap_area": [
+  "Wie viele Kästchen von einem {unit} würden hineinpassen? Reihen mal wie viele in einer Reihe."
+ ],
+ "hint_ap_grid": [
+  "Zähl eine Reihe, dann wie viele Reihen es gibt."
+ ],
+ "hint_ap_missing_side": [
+  "Der Flächeninhalt ist eine Seite mal die andere – also teilen."
+ ],
+ "hint_ap_perimeter": [
+  "Geh einmal ganz herum: {w}, {h}, {w} und {h}."
+ ],
+ "hint_ap_triangle": [
+  "Grundseite mal Höhe, und dann die Hälfte."
+ ],
+ "hint_arr_count": [
+  "Zähl eine Reihe, dann zähl die Reihen."
+ ],
+ "hint_arr_rows": [
+  "Zähl in {cols}er-Schritten, bis du bei {total} bist."
+ ],
+ "hint_arr_turn": [
+  "Sind beim Drehen Punkte verschwunden?"
+ ],
+ "hint_av_mean": [
+  "Zähl alle zusammen und teile durch ihre Anzahl."
+ ],
+ "hint_av_median": [
+  "Bring sie erst in die richtige Reihenfolge, dann such die mittlere."
+ ],
+ "hint_av_mode": [
+  "Welche Zahl hörst du mehr als einmal?"
+ ],
+ "hint_av_range": [
+  "Such die größte und die kleinste, und zieh die eine von der anderen ab."
+ ],
+ "hint_back_to_ten": [
+  "Geh erst hinunter auf zehn, dann nimm den Rest weg."
+ ],
+ "hint_bond_part": [
+  "Fang bei {part} an und zähl hoch bis {whole}."
+ ],
+ "hint_bond_whole": [
+  "Leg die beiden Teile zusammen."
+ ],
+ "hint_cal_between": [
+  "Zieh den ersten Tag vom letzten ab."
+ ],
+ "hint_cal_knuckles": [
+  "Nimm deine Fingerknöchel: Januar auf den ersten Knöchel."
+ ],
+ "hint_cal_months": [
+  "Sag die Monate der Reihe nach ab {month}."
+ ],
+ "hint_cal_seven": [
+  "Nimm die Siebenerreihe."
+ ],
+ "hint_cal_week": [
+  "Fang mit morgen als eins an."
+ ],
+ "hint_ch_difference": [
+  "Lies beide Balken ab und zieh den kleinen vom großen ab."
+ ],
+ "hint_ch_least": [
+  "Welcher Balken ist am niedrigsten?"
+ ],
+ "hint_ch_most": [
+  "Welcher Balken ist am höchsten?"
+ ],
+ "hint_ch_read": [
+  "Leg den Finger oben auf den Balken für {item} und schieb ihn hinüber zu den Zahlen."
+ ],
+ "hint_ch_total": [
+  "Lies jeden Balken ab und zähl alle zusammen."
+ ],
+ "hint_cmp": [
+  "Zähl zuerst die Ziffern. Gleich viele? Dann schau von links."
+ ],
+ "hint_cnt_back": [
+  "Sag {n} und zähl eins zurück."
+ ],
+ "hint_cnt_frame": [
+  "Zähl die leeren Kästchen."
+ ],
+ "hint_cnt_on": [
+  "Sag {n} und zähl eins weiter."
+ ],
+ "hint_cnt_touch": [
+  "Zeig auf jeden Punkt und zähl ihn einmal."
+ ],
+ "hint_column_carry": [
+  "Denk dran: Ergibt eine Spalte zehn oder mehr, schreib die Einer hin und nimm den Zehner mit."
+ ],
+ "hint_column_start": [
+  "Fang mit den Einern an: {x} plus {y}."
+ ],
+ "hint_count_back": [
+  "Fang bei {a} an und zähl rückwärts."
+ ],
+ "hint_count_on": [
+  "Fang bei der größten Zahl an, {big}, und zähl weiter."
+ ],
+ "hint_cr": [
+  "Der kleine Zeiger zeigt die Stunde. Wo steht der große Zeiger – jede Zahl sind fünf Minuten."
+ ],
+ "hint_dc_line_up": [
+  "Schreib die Kommas untereinander – gib beiden Zahlen gleich viele Stellen hinter dem Komma."
+ ],
+ "hint_dc_move": [
+  "Mal 10 macht es größer, geteilt durch 10 kleiner. Wie viele Nullen hat {f}?"
+ ],
+ "hint_div_count": [
+  "Zähl in {b}er-Schritten bis {a}: {count}."
+ ],
+ "hint_div_table": [
+  "Denk an die {b}er-Reihe. Welche Aufgabe endet mit {a}?"
+ ],
+ "hint_double": [
+  "Das Doppelte heißt die Zahl plus sich selbst."
+ ],
+ "hint_eq_goal": [
+  "Ziel ist, x allein zu bekommen. Mach auf beiden Seiten dasselbe."
+ ],
+ "hint_es": [
+  "Runde zuerst beide Zahlen – dann geht es leicht im Kopf."
+ ],
+ "hint_fo_any": [
+  "Mach die Teile erst gleich groß: Such eine Zahl, in die beide Nenner passen."
+ ],
+ "hint_fo_compare": [
+  "Mach die Teile erst gleich groß, dann vergleich die Zähler."
+ ],
+ "hint_fo_equivalent": [
+  "Womit multiplizieren wir den Nenner? Mach oben dasselbe."
+ ],
+ "hint_fo_related": [
+  "{D1} passt in {d2}: Mach {frac1} erst zu Teilen von {d2}."
+ ],
+ "hint_fo_same": [
+  "Die Teile sind gleich groß – zähl nur die Zähler zusammen."
+ ],
+ "hint_fo_simplify": [
+  "Welche Zahl passt in {n} und in {d}?"
+ ],
+ "hint_fo_times": [
+  "Zähler mal Zähler, Nenner mal Nenner – eine ganze Zahl hat 1 darunter."
+ ],
+ "hint_fr": [
+  "Teil zuerst {amount} in {den} gleiche Teile."
+ ],
+ "hint_fs": [
+  "Zähl zuerst alle gleichen Teile – dann die gefärbten."
+ ],
+ "hint_half": [
+  "Welche Zahl plus sich selbst ergibt {n}?"
+ ],
+ "hint_make_ten_fill": [
+  "Füll erst bis zehn auf. Wie viele braucht {big}?"
+ ],
+ "hint_mn_add": [
+  "Plus und minus heben sich auf – nimm minus, um den fehlenden Teil zu finden."
+ ],
+ "hint_mn_mult": [
+  "Welche Zahl in der {known}er-Reihe ergibt {c}?"
+ ],
+ "hint_mn_sub": [
+  "Denk an den Zahlenstrahl: Wie weit liegen die Zahlen auseinander?"
+ ],
+ "hint_mo": [
+  "Zähl hoch ab {price}, wie ein Verkäufer – erst bis {first}."
+ ],
+ "hint_mul": [
+  "Fang mit den Einern an: Was ist die Einerziffer mal {b}? Denk an den Übertrag."
+ ],
+ "hint_mul2": [
+  "Zwei Zeilen: {a} mal {ones} und {a} mal {tens_value}. Dann zusammenzählen."
+ ],
+ "hint_neg": [
+  "Stell dir ein Thermometer vor. Geh erst bis null, dann den Rest des Weges."
+ ],
+ "hint_nl_arrow": [
+  "Wie groß ist ein Sprung? Der Abstand geteilt durch {jumps}."
+ ],
+ "hint_nl_half": [
+  "Such erst den Abstand, dann die Hälfte davon."
+ ],
+ "hint_np_step": [
+  "Wie viel ist es von {a} bis {b}? Jeder Schritt ist gleich groß."
+ ],
+ "hint_oe": [
+  "Schau nur auf die letzte Ziffer. Lässt sie sich gerecht auf zwei verteilen?"
+ ],
+ "hint_oo": [
+  "Erst Klammern, dann mal und geteilt, dann plus und minus."
+ ],
+ "hint_ord_biggest_first": [
+  "Die größte ist {first}. Welche kommt als Nächstes?"
+ ],
+ "hint_ord_smallest_first": [
+  "Die kleinste ist {first}. Welche kommt als Nächstes?"
+ ],
+ "hint_pb": [
+  "Die günstigen oben, alle darunter."
+ ],
+ "hint_pc": [
+  "Prozent heißt von hundert."
+ ],
+ "hint_pc_what": [
+  "Schreib es als Bruch, {part} über {whole}, und mach den Nenner zu 100."
+ ],
+ "hint_pie_biggest": [
+  "Such das größte Stück."
+ ],
+ "hint_pie_fraction": [
+  "Such erst einen Teil: Teile durch die untere Zahl."
+ ],
+ "hint_pie_missing": [
+  "Alle Stücke zusammen sind 100 Prozent."
+ ],
+ "hint_pie_percent": [
+  "Such erst ein Prozent, oder zehn Prozent."
+ ],
+ "hint_pr": [
+  "Passt 2, 3, 5 oder 7 in {n}?"
+ ],
+ "hint_pv_build": [
+  "Schreib das Größte zuerst, und setz jede Ziffer an ihre eigene Stelle."
+ ],
+ "hint_pv_digit": [
+  "Zähl die Stellen von rechts – die Einer sind ganz hinten."
+ ],
+ "hint_pv_value": [
+  "Such die Stelle, an der die {digit} steht. Zähl von rechts: Einer, Zehner, Hunderter."
+ ],
+ "hint_pw": [
+  "Nimm {a} mit sich selbst mal – {n}-mal die {a}."
+ ],
+ "hint_ra_scale": [
+  "Wie viel für eine Person?"
+ ],
+ "hint_ra_share": [
+  "Zähl erst die Teile zusammen, dann such, was ein Teil ist."
+ ],
+ "hint_ra_simplify": [
+  "Wie bei einem Bruch: Welche Zahl passt in beide?"
+ ],
+ "hint_rd": [
+  "Schau auf die Ziffer direkt nach der letzten, die du behältst."
+ ],
+ "hint_rd_between": [
+  "{N} liegt zwischen {low} und {high}. Woran ist es näher?"
+ ],
+ "hint_rd_rule": [
+  "Schau auf die Ziffer bei {next_place}: Ab fünf wird aufgerundet."
+ ],
+ "hint_rt_cbrt": [
+  "Probier 2, 3, 4 …: Welche Zahl mal sich selbst mal sich selbst ist {value}?"
+ ],
+ "hint_rt_hour": [
+  "Wie weit kommt es in einer Stunde? Und dann in {hours}?"
+ ],
+ "hint_rt_how_many": [
+  "Wie viele Stunden mit {speed} Kilometern ergeben {km}?"
+ ],
+ "hint_rt_one": [
+  "Was kostet eins?"
+ ],
+ "hint_rt_sqrt": [
+  "Denk an das Einmaleins: Welche Zahl mal sich selbst ist {value}?"
+ ],
+ "hint_sc_back": [
+  "1 Zentimeter auf der Karte sind {per} {unit}. Wie viele davon ergeben {real}?"
+ ],
+ "hint_sc_enlarge": [
+  "{S} zu 1: Die Zeichnung ist {s}-mal so groß wie die Ameise."
+ ],
+ "hint_sc_model": [
+  "1 zu {s}: Das echte Ding ist {s}-mal so groß."
+ ],
+ "hint_sc_one_cm": [
+  "Such erst, wie weit 1 Zentimeter auf der Karte ist, in {unit}."
+ ],
+ "hint_sd": [
+  "Fang links an: Wie oft passt {b} in die erste Ziffer?"
+ ],
+ "hint_sd_table": [
+  "Nimm die {b}er-Reihe: {table} …"
+ ],
+ "hint_sg_bracket": [
+  "Such die Klammer: Steht das Minus darin?"
+ ],
+ "hint_sh_corners": [
+  "Eine Ecke ist da, wo zwei Seiten zusammentreffen."
+ ],
+ "hint_sh_faces": [
+  "Vergiss nicht die Flächen, die du nicht sehen kannst – die gestrichelten Linien sind hinten."
+ ],
+ "hint_sh_sides": [
+  "Zähl die Seiten. Sind sie alle gleich lang?"
+ ],
+ "hint_sh_solid": [
+  "Schau auf die Flächen: Sind sie flach oder gewölbt?"
+ ],
+ "hint_sub_borrow": [
+  "Ist die obere Ziffer zu klein, borg dir einen Zehner aus der nächsten Spalte."
+ ],
+ "hint_sub_start": [
+  "Fang mit den Einern an: {x} minus {y}."
+ ],
+ "hint_sub_tens": [
+  "Nimm erst die Zehner weg, dann die Einer."
+ ],
+ "hint_sym_complete": [
+  "Jedes Kästchen links braucht einen Partner rechts."
+ ],
+ "hint_sym_far": [
+  "Zähl erst, wie weit der Punkt von der Linie weg ist."
+ ],
+ "hint_sym_fold": [
+  "Probier es hochkant, quer und von Ecke zu Ecke zu falten."
+ ],
+ "hint_teen_back_ones": [
+  "Schau auf die Einer. Lass den Zehner in Ruhe."
+ ],
+ "hint_teen_ones": [
+  "Schau auf die Einer. Lass den Zehner in Ruhe."
+ ],
+ "hint_tens_add": [
+  "Rechne die Zehner für sich und die Einer für sich."
+ ],
+ "hint_tm": [
+  "Geh erst bis zur nächsten vollen Stunde."
+ ],
+ "hint_tt_factor": [
+  "Zähl in {table}er-Schritten, bis du bei {product} bist."
+ ],
+ "hint_tt_turn": [
+  "Du kannst es umdrehen: {b} mal {a} ist dasselbe."
+ ],
+ "hint_un": [
+  "Wie viele {small} sind in {big1}?"
+ ],
+ "hint_venn_middle": [
+  "Vergiss die Mitte nicht – die mögen auch {item}."
+ ],
+ "hint_venn_only": [
+  "Nimm die in der Mitte weg."
+ ],
+ "hint_venn_outside": [
+  "Such, wie viele in den Ringen sind, und zieh sie von der Klasse ab."
+ ],
+ "hint_venn_twice": [
+  "Zähl die beiden Ringe zusammen – die in beiden werden doppelt gezählt."
+ ],
+ "hint_vo": [
+  "Erst eine Schicht: Länge mal Breite. Dann mal die Höhe."
+ ],
+ "hint_wp_add": [
+  "Wird es mehr? Dann ist es plus."
+ ],
+ "hint_wp_div": [
+  "Gerecht aufgeteilt? Dann ist es geteilt."
+ ],
+ "hint_wp_mult": [
+  "Gleich große Gruppen? Dann ist es mal."
+ ],
+ "hint_wp_sub": [
+  "Wird es weniger, oder wollen wir den Unterschied? Dann ist es minus."
+ ],
+ "intro_addition_facts": [
+  "Jetzt rechnen wir plus im Kopf. Die Aufgabe bleibt in einer Zeile, und wir nehmen schlaue Abkürzungen – wie bis zehn auffüllen, oder erst die Zehner und dann die Einer."
+ ],
+ "intro_angles": [
+  "Ein Winkel sagt, wie weit ein Schenkel gegen den anderen gedreht ist, gemessen in Grad. Ein rechter Winkel hat 90 Grad – wie die Ecke eines Buches. Kleiner ist spitz, größer ist stumpf, eine gerade Linie hat 180, und einmal ganz herum sind 360. Die drei Winkel in einem Dreieck ergeben immer 180."
+ ],
+ "intro_area_perimeter": [
+  "Der Umfang ist der Weg einmal ganz um den Rand – alle Seiten zusammengezählt. Der Flächeninhalt ist der Platz darin: wie viele Kästchen hineinpassen. Beim Rechteck ist das Länge mal Breite. Ein Dreieck ist die Hälfte des Rechtecks drumherum."
+ ],
+ "intro_arrays": [
+  "Punkte in Reihen sind ein Bild für mal: Zähl eine Reihe, dann zähl die Reihen. Drei Reihen mit vier sind drei mal vier."
+ ],
+ "intro_averages": [
+  "Der Mittelwert: alle zusammenzählen und durch ihre Anzahl teilen. Der Median: der Reihe nach ordnen und den in der Mitte nehmen. Der Modalwert: der, der am häufigsten vorkommt. Die Spannweite: der größte minus der kleinste."
+ ],
+ "intro_calendar": [
+  "Eine Woche hat sieben Tage, ein Jahr zwölf Monate. Zähl im Kalender weiter – und deine Fingerknöchel sagen, welche Monate 31 Tage haben: Ein Monat auf einem Knöchel hat 31, einer in einer Mulde hat 30, oder der Februar mit 28."
+ ],
+ "intro_charts": [
+  "Ein Säulendiagramm zeigt, wie viele es von jeder Sache gibt. Zum Ablesen gehst du von oben auf dem Balken gerade hinüber zu den Zahlen an der Seite. Prüf zuerst, was ein Strich zählt – es ist nicht immer eins."
+ ],
+ "intro_clock_reading": [
+  "Der kleine Zeiger zeigt die Stunde, der große die Minuten. Jede Zahl auf der Uhr sind fünf Minuten für den großen Zeiger: Die 3 ist Viertel nach, die 6 ist halb, die 9 ist Viertel vor."
+ ],
+ "intro_clock_time": [
+  "Um herauszufinden, wie lange etwas dauert, geh erst bis zur nächsten vollen Stunde, dann ganze Stunden, dann der Rest – und zähl die Minuten zusammen. Denk dran, eine Stunde hat 60 Minuten."
+ ],
+ "intro_column_addition": [
+  "Jetzt schreiben wir es untereinander, so wie im Heft: die Zahlen untereinander, Einer unter Einer, Zehner unter Zehner. Wir fangen immer mit den Einern an, und wenn eine Spalte zehn oder mehr ergibt, wird der Zehner in die nächste Spalte übertragen."
+ ],
+ "intro_column_subtraction": [
+  "Jetzt schreiben wir es untereinander: die größere Zahl oben, Einer unter Einer. Wir fangen mit den Einern an. Ist die obere Ziffer zu klein, borgen wir einen Zehner aus der nächsten Spalte: Ihre Ziffer wird durchgestrichen, eins weniger darüber geschrieben, und eine kleine 1 kommt vor die Ziffer, die geborgt hat."
+ ],
+ "intro_comparing": [
+  "Um zu sehen, welche Zahl größer ist, zähl zuerst die Ziffern – mehr Ziffern ist größer. Gleich viele Ziffern? Dann vergleich von links, Stelle für Stelle."
+ ],
+ "intro_counting": [
+  "Rühr jedes einmal an, während du zählst. Die letzte Zahl, die du sagst, ist, wie viele es sind."
+ ],
+ "intro_decimals": [
+  "Dezimalzahlen haben ein Komma: Die Ziffern dahinter sind Zehntel, Hundertstel, Tausendstel. Zum Addieren oder Subtrahieren schreib die Kommas untereinander – dann ist es wie bei ganzen Zahlen. Mal 10 rückt jede Ziffer eine Stelle nach links."
+ ],
+ "intro_division_facts": [
+  "Teilen ist das Einmaleins rückwärts: 56 geteilt durch 8 fragt, wie viele Achter 56 ergeben."
+ ],
+ "intro_doubles_halves": [
+  "Das Doppelte heißt die Zahl plus sich selbst. Die Hälfte heißt sie gerecht auf zwei verteilen."
+ ],
+ "intro_estimating": [
+  "Ein Überschlag ist eine schnelle, ungefähre Antwort. Wir runden die Zahlen, damit man leicht mit ihnen rechnen kann, und rechnen mit den runden Zahlen. So prüft man gut, ob eine Antwort stimmen kann."
+ ],
+ "intro_fraction_ops": [
+  "Der Nenner sagt, in wie viele Teile das Ganze geteilt ist, der Zähler, wie viele wir haben. Für andere Teile multiplizierst du Zähler und Nenner mit derselben Zahl. Zum Addieren müssen die Teile gleich groß sein – gleicher Nenner – und dann zählen wir die Zähler zusammen."
+ ],
+ "intro_fraction_shapes": [
+  "Ein Bruch sagt, wie viel wir von etwas haben. Die Zahl unter dem Strich sagt, in wie viele gleiche Teile das Ganze geteilt ist; die Zahl über dem Strich, wie viele davon wir haben."
+ ],
+ "intro_fractions_of_amounts": [
+  "Um einen Bruchteil einer Zahl zu finden, teilen wir sie erst in gleiche Teile – der Nenner sagt, wie viele. Dann nehmen wir so viele Teile, wie der Zähler sagt."
+ ],
+ "intro_linear_equations": [
+  "Eine Gleichung ist wie eine Waage: Beide Seiten wiegen gleich viel. Wir dürfen alles machen, solange wir auf beiden Seiten dasselbe machen – bis x allein steht."
+ ],
+ "intro_long_multiplication": [
+  "Jetzt schreiben wir mal so, wie man es im Heft schreibt. Wir fangen mit den Einern an: jede Ziffer mal die kleine Zahl. Die Einerziffer wird hingeschrieben, die Zehner werden übertragen – klein über die nächste Spalte geschrieben – und zur nächsten dazugezählt."
+ ],
+ "intro_missing_numbers": [
+  "Wenn eine Zahl fehlt, drehen wir die Aufgabe um: Ein fehlender Teil bei plus wird mit minus gefunden, ein fehlender Faktor mit geteilt. Dann prüfen wir, indem wir sie wieder einsetzen."
+ ],
+ "intro_money": [
+  "Wenn du bezahlst, zählt der Verkäufer vom Preis hoch bis zu dem, was du gegeben hast – erst bis zu einem vollen Zehner, dann bis zu einem vollen Hunderter. So finden wir das Wechselgeld."
+ ],
+ "intro_negatives": [
+  "Unter null gehen die Zahlen weiter: minus eins, minus zwei – wie ein Thermometer im Winter. Wir gehen immer erst bis null, dann den Rest des Weges."
+ ],
+ "intro_number_bonds": [
+  "Zahlenpaare sind zwei Zahlen, die zusammen ein Ganzes ergeben – wie 7 und 3, die 10 ergeben. Wer sie auswendig kann, rechnet viel leichter plus und minus."
+ ],
+ "intro_number_line": [
+  "Auf einem Zahlenstrahl stehen die Zahlen in einer Reihe mit gleich großen Sprüngen. Such erst, was ein Sprung wert ist, dann zähl die Sprünge."
+ ],
+ "intro_number_patterns": [
+  "In einer Zahlenfolge wird jede Zahl um denselben Schritt größer oder kleiner. Find den Schritt, und du findest jede fehlende Zahl."
+ ],
+ "intro_odd_even": [
+  "Gerade Zahlen lassen sich gerecht auf zwei verteilen. Nur die letzte Ziffer entscheidet: 0, 2, 4, 6 und 8 sind gerade – 1, 3, 5, 7 und 9 sind ungerade."
+ ],
+ "intro_order_of_operations": [
+  "Wenn es mehr als ein Rechenzeichen gibt, gibt es eine Reihenfolge: erst Klammern, dann mal und geteilt, dann plus und minus von links."
+ ],
+ "intro_ordering": [
+  "Jetzt bringen wir Zahlen in eine Reihenfolge. Such zuerst die kleinste, dann die nächste, und so weiter – wie wenn man immer zwei vergleicht."
+ ],
+ "intro_percent_conversions": [
+  "Ein Bruch, eine Dezimalzahl und ein Prozentsatz können dieselbe Menge sein. Prozent heißt pro Hundert – mach den Nenner zu 100, und der Zähler ist der Prozentsatz. Als Dezimalzahl sind es Hundertstel: zwei Stellen nach dem Komma."
+ ],
+ "intro_percentages": [
+  "Prozent heißt von hundert. 50 Prozent sind die Hälfte, 10 Prozent ein Zehntel – und aus diesen beiden finden wir fast jeden Prozentsatz."
+ ],
+ "intro_pie_charts": [
+  "Ein Kreisdiagramm ist ein Kreis, der in Stücke geteilt ist. Der ganze Kreis sind alle – alles, hundert Prozent – und jedes Stück ist ein Teil davon."
+ ],
+ "intro_place_value": [
+  "Eine Zahl besteht aus Ziffern, und die Stelle einer Ziffer sagt, was sie wert ist. Lies die Stellen von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Jede Stelle ist zehnmal so viel wert wie die rechts daneben."
+ ],
+ "intro_powers_roots": [
+  "Die kleine Zahl oben sagt, wie oft die Zahl mit sich selbst malgenommen wird. 7 hoch 2 ist 7 mal 7. 2 hoch 3 ist 2 mal 2 mal 2. Eine Quadratwurzel fragt andersherum: Welche Zahl mal sich selbst ergibt das?"
+ ],
+ "intro_primes": [
+  "Eine Primzahl lässt sich nur durch 1 und sich selbst teilen – wie 2, 3, 5, 7 und 11. Zum Prüfen versuchst du, durch 2, 3, 5, 7 … zu teilen – aber nur, bis der Teiler mal sich selbst größer ist als die Zahl."
+ ],
+ "intro_probability": [
+  "Wahrscheinlichkeit ist die Chance, dass etwas passiert. Man schreibt sie als Bruch: oben, auf wie viele Arten es passieren kann, unten, wie viele Möglichkeiten es insgesamt gibt."
+ ],
+ "intro_rates": [
+  "Ein Verhältnis pro Einheit sagt, wie viel für eins – eine Stunde, ein Stück. Such erst das eine, dann mal oder teile."
+ ],
+ "intro_ratios": [
+  "Ein Verhältnis sagt, wie viele Teile jeder bekommt – 2 zu 3 heißt zwei Teile auf je drei. Es wird gekürzt wie ein Bruch. Zum Aufteilen in einem Verhältnis zählst du die Teile zusammen, findest, was ein Teil wert ist, und nimmst so viele Teile, wie jeder bekommt."
+ ],
+ "intro_rounding": [
+  "Runden heißt, den nächsten vollen Zehner, Hunderter oder Tausender zu finden. Wir suchen die beiden, zwischen denen die Zahl liegt, und schauen auf die Ziffer direkt dahinter: Ab fünf geht es hinauf, darunter hinunter."
+ ],
+ "intro_rounding_decimals": [
+  "Um eine Dezimalzahl zu runden, such die letzte Ziffer, die du behältst, und schau auf die direkt dahinter: Ab 5 wird aufgerundet, darunter bleibt sie, wie sie ist."
+ ],
+ "intro_scale": [
+  "Der Maßstab sagt, wie viel kleiner – oder größer – eine Zeichnung ist als die Wirklichkeit. 1 zu 1000 heißt, 1 Zentimeter auf dem Papier sind 1000 Zentimeter in Wirklichkeit."
+ ],
+ "intro_shapes": [
+  "Flache Figuren haben Seiten – die geraden Linien – und Ecken, wo zwei Seiten zusammentreffen. Ein Dreieck hat drei Seiten, ein Quadrat vier gleich lange. Körper sind Formen, die man halten kann: Sie haben Flächen – die flachen Seiten –, Kanten und Ecken."
+ ],
+ "intro_short_division": [
+  "Jetzt schreiben wir das Teilen auf. Wir fangen links an: Wie oft passt der Teiler in die erste Ziffer? Was übrig bleibt, wird klein vor die nächste Ziffer geschrieben und gehört zu ihr."
+ ],
+ "intro_subtraction_facts": [
+  "Jetzt rechnen wir minus im Kopf. Die Aufgabe bleibt in einer Zeile, und wir nehmen Abkürzungen – wie rückwärts zählen, oder erst hinunter auf zehn."
+ ],
+ "intro_symmetry": [
+  "Eine Figur ist symmetrisch, wenn man sie an einer Linie falten kann und die beiden Hälften genau aufeinanderliegen. Die Falte ist die Symmetrieachse – wie ein Spiegel."
+ ],
+ "intro_times_tables": [
+  "Mal heißt so-und-so-oft: 3 mal 4 ist dreimal die Vier. Wir lernen jede Reihe aus denen, die wir schon kennen – verdoppeln, die Hälfte von zehnmal, und so weiter."
+ ],
+ "intro_units": [
+  "Zum Umrechnen von Einheiten such, wie viele kleine Einheiten eine große ergeben. Geht es zur kleineren Einheit, wird die Zahl größer – also mal. Geht es zur größeren Einheit, teilen wir."
+ ],
+ "intro_venn": [
+  "Ein Venn-Diagramm hat zwei Ringe, die sich überschneiden. Die Mitte gehört zu beiden Ringen – zähl sie einmal. Alle außerhalb der Ringe gehören zu keinem."
+ ],
+ "intro_volume": [
+  "Das Volumen ist, wie viel Platz etwas einnimmt – wie viele kleine Würfel hineinpassen. Erst eine Schicht: Länge mal Breite Würfel auf dem Boden. Dann so viele Schichten, wie es hoch ist. Eine Kiste von 10 mal 10 mal 10 Zentimetern fasst einen Liter."
+ ],
+ "intro_word_problems": [
+  "In einer Textaufgabe sagt uns die Geschichte, welche Rechnung wir machen. Wird es mehr? Plus. Weniger? Minus. Gleich große Gruppen? Mal. Verteilt? Geteilt. Erst die Rechnung, dann die Antwort."
+ ],
+ "label_hundred_thousands": [
+  "HT"
+ ],
+ "label_hundreds": [
+  "H"
+ ],
+ "label_ones": [
+  "E"
+ ],
+ "label_ten_thousands": [
+  "ZT"
+ ],
+ "label_tens": [
+  "Z"
+ ],
+ "label_thousands": [
+  "T"
+ ],
+ "measure_cm": [
+  "Zentimeter"
+ ],
+ "measure_dl": [
+  "Deziliter"
+ ],
+ "measure_g": [
+  "Gramm"
+ ],
+ "measure_h": [
+  "Stunden"
+ ],
+ "measure_kg": [
+  "Kilogramm"
+ ],
+ "measure_km": [
+  "Kilometer"
+ ],
+ "measure_l": [
+  "Liter"
+ ],
+ "measure_m": [
+  "Meter"
+ ],
+ "measure_min": [
+  "Minuten"
+ ],
+ "measure_ml": [
+  "Milliliter"
+ ],
+ "measure_mm": [
+  "Millimeter"
+ ],
+ "measure_one_cm": [
+  "ein Zentimeter"
+ ],
+ "measure_one_dl": [
+  "ein Deziliter"
+ ],
+ "measure_one_g": [
+  "ein Gramm"
+ ],
+ "measure_one_h": [
+  "eine Stunde"
+ ],
+ "measure_one_kg": [
+  "ein Kilogramm"
+ ],
+ "measure_one_km": [
+  "ein Kilometer"
+ ],
+ "measure_one_l": [
+  "ein Liter"
+ ],
+ "measure_one_m": [
+  "ein Meter"
+ ],
+ "measure_one_min": [
+  "eine Minute"
+ ],
+ "measure_one_ml": [
+  "ein Milliliter"
+ ],
+ "measure_one_mm": [
+  "ein Millimeter"
+ ],
+ "mistake_acute_is_small": [
+  "Ein stumpfer Winkel ist größer als 90. Dieser ist kleiner – spitz."
+ ],
+ "mistake_added": [
+  "Es sieht so aus, als hättest du die Zahlen addiert."
+ ],
+ "mistake_added_as_is": [
+  "Wir können {big} und {small} nicht einfach addieren – rechne die {big} erst in {small} um."
+ ],
+ "mistake_added_digits": [
+  "Vorsicht – wir zählen die Ziffern nicht zusammen, wir setzen jede an ihre eigene Stelle."
+ ],
+ "mistake_added_instead": [
+  "Du hast addiert – aber die fehlende Zahl ist kleiner. Versuch es mit minus."
+ ],
+ "mistake_added_not_multiplied": [
+  "Du hast addiert – aber Zähler und Nenner werden mit derselben Zahl multipliziert."
+ ],
+ "mistake_added_not_took": [
+  "Du hast sie addiert – aber „wie viele mehr“ ist eine Minusaufgabe."
+ ],
+ "mistake_added_one": [
+  "Das Doppelte ist die Zahl plus sich selbst, nicht plus eins."
+ ],
+ "mistake_added_the_bottoms": [
+  "Vorsicht – der Nenner wird nicht addiert. Die Teile bleiben gleich groß."
+ ],
+ "mistake_added_the_sides": [
+  "Die Seiten werden nicht addiert – das Volumen ist Länge mal Breite mal Höhe."
+ ],
+ "mistake_added_the_small_number": [
+  "Die kleine Zahl wird nicht addiert – sie sagt, wie oft malgenommen wird."
+ ],
+ "mistake_answered_the_percent": [
+  "Das ist der Prozentsatz selbst – ich will {p} Prozent von {amount}."
+ ],
+ "mistake_area_not_perimeter": [
+  "Das ist der Flächeninhalt – der Platz darin. Der Umfang ist der Weg um den Rand."
+ ],
+ "mistake_arr_added": [
+  "Das ist plus – es sind {rows} Reihen mit je {cols}, also ist es mal."
+ ],
+ "mistake_arr_took_away": [
+  "Du hast eine Reihe weggenommen – wie viele Reihen mit {cols} ergeben {total}?"
+ ],
+ "mistake_bigger_bottom_smaller_parts": [
+  "Vorsicht – ein größerer Nenner heißt kleinere Teile. Mach sie erst gleich groß."
+ ],
+ "mistake_cal_both_days": [
+  "Da hast du beide Tage gezählt – der erste Tag zählt nicht mit."
+ ],
+ "mistake_cal_counted_back": [
+  "Das ist rückwärts – zähl vorwärts."
+ ],
+ "mistake_cal_counted_today": [
+  "Heute zählt nicht – fang mit morgen als eins an."
+ ],
+ "mistake_cnt_counted_full": [
+  "Das sind die vollen Kästchen – zähl die leeren."
+ ],
+ "mistake_cnt_missed": [
+  "Fast – einer wurde ausgelassen. Zähl noch einmal langsam."
+ ],
+ "mistake_cnt_twice": [
+  "Fast – einer wurde doppelt gezählt. Rühr jeden nur einmal an."
+ ],
+ "mistake_comma_wrong_way": [
+  "Das Komma ist in die falsche Richtung gerückt – mal macht die Zahl größer, geteilt macht sie kleiner."
+ ],
+ "mistake_commas_not_lined_up": [
+  "Ich glaube, die Kommas standen nicht untereinander. Gib beiden Zahlen erst gleich viele Stellen nach dem Komma."
+ ],
+ "mistake_counted_a_ten_too_many": [
+  "Knapp – prüf die Zehner noch einmal."
+ ],
+ "mistake_counted_corners": [
+  "Das sind die Ecken – die Flächen sind die flachen Seiten."
+ ],
+ "mistake_counted_edges": [
+  "Das sind die Kanten – die Flächen sind die flachen Seiten."
+ ],
+ "mistake_counted_from_left": [
+  "Denk dran, die Stellen von rechts zu zählen."
+ ],
+ "mistake_counted_in_ones": [
+  "Du hast in Einerschritten weitergezählt – aber diese Folge springt um {step}."
+ ],
+ "mistake_counted_like_hundreds": [
+  "Vorsicht – eine Stunde hat 60 Minuten, nicht 100."
+ ],
+ "mistake_counted_ones": [
+  "Du hast jeden Sprung als eins gezählt – aber jeder Sprung hier ist {step}."
+ ],
+ "mistake_counted_start": [
+  "Pass auf, die Zahl, bei der du anfängst, nicht mitzuzählen."
+ ],
+ "mistake_counted_the_edge": [
+  "Du bist um den Rand gegangen – der Flächeninhalt sind alle Kästchen darin."
+ ],
+ "mistake_counted_the_lines": [
+  "Du hast die Striche gezählt – aber jeder Strich zählt {scale}."
+ ],
+ "mistake_counted_the_white": [
+  "Du hast die weißen Teile gezählt – welche Teile sind gefärbt?"
+ ],
+ "mistake_did_not_sort": [
+  "Bring sie erst in die richtige Reihenfolge – dann such die Mitte."
+ ],
+ "mistake_digit_not_value": [
+  "Das ist die Ziffer – aber was ist sie an ihrer Stelle wert?"
+ ],
+ "mistake_divided_by_one_part": [
+  "Du hast durch Emmas Teile geteilt – zähl erst alle Teile zusammen."
+ ],
+ "mistake_divided_by_three": [
+  "Das ist {value} geteilt durch 3. Die Kubikwurzel mal sich selbst mal sich selbst muss {value} ergeben."
+ ],
+ "mistake_divided_by_top": [
+  "Teil erst in {den} Teile, dann nimm {num} davon."
+ ],
+ "mistake_doubled_instead": [
+  "Das ist das Doppelte – ich wollte die Hälfte."
+ ],
+ "mistake_even_is_not_prime": [
+  "{N} ist gerade, also passt 2 hinein – es ist keine Primzahl. Nur die 2 selbst ist eine gerade Primzahl."
+ ],
+ "mistake_exact_not_estimate": [
+  "Das ist das genaue Ergebnis – gut gemacht! Aber ein Überschlag rechnet mit runden Zahlen: erst runden."
+ ],
+ "mistake_extra_ten": [
+  "Achte auf die Zehner: Wenn die Einer bis zehn aufgefüllt werden, fehlt ein Zehner weniger."
+ ],
+ "mistake_forgot_carry": [
+  "Ich glaube, du hast den Übertrag vergessen."
+ ],
+ "mistake_forgot_carry_mul": [
+  "Knapp! Aber ich glaube, du hast vergessen, den Übertrag dazuzuzählen."
+ ],
+ "mistake_forgot_divide": [
+  "Du bist auf halbem Weg! Jetzt noch teilen."
+ ],
+ "mistake_forgot_first_jump": [
+  "Fast – denk an den ersten kleinen Sprung."
+ ],
+ "mistake_forgot_rest": [
+  "Knapp – aber ich glaube, du hast den Rest vergessen. Er gehört zur nächsten Ziffer."
+ ],
+ "mistake_forgot_the_half": [
+  "Das ist das ganze Rechteck – das Dreieck ist nur die Hälfte davon."
+ ],
+ "mistake_forgot_the_rest": [
+  "Fast – denk auch an die {rest} {small}."
+ ],
+ "mistake_forgot_the_top": [
+  "Das ist ein Teil – wir brauchen {num} davon."
+ ],
+ "mistake_forgot_the_zero": [
+  "Knapp – aber die Zehnerzeile braucht ihre 0: Es ist {a} mal {tens_value}, nicht {a} mal {tens}."
+ ],
+ "mistake_forgot_to_pay_back": [
+  "Fast! Denk dran, dass die nächste Spalte eins verliehen hat."
+ ],
+ "mistake_forgot_to_share": [
+  "Das sind alle zusammengezählt – jetzt teile durch {count}."
+ ],
+ "mistake_gave_half_the_gap": [
+  "Das ist der halbe Abstand – jetzt zähl ihn ab {a} weiter."
+ ],
+ "mistake_gave_the_biggest": [
+  "Das ist die größte – die Spannweite ist die größte minus die kleinste."
+ ],
+ "mistake_gave_the_gap": [
+  "Das ist der ganze Abstand – wir wollen die Mitte."
+ ],
+ "mistake_gave_the_total": [
+  "Das ist die ganze Zahl – ich frage nach der, die fehlt."
+ ],
+ "mistake_good_over_bad": [
+  "Unten stehen alle – nicht nur die anderen."
+ ],
+ "mistake_half_the_wrong_hour": [
+  "Fast! Der kleine Zeiger ist schon nach {h}, auf dem Weg zur {next_h}."
+ ],
+ "mistake_halved_instead": [
+  "Das ist die Hälfte – ich wollte das Doppelte."
+ ],
+ "mistake_halved_not_root": [
+  "Das ist die Hälfte von {value}. Die Wurzel mal sich selbst muss {value} ergeben."
+ ],
+ "mistake_hands_swapped": [
+  "Du hast die Zeiger vertauscht – der kleine ist die Stunde, der große die Minuten."
+ ],
+ "mistake_kept_the_bottom": [
+  "Wenn du Brüche malnimmst, werden auch die Nenner malgenommen."
+ ],
+ "mistake_kept_the_top": [
+  "Wenn die Teile kleiner werden, brauchen wir mehr davon – nimm auch den Zähler mal."
+ ],
+ "mistake_left_to_right": [
+  "Das kommt heraus, wenn man stur von links nach rechts rechnet – aber mal und geteilt kommen zuerst."
+ ],
+ "mistake_most_and_least": [
+  "Das ist das andere Ende des Diagramms – schau dir die Balken noch einmal an."
+ ],
+ "mistake_moved_x_wrong": [
+  "Wenn x auf die andere Seite wechselt, wird es abgezogen – nicht addiert."
+ ],
+ "mistake_multiplied": [
+  "Das ist mal – hier teilen wir."
+ ],
+ "mistake_multiplied_instead": [
+  "Mal macht es größer – diesmal teilen wir."
+ ],
+ "mistake_multiplied_the_bottom_too": [
+  "Mal eine ganze Zahl wird nur der Zähler malgenommen."
+ ],
+ "mistake_neighbour_fact": [
+  "Das ist die Antwort auf die Aufgabe daneben."
+ ],
+ "mistake_not_all_the_way": [
+  "Bis hierhin richtig – aber es lässt sich noch weiter kürzen."
+ ],
+ "mistake_obtuse_is_big": [
+  "Spitz ist kleiner als 90 – dieser ist größer als 90."
+ ],
+ "mistake_obtuse_under_180": [
+  "Überstumpf ist größer als 180 – dieser ist kleiner."
+ ],
+ "mistake_odd_is_not_always_prime": [
+  "Vorsicht – nicht jede ungerade Zahl ist eine Primzahl. {N} lässt sich durch {d} teilen."
+ ],
+ "mistake_one_layer_only": [
+  "Das ist eine Schicht – wie viele Schichten gibt es?"
+ ],
+ "mistake_one_part_only": [
+  "Das ist ein Teil – wie viele Teile gibt es?"
+ ],
+ "mistake_one_place_only": [
+  "Knapp – das Komma rückt zwei Stellen, nicht eine."
+ ],
+ "mistake_only_ten_percent": [
+  "Das sind 10 Prozent – jetzt nimm es {k}-mal."
+ ],
+ "mistake_only_two_sides": [
+  "Das sind nur zwei der Seiten – es gibt vier."
+ ],
+ "mistake_other_one": [
+  "Das ist die andere – hör genau hin, ob ich nach der größeren oder der kleineren gefragt habe."
+ ],
+ "mistake_part_to_part": [
+  "Unter den Strich kommen alle Teile, nicht nur die weißen."
+ ],
+ "mistake_perimeter_not_area": [
+  "Das ist der Umfang – der Weg herum. Der Flächeninhalt ist der Platz darin: mal."
+ ],
+ "mistake_pie_added_others": [
+  "Das sind die anderen Stücke zusammen – wie viel bleibt von den 100 Prozent übrig?"
+ ],
+ "mistake_pie_one_part": [
+  "Das ist ein Teil – nimm so viele Teile, wie der Zähler sagt."
+ ],
+ "mistake_pie_percent_is_not_count": [
+  "Das ist der Prozentsatz – wie viele Kinder sind das von {total}?"
+ ],
+ "mistake_pie_smallest": [
+  "Das ist das kleinste Stück – such das größte."
+ ],
+ "mistake_prime_said_no": [
+  "Probier es: Passt außer 1 und {n} noch etwas in {n}?"
+ ],
+ "mistake_ratio_one_part": [
+  "Das ist ein Teil – Emma bekommt {a} Teile."
+ ],
+ "mistake_recipe_added": [
+  "Mehr Personen heißt nicht, dasselbe dazuzuzählen – such, was eine Person braucht, dann nimm mal."
+ ],
+ "mistake_rectangle_not_square": [
+  "Zwei Seiten sind länger als die anderen – also ist es ein Rechteck."
+ ],
+ "mistake_reflex_over_180": [
+  "Stumpf hört bei 180 auf – dieser geht weiter herum."
+ ],
+ "mistake_right_is_90": [
+  "Das wäre bei einem rechten Winkel, 90 Grad. Hier sind es {whole}."
+ ],
+ "mistake_round_is_360": [
+  "Nur einmal ganz herum sind 360 Grad. Hier sind es {whole}."
+ ],
+ "mistake_rounded_the_wrong_way": [
+  "Schau noch einmal auf die nächste Ziffer: Ab 5 geht es hinauf, darunter hinunter."
+ ],
+ "mistake_rounded_to_ten": [
+  "Das ist auf Zehner gerundet – ich wollte auf {to}."
+ ],
+ "mistake_rounded_wrong_way": [
+  "Knapp – aber schau noch einmal auf die Ziffer bei {next_place}: Ab fünf geht es hinauf, darunter hinunter."
+ ],
+ "mistake_rt_added": [
+  "Das ist plus – es ist immer wieder dieselbe Menge, also ist es mal."
+ ],
+ "mistake_rt_multiplied": [
+  "Die Fahrt ist kürzer – teilen, nicht malnehmen."
+ ],
+ "mistake_rt_took_away": [
+  "Das ist minus – verteil den Preis auf sie."
+ ],
+ "mistake_said_the_part": [
+  "Das ist der Teil – wie viel Prozent vom Ganzen ist er?"
+ ],
+ "mistake_said_the_price": [
+  "Das ist der Preis – wie viel bekommst du zurück?"
+ ],
+ "mistake_same_number": [
+  "Wenn die Einheit kleiner wird, wird die Zahl größer."
+ ],
+ "mistake_sc_added": [
+  "Maßstab heißt mal – nicht plus."
+ ],
+ "mistake_sc_divided": [
+  "{S} zu 1 macht es größer – nimm mal."
+ ],
+ "mistake_sc_forgot_units": [
+  "Das ist in Zentimetern – rechne es in {unit} um."
+ ],
+ "mistake_sc_multiplied": [
+  "Die Karte ist kleiner als die Wirklichkeit – teilen, nicht malnehmen."
+ ],
+ "mistake_sg_wrong_sign": [
+  "Prüf das Vorzeichen – steht das Minus in der Klammer?"
+ ],
+ "mistake_sign_error": [
+  "Prüf das Vorzeichen – plus oder minus?"
+ ],
+ "mistake_sign_wrong": [
+  "Fast – aber auf welcher Seite der Null landen wir?"
+ ],
+ "mistake_smaller_from_bigger": [
+  "Vorsicht – in jeder Spalte ist es die obere Ziffer minus die untere. Ist die obere kleiner, borgen wir."
+ ],
+ "mistake_square_is_special": [
+  "Fast – aber alle vier Seiten sind gleich lang, also ist es ein Quadrat."
+ ],
+ "mistake_straight_is_180": [
+  "Das wäre bei einer geraden Linie, 180 Grad. Hier sind es {whole}."
+ ],
+ "mistake_subtracted": [
+  "Es sieht so aus, als hättest du abgezogen. Hier legen wir zusammen."
+ ],
+ "mistake_subtracted_instead": [
+  "Versuch es mit plus: Die Zahl, von der wir abgezogen haben, muss die größere sein."
+ ],
+ "mistake_sym_added_line": [
+  "Zähl den Abstand von der Linie, nicht vom Rand."
+ ],
+ "mistake_sym_corner_lines": [
+  "Falte ein Rechteck von Ecke zu Ecke – die Hälften liegen nicht aufeinander, also zählen die Diagonalen nicht."
+ ],
+ "mistake_sym_counted_line": [
+  "Fast – fang bei der Linie selbst an zu zählen."
+ ],
+ "mistake_sym_diagonals": [
+  "Vergiss die Diagonalen nicht – ein Quadrat lässt sich auch von Ecke zu Ecke falten."
+ ],
+ "mistake_sym_forgot_coloured": [
+  "Einige sind rechts schon gefärbt – zieh die ab."
+ ],
+ "mistake_the_rest": [
+  "Das ist der Rest – ich wollte die {p} Prozent."
+ ],
+ "mistake_the_top_is_not_percent": [
+  "Der Zähler ist nicht der Prozentsatz – mach zuerst den Nenner zu 100."
+ ],
+ "mistake_times_the_small_number": [
+  "Das ist {a} mal {n} – aber die kleine Zahl sagt, wie viele {a}en malgenommen werden."
+ ],
+ "mistake_took_away_not_divided": [
+  "Der Flächeninhalt ist nicht eine Seite plus die andere – es ist mal, also teilen wir."
+ ],
+ "mistake_took_the_middle": [
+  "Das ist die mittlere – der Median. Der Mittelwert ist alle zusammengezählt und geteilt."
+ ],
+ "mistake_top_after_comma": [
+  "Nicht ganz – mach erst Hundertstel daraus."
+ ],
+ "mistake_upside_down": [
+  "Es steht auf dem Kopf – die gefärbten Teile kommen über den Strich, alle Teile darunter."
+ ],
+ "mistake_value_not_digit": [
+  "Ich frage nach der Ziffer selbst, nicht danach, was sie wert ist."
+ ],
+ "mistake_venn_added_rings": [
+  "Da zählt die Mitte doppelt – wie viele Kinder sind in den Ringen?"
+ ],
+ "mistake_venn_answered_rings": [
+  "Das sind die in den Ringen – wie viele sind außerhalb?"
+ ],
+ "mistake_venn_counted_middle": [
+  "Da ist die Mitte dabei – zieh die ab."
+ ],
+ "mistake_venn_forgot_middle": [
+  "Fast – die in der Mitte mögen auch {item}."
+ ],
+ "mistake_vo_gave_volume": [
+  "Das ist, wie viel hineinpasst – das Papier sind die Flächen außen."
+ ],
+ "mistake_vo_half_faces": [
+  "Fast – das sind drei Flächen. Es gibt von jeder zwei."
+ ],
+ "mistake_wrong_direction": [
+  "Vorsicht – schau, ob die Zahlen größer oder kleiner werden."
+ ],
+ "mistake_wrong_factor": [
+  "Prüf, wie viele {small} in {big1} sind."
+ ],
+ "mistake_wrong_inverse": [
+  "Denk dran, das Gegenteil zu machen: Wo plus steht, zieh auf beiden Seiten ab."
+ ],
+ "mistake_wrong_operation": [
+  "Schau dir die Geschichte noch einmal an – was passiert: mehr, weniger, Gruppen oder verteilen?"
+ ],
+ "mistake_wrong_place": [
+  "Knapp – prüf, an welcher Stelle sie steht."
+ ],
+ "mistake_wrong_way": [
+  "Geht es zu einer größeren Einheit, wird die Zahl kleiner – teilen."
+ ],
+ "mistake_wrote_whole_column": [
+  "In jede Spalte kommt nur eine Ziffer – der Rest wird übertragen."
+ ],
+ "name_n1": [
+  "Mia"
+ ],
+ "name_n2": [
+  "Leo"
+ ],
+ "name_n3": [
+  "Lena"
+ ],
+ "name_n4": [
+  "Paul"
+ ],
+ "name_n5": [
+  "Emilia"
+ ],
+ "name_n6": [
+  "Max"
+ ],
+ "nth_n10": [
+  "zehn"
+ ],
+ "nth_n2": [
+  "zwei"
+ ],
+ "nth_n3": [
+  "drei"
+ ],
+ "nth_n4": [
+  "vier"
+ ],
+ "nth_n5": [
+  "fünf"
+ ],
+ "nth_n6": [
+  "sechs"
+ ],
+ "nth_n7": [
+  "sieben"
+ ],
+ "nth_n8": [
+  "acht"
+ ],
+ "nth_n9": [
+  "neun"
+ ],
+ "pattern_counted_start": [
+  "Du zählst oft die erste Zahl mit. Fang bei der nächsten an zu zählen."
+ ],
+ "pattern_forgot_carry": [
+  "Mir ist aufgefallen, dass der Übertrag immer wieder verloren geht. Sollen wir nächstes Mal genau das üben?"
+ ],
+ "pattern_neighbour_fact": [
+  "Du liegst im Einmaleins oft einen Schritt daneben. Eine Reihe laut aufsagen hilft, damit sie sitzt."
+ ],
+ "pattern_rounded_wrong_way": [
+  "Mir ist aufgefallen, dass auf und ab durcheinandergeraten. Nächstes Mal üben wir die Fünferregel."
+ ],
+ "place_hundred_thousands": [
+  "den Hunderttausendern"
+ ],
+ "place_hundreds": [
+  "den Hundertern"
+ ],
+ "place_ones": [
+  "den Einern"
+ ],
+ "place_ten_thousands": [
+  "den Zehntausendern"
+ ],
+ "place_tens": [
+  "den Zehnern"
+ ],
+ "place_thousands": [
+  "den Tausendern"
+ ],
+ "q_addition": [
+  "Was ist {a} plus {b}?",
+  "{A} plus {b} – was ergibt das?",
+  "Wie viel ist {a} plus {b}?"
+ ],
+ "q_angle_name": [
+  "Ein Winkel von {a} Grad – was für ein Winkel ist das?"
+ ],
+ "q_angle_point": [
+  "Um einen Punkt herum gibt es drei Winkel. Zwei davon sind {a} und {b} Grad. Wie groß ist der dritte?"
+ ],
+ "q_angle_right": [
+  "Ein rechter Winkel wird in zwei geteilt. Ein Teil ist {a} Grad. Wie groß ist der andere?"
+ ],
+ "q_angle_straight": [
+  "Auf einer geraden Linie ist ein Winkel {a} Grad. Wie groß ist der Winkel daneben?"
+ ],
+ "q_angle_triangle": [
+  "In einem Dreieck sind zwei Winkel {a} und {b} Grad. Wie groß ist der dritte?"
+ ],
+ "q_area": [
+  "Ein Rechteck ist {w} {unit} lang und {h} {unit} breit. Wie groß ist sein Flächeninhalt?"
+ ],
+ "q_area_grid": [
+  "Wie viele Kästchen hat die Figur?"
+ ],
+ "q_area_missing_side": [
+  "Ein Rechteck hat einen Flächeninhalt von {area} {sq_unit}. Eine Seite ist {w} {unit}. Wie lang ist die andere?"
+ ],
+ "q_area_triangle": [
+  "Ein Dreieck hat eine Grundseite von {w} {unit} und eine Höhe von {h} {unit}. Wie groß ist sein Flächeninhalt?"
+ ],
+ "q_arr_count": [
+  "Es sind {rows} Reihen mit je {cols} Punkten. Wie viele Punkte sind es insgesamt?"
+ ],
+ "q_arr_rows": [
+  "{Total} Punkte sind mit {cols} in jeder Reihe aufgestellt. Wie viele Reihen sind es?"
+ ],
+ "q_arr_turn": [
+  "{Rows} Reihen mit {cols} Punkten ergeben {answer}. Jetzt werden die Punkte gedreht: {cols} Reihen mit {rows}. Wie viele Punkte sind es jetzt?"
+ ],
+ "q_av_mean": [
+  "Was ist der Mittelwert von {nums}?"
+ ],
+ "q_av_median": [
+  "Was ist der Median von {nums}?"
+ ],
+ "q_av_mode": [
+  "Was ist der Modalwert von {nums} – die Zahl, die am häufigsten vorkommt?"
+ ],
+ "q_av_range": [
+  "Was ist die Spannweite von {nums}?"
+ ],
+ "q_bond_part": [
+  "{Whole} ist {part} plus wie viel?",
+  "Was musst du zu {part} dazutun, um {whole} zu bekommen?"
+ ],
+ "q_bond_whole": [
+  "Was ergeben {part} und {other} zusammen?",
+  "Was ist {part} plus {other}?"
+ ],
+ "q_cal_days_between": [
+  "Wie viele Tage sind es vom {a}. bis zum {b}. {month}?"
+ ],
+ "q_cal_days_in_month": [
+  "Wie viele Tage hat der {month}?"
+ ],
+ "q_cal_month_after": [
+  "Welcher Monat kommt nach {month}?"
+ ],
+ "q_cal_months_after": [
+  "Welcher Monat ist es {n} Monate nach {month}?"
+ ],
+ "q_cal_weekday_after": [
+  "Wenn heute {day} ist, welcher Tag ist dann in {n} Tagen?"
+ ],
+ "q_cal_weeks": [
+  "Wie viele ganze Wochen sind {days} Tage?"
+ ],
+ "q_chart_difference": [
+  "Das Diagramm zeigt die Lieblings-{theme} der Kinder. Wie viele mehr haben {item} gewählt als {item2}?"
+ ],
+ "q_chart_least": [
+  "Das Diagramm zeigt die Lieblings-{theme} der Kinder. Was haben die wenigsten Kinder gewählt?"
+ ],
+ "q_chart_most": [
+  "Das Diagramm zeigt die Lieblings-{theme} der Kinder. Was haben die meisten Kinder gewählt?"
+ ],
+ "q_chart_read": [
+  "Das Diagramm zeigt die Lieblings-{theme} der Kinder. Wie viele haben {item} gewählt?"
+ ],
+ "q_chart_total": [
+  "Das Diagramm zeigt die Lieblings-{theme} der Kinder. Wie viele Kinder sind es insgesamt?"
+ ],
+ "q_clock_reading": [
+  "Wie spät ist es auf der Uhr?",
+  "Schau auf die Uhr. Wie spät ist es?"
+ ],
+ "q_cmp_biggest": [
+  "Was ist größer: {a} oder {b}?"
+ ],
+ "q_cmp_smallest": [
+  "Was ist kleiner: {a} oder {b}?"
+ ],
+ "q_cnt_count": [
+  "Wie viele {colour} Punkte sind es?"
+ ],
+ "q_cnt_make_ten": [
+  "Im Zehnerfeld sind {n} Punkte. Wie viele fehlen bis zehn?"
+ ],
+ "q_cnt_one_less": [
+  "Es sind {n} {colour} Punkte. Einer verschwindet. Wie viele sind übrig?"
+ ],
+ "q_cnt_one_more": [
+  "Es sind {n} {colour} Punkte. Einer kommt dazu. Wie viele sind es jetzt?"
+ ],
+ "q_column_addition": [
+  "Schreib es untereinander: {a} plus {b}.",
+  "Schriftlich: Was ist {a} plus {b}?"
+ ],
+ "q_column_subtraction": [
+  "Schreib es untereinander: {a} minus {b}.",
+  "Schriftlich: Was ist {a} minus {b}?"
+ ],
+ "q_dec_to_pct": [
+  "Wie viel Prozent sind {dec}?"
+ ],
+ "q_decimals_add": [
+  "Was ist {a} plus {b}?"
+ ],
+ "q_decimals_divide": [
+  "Was ist {a} geteilt durch {f}?"
+ ],
+ "q_decimals_sub": [
+  "Was ist {a} minus {b}?"
+ ],
+ "q_decimals_times": [
+  "Was ist {a} mal {f}?"
+ ],
+ "q_division": [
+  "Was ist {a} geteilt durch {b}?",
+  "Wie viele {b}er ergeben {a}?"
+ ],
+ "q_double": [
+  "Was ist das Doppelte von {n}?",
+  "Das Doppelte von {n} – wie viel ist das?"
+ ],
+ "q_equation": [
+  "Löse die Gleichung {eq}. Was ist x?",
+  "Hier ist eine Gleichung: {eq}. Was ist x?"
+ ],
+ "q_estimate": [
+  "Ungefähr wie viel ist {sum}? Mach einen Überschlag.",
+  "Mach einen Überschlag: Etwa wie viel ist {sum}?"
+ ],
+ "q_frac_to_dec": [
+  "Was ist {frac} als Dezimalzahl?"
+ ],
+ "q_frac_to_pct": [
+  "Wie viel Prozent sind {frac}?"
+ ],
+ "q_fraction_add": [
+  "Was ist {frac1} plus {frac2}?"
+ ],
+ "q_fraction_add_any": [
+  "Was ist {frac1} plus {frac2}?"
+ ],
+ "q_fraction_add_related": [
+  "Was ist {frac1} plus {frac2}?"
+ ],
+ "q_fraction_compare": [
+  "Was ist größer, {frac1} oder {frac2}?"
+ ],
+ "q_fraction_equivalent": [
+  "{Frac} sind gleich wie viele Teile von {c}? Was kommt nach oben?"
+ ],
+ "q_fraction_of": [
+  "Was sind {frac} von {amount}?"
+ ],
+ "q_fraction_shape": [
+  "Wie viel von der Figur ist gefärbt?",
+  "Schau dir die Figur an. Welcher Bruchteil ist gefärbt?"
+ ],
+ "q_fraction_simplify": [
+  "Kürze {frac}, so weit es geht."
+ ],
+ "q_fraction_sub": [
+  "Was ist {frac1} minus {frac2}?"
+ ],
+ "q_fraction_sub_any": [
+  "Was ist {frac1} minus {frac2}?"
+ ],
+ "q_fraction_times": [
+  "Was ist {frac1} mal {frac2}?"
+ ],
+ "q_fraction_times_whole": [
+  "Was ist {frac1} mal {n2}?"
+ ],
+ "q_half": [
+  "Was ist die Hälfte von {n}?",
+  "Die Hälfte von {n} – wie viel ist das?"
+ ],
+ "q_long_multiplication": [
+  "Was ist {a} mal {b}? Rechnen wir es schriftlich.",
+  "Schriftlich: {a} mal {b}."
+ ],
+ "q_missing_add_first": [
+  "Was plus {b} ergibt {c}?"
+ ],
+ "q_missing_add_second": [
+  "{A} plus was ergibt {c}?"
+ ],
+ "q_missing_mult_first": [
+  "Was mal {b} ist {c}?"
+ ],
+ "q_missing_mult_second": [
+  "{A} mal was ist {c}?"
+ ],
+ "q_missing_sub_first": [
+  "Was minus {b} ist {c}?"
+ ],
+ "q_missing_sub_second": [
+  "{A} minus was ist {c}?"
+ ],
+ "q_money_change": [
+  "Ein Heft kostet {price} Euro, und du bezahlst mit {paid}. Wie viel Wechselgeld bekommst du?",
+  "Ein Eis kostet {price} Euro. Du bezahlst mit {paid} Euro. Was bekommst du zurück?"
+ ],
+ "q_neg_sum": [
+  "Was ist {sum}?"
+ ],
+ "q_neg_temp_fall": [
+  "Es sind {a} Grad. Die Temperatur fällt um {d} Grad. Wie warm ist es jetzt?"
+ ],
+ "q_neg_temp_rise": [
+  "Es sind {a} Grad. Die Temperatur steigt um {d} Grad. Wie warm ist es jetzt?"
+ ],
+ "q_number_line_arrow": [
+  "Der Zahlenstrahl geht von {start} bis {end} in {jumps} gleichen Sprüngen. Der Pfeil steht bei Strich {k}. Welche Zahl ist das?"
+ ],
+ "q_number_line_halfway": [
+  "Welche Zahl liegt genau in der Mitte zwischen {a} und {b}?"
+ ],
+ "q_odd_even": [
+  "Ist {n} gerade oder ungerade?"
+ ],
+ "q_ord_biggest_first": [
+  "Bring sie in eine Reihenfolge, die größte zuerst: {nums}."
+ ],
+ "q_ord_smallest_first": [
+  "Bring sie in eine Reihenfolge, die kleinste zuerst: {nums}."
+ ],
+ "q_order_of_operations": [
+  "Was ist {expr}?"
+ ],
+ "q_pattern": [
+  "Was fehlt: {seq}?",
+  "Welche Zahl fehlt hier: {seq}?"
+ ],
+ "q_pct_to_dec": [
+  "Was sind {pct} Prozent als Dezimalzahl?"
+ ],
+ "q_pct_to_frac": [
+  "Was sind {pct} Prozent als Bruch, so weit gekürzt wie möglich?"
+ ],
+ "q_percent_of": [
+  "Was sind {p} Prozent von {amount}?"
+ ],
+ "q_perimeter": [
+  "Ein Rechteck ist {w} {unit} lang und {h} {unit} breit. Wie groß ist sein Umfang?"
+ ],
+ "q_pie_biggest": [
+  "Das Kreisdiagramm zeigt die Lieblings-{theme} der Kinder. Was haben die meisten Kinder gewählt?"
+ ],
+ "q_pie_fraction": [
+  "{Total} Kinder haben ihre Lieblings-{theme} gewählt. {Frac} des Kreises sind {item}. Wie viele haben {item} gewählt?"
+ ],
+ "q_pie_missing": [
+  "Im Kreisdiagramm der Lieblings-{theme} hat das Stück für {item} seine Zahl verloren. Wie viel Prozent sind es?"
+ ],
+ "q_pie_percent": [
+  "{Total} Kinder haben ihre Lieblings-{theme} gewählt, und {pc} Prozent haben {item} gewählt. Wie viele Kinder sind das?"
+ ],
+ "q_power_cube": [
+  "Was ist {a} hoch drei?"
+ ],
+ "q_power_n": [
+  "Was ist {a} hoch {nth}?"
+ ],
+ "q_power_signed": [
+  "Was ist minus {a} hoch {nth} – ohne Klammer?"
+ ],
+ "q_power_signed_bracket": [
+  "Was ist minus {a} in Klammern, hoch {nth}?"
+ ],
+ "q_power_square": [
+  "Was ist {a} hoch zwei?"
+ ],
+ "q_prime_no": [
+  "Ist {n} eine Primzahl?"
+ ],
+ "q_prime_yes": [
+  "Ist {n} eine Primzahl?"
+ ],
+ "q_probability_bag": [
+  "In einem Beutel sind {n} {colour} Kugeln und {m} {other} Kugeln. Du ziehst eine, ohne hinzusehen. Wie groß ist die Wahrscheinlichkeit, dass sie {colour1} ist?"
+ ],
+ "q_probability_dice": [
+  "Du würfelst. Wie groß ist die Wahrscheinlichkeit, {event} zu würfeln?"
+ ],
+ "q_pv_build": [
+  "Welche Zahl ist {parts}?",
+  "Setz sie zusammen: {parts}. Welche Zahl ist das?"
+ ],
+ "q_pv_digit": [
+  "Welche Ziffer steht in {number} bei {place}?"
+ ],
+ "q_pv_value": [
+  "Was ist die {digit} in {number} wert?",
+  "In {number}, was ist die {digit} wert?"
+ ],
+ "q_rate_distance": [
+  "Ein Auto fährt {speed} Kilometer pro Stunde. Wie weit kommt es in {hours} Stunden?"
+ ],
+ "q_rate_for_many": [
+  "Ein Brötchen kostet {one}. Was kosten {n} Brötchen?"
+ ],
+ "q_rate_per_one": [
+  "{N} Brötchen kosten zusammen {total}. Was kostet ein Brötchen?"
+ ],
+ "q_rate_time": [
+  "Eine Radtour ist {km} Kilometer lang, und du fährst {speed} Kilometer pro Stunde. Wie viele Stunden dauert es?"
+ ],
+ "q_ratio_scale": [
+  "Ein Rezept für {n} Personen braucht {amount} {thing}. Wie viele für {m} Personen?"
+ ],
+ "q_ratio_share": [
+  "{Total} Bonbons werden im Verhältnis {a} zu {b} zwischen Emma und Noah aufgeteilt. Wie viele bekommt Emma?"
+ ],
+ "q_ratio_simplify": [
+  "Kürze das Verhältnis {a} zu {b}, so weit es geht."
+ ],
+ "q_root_cbrt": [
+  "Was ist die Kubikwurzel aus {value}?"
+ ],
+ "q_root_sqrt": [
+  "Was ist die Quadratwurzel aus {value}?"
+ ],
+ "q_round_decimal_hundredth": [
+  "Runde {x} auf zwei Stellen nach dem Komma."
+ ],
+ "q_round_decimal_tenth": [
+  "Runde {x} auf eine Stelle nach dem Komma."
+ ],
+ "q_round_decimal_whole": [
+  "Runde {x} auf die nächste ganze Zahl."
+ ],
+ "q_rounding": [
+  "Was ist {n}, gerundet auf {to}?",
+  "Runde {n} auf {to}."
+ ],
+ "q_sc_back": [
+  "Auf einer Karte im Maßstab 1 zu {s}: Wie viele Zentimeter sind {real} {unit} in Wirklichkeit?"
+ ],
+ "q_sc_enlarge": [
+  "Eine Ameise ist {mm} Millimeter lang. Sie wird im Maßstab {s} zu 1 gezeichnet. Wie lang ist die Zeichnung, in Millimetern?"
+ ],
+ "q_sc_map": [
+  "Auf einer Karte im Maßstab 1 zu {s} ist eine Straße {cm} Zentimeter lang. Wie lang ist sie in Wirklichkeit, in {unit}?"
+ ],
+ "q_sc_model": [
+  "Ein Modellauto ist im Maßstab 1 zu {s} gebaut. Das Modell ist {cm} Zentimeter lang. Wie lang ist das echte Auto, in Zentimetern?"
+ ],
+ "q_shape_corners": [
+  "Wie viele Ecken hat {a_shape}?"
+ ],
+ "q_shape_name": [
+  "Wie heißt diese Figur?"
+ ],
+ "q_shape_sides": [
+  "Wie viele Seiten hat {a_shape}?"
+ ],
+ "q_short_division": [
+  "Was ist {a} geteilt durch {b}? Rechnen wir es schriftlich.",
+  "Schriftlich: {a} geteilt durch {b}."
+ ],
+ "q_solid_faces": [
+  "Wie viele Flächen hat {a_shape}?"
+ ],
+ "q_solid_name": [
+  "Wie heißt dieser Körper?"
+ ],
+ "q_subtraction": [
+  "Was ist {a} minus {b}?",
+  "{A} weniger {b} – wie viel bleibt übrig?",
+  "Wie viel ist {a} minus {b}?"
+ ],
+ "q_sym_complete": [
+  "Die Hälfte der Figur ist links von der Spiegelachse gezeichnet. Wie viele Kästchen musst du rechts noch färben, damit sie symmetrisch wird?"
+ ],
+ "q_sym_lines": [
+  "Wie viele Symmetrieachsen hat {a_shape}?"
+ ],
+ "q_sym_mirror": [
+  "Die Spiegelachse ist bei {line}. Ein Punkt ist bei {x}. Wo ist sein Spiegelbild?"
+ ],
+ "q_time_between": [
+  "Der Film fängt um {start} an und hört um {end} auf. Wie viele Minuten dauert er?",
+  "Von {start} bis {end} – wie viele Minuten sind das?"
+ ],
+ "q_times": [
+  "Was ist {a} mal {b}?",
+  "{A} mal {b}?",
+  "Wie viel ist {a} mal {b}?"
+ ],
+ "q_times_factor": [
+  "{Table} mal was ergibt {product}?",
+  "Wie oft passt {table} in {product}?"
+ ],
+ "q_units_to_big": [
+  "Wie viele {big} sind {m} {small}?"
+ ],
+ "q_units_to_small": [
+  "Wie viele {small} sind {n} {big}?"
+ ],
+ "q_units_two": [
+  "Wie viele {small} sind {n} {big} und {rest} {small}?"
+ ],
+ "q_venn_both": [
+  "In einer Klasse mit {total} Kindern mögen {in_a} {item}, {in_b} mögen {item2}, und {neither} mögen keins von beiden. Wie viele mögen beides?"
+ ],
+ "q_venn_neither": [
+  "In der Klasse sind {total} Kinder. {A_only} mögen nur {item}, {both} mögen beides, und {b_only} mögen nur {item2}. Wie viele mögen keins von beiden?"
+ ],
+ "q_venn_only": [
+  "{In_a} Kinder mögen {item}, und {both} von ihnen mögen auch {item2}. Wie viele mögen nur {item}?"
+ ],
+ "q_venn_ring": [
+  "Das Diagramm zeigt, was Kinder mögen: {a_only} mögen nur {item}, {both} mögen beides, und {b_only} mögen nur {item2}. Wie viele Kinder mögen {item}?"
+ ],
+ "q_volume_box": [
+  "Eine Kiste ist {l} cm lang, {w} cm breit und {h} cm hoch. Wie groß ist ihr Volumen?"
+ ],
+ "q_volume_count": [
+  "Aus wie vielen kleinen Würfeln besteht die Kiste?"
+ ],
+ "q_volume_litres": [
+  "Ein Becken ist {l} cm lang, {w} cm breit und {h} cm hoch. Wie viele Liter fasst es?"
+ ],
+ "q_volume_missing": [
+  "Eine Kiste fasst {vol} Kubikzentimeter. Sie ist {l} cm lang und {w} cm breit. Wie hoch ist sie?"
+ ],
+ "q_volume_surface": [
+  "Eine Kiste ist {l} mal {w} mal {h} Zentimeter groß. Wie viele Quadratzentimeter Papier braucht man, um sie ganz einzupacken?"
+ ],
+ "q_what_percent": [
+  "Wie viel Prozent sind {part} von {whole}?"
+ ],
+ "q_word_problem_homework": [
+  "Suchen wir die Rechnung in deiner Geschichte."
+ ],
+ "q_wp_add_1": [
+  "{Kid} hat {a} Murmeln und bekommt {b} dazu. Wie viele Murmeln hat {kid} jetzt?"
+ ],
+ "q_wp_add_2": [
+  "Auf dem Schulhof sind {a} Kinder. {B} kommen dazu. Wie viele Kinder sind es jetzt?"
+ ],
+ "q_wp_add_3": [
+  "{Kid} hat gestern {a} Seiten gelesen und heute {b} Seiten. Wie viele Seiten sind das insgesamt?"
+ ],
+ "q_wp_div_1": [
+  "{Kid} verteilt {a} Bonbons gerecht an {b} Freunde. Wie viele bekommt jeder Freund?"
+ ],
+ "q_wp_div_2": [
+  "{A} Kinder bilden Mannschaften mit je {b}. Wie viele Mannschaften sind das?"
+ ],
+ "q_wp_div_3": [
+  "{A} Eier kommen in Schachteln mit je {b}. Wie viele Schachteln brauchen wir?"
+ ],
+ "q_wp_mult_1": [
+  "Es gibt {a} Tüten mit je {b} Äpfeln. Wie viele Äpfel sind das?"
+ ],
+ "q_wp_mult_2": [
+  "{Kid} kauft {a} Packungen Karten mit je {b} Karten. Wie viele Karten sind das?"
+ ],
+ "q_wp_mult_3": [
+  "In einem Saal gibt es {a} Reihen mit je {b} Stühlen. Wie viele Stühle sind das?"
+ ],
+ "q_wp_sub_1": [
+  "{Kid} hat {a} Bonbons und isst {b}. Wie viele sind übrig?"
+ ],
+ "q_wp_sub_2": [
+  "Auf dem Dach sitzen {a} Vögel. {B} fliegen weg. Wie viele sind noch da?"
+ ],
+ "q_wp_sub_3": [
+  "{Kid} hat {a} Sticker. Ein Freund hat {b}. Wie viele mehr hat {kid}?"
+ ],
+ "sign_decimal": [
+  ","
+ ],
+ "sign_divide": [
+  ":"
+ ],
+ "sign_time": [
+  ":"
+ ],
+ "square_cm": [
+  "Quadratzentimeter"
+ ],
+ "square_m": [
+  "Quadratmeter"
+ ],
+ "step_an_add_known": [
+  "Erst die beiden, die wir kennen: {a} plus {b} ist {used} Grad."
+ ],
+ "step_an_is_acute": [
+  "{A} Grad ist weniger als 90, also ist es ein spitzer Winkel."
+ ],
+ "step_an_is_obtuse": [
+  "{A} Grad ist mehr als 90, aber weniger als 180, also ist es ein stumpfer Winkel."
+ ],
+ "step_an_is_reflex": [
+  "{A} Grad ist mehr als 180, also ist es ein überstumpfer Winkel."
+ ],
+ "step_an_is_right": [
+  "Genau 90 Grad ist ein rechter Winkel – wir markieren ihn mit einem kleinen Quadrat."
+ ],
+ "step_an_is_straight": [
+  "180 Grad ist ein gestreckter Winkel – die Schenkel bilden eine gerade Linie."
+ ],
+ "step_an_left_point": [
+  "Einmal ganz herum sind 360 Grad, also ist 360 minus {used} {answer} Grad."
+ ],
+ "step_an_left_right": [
+  "Ein rechter Winkel hat 90 Grad, also ist 90 minus {used} {answer} Grad."
+ ],
+ "step_an_left_straight": [
+  "Eine gerade Linie hat 180 Grad, also ist 180 minus {used} {answer} Grad."
+ ],
+ "step_an_left_triangle": [
+  "Die Winkel in einem Dreieck ergeben 180 Grad, also ist 180 minus {used} {answer} Grad."
+ ],
+ "step_ap_area": [
+  "Länge mal Breite: {w} mal {h} ist {answer} {sq_unit}."
+ ],
+ "step_ap_grid_rows": [
+  "Es sind {h} Reihen mit je {w} Kästchen: {h} mal {w} ist {answer} Kästchen."
+ ],
+ "step_ap_missing_side": [
+  "{W} mal was ist {area}? {Area} geteilt durch {w} ist {answer}, also ist die Seite {answer} {unit}."
+ ],
+ "step_ap_perimeter_double": [
+  "Es gibt von jeder zwei, also ist zweimal {half} {answer} {unit}."
+ ],
+ "step_ap_perimeter_half": [
+  "Eine lange und eine kurze Seite: {w} plus {h} ist {half}."
+ ],
+ "step_ap_tri_half": [
+  "Das Dreieck ist die Hälfte davon: die Hälfte von {rect} ist {answer} {sq_unit}."
+ ],
+ "step_ap_tri_rect": [
+  "Das Rechteck drumherum ist {w} mal {h}, also {rect} {sq_unit}."
+ ],
+ "step_arr_one_row": [
+  "Eine Reihe hat {cols} Punkte."
+ ],
+ "step_arr_same": [
+  "Also ist {cols} mal {rows} auch {answer}."
+ ],
+ "step_arr_share": [
+  "{Total} geteilt durch {cols} sind {answer} Reihen."
+ ],
+ "step_arr_times": [
+  "{Rows} Reihen mit {cols} sind {rows} mal {cols}: {answer}."
+ ],
+ "step_arr_turned": [
+  "Beim Drehen kommen keine Punkte dazu, und keine gehen weg."
+ ],
+ "step_av_ends": [
+  "Die größte ist {big}, die kleinste {small}."
+ ],
+ "step_av_middle": [
+  "Die in der Mitte ist die Nummer {place}: {answer}."
+ ],
+ "step_av_middle_two": [
+  "Bei einer geraden Anzahl stehen zwei in der Mitte, {lo} und {hi}. Der Median liegt genau dazwischen: {answer}."
+ ],
+ "step_av_most": [
+  "{Answer} kommt {times}-mal vor – öfter als jede andere."
+ ],
+ "step_av_range": [
+  "{Big} minus {small} ist {answer}."
+ ],
+ "step_av_share": [
+  "Es sind {count} Zahlen, also ist {total} geteilt durch {count} {answer}."
+ ],
+ "step_av_sort": [
+  "Der Reihe nach: {sorted}."
+ ],
+ "step_av_sum": [
+  "Alle zusammen: {total}."
+ ],
+ "step_back_to_ten": [
+  "Erst hinunter auf zehn: {a} minus {first} ist zehn."
+ ],
+ "step_bond_count_down": [
+  "Rückwärts geht es schneller: Fang bei {whole} an und zähl {part} zurück: {count}."
+ ],
+ "step_bond_count_up": [
+  "Zähl von {part} hoch bis {whole}: {count}."
+ ],
+ "step_bond_done": [
+  "{Part} plus {other} ist {whole}."
+ ],
+ "step_bond_join": [
+  "{To_ten} plus {tens} ist {other}."
+ ],
+ "step_bond_ten_to_whole": [
+  "Von {next_ten} hinauf zu {whole} sind {tens}."
+ ],
+ "step_bond_tens": [
+  "{Part} sind ganze Zehner, also ist es leicht: {part} plus {other} ist {whole}."
+ ],
+ "step_bond_to_next_ten": [
+  "Von {part} hinauf zu {next_ten} sind {to_ten}."
+ ],
+ "step_bond_whole": [
+  "{Part} und {other} ergeben zusammen {whole}."
+ ],
+ "step_cal_between": [
+  "{B} minus {a} sind {answer} Tage."
+ ],
+ "step_cal_count_days": [
+  "Zähl {n} Tage weiter ab {day}: {answer}."
+ ],
+ "step_cal_count_months": [
+  "Von {month} aus {n} Monate weiter ist {answer}."
+ ],
+ "step_cal_day_is": [
+  "Es ist {answer}."
+ ],
+ "step_cal_days_are": [
+  "Der {month} hat {answer} Tage."
+ ],
+ "step_cal_knuckles": [
+  "Zähl auf deinen Knöcheln: Ein Knöchel ist 31, eine Mulde ist 30 – der Februar hat 28."
+ ],
+ "step_cal_next_month": [
+  "Nach {month} kommt {answer}."
+ ],
+ "step_cal_rest": [
+  "Und {r} Tage übrig."
+ ],
+ "step_cal_seven": [
+  "Eine Woche hat 7 Tage: {days} geteilt durch 7 ist {w}."
+ ],
+ "step_cal_week_round": [
+  "Sieben Tage sind eine ganze Woche – zurück bei {day}. Dann noch {rest} Tage: {answer}."
+ ],
+ "step_ch_difference": [
+  "{A} minus {b} ist {answer}, also haben {answer} mehr {item} gewählt."
+ ],
+ "step_ch_least": [
+  "Der niedrigste Balken ist {item} – nur {value} Kinder."
+ ],
+ "step_ch_most": [
+  "Der höchste Balken ist {item} – {value} Kinder."
+ ],
+ "step_ch_read": [
+  "Wir gehen von oben auf dem Balken für {item} gerade hinüber: Er reicht bis {answer}."
+ ],
+ "step_ch_read_all": [
+  "Die Balken sind {nums}."
+ ],
+ "step_ch_read_scale": [
+  "Jeder Strich zählt {scale}. Der Balken für {item} reicht bis {lines} Striche, also sind es {answer}."
+ ],
+ "step_ch_read_two": [
+  "{Item} reicht bis {a}, und {item2} bis {b}."
+ ],
+ "step_ch_total": [
+  "Zusammen sind das {answer} Kinder."
+ ],
+ "step_cmp_done_biggest": [
+  "Also ist {answer} die größere."
+ ],
+ "step_cmp_done_smallest": [
+  "Also ist {answer} die kleinere."
+ ],
+ "step_cmp_more_digits": [
+  "{Big} hat mehr Ziffern als {small}, also ist sie größer."
+ ],
+ "step_cmp_place": [
+  "Gleich viele Ziffern. Bei {place} hat {big} eine {x} und {small} eine {y}, also ist {big} größer."
+ ],
+ "step_cnt_empty": [
+  "Zähl die leeren Kästchen: {answer} mehr ergeben zehn."
+ ],
+ "step_cnt_last": [
+  "Die letzte Zahl, die du gesagt hast, ist {answer} – es sind {answer}."
+ ],
+ "step_cnt_one_less": [
+  "{N} und einer weniger ist {answer}."
+ ],
+ "step_cnt_one_more": [
+  "{N} und einer mehr ist {answer}."
+ ],
+ "step_cnt_touch": [
+  "Rühr jeden Punkt einmal an, während du zählst: eins, zwei, drei …"
+ ],
+ "step_column": [
+  "Bei {place}: {x} plus {y} ist {col}."
+ ],
+ "step_column_carry_in": [
+  "Bei {place}: {x} plus {y} plus die {carry_in} vom Übertrag ist {col}."
+ ],
+ "step_column_done": [
+  "{A} plus {b} ist {sum}."
+ ],
+ "step_column_final_carry": [
+  "Zum Schluss kommt der Übertrag nach vorne."
+ ],
+ "step_column_write_carry": [
+  "Schreib {write} hin und übertrag {carry_out}."
+ ],
+ "step_count_back": [
+  "Fang bei {a} an und zähl {b} zurück: {count}."
+ ],
+ "step_count_on": [
+  "Fang bei {big} an und zähl {small} weiter: {count}."
+ ],
+ "step_cr_hour_after": [
+  "Der kleine Zeiger ist gerade an der {h} vorbei."
+ ],
+ "step_cr_hour_between": [
+  "Der kleine Zeiger steht zwischen {h} und {next_h} – er ist noch nicht bei {next_h}, also ist die Stunde noch {h}."
+ ],
+ "step_cr_hour_on": [
+  "Der kleine Zeiger steht auf der {h}."
+ ],
+ "step_cr_minutes_any": [
+  "Der große Zeiger steht {m} kleine Striche nach der Zwölf: {m} Minuten."
+ ],
+ "step_cr_minutes_fives": [
+  "Der große Zeiger steht auf der {mark}. Jede Zahl sind fünf Minuten: {mark} mal 5 sind {m} Minuten."
+ ],
+ "step_cr_say": [
+  "Es ist also {time}."
+ ],
+ "step_dc_comma_back": [
+  "Das Komma kommt wieder hin, {places} Stellen von rechts: {answer}."
+ ],
+ "step_dc_divide": [
+  "Geteilt durch {f} rückt jede Ziffer {moves} Stellen nach rechts – das Komma rückt {moves} nach links: {answer}."
+ ],
+ "step_dc_line_up": [
+  "Schreib die Kommas untereinander: Beide Zahlen bekommen {places} Stellen nach dem Komma."
+ ],
+ "step_dc_times": [
+  "Mal {f} rückt jede Ziffer {moves} Stellen nach links – das Komma rückt {moves} nach rechts: {answer}."
+ ],
+ "step_dc_whole_add": [
+  "Ohne das Komma ist es {ai} plus {bi}, also {si}."
+ ],
+ "step_dc_whole_sub": [
+  "Ohne das Komma ist es {ai} minus {bi}, also {si}."
+ ],
+ "step_div_check": [
+  "Probe: {q} mal {b} ist {a}. Also ist {a} geteilt durch {b} {q}."
+ ],
+ "step_div_think_table": [
+  "Denk an die {b}er-Reihe: Was mal {b} ergibt {a}? Es ist {q}."
+ ],
+ "step_double_join": [
+  "{Dt} plus {do} ist {answer}."
+ ],
+ "step_double_ones": [
+  "Verdopple die Einer: Das Doppelte von {ones} ist {do}."
+ ],
+ "step_double_plus_itself": [
+  "Das Doppelte von {n} ist {n} plus {n}: {answer}."
+ ],
+ "step_double_tens": [
+  "Verdopple die Zehner: Das Doppelte von {tens} ist {dt}."
+ ],
+ "step_eq_add": [
+  "Zähl auf beiden Seiten {n} dazu: {eq_after}."
+ ],
+ "step_eq_check": [
+  "Probe: Setz x gleich {x} wieder ein, dann ergibt die linke Seite {left}, genau wie es sein soll."
+ ],
+ "step_eq_divide": [
+  "Teile beide Seiten durch {n}: {eq_after}."
+ ],
+ "step_eq_move_x": [
+  "Nimm auf beiden Seiten {n} x weg. Dann steht da {eq_after}."
+ ],
+ "step_eq_subtract": [
+  "Zieh auf beiden Seiten {n} ab: {eq_after}."
+ ],
+ "step_es_calc": [
+  "Jetzt mit den runden Zahlen: {sum_r} ist {answer}."
+ ],
+ "step_es_round": [
+  "{N}, gerundet auf {to}, ist {r}."
+ ],
+ "step_fo_add_tops": [
+  "Die Nenner sind gleich, also zählen wir die Zähler zusammen: {a} plus {b} ist {top}."
+ ],
+ "step_fo_add_tops_related": [
+  "Jetzt sind die Nenner gleich: {a2} plus {b} ist {top}."
+ ],
+ "step_fo_both_into": [
+  "Also sind {frac1} gleich {frac1b}, und {frac2} sind {frac2b}."
+ ],
+ "step_fo_common": [
+  "{N} und {d} lassen sich beide durch {g} teilen."
+ ],
+ "step_fo_common_bottom": [
+  "Erst gleich große Teile: Die kleinste Zahl, in die {d1} und {d2} beide passen, ist {d}."
+ ],
+ "step_fo_compare_tops": [
+  "Jetzt sind die Teile gleich groß: {a} Teile gegen {b} Teile – also ist {big} größer."
+ ],
+ "step_fo_divide": [
+  "{N} geteilt durch {g} ist {sn}, und {d} geteilt durch {g} ist {sd}: {frac} sind {answer}."
+ ],
+ "step_fo_factor": [
+  "{B} mal {k} ist {c}, also werden die Teile {k}-mal kleiner geschnitten."
+ ],
+ "step_fo_result": [
+  "Der Nenner bleibt {d}: {result}."
+ ],
+ "step_fo_same_parts": [
+  "Erst gleich große Teile: {d1} mal {k} ist {d2}, also sind {frac1} gleich {frac1b}."
+ ],
+ "step_fo_shorten": [
+  "Und {frac} lässt sich zu {answer} kürzen."
+ ],
+ "step_fo_sub_tops": [
+  "Die Nenner sind gleich, also ziehen wir die Zähler ab: {a} minus {b} ist {top}."
+ ],
+ "step_fo_times": [
+  "Also wird auch der Zähler mit {k} malgenommen: {a} mal {k} ist {answer}."
+ ],
+ "step_fo_times_bottoms": [
+  "Nenner mal Nenner: {d1} mal {d2} ist {bottom}. Das sind {result}."
+ ],
+ "step_fo_times_shorten": [
+  "Und {frac} sind {answer}."
+ ],
+ "step_fo_times_tops": [
+  "Zähler mal Zähler: {n1} mal {n2} ist {top}."
+ ],
+ "step_fo_times_whole_top": [
+  "Nur der Zähler wird malgenommen: {n1} mal {n2} ist {top}, also sind es {result}."
+ ],
+ "step_fr_share": [
+  "Teil {amount} in {den} gleiche Teile: Jeder Teil ist {part}."
+ ],
+ "step_fr_take": [
+  "Wir wollen {num} Teile: {num} mal {part} ist {answer}."
+ ],
+ "step_fs_coloured": [
+  "{K} davon sind gefärbt. Das ist die Zahl über dem Strich."
+ ],
+ "step_fs_parts": [
+  "Die Figur ist in {n} gleiche Teile geteilt. Das ist die Zahl unter dem Strich."
+ ],
+ "step_fs_same_as": [
+  "Das ist dasselbe wie {simple} – gleich viel, nur anders geteilt."
+ ],
+ "step_fs_say": [
+  "Also sind {frac} der Figur gefärbt."
+ ],
+ "step_half_join": [
+  "{Ht} plus {ho} ist {answer}."
+ ],
+ "step_half_ones": [
+  "Die Hälfte der Einer: Die Hälfte von {ones} ist {ho}."
+ ],
+ "step_half_tens": [
+  "Die Hälfte der Zehner: Die Hälfte von {tens} ist {ht}."
+ ],
+ "step_half_what_doubled": [
+  "Die Hälfte von {n}: Welche Zahl plus sich selbst ergibt {n}? Es ist {answer}."
+ ],
+ "step_make_ten_done": [
+  "Zehn plus {rest} ist {sum}."
+ ],
+ "step_make_ten_fill": [
+  "{Big} braucht noch {fill} bis zehn."
+ ],
+ "step_make_ten_split": [
+  "Also zerlegen wir {small} in {fill} und {rest}. Übrig bleiben {rest}."
+ ],
+ "step_mn_check_add": [
+  "Probe: {a} plus {b} ist {c}."
+ ],
+ "step_mn_check_mult": [
+  "Probe: {a} mal {b} ist {c}."
+ ],
+ "step_mn_check_sub": [
+  "Probe: {a} minus {b} ist {c}."
+ ],
+ "step_mn_turn_add_first": [
+  "Dreh es um: {c} minus {b} ist {answer}."
+ ],
+ "step_mn_turn_add_second": [
+  "Dreh es um: {c} minus {a} ist {answer}."
+ ],
+ "step_mn_turn_mult_first": [
+  "{C} geteilt durch {b} ist {answer}."
+ ],
+ "step_mn_turn_mult_second": [
+  "{C} geteilt durch {a} ist {answer}."
+ ],
+ "step_mn_turn_sub_first": [
+  "Wir haben {b} weggenommen und {c} bekommen, also haben wir mit {c} plus {b} angefangen, also {answer}."
+ ],
+ "step_mn_turn_sub_second": [
+  "Von {a} hinunter zu {c} ist {a} minus {c}, also {answer}."
+ ],
+ "step_mo_join": [
+  "Zähl die Sprünge zusammen: {sum}."
+ ],
+ "step_mo_jump": [
+  "Von {up_from} hinauf zu {up_to} sind {jump}."
+ ],
+ "step_mul2_add": [
+  "Zuletzt zählen wir die beiden Zeilen zusammen: {p1} plus {p2} ist {answer}."
+ ],
+ "step_mul2_ones": [
+  "Erst mal die Einer: {a} mal {ones} ist {p1}. Das ist die erste Zeile."
+ ],
+ "step_mul2_tens": [
+  "Dann die Zehner: Die {tens} ist eigentlich {tens_value}, also schreiben wir erst eine 0 und dann {a} mal {tens}, also {q}: {p2}."
+ ],
+ "step_mul_column": [
+  "Bei {place}: {x} mal {b} ist {col}."
+ ],
+ "step_mul_column_carry_in": [
+  "Bei {place}: {x} mal {b} ist {product}, plus die {carry_in} vom Übertrag ist {col}."
+ ],
+ "step_mul_done": [
+  "{A} mal {b} ist {product_all}."
+ ],
+ "step_mul_last": [
+  "Das war die letzte Ziffer, also schreiben wir die ganze {col} hin."
+ ],
+ "step_mul_write_carry": [
+  "Wir schreiben {write} hin und übertragen {carry_out} – klein über {next_place} geschrieben."
+ ],
+ "step_neg_rest_down": [
+  "Es bleiben {rest}, hinunter unter null: {answer}."
+ ],
+ "step_neg_rest_up": [
+  "Es bleiben {rest}, hinauf über null: {answer}."
+ ],
+ "step_neg_to_zero_down": [
+  "Von {a} hinunter bis null sind {first}."
+ ],
+ "step_neg_to_zero_up": [
+  "Von {a} hinauf bis null sind {first}."
+ ],
+ "step_nl_add": [
+  "{A} plus {half} ist {answer} – genau in der Mitte."
+ ],
+ "step_nl_count": [
+  "{K} Sprünge von {step} ab {start}: Der Pfeil steht bei {answer}."
+ ],
+ "step_nl_gap": [
+  "Von {a} bis {b} sind {gap}."
+ ],
+ "step_nl_half": [
+  "Die Hälfte von {gap} ist {half}."
+ ],
+ "step_nl_step": [
+  "Von {start} bis {end} in {jumps} Sprüngen: Jeder Sprung ist {step}."
+ ],
+ "step_np_fill_down": [
+  "{Prev} minus {step} ist {answer}."
+ ],
+ "step_np_fill_up": [
+  "{Prev} plus {step} ist {answer}."
+ ],
+ "step_np_step_down": [
+  "Von {a} bis {b} sind es {step} weniger. Jede Zahl wird um {step} kleiner."
+ ],
+ "step_np_step_up": [
+  "Von {a} bis {b} sind es {step} mehr. Jede Zahl wird um {step} größer."
+ ],
+ "step_oe_done": [
+  "{Last} ist {kind}, also ist {n} {kind}."
+ ],
+ "step_oe_look": [
+  "Nur die letzte Ziffer zählt: Es ist eine {last}."
+ ],
+ "step_ones_add": [
+  "Dann die Einer: {ones_a} plus {ones_b} ist {ones}."
+ ],
+ "step_oo_brackets": [
+  "Klammern zuerst: {part} ist {value}. Dann bleibt {now}."
+ ],
+ "step_oo_last": [
+  "Ganz zum Schluss: {part} ist {value}."
+ ],
+ "step_oo_left_to_right": [
+  "Plus und minus von links: {part} ist {value}. Dann bleibt {now}."
+ ],
+ "step_oo_times_first": [
+  "Mal und geteilt kommen vor plus und minus: {part} ist {value}. Dann bleibt {now}."
+ ],
+ "step_ord_done_biggest_first": [
+  "Die größte zuerst: {sorted}."
+ ],
+ "step_ord_done_smallest_first": [
+  "Die kleinste zuerst: {sorted}."
+ ],
+ "step_pb_all": [
+  "Insgesamt sind es {n} plus {m}, also {total} Kugeln."
+ ],
+ "step_pb_chance": [
+  "Die Wahrscheinlichkeit ist also {frac}: die günstigen über allen."
+ ],
+ "step_pb_dice_all": [
+  "Ein Würfel hat 6 Seiten."
+ ],
+ "step_pb_dice_good": [
+  "Die günstigen sind {good} – das sind {n}."
+ ],
+ "step_pb_good": [
+  "Die günstigen: Es gibt {n} {colour} Kugeln."
+ ],
+ "step_pb_shorten": [
+  "{Frac} ist dasselbe wie {answer}."
+ ],
+ "step_pc_as_fraction": [
+  "{Part} von {whole} ist der Bruch {frac}."
+ ],
+ "step_pc_divide_hundred": [
+  "Prozent sind Hundertstel: {pct} geteilt durch 100 ist {dec}."
+ ],
+ "step_pc_divide_times_hundred": [
+  "{Part} geteilt durch {whole}, mal 100, sind {answer} Prozent."
+ ],
+ "step_pc_five": [
+  "5 Prozent sind die Hälfte von 10 Prozent: Die Hälfte von {ten} ist {five}."
+ ],
+ "step_pc_half": [
+  "50 Prozent ist die Hälfte: Die Hälfte von {amount} ist {half}."
+ ],
+ "step_pc_hundredths": [
+  "{Pct} Hundertstel sind {dec}."
+ ],
+ "step_pc_join": [
+  "Zusammen: {tens} plus {five} ist {answer}."
+ ],
+ "step_pc_one": [
+  "1 Prozent ist ein Hundertstel: {amount} geteilt durch 100 ist {one}."
+ ],
+ "step_pc_part_to_hundred": [
+  "Mach den Nenner zu 100: {sd} mal {k} ist 100, und {sn} mal {k} ist {answer}. Also {answer} Prozent."
+ ],
+ "step_pc_per_hundred": [
+  "{Pct} Prozent sind {pct} von 100."
+ ],
+ "step_pc_quarter": [
+  "25 Prozent ist die Hälfte der Hälfte: Die Hälfte von {half} ist {quarter}."
+ ],
+ "step_pc_shorten": [
+  "Beide lassen sich durch {g} teilen: Das ist {simple}."
+ ],
+ "step_pc_simplest": [
+  "Gekürzt ist das {simple}."
+ ],
+ "step_pc_ten": [
+  "10 Prozent ist ein Zehntel: {amount} geteilt durch 10 ist {ten}."
+ ],
+ "step_pc_three_quarters": [
+  "75 Prozent sind drei Viertel: 3 mal {quarter} ist {answer}."
+ ],
+ "step_pc_times_hundred": [
+  "Mal 100 – das Komma rückt zwei Stellen: {dec} sind {pct} Prozent."
+ ],
+ "step_pc_times_one": [
+  "{P} Prozent sind {p} mal 1 Prozent: {p} mal {one} ist {answer}."
+ ],
+ "step_pc_times_ten": [
+  "{P} Prozent sind {k} mal 10 Prozent: {k} mal {ten} ist {tens}."
+ ],
+ "step_pc_to_hundred": [
+  "Prozent heißt pro Hundert: {d} mal {k} ist 100."
+ ],
+ "step_pc_top_too": [
+  "Auch der Zähler: {n} mal {k} ist {pct} – also {pct} von 100, {pct} Prozent."
+ ],
+ "step_pie_add_others": [
+  "Zähl die anderen Stücke zusammen: {nums} ergibt {sum} Prozent."
+ ],
+ "step_pie_biggest": [
+  "Das größte Stück ist {item}."
+ ],
+ "step_pie_hundred": [
+  "Der ganze Kreis ist hundert Prozent – alle {total} Kinder."
+ ],
+ "step_pie_look": [
+  "Das größte Stück sind die meisten Kinder."
+ ],
+ "step_pie_percent_of": [
+  "{Pc} Prozent von {total} sind {answer}."
+ ],
+ "step_pie_rest": [
+  "Das Ganze sind 100 Prozent: 100 minus {sum} sind {answer} Prozent."
+ ],
+ "step_pie_share": [
+  "Teil {total} in die Teile auf: {part} in jedem."
+ ],
+ "step_pie_take": [
+  "{Frac} sind so viele Teile, wie der Zähler sagt: {answer} Kinder."
+ ],
+ "step_pie_whole": [
+  "Der ganze Kreis sind alle {total} Kinder."
+ ],
+ "step_pr_found": [
+  "{D} passt in {n}: {d} mal {q} ist {n}. Also ist {n} keine Primzahl."
+ ],
+ "step_pr_none_go": [
+  "Wir probieren {tried}. Keine davon passt in {n} – und wir können bei {limit} aufhören, weil {limit} mal {limit} mehr als {n} ist."
+ ],
+ "step_pr_small_prime": [
+  "{N} lässt sich nur durch 1 und sich selbst teilen."
+ ],
+ "step_pv_build_done": [
+  "Die Zahl ist also {number}."
+ ],
+ "step_pv_name_places": [
+  "Lies die Stellen von rechts: erst die Einer, dann die Zehner, dann die Hunderter, und so weiter."
+ ],
+ "step_pv_part": [
+  "{Part} ist eine {digit} bei {place}."
+ ],
+ "step_pv_place": [
+  "Die {digit} steht bei {place}."
+ ],
+ "step_pv_value": [
+  "Sie ist also {value} wert."
+ ],
+ "step_pv_zero": [
+  "Wo nichts ist, schreiben wir eine Null, damit die anderen Ziffern an ihrer Stelle bleiben."
+ ],
+ "step_pw_chain": [
+  "Wir nehmen immer wieder mal {a}: {chain} …"
+ ],
+ "step_pw_last": [
+  "… und noch einmal: {last} mal {a} ist {answer}."
+ ],
+ "step_pw_square": [
+  "{A} hoch zwei ist {a} mal {a}, und das ist {answer}."
+ ],
+ "step_ra_common": [
+  "{A} und {b} lassen sich beide durch {g} teilen."
+ ],
+ "step_ra_divide": [
+  "{A} geteilt durch {g} ist {sa}, und {b} geteilt durch {g} ist {sb}: Das Verhältnis ist {sa} zu {sb}."
+ ],
+ "step_ra_first_gets": [
+  "Emma bekommt {a} Teile: {a} mal {one} ist {answer}. Noah bekommt die anderen {other}."
+ ],
+ "step_ra_for_m": [
+  "Für {m} Personen: {m} mal {per} sind {answer} {thing}."
+ ],
+ "step_ra_one_part": [
+  "Ein Teil ist {total} geteilt durch {parts}, also {one}."
+ ],
+ "step_ra_parts": [
+  "{A} Teile und {b} Teile sind zusammen {parts} Teile."
+ ],
+ "step_ra_per_one": [
+  "Für eine Person: {amount} geteilt durch {n} ist {per}."
+ ],
+ "step_rd_between": [
+  "{N} liegt zwischen {low} und {high}."
+ ],
+ "step_rd_down": [
+  "{Digit} ist kleiner als fünf, also runden wir ab auf {answer}."
+ ],
+ "step_rd_keep_hundredth": [
+  "Wir behalten zwei Nachkommastellen und schauen auf die dritte: {next}."
+ ],
+ "step_rd_keep_tenth": [
+  "Wir behalten eine Nachkommastelle und schauen auf die zweite: {next}."
+ ],
+ "step_rd_keep_whole": [
+  "Wir behalten die ganze Zahl und schauen auf die erste Ziffer nach dem Komma: {next}."
+ ],
+ "step_rd_look": [
+  "Schau auf {next_place}: Die Ziffer ist {digit}."
+ ],
+ "step_rd_up": [
+  "{Digit} ist fünf oder mehr, also runden wir auf auf {answer}."
+ ],
+ "step_rdd_down": [
+  "{Next} ist kleiner als 5, also bleibt es: {answer}."
+ ],
+ "step_rdd_up": [
+  "{Next} ist 5 oder mehr, also runden wir auf: {answer}."
+ ],
+ "step_rt_cbrt": [
+  "{Answer} mal {answer} mal {answer} ist {value}, also ist die Kubikwurzel aus {value} {answer}."
+ ],
+ "step_rt_distance": [
+  "{Hours} Stunden mit {speed} sind {hours} mal {speed}: {answer} Kilometer."
+ ],
+ "step_rt_each_hour": [
+  "Jede Stunde fährt es {speed} Kilometer."
+ ],
+ "step_rt_many": [
+  "{N} mal {one} ist {answer}."
+ ],
+ "step_rt_share": [
+  "Teil {total} durch {n}: {answer} für jedes."
+ ],
+ "step_rt_sqrt": [
+  "{Answer} mal {answer} ist {value}, also ist die Quadratwurzel aus {value} {answer}."
+ ],
+ "step_rt_time": [
+  "Wie oft passt {speed} in {km}? {Answer}-mal – also {answer} Stunden."
+ ],
+ "step_sc_divide": [
+  "{Real} geteilt durch {per} sind {answer} Zentimeter auf der Karte."
+ ],
+ "step_sc_enlarge": [
+  "Die Zeichnung ist {s}-mal größer: {mm} mal {s} sind {answer} Millimeter."
+ ],
+ "step_sc_model": [
+  "Die Wirklichkeit ist {s}-mal größer: {cm} mal {s} sind {answer} Zentimeter."
+ ],
+ "step_sc_one_cm": [
+  "1 Zentimeter auf der Karte sind {s} Zentimeter in Wirklichkeit – das sind {per} {unit}."
+ ],
+ "step_sc_times": [
+  "{Cm} mal {per} sind {answer} {unit}."
+ ],
+ "step_sd_carry": [
+  "Was übrig bleibt, wird klein vor die nächste Ziffer geschrieben, also ist es jetzt {next_cur}."
+ ],
+ "step_sd_digit": [
+  "{B} passt {q}-mal in {cur} – {q} mal {b} ist {used}, und {rest} bleibt übrig."
+ ],
+ "step_sd_digit_even": [
+  "{B} passt {q}-mal in {cur} – {q} mal {b} ist {used}, nichts bleibt übrig."
+ ],
+ "step_sd_done": [
+  "{A} geteilt durch {b} ist {answer}."
+ ],
+ "step_sd_too_small": [
+  "{B} passt nicht in {digit}, also nehmen wir {digit} mit der nächsten Ziffer zusammen: {cur_next}."
+ ],
+ "step_sg_even": [
+  "Mit der Klammer wird das Minus mitgenommen: Minus mal minus ist plus, also ist es {answer}."
+ ],
+ "step_sg_no_bracket": [
+  "Ohne Klammer wird nur {a} hoch {nth} genommen, und das Minus kommt danach: {answer}."
+ ],
+ "step_sg_odd": [
+  "Mit der Klammer wird das Minus {n}-mal malgenommen: Eine ungerade Zahl von Minussen gibt minus, also ist es {answer}."
+ ],
+ "step_sg_value": [
+  "{A} hoch {nth} ist {value}."
+ ],
+ "step_sh_count_corners": [
+  "{A_shape} hat {n} Ecken – so viele, wie es Seiten hat."
+ ],
+ "step_sh_count_sides": [
+  "Es hat {n} Seiten."
+ ],
+ "step_sh_count_sides_ask": [
+  "{A_shape} hat {n} Seiten."
+ ],
+ "step_sh_faces": [
+  "{A_shape} hat {faces} Flächen."
+ ],
+ "step_sh_is": [
+  "Das ist {a_shape}."
+ ],
+ "step_sh_round": [
+  "Es ist ganz rund – keine Seiten und keine Ecken."
+ ],
+ "step_sh_solid_is": [
+  "Das ist {a_shape}."
+ ],
+ "step_split_rest": [
+  "{B} ist {first} und {rest}, also müssen wir noch {rest} wegnehmen."
+ ],
+ "step_sub_borrow": [
+  "Bei {place}: {x} minus {y} geht nicht. Wir borgen einen Zehner von {next_place}: {next_top} wird zu {next_new}, und {x} wird zu {x10}."
+ ],
+ "step_sub_column": [
+  "Bei {place}: {x} minus {y} ist {col}."
+ ],
+ "step_sub_column_after_borrow": [
+  "Bei {place}: Wir haben eins verliehen, also ist {was} jetzt {x}. {x} minus {y} ist {col}."
+ ],
+ "step_sub_column_borrowed": [
+  "{X10} minus {y} ist {col}."
+ ],
+ "step_sub_done": [
+  "{A} minus {b} ist {diff}."
+ ],
+ "step_sub_down_to_ten": [
+  "Dann hinunter auf den ganzen Zehner: {mid} minus {part} ist {down}."
+ ],
+ "step_sub_ones": [
+  "Dann die Einer: {mid} minus {ones_b} ist {diff}."
+ ],
+ "step_sub_rest": [
+  "Und noch {rest}: {down} minus {rest} ist {diff}."
+ ],
+ "step_sub_tens": [
+  "Erst die Zehner: {a} minus {tens_b} ist {mid}."
+ ],
+ "step_sym_count_left": [
+  "Links sind {left} Kästchen, rechts {right}."
+ ],
+ "step_sym_far": [
+  "Der Punkt ist {far} Kästchen von der Linie entfernt."
+ ],
+ "step_sym_fold": [
+  "Falte es im Kopf: Wo liegen die beiden Hälften genau aufeinander?"
+ ],
+ "step_sym_lines_hexagon": [
+  "Ein regelmäßiges Sechseck hat 6: drei durch gegenüberliegende Ecken und drei durch die Mitten gegenüberliegender Seiten."
+ ],
+ "step_sym_lines_octagon": [
+  "Ein regelmäßiges Achteck hat 8: vier durch gegenüberliegende Ecken und vier durch die Mitten gegenüberliegender Seiten."
+ ],
+ "step_sym_lines_pentagon": [
+  "Ein regelmäßiges Fünfeck hat 5 – eine durch jede Ecke."
+ ],
+ "step_sym_lines_rectangle": [
+  "Ein Rechteck hat 2: eine senkrechte und eine waagerechte. Die Diagonalen gehen nicht – die Hälften liegen nicht aufeinander."
+ ],
+ "step_sym_lines_square": [
+  "Ein Quadrat hat 4: eine senkrechte, eine waagerechte und die beiden Diagonalen."
+ ],
+ "step_sym_lines_triangle": [
+  "Ein Dreieck mit gleich langen Seiten hat 3: eine von jeder Ecke zur Mitte der gegenüberliegenden Seite."
+ ],
+ "step_sym_missing": [
+  "{Left} minus {right} sind {answer} Kästchen mehr."
+ ],
+ "step_sym_other_side": [
+  "Das Spiegelbild ist genauso weit auf der anderen Seite: {line} plus {far} ist {answer}."
+ ],
+ "step_teen_back_done": [
+  "Der Zehner bleibt, also ist die Antwort {diff}."
+ ],
+ "step_teen_back_ones": [
+  "Nimm von den Einern weg: {a_ones} minus {b} ist {ones}."
+ ],
+ "step_teen_done": [
+  "Der Zehner bleibt, also ist die Antwort {sum}."
+ ],
+ "step_teen_ones": [
+  "Zähl die Einer zusammen: {big_ones} plus {small} ist {ones}."
+ ],
+ "step_ten_minus": [
+  "Zehn minus {rest} ist {diff}."
+ ],
+ "step_tens_add": [
+  "Erst die Zehner: {tens_a} plus {tens_b} ist {tens}."
+ ],
+ "step_tens_ones_done": [
+  "{Tens} plus {ones} ist {sum}."
+ ],
+ "step_tm_hours": [
+  "Von {hour} bis {last_hour} sind {hour_minutes} Minuten."
+ ],
+ "step_tm_join": [
+  "Zusammengezählt: {sum} Minuten."
+ ],
+ "step_tm_rest": [
+  "Von {last_hour} bis {end} sind {last} Minuten."
+ ],
+ "step_tm_to_hour": [
+  "Von {start} bis {hour} sind {first} Minuten."
+ ],
+ "step_tm_within": [
+  "Von {start} bis {end} sind {answer} Minuten."
+ ],
+ "step_tt_done": [
+  "{A} mal {b} ist {product}."
+ ],
+ "step_tt_double": [
+  "Zwei mal {n} ist das Doppelte von {n}: {product}."
+ ],
+ "step_tt_double_double": [
+  "Viermal ist verdoppeln und noch einmal verdoppeln: Das Doppelte von {n} ist {double}, und das Doppelte davon ist {product}."
+ ],
+ "step_tt_double_four": [
+  "Achtmal ist das Doppelte von viermal: vier mal {n} ist {four}, und das Doppelte davon ist {product}."
+ ],
+ "step_tt_factor_count": [
+  "Zähl in {table}er-Schritten bis {product}: {count}."
+ ],
+ "step_tt_factor_done": [
+  "Das ist {n}-mal. {table} mal {n} ist {product}."
+ ],
+ "step_tt_five_plus_one": [
+  "Sechsmal ist fünfmal und noch einmal: {five} plus {n} ist {product}."
+ ],
+ "step_tt_five_plus_two": [
+  "Siebenmal ist fünfmal plus zweimal: {five} plus {two} ist {product}."
+ ],
+ "step_tt_half_ten": [
+  "Fünfmal ist die Hälfte von zehnmal: zehn mal {n} ist {ten}, und die Hälfte davon ist {product}."
+ ],
+ "step_tt_one": [
+  "Einmal eine Zahl ist die Zahl selbst: {product}."
+ ],
+ "step_tt_ten": [
+  "Zehn mal {n}: Häng eine Null an. Das ist {product}."
+ ],
+ "step_tt_ten_minus": [
+  "Neunmal ist zehnmal minus einmal: zehn mal {n} ist {ten}, zieh {n} ab, und du bekommst {product}."
+ ],
+ "step_tt_ten_plus": [
+  "{Table}-mal ist zehnmal plus {rest}-mal: {ten} plus {rest_product} ist {product}."
+ ],
+ "step_tt_two_plus_one": [
+  "Dreimal ist zweimal und noch einmal: {two} plus {n} ist {product}."
+ ],
+ "step_un_add": [
+  "Plus die {rest} {small}: {m} plus {rest} ist {answer}."
+ ],
+ "step_un_divide": [
+  "{M} geteilt durch {factor} ist {answer}."
+ ],
+ "step_un_how_many": [
+  "In {big1} sind {factor} {small}."
+ ],
+ "step_un_times": [
+  "{N} mal {factor} ist {answer}."
+ ],
+ "step_venn_add_rings": [
+  "{In_a} plus {in_b} ist {sum}. Aber in den Ringen sind nur {in_rings} Kinder – {total} minus {neither}."
+ ],
+ "step_venn_in_rings": [
+  "In den Ringen: {a_only} plus {both} plus {b_only} ist {in_rings}."
+ ],
+ "step_venn_only": [
+  "{In_a} minus die {both} in der Mitte ist {answer}."
+ ],
+ "step_venn_outside": [
+  "{Total} minus {in_rings} sind {answer} außerhalb der Ringe."
+ ],
+ "step_venn_ring": [
+  "Der ganze Ring für {item}: {a_only} plus die {both} in der Mitte ist {answer}."
+ ],
+ "step_venn_twice": [
+  "{Sum} minus {in_rings} ist {answer}: Die wurden doppelt gezählt, also mögen sie beides."
+ ],
+ "step_vo_faces": [
+  "Eine Kiste hat sechs Flächen, von jeder zwei: oben und unten sind {l} mal {w}, {lw}; vorne und hinten {l} mal {h}, {lh}; die Seiten {w} mal {h}, {wh}."
+ ],
+ "step_vo_layer": [
+  "Eine Schicht auf dem Boden: {l} mal {w} sind {layer} Würfel."
+ ],
+ "step_vo_layers": [
+  "{H} Schichten mit {layer}: {h} mal {layer} ist {vol}."
+ ],
+ "step_vo_layers_needed": [
+  "Wie viele Schichten mit {layer} ergeben {vol}? {Vol} geteilt durch {layer} ist {answer}, also ist sie {answer} cm hoch."
+ ],
+ "step_vo_litres": [
+  "Ein Liter sind 1000 Kubikzentimeter: {vol} geteilt durch 1000 sind {answer} Liter."
+ ],
+ "step_vo_surface": [
+  "{Lw} plus {lh} plus {wh} ist {sum}, und von jedem zwei sind {answer} Quadratzentimeter."
+ ],
+ "step_wp_calc": [
+  "{Sum} ist {answer}."
+ ],
+ "step_wp_which_add": [
+  "Es kommt etwas dazu, also ist es plus: {sum}."
+ ],
+ "step_wp_which_div": [
+  "Es wird in gleiche Teile verteilt, also ist es geteilt: {sum}."
+ ],
+ "step_wp_which_mult": [
+  "Gleich große Gruppen, also ist es mal: {sum}."
+ ],
+ "step_wp_which_sub": [
+  "Es geht etwas weg – oder wir wollen den Unterschied –, also ist es minus: {sum}."
+ ],
+ "step_wph_cue_add": [
+  "„{cue}“ sagt uns, dass mehr dazukommen – das ist plus."
+ ],
+ "step_wph_cue_div": [
+  "„{cue}“ sagt uns, dass gerecht verteilt wird – das ist geteilt."
+ ],
+ "step_wph_cue_mult": [
+  "„{cue}“ sagt uns, dass es gleich große Gruppen gibt – das ist mal."
+ ],
+ "step_wph_cue_sub": [
+  "„{cue}“ sagt uns, dass welche weggehen – das ist minus."
+ ],
+ "step_wph_numbers": [
+  "Die Zahlen darin sind {a} und {b}."
+ ],
+ "step_wph_sum_add": [
+  "Die Rechnung ist also {a} plus {b}, und das ist {answer}."
+ ],
+ "step_wph_sum_div": [
+  "Die Rechnung ist also {a} geteilt durch {b}, und das ist {answer}."
+ ],
+ "step_wph_sum_mult": [
+  "Die Rechnung ist also {a} mal {b}, und das ist {answer}."
+ ],
+ "step_wph_sum_sub": [
+  "Die Rechnung ist also {a} minus {b}, und das ist {answer}."
+ ],
+ "subject": [
+  "Mathe"
+ ],
+ "symbol_cm": [
+  "cm"
+ ],
+ "symbol_dl": [
+  "dl"
+ ],
+ "symbol_g": [
+  "g"
+ ],
+ "symbol_h": [
+  "h"
+ ],
+ "symbol_kg": [
+  "kg"
+ ],
+ "symbol_km": [
+  "km"
+ ],
+ "symbol_l": [
+  "l"
+ ],
+ "symbol_m": [
+  "m"
+ ],
+ "symbol_min": [
+  "min"
+ ],
+ "symbol_ml": [
+  "ml"
+ ],
+ "symbol_mm": [
+  "mm"
+ ],
+ "theme_fruit": [
+  "Früchte"
+ ],
+ "theme_pets": [
+  "Haustiere"
+ ],
+ "theme_sports": [
+  "Sportarten"
+ ],
+ "thing_t1": [
+  "Eier"
+ ],
+ "thing_t2": [
+  "Deziliter Milch"
+ ],
+ "thing_t3": [
+  "Kartoffeln"
+ ],
+ "topic_addition_facts": [
+  "Plus im Kopf"
+ ],
+ "topic_angles": [
+  "Winkel"
+ ],
+ "topic_area_perimeter": [
+  "Umfang und Flächeninhalt"
+ ],
+ "topic_arrays": [
+  "Punkte in Reihen"
+ ],
+ "topic_averages": [
+  "Mittelwerte"
+ ],
+ "topic_calendar": [
+  "der Kalender"
+ ],
+ "topic_charts": [
+  "Säulendiagramme"
+ ],
+ "topic_clock_reading": [
+  "die Uhr lesen"
+ ],
+ "topic_clock_time": [
+  "wie lange etwas dauert"
+ ],
+ "topic_column_addition": [
+  "schriftliches Addieren"
+ ],
+ "topic_column_subtraction": [
+  "schriftliches Subtrahieren"
+ ],
+ "topic_comparing": [
+  "Zahlen vergleichen"
+ ],
+ "topic_counting": [
+  "Zählen"
+ ],
+ "topic_decimals": [
+  "Dezimalzahlen"
+ ],
+ "topic_division_facts": [
+  "Teilen"
+ ],
+ "topic_doubles_halves": [
+  "Verdoppeln und Halbieren"
+ ],
+ "topic_estimating": [
+  "Überschlagen"
+ ],
+ "topic_fraction_ops": [
+  "Rechnen mit Brüchen"
+ ],
+ "topic_fraction_shapes": [
+  "Brüche an Figuren"
+ ],
+ "topic_fractions_of_amounts": [
+  "Bruchteile von Zahlen"
+ ],
+ "topic_linear_equations": [
+  "Gleichungen"
+ ],
+ "topic_long_multiplication": [
+  "schriftliches Multiplizieren"
+ ],
+ "topic_missing_numbers": [
+  "fehlende Zahlen"
+ ],
+ "topic_money": [
+  "Geld und Wechselgeld"
+ ],
+ "topic_negatives": [
+  "Zahlen unter null"
+ ],
+ "topic_number_bonds": [
+  "Zahlenpaare"
+ ],
+ "topic_number_line": [
+  "der Zahlenstrahl"
+ ],
+ "topic_number_patterns": [
+  "Zahlenfolgen"
+ ],
+ "topic_odd_even": [
+  "gerade und ungerade"
+ ],
+ "topic_order_of_operations": [
+  "die Rechenreihenfolge"
+ ],
+ "topic_ordering": [
+  "Zahlen ordnen"
+ ],
+ "topic_percent_conversions": [
+  "Brüche, Dezimalzahlen und Prozent"
+ ],
+ "topic_percentages": [
+  "Prozentrechnung"
+ ],
+ "topic_pie_charts": [
+  "Kreisdiagramme"
+ ],
+ "topic_place_value": [
+  "Einer, Zehner und Hunderter"
+ ],
+ "topic_powers_roots": [
+  "Potenzen und Wurzeln"
+ ],
+ "topic_primes": [
+  "Primzahlen"
+ ],
+ "topic_probability": [
+  "Wahrscheinlichkeit"
+ ],
+ "topic_rates": [
+  "Geschwindigkeit und Stückpreis"
+ ],
+ "topic_ratios": [
+  "Verhältnisse"
+ ],
+ "topic_rounding": [
+  "Runden"
+ ],
+ "topic_rounding_decimals": [
+  "Dezimalzahlen runden"
+ ],
+ "topic_scale": [
+  "Maßstab"
+ ],
+ "topic_shapes": [
+  "Figuren und Körper"
+ ],
+ "topic_short_division": [
+  "schriftliches Dividieren"
+ ],
+ "topic_subtraction_facts": [
+  "Minus im Kopf"
+ ],
+ "topic_symmetry": [
+  "Symmetrie"
+ ],
+ "topic_times_tables": [
+  "das Einmaleins"
+ ],
+ "topic_units": [
+  "Maßeinheiten"
+ ],
+ "topic_venn": [
+  "Venn-Diagramme"
+ ],
+ "topic_volume": [
+  "Volumen"
+ ],
+ "topic_word_problems": [
+  "Textaufgaben"
+ ],
+ "unit_10": [
+  "zehn"
+ ],
+ "unit_100": [
+  "hundert"
+ ],
+ "unit_1000": [
+  "tausend"
+ ],
+ "which_fractions": [
+  "Wollen wir Brüche an Figuren anschauen, einen Bruchteil einer Zahl finden oder mit Brüchen rechnen – addieren und kürzen?"
+ ],
+ "which_minus": [
+  "Willst du im Kopf abziehen, oder es schriftlich untereinander rechnen?"
+ ],
+ "which_plus": [
+  "Willst du im Kopf addieren, oder es schriftlich untereinander rechnen?"
+ ],
+ "word_blank": [
+  "was"
+ ],
+ "word_close_bracket": [
+  "Klammer zu"
+ ],
+ "word_comma": [
+  "Komma"
+ ],
+ "word_divided_by": [
+  "geteilt durch"
+ ],
+ "word_equals": [
+  "gleich"
+ ],
+ "word_minus": [
+  "minus"
+ ],
+ "word_open_bracket": [
+  "Klammer auf"
+ ],
+ "word_plus": [
+  "plus"
+ ],
+ "word_times": [
+  "mal"
+ ],
+ "word_x": [
+  "x"
+ ],
+ "write_answer_angle_name": [
+  "{a}°: {kind}"
+ ],
+ "write_answer_arr_count": [
+  "{answer}"
+ ],
+ "write_answer_arr_rows": [
+  "{answer}"
+ ],
+ "write_answer_arr_turn": [
+  "{answer}"
+ ],
+ "write_answer_cal_days_in_month": [
+  "{month}: {answer}"
+ ],
+ "write_answer_cal_month_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_months_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_weekday_after": [
+  "{answer}"
+ ],
+ "write_answer_chart_least": [
+  "{item}"
+ ],
+ "write_answer_chart_most": [
+  "{item}"
+ ],
+ "write_answer_clock_reading": [
+  "{time}"
+ ],
+ "write_answer_cnt_count": [
+  "{answer}"
+ ],
+ "write_answer_cnt_make_ten": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_less": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_more": [
+  "{answer}"
+ ],
+ "write_answer_dec_to_pct": [
+  "{dec} = {answer} %"
+ ],
+ "write_answer_division": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_answer_equation": [
+  "x = {answer}"
+ ],
+ "write_answer_frac_to_pct": [
+  "{frac} = {answer} %"
+ ],
+ "write_answer_fraction_compare": [
+  "{big}"
+ ],
+ "write_answer_fraction_shape": [
+  "{frac}"
+ ],
+ "write_answer_pct_to_frac": [
+  "{pct} % = {answer}"
+ ],
+ "write_answer_pie_biggest": [
+  "{answer}"
+ ],
+ "write_answer_pie_fraction": [
+  "{item}: {answer}"
+ ],
+ "write_answer_pie_missing": [
+  "{item}: {answer} %"
+ ],
+ "write_answer_pie_percent": [
+  "{item}: {answer}"
+ ],
+ "write_answer_power_signed": [
+  "−{a}{up} = {answer}"
+ ],
+ "write_answer_power_signed_bracket": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_answer_prime_no": [
+  "{n}: keine Primzahl"
+ ],
+ "write_answer_prime_yes": [
+  "{n}: Primzahl"
+ ],
+ "write_answer_probability_bag": [
+  "P = {answer}"
+ ],
+ "write_answer_probability_dice": [
+  "P = {answer}"
+ ],
+ "write_answer_rate_distance": [
+  "{answer} km"
+ ],
+ "write_answer_rate_for_many": [
+  "{answer}"
+ ],
+ "write_answer_rate_per_one": [
+  "{answer}"
+ ],
+ "write_answer_rate_time": [
+  "{answer} h"
+ ],
+ "write_answer_ratio_scale": [
+  "{m} → {answer}"
+ ],
+ "write_answer_ratio_share": [
+  "{answer} – {other}"
+ ],
+ "write_answer_ratio_simplify": [
+  "{sa} : {sb}"
+ ],
+ "write_answer_root_cbrt": [
+  "∛{value} = {answer}"
+ ],
+ "write_answer_root_sqrt": [
+  "√{value} = {answer}"
+ ],
+ "write_answer_round_decimal_hundredth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_tenth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_whole": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_sc_back": [
+  "{answer} cm"
+ ],
+ "write_answer_sc_enlarge": [
+  "{answer} mm"
+ ],
+ "write_answer_sc_map": [
+  "{answer} {unit}"
+ ],
+ "write_answer_sc_model": [
+  "{answer} cm"
+ ],
+ "write_answer_shape_name": [
+  "{shape}"
+ ],
+ "write_answer_solid_name": [
+  "{shape}"
+ ],
+ "write_answer_sym_complete": [
+  "{answer}"
+ ],
+ "write_answer_sym_lines": [
+  "{shape}: {answer}"
+ ],
+ "write_answer_sym_mirror": [
+  "{answer}"
+ ],
+ "write_answer_venn_both": [
+  "{answer}"
+ ],
+ "write_answer_venn_neither": [
+  "{answer}"
+ ],
+ "write_answer_venn_only": [
+  "{answer}"
+ ],
+ "write_answer_venn_ring": [
+  "{item}: {answer}"
+ ],
+ "write_answer_volume_box": [
+  "{answer} cm³"
+ ],
+ "write_answer_volume_count": [
+  "{answer}"
+ ],
+ "write_answer_volume_litres": [
+  "{answer} l"
+ ],
+ "write_answer_volume_missing": [
+  "{answer} cm"
+ ],
+ "write_answer_volume_surface": [
+  "{answer} cm²"
+ ],
+ "write_answer_what_percent": [
+  "{answer} %"
+ ],
+ "write_ask_add_ones": [
+  "{big_ones} + {small} = ?"
+ ],
+ "write_ask_add_ones_ab": [
+  "{ones_a} + {ones_b} = ?"
+ ],
+ "write_ask_add_tens": [
+  "{tens_a} + {tens_b} = ?"
+ ],
+ "write_ask_an_add_known": [
+  "{a}° + {b}° = ?"
+ ],
+ "write_ask_an_left_point": [
+  "360° − {used}° = ?"
+ ],
+ "write_ask_an_left_right": [
+  "90° − {used}° = ?"
+ ],
+ "write_ask_an_left_straight": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_an_left_triangle": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_ap_area": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_ap_grid_rows": [
+  "{h} × {w} = ?"
+ ],
+ "write_ask_ap_missing_side": [
+  "{area} ÷ {w} = ?"
+ ],
+ "write_ask_ap_perimeter_double": [
+  "2 × {half} = ?"
+ ],
+ "write_ask_ap_perimeter_half": [
+  "{w} + {h} = ?"
+ ],
+ "write_ask_ap_tri_half": [
+  "{rect} ÷ 2 = ?"
+ ],
+ "write_ask_ap_tri_rect": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_arith": [
+  "{ask_expr} = ?"
+ ],
+ "write_ask_arr_share": [
+  "{total} : {cols} = ?"
+ ],
+ "write_ask_arr_times": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_ask_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = ?"
+ ],
+ "write_ask_av_range": [
+  "{big} − {small} = ?"
+ ],
+ "write_ask_av_share": [
+  "{total} ÷ {count} = ?"
+ ],
+ "write_ask_back_to_ten": [
+  "{a} − ? = 10"
+ ],
+ "write_ask_cal_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_cal_seven": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_ask_ch_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_ch_read": [
+  "{item}: ?"
+ ],
+ "write_ask_ch_read_scale": [
+  "{item}: ?  (1 Strich = {scale})"
+ ],
+ "write_ask_ch_total": [
+  "Insgesamt: ?"
+ ],
+ "write_ask_cnt_empty": [
+  "{n} + ? = 10"
+ ],
+ "write_ask_column_sum": [
+  "{Place}: {x} + {y} = ?"
+ ],
+ "write_ask_column_with_carry": [
+  "{x} + {y} + {carry_in} = ?"
+ ],
+ "write_ask_cr_minutes": [
+  "? min"
+ ],
+ "write_ask_dc_comma_back": [
+  "{si} → ?"
+ ],
+ "write_ask_dc_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_ask_dc_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_ask_dc_whole_add": [
+  "{ai} + {bi} = ?"
+ ],
+ "write_ask_dc_whole_sub": [
+  "{ai} − {bi} = ?"
+ ],
+ "write_ask_div_think_table": [
+  "? × {b} = {a}"
+ ],
+ "write_ask_double_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_double_ones": [
+  "2 × {ones} = ?"
+ ],
+ "write_ask_double_tens": [
+  "2 × {tens} = ?"
+ ],
+ "write_ask_es_calc": [
+  "{sum_r} = ?"
+ ],
+ "write_ask_es_round": [
+  "{n} ≈ ?"
+ ],
+ "write_ask_fill_to_ten": [
+  "{big} + ? = 10"
+ ],
+ "write_ask_five_times_n": [
+  "5 × {n} = ?"
+ ],
+ "write_ask_fo_add_tops": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_fo_add_tops_related": [
+  "{a2} + {b} = ?"
+ ],
+ "write_ask_fo_common_bottom": [
+  "{d1}, {d2}  →  ?"
+ ],
+ "write_ask_fo_factor": [
+  "{b} × ? = {c}"
+ ],
+ "write_ask_fo_same_parts": [
+  "{frac1} = ?/{d2}"
+ ],
+ "write_ask_fo_sub_tops": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_fo_times": [
+  "{a} × {k} = ?"
+ ],
+ "write_ask_fo_times_bottoms": [
+  "{d1} × {d2} = ?"
+ ],
+ "write_ask_fo_times_tops": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_fo_times_whole_top": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_four_times_n": [
+  "4 × {n} = ?"
+ ],
+ "write_ask_fr_share": [
+  "{amount} ÷ {den} = ?"
+ ],
+ "write_ask_fr_take": [
+  "{num} × {part} = ?"
+ ],
+ "write_ask_fs_coloured": [
+  "? gefärbt"
+ ],
+ "write_ask_fs_parts": [
+  "? Teile"
+ ],
+ "write_ask_half_ones": [
+  "{ones} ÷ 2 = ?"
+ ],
+ "write_ask_half_tens": [
+  "{tens} ÷ 2 = ?"
+ ],
+ "write_ask_join_parts": [
+  "{to_ten} + {tens} = ?"
+ ],
+ "write_ask_mn_turn_add_first": [
+  "{c} − {b} = ?"
+ ],
+ "write_ask_mn_turn_add_second": [
+  "{c} − {a} = ?"
+ ],
+ "write_ask_mn_turn_mult_first": [
+  "{c} ÷ {b} = ?"
+ ],
+ "write_ask_mn_turn_mult_second": [
+  "{c} ÷ {a} = ?"
+ ],
+ "write_ask_mn_turn_sub_first": [
+  "{c} + {b} = ?"
+ ],
+ "write_ask_mn_turn_sub_second": [
+  "{a} − {c} = ?"
+ ],
+ "write_ask_mo_join": [
+  "{jumps} = ?"
+ ],
+ "write_ask_mo_jump": [
+  "{up_from} → {up_to}:  ?"
+ ],
+ "write_ask_mul2_add": [
+  "{p1} + {p2} = ?"
+ ],
+ "write_ask_mul2_ones": [
+  "{a} × {ones} = ?"
+ ],
+ "write_ask_mul2_tens": [
+  "{a} × {tens_value} = ?"
+ ],
+ "write_ask_mul_column": [
+  "{x} × {b} = ?"
+ ],
+ "write_ask_mul_with_carry": [
+  "{x} × {b} + {carry_in} = ?"
+ ],
+ "write_ask_neg_rest_down": [
+  "0 − {rest} = ?"
+ ],
+ "write_ask_neg_rest_up": [
+  "0 + {rest} = ?"
+ ],
+ "write_ask_neg_to_zero": [
+  "{a} → 0:  ?"
+ ],
+ "write_ask_nl_add": [
+  "{a} + {half} = ?"
+ ],
+ "write_ask_nl_count": [
+  "{start} + {k} × {step} = ?"
+ ],
+ "write_ask_nl_gap": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_nl_half": [
+  "{gap} ÷ 2 = ?"
+ ],
+ "write_ask_nl_step": [
+  "({end} − {start}) ÷ {jumps} = ?"
+ ],
+ "write_ask_np_fill_down": [
+  "{prev} − {step} = ?"
+ ],
+ "write_ask_np_fill_up": [
+  "{prev} + {step} = ?"
+ ],
+ "write_ask_np_step": [
+  "{a} → {b}:  ?"
+ ],
+ "write_ask_oo_brackets": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_last": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_left_to_right": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_times_first": [
+  "{part} = ?"
+ ],
+ "write_ask_pb_all": [
+  "{n} + {m} = ?"
+ ],
+ "write_ask_pb_dice_good": [
+  "?"
+ ],
+ "write_ask_pb_good": [
+  "?"
+ ],
+ "write_ask_pc_divide_hundred": [
+  "{pct} ÷ 100 = ?"
+ ],
+ "write_ask_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = ?"
+ ],
+ "write_ask_pc_five": [
+  "{ten} ÷ 2 = ?"
+ ],
+ "write_ask_pc_half": [
+  "{amount} ÷ 2 = ?"
+ ],
+ "write_ask_pc_hundredths": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_join": [
+  "{tens} + {five} = ?"
+ ],
+ "write_ask_pc_one": [
+  "{amount} ÷ 100 = ?"
+ ],
+ "write_ask_pc_part_to_hundred": [
+  "{sn} × {k} = ?"
+ ],
+ "write_ask_pc_quarter": [
+  "{half} ÷ 2 = ?"
+ ],
+ "write_ask_pc_shorten": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_ten": [
+  "{amount} ÷ 10 = ?"
+ ],
+ "write_ask_pc_three_quarters": [
+  "3 × {quarter} = ?"
+ ],
+ "write_ask_pc_times_hundred": [
+  "{dec} × 100 = ?"
+ ],
+ "write_ask_pc_times_one": [
+  "{p} × {one} = ?"
+ ],
+ "write_ask_pc_times_ten": [
+  "{k} × {ten} = ?"
+ ],
+ "write_ask_pc_to_hundred": [
+  "{d} × ? = 100"
+ ],
+ "write_ask_pc_top_too": [
+  "{n} × {k} = ?"
+ ],
+ "write_ask_pie_add_others": [
+  "{nums} → ?"
+ ],
+ "write_ask_pie_percent_of": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_ask_pie_rest": [
+  "100 % − {sum} % = ?"
+ ],
+ "write_ask_pie_take": [
+  "{frac} · {total} = ?"
+ ],
+ "write_ask_pr_found": [
+  "{n} ÷ {d} = ?"
+ ],
+ "write_ask_pw_last": [
+  "{last} × {a} = ?"
+ ],
+ "write_ask_pw_square": [
+  "{a} × {a} = ?"
+ ],
+ "write_ask_ra_common": [
+  "{a}, {b}: ÷ ?"
+ ],
+ "write_ask_ra_first_gets": [
+  "{a} × {one} = ?"
+ ],
+ "write_ask_ra_for_m": [
+  "{m} × {per} = ?"
+ ],
+ "write_ask_ra_one_part": [
+  "{total} ÷ {parts} = ?"
+ ],
+ "write_ask_ra_parts": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_ra_per_one": [
+  "{amount} ÷ {n} = ?"
+ ],
+ "write_ask_rd_look": [
+  "{n}:  Ziffer bei {next_place} = ?"
+ ],
+ "write_ask_rdd_down": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rdd_up": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rt_cbrt": [
+  "? × ? × ? = {value}"
+ ],
+ "write_ask_rt_distance": [
+  "{hours} · {speed} = ?"
+ ],
+ "write_ask_rt_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_ask_rt_share": [
+  "{total} : {n} = ?"
+ ],
+ "write_ask_rt_sqrt": [
+  "? × ? = {value}"
+ ],
+ "write_ask_rt_time": [
+  "{km} : {speed} = ?"
+ ],
+ "write_ask_sc_divide": [
+  "{real} : {per} = ?"
+ ],
+ "write_ask_sc_enlarge": [
+  "{mm} · {s} = ?"
+ ],
+ "write_ask_sc_model": [
+  "{cm} · {s} = ?"
+ ],
+ "write_ask_sc_times": [
+  "{cm} · {per} = ?"
+ ],
+ "write_ask_sd_digit": [
+  "{cur} ÷ {b} = ?"
+ ],
+ "write_ask_sg_value": [
+  "{a}{up} = ?"
+ ],
+ "write_ask_sh_count_corners": [
+  "?"
+ ],
+ "write_ask_sh_count_sides": [
+  "?"
+ ],
+ "write_ask_sh_faces": [
+  "?"
+ ],
+ "write_ask_split_rest": [
+  "{b} = {first} + ?"
+ ],
+ "write_ask_sub_column": [
+  "{Place}: {x} − {y} = ?"
+ ],
+ "write_ask_sub_column_borrowed": [
+  "{x10} − {y} = ?"
+ ],
+ "write_ask_sub_down_to_ten": [
+  "{mid} − {part} = ?"
+ ],
+ "write_ask_sub_ones": [
+  "{mid} − {ones_b} = ?"
+ ],
+ "write_ask_sub_rest": [
+  "{down} − {rest} = ?"
+ ],
+ "write_ask_sub_tens": [
+  "{a} − {tens_b} = ?"
+ ],
+ "write_ask_sym_far": [
+  "{line} − {x} = ?"
+ ],
+ "write_ask_sym_missing": [
+  "{left} − {right} = ?"
+ ],
+ "write_ask_teen_back_ones": [
+  "{a_ones} − {b} = ?"
+ ],
+ "write_ask_ten_minus": [
+  "10 − {rest} = ?"
+ ],
+ "write_ask_ten_plus": [
+  "10 + {rest} = ?"
+ ],
+ "write_ask_ten_times_n": [
+  "10 × {n} = ?"
+ ],
+ "write_ask_ten_to_whole": [
+  "{next_ten} → {whole} = ?"
+ ],
+ "write_ask_tens_to_whole": [
+  "{part} + ? = {whole}"
+ ],
+ "write_ask_tm_hours": [
+  "{hour} → {last_hour}:  ? min"
+ ],
+ "write_ask_tm_join": [
+  "{parts} = ? min"
+ ],
+ "write_ask_tm_rest": [
+  "{last_hour} → {end}:  ? min"
+ ],
+ "write_ask_tm_to_hour": [
+  "{start} → {hour}:  ? min"
+ ],
+ "write_ask_tm_within": [
+  "{start} → {end}:  ? min"
+ ],
+ "write_ask_to_next_ten": [
+  "{part} → {next_ten} = ?"
+ ],
+ "write_ask_two_times_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_un_add": [
+  "{m} + {rest} = ?"
+ ],
+ "write_ask_un_divide": [
+  "{m} ÷ {factor} = ?"
+ ],
+ "write_ask_un_how_many": [
+  "1 {big} = ? {small}"
+ ],
+ "write_ask_un_times": [
+  "{n} × {factor} = ?"
+ ],
+ "write_ask_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = ?"
+ ],
+ "write_ask_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_ask_venn_outside": [
+  "{total} − {in_rings} = ?"
+ ],
+ "write_ask_venn_ring": [
+  "{a_only} + {both} = ?"
+ ],
+ "write_ask_venn_twice": [
+  "{sum} − {in_rings} = ?"
+ ],
+ "write_ask_vo_layer": [
+  "{l} × {w} = ?"
+ ],
+ "write_ask_vo_layers": [
+  "{h} × {layer} = ?"
+ ],
+ "write_ask_vo_layers_needed": [
+  "{vol} ÷ {layer} = ?"
+ ],
+ "write_ask_vo_litres": [
+  "{vol} ÷ 1000 = ?"
+ ],
+ "write_ask_vo_surface": [
+  "2 · {sum} = ?"
+ ],
+ "write_ask_what_is_left": [
+  "{small} − {fill} = ?"
+ ],
+ "write_ask_wp_calc": [
+  "{sum} = ?"
+ ],
+ "write_ask_wph_sum_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_wph_sum_div": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_ask_wph_sum_mult": [
+  "{a} × {b} = ?"
+ ],
+ "write_ask_wph_sum_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_angle_name": [
+  "{a}° ?"
+ ],
+ "write_q_angle_point": [
+  "360° − {a}° − {b}° = ?"
+ ],
+ "write_q_angle_right": [
+  "90° − {a}° = ?"
+ ],
+ "write_q_angle_straight": [
+  "180° − {a}° = ?"
+ ],
+ "write_q_angle_triangle": [
+  "180° − {a}° − {b}° = ?"
+ ],
+ "write_q_area": [
+  "Flächeninhalt = ?"
+ ],
+ "write_q_area_grid": [
+  "Wie viele Kästchen?"
+ ],
+ "write_q_area_missing_side": [
+  "{w} × ? = {area}"
+ ],
+ "write_q_area_triangle": [
+  "Flächeninhalt = ?"
+ ],
+ "write_q_arr_count": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_q_arr_rows": [
+  "{total} : {cols} = ?"
+ ],
+ "write_q_arr_turn": [
+  "{cols} · {rows} = ?"
+ ],
+ "write_q_av_mean": [
+  "{nums}"
+ ],
+ "write_q_av_median": [
+  "{nums}"
+ ],
+ "write_q_av_mode": [
+  "{nums}"
+ ],
+ "write_q_av_range": [
+  "{nums}"
+ ],
+ "write_q_bond_part": [
+  "{whole} = {part} + ?"
+ ],
+ "write_q_bond_whole": [
+  "? = {part} + {other}"
+ ],
+ "write_q_cal_days_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_q_cal_days_in_month": [
+  "{month}: ?"
+ ],
+ "write_q_cal_month_after": [
+  "{month} → ?"
+ ],
+ "write_q_cal_months_after": [
+  "{month} + {n} → ?"
+ ],
+ "write_q_cal_weekday_after": [
+  "{day} + {n} → ?"
+ ],
+ "write_q_cal_weeks": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_q_chart_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_chart_least": [
+  "Was haben die wenigsten gewählt?"
+ ],
+ "write_q_chart_most": [
+  "Was haben die meisten gewählt?"
+ ],
+ "write_q_chart_read": [
+  "Wie viele haben {item} gewählt?"
+ ],
+ "write_q_chart_total": [
+  "Wie viele insgesamt?"
+ ],
+ "write_q_clock_reading": [
+  "Wie spät ist es?"
+ ],
+ "write_q_cmp_biggest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cmp_smallest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cnt_count": [
+  "?"
+ ],
+ "write_q_cnt_make_ten": [
+  "{n} + ? = 10"
+ ],
+ "write_q_cnt_one_less": [
+  "{n} − 1 = ?"
+ ],
+ "write_q_cnt_one_more": [
+  "{n} + 1 = ?"
+ ],
+ "write_q_column_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_column_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_dec_to_pct": [
+  "{dec} = ? %"
+ ],
+ "write_q_decimals_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_decimals_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_q_decimals_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_decimals_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_q_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_double": [
+  "2 × {n} = ?"
+ ],
+ "write_q_equation": [
+  "{eq}"
+ ],
+ "write_q_estimate": [
+  "{sum} ≈ ?"
+ ],
+ "write_q_frac_to_dec": [
+  "{frac} = ?"
+ ],
+ "write_q_frac_to_pct": [
+  "{frac} = ? %"
+ ],
+ "write_q_fraction_add": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_any": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_related": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_compare": [
+  "{frac1}  ?  {frac2}"
+ ],
+ "write_q_fraction_equivalent": [
+  "{frac} = ?/{c}"
+ ],
+ "write_q_fraction_of": [
+  "{frac} von {amount} = ?"
+ ],
+ "write_q_fraction_shape": [
+  "Wie viel ist gefärbt?"
+ ],
+ "write_q_fraction_simplify": [
+  "{frac} = ?"
+ ],
+ "write_q_fraction_sub": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_sub_any": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_times": [
+  "{frac1} × {frac2} = ?"
+ ],
+ "write_q_fraction_times_whole": [
+  "{frac1} × {n2} = ?"
+ ],
+ "write_q_half": [
+  "{n} ÷ 2 = ?"
+ ],
+ "write_q_long_multiplication": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_missing_add_first": [
+  "? + {b} = {c}"
+ ],
+ "write_q_missing_add_second": [
+  "{a} + ? = {c}"
+ ],
+ "write_q_missing_mult_first": [
+  "? × {b} = {c}"
+ ],
+ "write_q_missing_mult_second": [
+  "{a} × ? = {c}"
+ ],
+ "write_q_missing_sub_first": [
+  "? − {b} = {c}"
+ ],
+ "write_q_missing_sub_second": [
+  "{a} − ? = {c}"
+ ],
+ "write_q_money_change": [
+  "{paid} − {price} = ?"
+ ],
+ "write_q_neg_sum": [
+  "{sum} = ?"
+ ],
+ "write_q_neg_temp_fall": [
+  "{a}° − {d}° = ?"
+ ],
+ "write_q_neg_temp_rise": [
+  "{a}° + {d}° = ?"
+ ],
+ "write_q_number_line_arrow": [
+  "{start} → {end}:  ?"
+ ],
+ "write_q_number_line_halfway": [
+  "{a} … ? … {b}"
+ ],
+ "write_q_odd_even": [
+  "{n}"
+ ],
+ "write_q_ord_biggest_first": [
+  "{nums}"
+ ],
+ "write_q_ord_smallest_first": [
+  "{nums}"
+ ],
+ "write_q_order_of_operations": [
+  "{expr} = ?"
+ ],
+ "write_q_pattern": [
+  "{seq}"
+ ],
+ "write_q_pct_to_dec": [
+  "{pct} % = ?"
+ ],
+ "write_q_pct_to_frac": [
+  "{pct} % = ?"
+ ],
+ "write_q_percent_of": [
+  "{p} % von {amount} = ?"
+ ],
+ "write_q_perimeter": [
+  "Umfang = ?"
+ ],
+ "write_q_pie_biggest": [
+  "?"
+ ],
+ "write_q_pie_fraction": [
+  "{frac} · {total} = ?"
+ ],
+ "write_q_pie_missing": [
+  "100 % − … = ?"
+ ],
+ "write_q_pie_percent": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_q_power_cube": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_n": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_signed": [
+  "−{a}{up} = ?"
+ ],
+ "write_q_power_signed_bracket": [
+  "(−{a}){up} = ?"
+ ],
+ "write_q_power_square": [
+  "{a}{up} = ?"
+ ],
+ "write_q_prime_no": [
+  "{n}"
+ ],
+ "write_q_prime_yes": [
+  "{n}"
+ ],
+ "write_q_probability_bag": [
+  "P = ?"
+ ],
+ "write_q_probability_dice": [
+  "P = ?"
+ ],
+ "write_q_pv_build": [
+  "{parts} = ?"
+ ],
+ "write_q_rate_distance": [
+  "{speed} km/h · {hours} h = ?"
+ ],
+ "write_q_rate_for_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_q_rate_per_one": [
+  "{total} : {n} = ?"
+ ],
+ "write_q_rate_time": [
+  "{km} km : {speed} km/h = ?"
+ ],
+ "write_q_ratio_scale": [
+  "{n} → {amount}    {m} → ?"
+ ],
+ "write_q_ratio_share": [
+  "{total} → {a} : {b}"
+ ],
+ "write_q_ratio_simplify": [
+  "{a} : {b} = ?"
+ ],
+ "write_q_root_cbrt": [
+  "∛{value} = ?"
+ ],
+ "write_q_root_sqrt": [
+  "√{value} = ?"
+ ],
+ "write_q_round_decimal_hundredth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_tenth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_whole": [
+  "{x} ≈ ?"
+ ],
+ "write_q_rounding": [
+  "{n} ≈ ?"
+ ],
+ "write_q_sc_back": [
+  "{real} {unit} → ? cm"
+ ],
+ "write_q_sc_enlarge": [
+  "{mm} mm · {s} = ?"
+ ],
+ "write_q_sc_map": [
+  "1 : {s} · {cm} cm = ? {unit}"
+ ],
+ "write_q_sc_model": [
+  "{cm} cm · {s} = ?"
+ ],
+ "write_q_shape_corners": [
+  "{shape}: ?"
+ ],
+ "write_q_shape_name": [
+  "?"
+ ],
+ "write_q_shape_sides": [
+  "{shape}: ?"
+ ],
+ "write_q_short_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_solid_faces": [
+  "{shape}: ?"
+ ],
+ "write_q_solid_name": [
+  "?"
+ ],
+ "write_q_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_sym_complete": [
+  "?"
+ ],
+ "write_q_sym_lines": [
+  "{shape}: ?"
+ ],
+ "write_q_sym_mirror": [
+  "{line} | {x} → ?"
+ ],
+ "write_q_time_between": [
+  "{start} → {end}"
+ ],
+ "write_q_times": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_times_factor": [
+  "{table} × ? = {product}"
+ ],
+ "write_q_units_to_big": [
+  "{m} {small} = ? {big}"
+ ],
+ "write_q_units_to_small": [
+  "{n} {big} = ? {small}"
+ ],
+ "write_q_units_two": [
+  "{n} {big} {rest} {small} = ? {small}"
+ ],
+ "write_q_venn_both": [
+  "{total} · {in_a} · {in_b} · {neither}"
+ ],
+ "write_q_venn_neither": [
+  "{total} − ?"
+ ],
+ "write_q_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_q_venn_ring": [
+  "{item}: ?"
+ ],
+ "write_q_volume_box": [
+  "{l} × {w} × {h} = ?"
+ ],
+ "write_q_volume_count": [
+  "?"
+ ],
+ "write_q_volume_litres": [
+  "{l} × {w} × {h} cm³ = ? l"
+ ],
+ "write_q_volume_missing": [
+  "{l} × {w} × ? = {vol}"
+ ],
+ "write_q_volume_surface": [
+  "2 · ({l}·{w} + {l}·{h} + {w}·{h}) = ?"
+ ],
+ "write_q_what_percent": [
+  "{part} / {whole} = ? %"
+ ],
+ "write_q_word_problem_homework": [
+  "Deine Geschichte"
+ ],
+ "write_step_an_add_known": [
+  "{a}° + {b}° = {used}°"
+ ],
+ "write_step_an_is_acute": [
+  "{a}° < 90°: spitz"
+ ],
+ "write_step_an_is_obtuse": [
+  "90° < {a}° < 180°: stumpf"
+ ],
+ "write_step_an_is_reflex": [
+  "{a}° > 180°: überstumpf"
+ ],
+ "write_step_an_is_right": [
+  "90°: recht"
+ ],
+ "write_step_an_is_straight": [
+  "180°: gestreckt"
+ ],
+ "write_step_an_left_point": [
+  "360° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_right": [
+  "90° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_straight": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_triangle": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_ap_area": [
+  "{w} × {h} = {answer} {sq_unit}"
+ ],
+ "write_step_ap_grid_rows": [
+  "{h} × {w} = {answer}"
+ ],
+ "write_step_ap_missing_side": [
+  "{area} ÷ {w} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_double": [
+  "2 × {half} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_half": [
+  "{w} + {h} = {half}"
+ ],
+ "write_step_ap_tri_half": [
+  "{rect} ÷ 2 = {answer} {sq_unit}"
+ ],
+ "write_step_ap_tri_rect": [
+  "{w} × {h} = {rect} {sq_unit}"
+ ],
+ "write_step_arr_one_row": [
+  "{cols}"
+ ],
+ "write_step_arr_same": [
+  "{cols} · {rows} = {answer}"
+ ],
+ "write_step_arr_share": [
+  "{total} : {cols} = {answer}"
+ ],
+ "write_step_arr_times": [
+  "{rows} · {cols} = {answer}"
+ ],
+ "write_step_av_ends": [
+  "{small} … {big}"
+ ],
+ "write_step_av_middle": [
+  "Median = {answer}"
+ ],
+ "write_step_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = {answer}"
+ ],
+ "write_step_av_most": [
+  "Modalwert = {answer}"
+ ],
+ "write_step_av_range": [
+  "{big} − {small} = {answer}"
+ ],
+ "write_step_av_share": [
+  "{total} ÷ {count} = {answer}"
+ ],
+ "write_step_av_sort": [
+  "{sorted}"
+ ],
+ "write_step_av_sum": [
+  "{nums} → {total}"
+ ],
+ "write_step_back_to_ten": [
+  "{a} − {first} = 10"
+ ],
+ "write_step_bond_count_down": [
+  "{whole} → {count}"
+ ],
+ "write_step_bond_count_up": [
+  "{part} → {count}"
+ ],
+ "write_step_bond_done": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_join": [
+  "{to_ten} + {tens} = {other}"
+ ],
+ "write_step_bond_ten_to_whole": [
+  "{next_ten} → {whole}: {tens}"
+ ],
+ "write_step_bond_tens": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_to_next_ten": [
+  "{part} → {next_ten}: {to_ten}"
+ ],
+ "write_step_bond_whole": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_cal_between": [
+  "{b} − {a} = {answer}"
+ ],
+ "write_step_cal_count_days": [
+  "{day} + {n} → {answer}"
+ ],
+ "write_step_cal_count_months": [
+  "{month} + {n} → {answer}"
+ ],
+ "write_step_cal_day_is": [
+  "{answer}"
+ ],
+ "write_step_cal_days_are": [
+  "{month}: {answer}"
+ ],
+ "write_step_cal_knuckles": [
+  "31 · 30 · 28"
+ ],
+ "write_step_cal_next_month": [
+  "{month} → {answer}"
+ ],
+ "write_step_cal_rest": [
+  "{w} Wochen + {r}"
+ ],
+ "write_step_cal_seven": [
+  "{days} ÷ 7 = {w}"
+ ],
+ "write_step_ch_difference": [
+  "{a} − {b} = {answer}"
+ ],
+ "write_step_ch_least": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_most": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_read": [
+  "{item}: {answer}"
+ ],
+ "write_step_ch_read_all": [
+  "{nums}"
+ ],
+ "write_step_ch_read_scale": [
+  "{lines} × {scale} = {answer}"
+ ],
+ "write_step_ch_read_two": [
+  "{a}, {b}"
+ ],
+ "write_step_ch_total": [
+  "Insgesamt: {answer}"
+ ],
+ "write_step_cmp_done_biggest": [
+  "{answer}"
+ ],
+ "write_step_cmp_done_smallest": [
+  "{answer}"
+ ],
+ "write_step_cnt_empty": [
+  "{n} + {answer} = 10"
+ ],
+ "write_step_cnt_last": [
+  "{answer}"
+ ],
+ "write_step_cnt_one_less": [
+  "{n} − 1 = {answer}"
+ ],
+ "write_step_cnt_one_more": [
+  "{n} + 1 = {answer}"
+ ],
+ "write_step_column": [
+  "{Place}: {x} + {y} = {col}"
+ ],
+ "write_step_column_carry_in": [
+  "{Place}: {x} + {y} + {carry_in} = {col}"
+ ],
+ "write_step_column_done": [
+  "{a} + {b} = {sum}"
+ ],
+ "write_step_count_back": [
+  "{a} → {count}"
+ ],
+ "write_step_count_on": [
+  "{big} → {count}"
+ ],
+ "write_step_cr_minutes_any": [
+  "{m} min"
+ ],
+ "write_step_cr_minutes_fives": [
+  "{mark} · 5 = {m} min"
+ ],
+ "write_step_cr_say": [
+  "{time}"
+ ],
+ "write_step_dc_comma_back": [
+  "{si} → {answer}"
+ ],
+ "write_step_dc_divide": [
+  "{a} ÷ {f} = {answer}"
+ ],
+ "write_step_dc_line_up": [
+  "{a_w}  {b_w}"
+ ],
+ "write_step_dc_times": [
+  "{a} × {f} = {answer}"
+ ],
+ "write_step_dc_whole_add": [
+  "{ai} + {bi} = {si}"
+ ],
+ "write_step_dc_whole_sub": [
+  "{ai} − {bi} = {si}"
+ ],
+ "write_step_div_check": [
+  "{q} · {b} = {a},  also  {a} : {b} = {q}"
+ ],
+ "write_step_div_think_table": [
+  "? × {b} = {a}  →  {q}"
+ ],
+ "write_step_double_join": [
+  "{dt} + {do} = {answer}"
+ ],
+ "write_step_double_ones": [
+  "2 × {ones} = {do}"
+ ],
+ "write_step_double_plus_itself": [
+  "2 × {n} = {n} + {n} = {answer}"
+ ],
+ "write_step_double_tens": [
+  "2 × {tens} = {dt}"
+ ],
+ "write_step_eq_add": [
+  "+ {n}:   {eq_after}"
+ ],
+ "write_step_eq_check": [
+  "x = {x}:   {eq}  ✓"
+ ],
+ "write_step_eq_divide": [
+  "÷ {n}:   {eq_after}"
+ ],
+ "write_step_eq_move_x": [
+  "− {n}x:   {eq_after}"
+ ],
+ "write_step_eq_subtract": [
+  "− {n}:   {eq_after}"
+ ],
+ "write_step_es_calc": [
+  "{sum_r} = {answer}"
+ ],
+ "write_step_es_round": [
+  "{n} ≈ {r}"
+ ],
+ "write_step_fo_add_tops": [
+  "{a} + {b} = {top}"
+ ],
+ "write_step_fo_add_tops_related": [
+  "{frac1b} + {frac2} = {result}"
+ ],
+ "write_step_fo_both_into": [
+  "{frac1} = {frac1b}    {frac2} = {frac2b}"
+ ],
+ "write_step_fo_common": [
+  "{n} und {d}: beide : {g}"
+ ],
+ "write_step_fo_common_bottom": [
+  "{d1}, {d2}  →  {d}"
+ ],
+ "write_step_fo_compare_tops": [
+  "{frac1b}  ,  {frac2b}  →  {big}"
+ ],
+ "write_step_fo_divide": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_factor": [
+  "{b} × {k} = {c}"
+ ],
+ "write_step_fo_result": [
+  "{result}"
+ ],
+ "write_step_fo_same_parts": [
+  "{frac1} = {frac1b}"
+ ],
+ "write_step_fo_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_sub_tops": [
+  "{a} − {b} = {top}"
+ ],
+ "write_step_fo_times": [
+  "{a} × {k} = {answer}"
+ ],
+ "write_step_fo_times_bottoms": [
+  "{d1} × {d2} = {bottom}  →  {result}"
+ ],
+ "write_step_fo_times_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_times_tops": [
+  "{n1} × {n2} = {top}"
+ ],
+ "write_step_fo_times_whole_top": [
+  "{n1} × {n2} = {top}  →  {result}"
+ ],
+ "write_step_fr_share": [
+  "{amount} ÷ {den} = {part}"
+ ],
+ "write_step_fr_take": [
+  "{num} × {part} = {answer}"
+ ],
+ "write_step_fs_coloured": [
+  "{k}/{n}"
+ ],
+ "write_step_fs_parts": [
+  "{n} gleiche Teile"
+ ],
+ "write_step_fs_same_as": [
+  "{frac} = {simple}"
+ ],
+ "write_step_fs_say": [
+  "{frac}"
+ ],
+ "write_step_half_join": [
+  "{ht} + {ho} = {answer}"
+ ],
+ "write_step_half_ones": [
+  "{ones} ÷ 2 = {ho}"
+ ],
+ "write_step_half_tens": [
+  "{tens} ÷ 2 = {ht}"
+ ],
+ "write_step_half_what_doubled": [
+  "{n} ÷ 2 = {answer},  {answer} + {answer} = {n}"
+ ],
+ "write_step_make_ten_done": [
+  "10 + {rest} = {sum}"
+ ],
+ "write_step_make_ten_fill": [
+  "{big} + {fill} = 10"
+ ],
+ "write_step_make_ten_split": [
+  "{small} = {fill} + {rest}"
+ ],
+ "write_step_mn_check_add": [
+  "{a} + {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_mult": [
+  "{a} × {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_sub": [
+  "{a} − {b} = {c}  ✓"
+ ],
+ "write_step_mn_turn_add_first": [
+  "{c} − {b} = {answer}"
+ ],
+ "write_step_mn_turn_add_second": [
+  "{c} − {a} = {answer}"
+ ],
+ "write_step_mn_turn_mult_first": [
+  "{c} ÷ {b} = {answer}"
+ ],
+ "write_step_mn_turn_mult_second": [
+  "{c} ÷ {a} = {answer}"
+ ],
+ "write_step_mn_turn_sub_first": [
+  "{c} + {b} = {answer}"
+ ],
+ "write_step_mn_turn_sub_second": [
+  "{a} − {c} = {answer}"
+ ],
+ "write_step_mo_join": [
+  "{sum}"
+ ],
+ "write_step_mo_jump": [
+  "{up_from} → {up_to}:  {jump}"
+ ],
+ "write_step_mul2_add": [
+  "{p1} + {p2} = {answer}"
+ ],
+ "write_step_mul2_ones": [
+  "{a} × {ones} = {p1}"
+ ],
+ "write_step_mul2_tens": [
+  "{a} × {tens_value} = {p2}"
+ ],
+ "write_step_mul_column": [
+  "{x} × {b} = {col}"
+ ],
+ "write_step_mul_column_carry_in": [
+  "{x} × {b} + {carry_in} = {col}"
+ ],
+ "write_step_mul_done": [
+  "{a} × {b} = {product_all}"
+ ],
+ "write_step_neg_rest_down": [
+  "0 − {rest} = {answer}"
+ ],
+ "write_step_neg_rest_up": [
+  "0 + {rest} = {answer}"
+ ],
+ "write_step_neg_to_zero_down": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_neg_to_zero_up": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_nl_add": [
+  "{a} + {half} = {answer}"
+ ],
+ "write_step_nl_count": [
+  "{start} + {k} × {step} = {answer}"
+ ],
+ "write_step_nl_gap": [
+  "{b} − {a} = {gap}"
+ ],
+ "write_step_nl_half": [
+  "{gap} ÷ 2 = {half}"
+ ],
+ "write_step_nl_step": [
+  "({end} − {start}) ÷ {jumps} = {step}"
+ ],
+ "write_step_np_fill_down": [
+  "{prev} − {step} = {answer}"
+ ],
+ "write_step_np_fill_up": [
+  "{prev} + {step} = {answer}"
+ ],
+ "write_step_np_step_down": [
+  "{a} − {step} = {b}"
+ ],
+ "write_step_np_step_up": [
+  "{a} + {step} = {b}"
+ ],
+ "write_step_oe_look": [
+  "{n}  →  {last}"
+ ],
+ "write_step_ones_add": [
+  "{ones_a} + {ones_b} = {ones}"
+ ],
+ "write_step_oo_brackets": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_last": [
+  "{part} = {value}"
+ ],
+ "write_step_oo_left_to_right": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_times_first": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_ord_done_biggest_first": [
+  "{sorted}"
+ ],
+ "write_step_ord_done_smallest_first": [
+  "{sorted}"
+ ],
+ "write_step_pb_all": [
+  "{n} + {m} = {total}"
+ ],
+ "write_step_pb_chance": [
+  "P = {frac}"
+ ],
+ "write_step_pb_dice_all": [
+  "6"
+ ],
+ "write_step_pb_dice_good": [
+  "{good}"
+ ],
+ "write_step_pb_good": [
+  "{n}"
+ ],
+ "write_step_pb_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_pc_as_fraction": [
+  "{part} / {whole} = {frac}"
+ ],
+ "write_step_pc_divide_hundred": [
+  "{pct} ÷ 100 = {dec}"
+ ],
+ "write_step_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = {answer} %"
+ ],
+ "write_step_pc_five": [
+  "5 % = {ten} ÷ 2 = {five}"
+ ],
+ "write_step_pc_half": [
+  "50 % = {amount} ÷ 2 = {half}"
+ ],
+ "write_step_pc_hundredths": [
+  "{pct100} = {dec}"
+ ],
+ "write_step_pc_join": [
+  "{tens} + {five} = {answer}"
+ ],
+ "write_step_pc_one": [
+  "1 % = {amount} ÷ 100 = {one}"
+ ],
+ "write_step_pc_part_to_hundred": [
+  "{simple} = {answer}/100 = {answer} %"
+ ],
+ "write_step_pc_per_hundred": [
+  "{pct} % = {pct100}"
+ ],
+ "write_step_pc_quarter": [
+  "25 % = {half} ÷ 2 = {quarter}"
+ ],
+ "write_step_pc_shorten": [
+  "{pct100} = {simple}"
+ ],
+ "write_step_pc_simplest": [
+  "{frac} = {simple}"
+ ],
+ "write_step_pc_ten": [
+  "10 % = {amount} ÷ 10 = {ten}"
+ ],
+ "write_step_pc_three_quarters": [
+  "75 % = 3 × {quarter} = {answer}"
+ ],
+ "write_step_pc_times_hundred": [
+  "{dec} × 100 = {pct} %"
+ ],
+ "write_step_pc_times_one": [
+  "{p} % = {p} × {one} = {answer}"
+ ],
+ "write_step_pc_times_ten": [
+  "{p} % = {k} × {ten} = {tens}"
+ ],
+ "write_step_pc_to_hundred": [
+  "{d} × {k} = 100"
+ ],
+ "write_step_pc_top_too": [
+  "{n} × {k} = {pct}  →  {pct} %"
+ ],
+ "write_step_pie_add_others": [
+  "{nums} → {sum} %"
+ ],
+ "write_step_pie_biggest": [
+  "{item}"
+ ],
+ "write_step_pie_hundred": [
+  "100 % = {total}"
+ ],
+ "write_step_pie_percent_of": [
+  "{pc} % · {total} = {answer}"
+ ],
+ "write_step_pie_rest": [
+  "100 % − {sum} % = {answer} %"
+ ],
+ "write_step_pie_share": [
+  "{total} : □ = {part}"
+ ],
+ "write_step_pie_take": [
+  "{frac} · {total} = {answer}"
+ ],
+ "write_step_pie_whole": [
+  "{total}"
+ ],
+ "write_step_pr_found": [
+  "{n} = {d} × {q}"
+ ],
+ "write_step_pr_none_go": [
+  "{tried} ✗"
+ ],
+ "write_step_pr_small_prime": [
+  "{n} = 1 × {n}"
+ ],
+ "write_step_pw_chain": [
+  "{times}"
+ ],
+ "write_step_pw_last": [
+  "{a}{up} = {last} × {a} = {answer}"
+ ],
+ "write_step_pw_square": [
+  "{a}{up} = {a} × {a} = {answer}"
+ ],
+ "write_step_ra_common": [
+  "{a}, {b}: ÷ {g}"
+ ],
+ "write_step_ra_divide": [
+  "{a} : {b} = {sa} : {sb}"
+ ],
+ "write_step_ra_first_gets": [
+  "{a} × {one} = {answer}"
+ ],
+ "write_step_ra_for_m": [
+  "{m} × {per} = {answer}"
+ ],
+ "write_step_ra_one_part": [
+  "{total} ÷ {parts} = {one}"
+ ],
+ "write_step_ra_parts": [
+  "{a} + {b} = {parts}"
+ ],
+ "write_step_ra_per_one": [
+  "{amount} ÷ {n} = {per}"
+ ],
+ "write_step_rd_between": [
+  "{low} < {n} < {high}"
+ ],
+ "write_step_rd_down": [
+  "{digit} < 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rd_keep_hundredth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_tenth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_whole": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_look": [
+  "{n}:  Ziffer bei {next_place} = {digit}"
+ ],
+ "write_step_rd_up": [
+  "{digit} ≥ 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rdd_down": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rdd_up": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rt_cbrt": [
+  "{answer} × {answer} × {answer} = {value}"
+ ],
+ "write_step_rt_distance": [
+  "{hours} · {speed} = {answer} km"
+ ],
+ "write_step_rt_each_hour": [
+  "1 h → {speed} km"
+ ],
+ "write_step_rt_many": [
+  "{n} · {one} = {answer}"
+ ],
+ "write_step_rt_share": [
+  "{total} : {n} = {answer}"
+ ],
+ "write_step_rt_sqrt": [
+  "{answer} × {answer} = {value}"
+ ],
+ "write_step_rt_time": [
+  "{km} : {speed} = {answer} h"
+ ],
+ "write_step_sc_divide": [
+  "{real} : {per} = {answer} cm"
+ ],
+ "write_step_sc_enlarge": [
+  "{mm} · {s} = {answer} mm"
+ ],
+ "write_step_sc_model": [
+  "{cm} · {s} = {answer} cm"
+ ],
+ "write_step_sc_one_cm": [
+  "1 cm → {per} {unit}"
+ ],
+ "write_step_sc_times": [
+  "{cm} · {per} = {answer} {unit}"
+ ],
+ "write_step_sd_carry": [
+  "{rest} → {next_cur}"
+ ],
+ "write_step_sd_digit": [
+  "{cur} = {q} × {b} + {rest}"
+ ],
+ "write_step_sd_digit_even": [
+  "{cur} = {q} × {b}"
+ ],
+ "write_step_sd_done": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_sd_too_small": [
+  "{digit} < {b}  →  {cur_next}"
+ ],
+ "write_step_sg_even": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_no_bracket": [
+  "−{a}{up} = −({a}{up}) = {answer}"
+ ],
+ "write_step_sg_odd": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_value": [
+  "{a}{up} = {value}"
+ ],
+ "write_step_sh_count_corners": [
+  "{n}"
+ ],
+ "write_step_sh_count_sides": [
+  "{n}"
+ ],
+ "write_step_sh_faces": [
+  "{faces}"
+ ],
+ "write_step_sh_is": [
+  "{shape}"
+ ],
+ "write_step_sh_round": [
+  "0"
+ ],
+ "write_step_sh_solid_is": [
+  "{shape}"
+ ],
+ "write_step_split_rest": [
+  "{b} = {first} + {rest}"
+ ],
+ "write_step_sub_borrow": [
+  "Bei {place}: {x} − {y} geht nicht.  1 Zehner borgen:  {next_top} → {next_new},  {x} → {x10}"
+ ],
+ "write_step_sub_column": [
+  "{Place}: {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_after_borrow": [
+  "{Place}: {was} → {x},  {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_borrowed": [
+  "{x10} − {y} = {col}"
+ ],
+ "write_step_sub_done": [
+  "{a} − {b} = {diff}"
+ ],
+ "write_step_sub_down_to_ten": [
+  "{mid} − {part} = {down}"
+ ],
+ "write_step_sub_ones": [
+  "{mid} − {ones_b} = {diff}"
+ ],
+ "write_step_sub_rest": [
+  "{down} − {rest} = {diff}"
+ ],
+ "write_step_sub_tens": [
+  "{a} − {tens_b} = {mid}"
+ ],
+ "write_step_sym_count_left": [
+  "{left} | {right}"
+ ],
+ "write_step_sym_far": [
+  "{line} − {x} = {far}"
+ ],
+ "write_step_sym_missing": [
+  "{left} − {right} = {answer}"
+ ],
+ "write_step_sym_other_side": [
+  "{line} + {far} = {answer}"
+ ],
+ "write_step_teen_back_done": [
+  "= {diff}"
+ ],
+ "write_step_teen_back_ones": [
+  "{a_ones} − {b} = {ones}"
+ ],
+ "write_step_teen_done": [
+  "= {sum}"
+ ],
+ "write_step_teen_ones": [
+  "{big_ones} + {small} = {ones}"
+ ],
+ "write_step_ten_minus": [
+  "10 − {rest} = {diff}"
+ ],
+ "write_step_tens_add": [
+  "{tens_a} + {tens_b} = {tens}"
+ ],
+ "write_step_tens_ones_done": [
+  "{tens} + {ones} = {sum}"
+ ],
+ "write_step_tm_hours": [
+  "{hour} → {last_hour}:  {hour_minutes} min"
+ ],
+ "write_step_tm_join": [
+  "{sum} min"
+ ],
+ "write_step_tm_rest": [
+  "{last_hour} → {end}:  {last} min"
+ ],
+ "write_step_tm_to_hour": [
+  "{start} → {hour}:  {first} min"
+ ],
+ "write_step_tm_within": [
+  "{start} → {end}:  {answer} min"
+ ],
+ "write_step_tt_done": [
+  "{a} × {b} = {product}"
+ ],
+ "write_step_tt_double": [
+  "2 × {n} = {n} + {n} = {product}"
+ ],
+ "write_step_tt_double_double": [
+  "2 × {n} = {double},  2 × {double} = {product}"
+ ],
+ "write_step_tt_double_four": [
+  "4 × {n} = {four},  2 × {four} = {product}"
+ ],
+ "write_step_tt_factor_count": [
+  "{count}"
+ ],
+ "write_step_tt_factor_done": [
+  "{table} × {n} = {product}"
+ ],
+ "write_step_tt_five_plus_one": [
+  "5 × {n} + {n} = {five} + {n} = {product}"
+ ],
+ "write_step_tt_five_plus_two": [
+  "5 × {n} + 2 × {n} = {five} + {two} = {product}"
+ ],
+ "write_step_tt_one": [
+  "1 × {n} = {product}"
+ ],
+ "write_step_tt_ten": [
+  "10 × {n} = {product}"
+ ],
+ "write_step_tt_ten_minus": [
+  "10 × {n} − {n} = {ten} − {n} = {product}"
+ ],
+ "write_step_tt_ten_plus": [
+  "10 × {n} + {rest} × {n} = {ten} + {rest_product} = {product}"
+ ],
+ "write_step_tt_two_plus_one": [
+  "2 × {n} + {n} = {two} + {n} = {product}"
+ ],
+ "write_step_un_add": [
+  "{m} + {rest} = {answer}"
+ ],
+ "write_step_un_divide": [
+  "{m} ÷ {factor} = {answer}"
+ ],
+ "write_step_un_how_many": [
+  "1 {big} = {factor} {small}"
+ ],
+ "write_step_un_times": [
+  "{n} × {factor} = {answer}"
+ ],
+ "write_step_venn_add_rings": [
+  "{in_a} + {in_b} = {sum} | {total} − {neither} = {in_rings}"
+ ],
+ "write_step_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = {in_rings}"
+ ],
+ "write_step_venn_only": [
+  "{in_a} − {both} = {answer}"
+ ],
+ "write_step_venn_outside": [
+  "{total} − {in_rings} = {answer}"
+ ],
+ "write_step_venn_ring": [
+  "{a_only} + {both} = {answer}"
+ ],
+ "write_step_venn_twice": [
+  "{sum} − {in_rings} = {answer}"
+ ],
+ "write_step_vo_faces": [
+  "{lw} + {lh} + {wh}"
+ ],
+ "write_step_vo_layer": [
+  "{l} × {w} = {layer}"
+ ],
+ "write_step_vo_layers": [
+  "{h} × {layer} = {vol}"
+ ],
+ "write_step_vo_layers_needed": [
+  "{vol} ÷ {layer} = {answer}"
+ ],
+ "write_step_vo_litres": [
+  "{vol} cm³ = {answer} l"
+ ],
+ "write_step_vo_surface": [
+  "2 · {sum} = {answer} cm²"
+ ],
+ "write_step_wp_calc": [
+  "{sum} = {answer}"
+ ],
+ "write_step_wp_which_add": [
+  "{sum}"
+ ],
+ "write_step_wp_which_div": [
+  "{sum}"
+ ],
+ "write_step_wp_which_mult": [
+  "{sum}"
+ ],
+ "write_step_wp_which_sub": [
+  "{sum}"
+ ],
+ "write_step_wph_cue_add": [
+  "\"{cue}\" → +"
+ ],
+ "write_step_wph_cue_div": [
+  "\"{cue}\" → ÷"
+ ],
+ "write_step_wph_cue_mult": [
+  "\"{cue}\" → ×"
+ ],
+ "write_step_wph_cue_sub": [
+  "\"{cue}\" → −"
+ ],
+ "write_step_wph_numbers": [
+  "{a}, {b}"
+ ],
+ "write_step_wph_sum_add": [
+  "{a} + {b} = {answer}"
+ ],
+ "write_step_wph_sum_div": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_wph_sum_mult": [
+  "{a} × {b} = {answer}"
+ ],
+ "write_step_wph_sum_sub": [
+  "{a} − {b} = {answer}"
+ ]
+}

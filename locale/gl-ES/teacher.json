@@ -1,0 +1,6443 @@
+{
+ "a_shape_circle": [
+  "un círculo"
+ ],
+ "a_shape_cone": [
+  "un cono"
+ ],
+ "a_shape_cube": [
+  "un cubo"
+ ],
+ "a_shape_cuboid": [
+  "un ortoedro"
+ ],
+ "a_shape_cylinder": [
+  "un cilindro"
+ ],
+ "a_shape_hexagon": [
+  "un hexágono"
+ ],
+ "a_shape_octagon": [
+  "un octógono"
+ ],
+ "a_shape_pentagon": [
+  "un pentágono"
+ ],
+ "a_shape_prism": [
+  "un prisma triangular"
+ ],
+ "a_shape_pyramid": [
+  "unha pirámide"
+ ],
+ "a_shape_rectangle": [
+  "un rectángulo"
+ ],
+ "a_shape_sphere": [
+  "unha esfera"
+ ],
+ "a_shape_square": [
+  "un cadrado"
+ ],
+ "a_shape_triangle": [
+  "un triángulo"
+ ],
+ "activity_count_things": [
+  "Contade cousas na casa xuntos: as culleres do caixón, os zapatos da entrada, os chanzos da escaleira."
+ ],
+ "activity_explain_steps": [
+  "Pídelle ao teu fillo ou á túa filla que explique en voz alta cada paso dunha ecuación: por que ese paso e que fai."
+ ],
+ "activity_more_fewer": [
+  "Poñede dous montóns de cousas: cal ten máis, cal ten menos e cantos máis ten?"
+ ],
+ "activity_shop": [
+  "Xogade ás tendas con moedas de verdade: deixade que o neno ou a nena pague e dea o cambio."
+ ],
+ "answer_angle_name": [
+  "Un ángulo de {a} graos é {kind}."
+ ],
+ "answer_angle_point": [
+  "O ángulo que falta mide {answer} graos."
+ ],
+ "answer_angle_right": [
+  "O ángulo que falta mide {answer} graos."
+ ],
+ "answer_angle_straight": [
+  "O ángulo que falta mide {answer} graos."
+ ],
+ "answer_angle_triangle": [
+  "O ángulo que falta mide {answer} graos."
+ ],
+ "answer_arr_count": [
+  "{Answer} puntos."
+ ],
+ "answer_arr_rows": [
+  "{Answer} filas."
+ ],
+ "answer_arr_turn": [
+  "Segue sendo {answer}."
+ ],
+ "answer_cal_days_in_month": [
+  "{Month} ten {answer} días."
+ ],
+ "answer_cal_month_after": [
+  "{Answer}."
+ ],
+ "answer_cal_months_after": [
+  "{Answer}."
+ ],
+ "answer_cal_weekday_after": [
+  "É {answer}."
+ ],
+ "answer_chart_least": [
+  "O menor número de nenos escolleu {item}."
+ ],
+ "answer_chart_most": [
+  "A maioría dos nenos escolleu {item}."
+ ],
+ "answer_clock_reading": [
+  "Son {time}."
+ ],
+ "answer_cnt_count": [
+  "Hai {answer}."
+ ],
+ "answer_cnt_make_ten": [
+  "{Answer} máis."
+ ],
+ "answer_cnt_one_less": [
+  "{Answer}."
+ ],
+ "answer_cnt_one_more": [
+  "{Answer}."
+ ],
+ "answer_dec_to_pct": [
+  "{Dec} é o {answer} por cento."
+ ],
+ "answer_division": [
+  "{A} entre {b} é {answer}."
+ ],
+ "answer_equation": [
+  "x é {answer}.",
+  "Entón x é {answer}."
+ ],
+ "answer_frac_to_pct": [
+  "{Frac} é o {answer} por cento."
+ ],
+ "answer_fraction_compare": [
+  "{Big} é a maior."
+ ],
+ "answer_fraction_shape": [
+  "Está pintado {frac}."
+ ],
+ "answer_odd_even": [
+  "O {n} é {kind}."
+ ],
+ "answer_pct_to_frac": [
+  "O {pct} por cento é {answer}."
+ ],
+ "answer_pie_biggest": [
+  "{Item}."
+ ],
+ "answer_pie_fraction": [
+  "{Answer} nenos escolleron {item}."
+ ],
+ "answer_pie_missing": [
+  "{Item} é o {answer} por cento."
+ ],
+ "answer_pie_percent": [
+  "{Answer} nenos escolleron {item}."
+ ],
+ "answer_power_signed": [
+  "{Answer}."
+ ],
+ "answer_power_signed_bracket": [
+  "{Answer}."
+ ],
+ "answer_prime_no": [
+  "Non: o {n} non é un número primo."
+ ],
+ "answer_prime_yes": [
+  "Si: o {n} é un número primo."
+ ],
+ "answer_probability_bag": [
+  "A probabilidade é {answer}."
+ ],
+ "answer_probability_dice": [
+  "A probabilidade é {answer}."
+ ],
+ "answer_rate_distance": [
+  "{Answer} quilómetros."
+ ],
+ "answer_rate_for_many": [
+  "Custan {answer}."
+ ],
+ "answer_rate_per_one": [
+  "Un custa {answer}."
+ ],
+ "answer_rate_time": [
+  "{Answer} horas."
+ ],
+ "answer_ratio_scale": [
+  "{Answer} {thing} para {m} persoas."
+ ],
+ "answer_ratio_share": [
+  "Uxía leva {answer}, e Martín {other}."
+ ],
+ "answer_ratio_simplify": [
+  "{A} a {b} é o mesmo que {sa} a {sb}."
+ ],
+ "answer_root_cbrt": [
+  "A raíz cúbica de {value} é {answer}."
+ ],
+ "answer_root_sqrt": [
+  "A raíz cadrada de {value} é {answer}."
+ ],
+ "answer_round_decimal_hundredth": [
+  "{X} redondeado é {answer}."
+ ],
+ "answer_round_decimal_tenth": [
+  "{X} redondeado é {answer}."
+ ],
+ "answer_round_decimal_whole": [
+  "{X} redondeado é {answer}."
+ ],
+ "answer_sc_back": [
+  "{Answer} centímetros no mapa."
+ ],
+ "answer_sc_enlarge": [
+  "{Answer} milímetros."
+ ],
+ "answer_sc_map": [
+  "{Answer} {unit}."
+ ],
+ "answer_sc_model": [
+  "{Answer} centímetros."
+ ],
+ "answer_shape_name": [
+  "É {a_shape}."
+ ],
+ "answer_solid_name": [
+  "É {a_shape}."
+ ],
+ "answer_sym_complete": [
+  "{Answer} cadradiños máis."
+ ],
+ "answer_sym_lines": [
+  "{A_shape} ten {answer} eixes de simetría."
+ ],
+ "answer_sym_mirror": [
+  "A imaxe no espello está en {answer}."
+ ],
+ "answer_venn_both": [
+  "{Answer} gustan das dúas cousas."
+ ],
+ "answer_venn_neither": [
+  "{Answer} non gustan de ningunha das dúas."
+ ],
+ "answer_venn_only": [
+  "{Answer} gustan só de {item}."
+ ],
+ "answer_venn_ring": [
+  "{Answer} nenos gustan de {item}."
+ ],
+ "answer_volume_box": [
+  "O volume é de {answer} centímetros cúbicos."
+ ],
+ "answer_volume_count": [
+  "{Answer} cubiños."
+ ],
+ "answer_volume_litres": [
+  "Cóllenlle {answer} litros."
+ ],
+ "answer_volume_missing": [
+  "Mide {answer} cm de alto."
+ ],
+ "answer_volume_surface": [
+  "{Answer} centímetros cadrados."
+ ],
+ "answer_what_percent": [
+  "{Part} é o {answer} por cento de {whole}."
+ ],
+ "answer_word_problem_homework": [
+  "A solución é {answer}. Comproba que encaixa coa historia!"
+ ],
+ "ask_add_ones": [
+  "Comeza polas unidades: canto é {big_ones} máis {small}?"
+ ],
+ "ask_add_ones_ab": [
+  "E {ones_a} máis {ones_b}?"
+ ],
+ "ask_add_tens": [
+  "Comeza polas decenas: canto é {tens_a} máis {tens_b}?"
+ ],
+ "ask_an_add_known": [
+  "Primeiro os dous que coñecemos. Canto é {a} máis {b}?"
+ ],
+ "ask_an_left_point": [
+  "A volta enteira son 360 graos. Canto é 360 menos {used}?"
+ ],
+ "ask_an_left_right": [
+  "Un ángulo recto mide 90 graos. Canto é 90 menos {used}?"
+ ],
+ "ask_an_left_straight": [
+  "Unha liña recta son 180 graos. Canto é 180 menos {used}?"
+ ],
+ "ask_an_left_triangle": [
+  "Os ángulos dun triángulo suman 180 graos. Canto é 180 menos {used}?"
+ ],
+ "ask_ap_area": [
+  "Longo por ancho. Canto é {w} por {h}?"
+ ],
+ "ask_ap_grid_rows": [
+  "Hai {h} filas con {w} cadradiños en cada unha. Cantos son?"
+ ],
+ "ask_ap_missing_side": [
+  "{W} por canto dá {area}? Canto é {area} entre {w}?"
+ ],
+ "ask_ap_perimeter_double": [
+  "Hai dous de cada. Canto é o dobre de {half}?"
+ ],
+ "ask_ap_perimeter_half": [
+  "Primeiro un lado longo e un lado curto. Canto é {w} máis {h}?"
+ ],
+ "ask_ap_tri_half": [
+  "O triángulo é a metade do rectángulo. Canto é a metade de {rect}?"
+ ],
+ "ask_ap_tri_rect": [
+  "Primeiro o rectángulo que o rodea. Canto é {w} por {h}?"
+ ],
+ "ask_arith": [
+  "Canto é {ask_expr}?"
+ ],
+ "ask_arr_share": [
+  "Cantas veces cabe {cols} en {total}?"
+ ],
+ "ask_arr_times": [
+  "Canto é {rows} por {cols}?"
+ ],
+ "ask_av_middle": [
+  "Ordenados son {sorted}. Cal está no medio?"
+ ],
+ "ask_av_middle_two": [
+  "Hai dous no medio, {lo} e {hi}. Que número está xusto entre os dous?"
+ ],
+ "ask_av_most": [
+  "Ordenados son {sorted}. Que número se repite máis veces?"
+ ],
+ "ask_av_range": [
+  "Canto é {big} menos {small}?"
+ ],
+ "ask_av_share": [
+  "Hai {count} números. Canto é {total} entre {count}?"
+ ],
+ "ask_av_sum": [
+  "Primeiro súmaos todos. Canto che dá?"
+ ],
+ "ask_back_to_ten": [
+  "Canto lle quitamos a {a} para baixar ata o dez?"
+ ],
+ "ask_cal_between": [
+  "Canto é {b} menos {a}?"
+ ],
+ "ask_cal_seven": [
+  "Unha semana ten 7 días. Cantos setes caben en {days}?"
+ ],
+ "ask_ch_difference": [
+  "{Item} ten {a} e {item2} ten {b}. Canto é {a} menos {b}?"
+ ],
+ "ask_ch_read": [
+  "Vai dende o alto da barra de {item} en liña recta cara ao lado. A que número chegas?"
+ ],
+ "ask_ch_read_scale": [
+  "Cada liña conta {scale}. Cantos escolleron {item}?"
+ ],
+ "ask_ch_total": [
+  "As barras son {nums}. Canto suman todas xuntas?"
+ ],
+ "ask_cnt_empty": [
+  "Cantas caixas están baleiras?"
+ ],
+ "ask_column_sum": [
+  "Nas {place}: canto é {x} máis {y}?"
+ ],
+ "ask_column_with_carry": [
+  "Canto é {x} máis {y}, máis o {carry_in} que levabamos?"
+ ],
+ "ask_cr_minutes": [
+  "Cantos minutos marca a agulla grande? Cada número son cinco minutos."
+ ],
+ "ask_dc_comma_back": [
+  "Agora volve pór a coma, {places} posicións dende a dereita. Canto che dá?"
+ ],
+ "ask_dc_divide": [
+  "Entre {f}: a coma móvese {moves} posicións cara á esquerda. Canto che dá?"
+ ],
+ "ask_dc_times": [
+  "Por {f}: a coma móvese {moves} posicións cara á dereita. Canto che dá?"
+ ],
+ "ask_dc_whole_add": [
+  "Sen a coma: canto é {ai} máis {bi}?"
+ ],
+ "ask_dc_whole_sub": [
+  "Sen a coma: canto é {ai} menos {bi}?"
+ ],
+ "ask_div_think_table": [
+  "Pensa na táboa do {b}: que número por {b} dá {a}?"
+ ],
+ "ask_double_n": [
+  "Canto é o dobre de {n}?"
+ ],
+ "ask_double_ones": [
+  "E o dobre de {ones}?"
+ ],
+ "ask_double_tens": [
+  "Comeza polas decenas: canto é o dobre de {tens}?"
+ ],
+ "ask_es_calc": [
+  "Agora cos números redondos: canto é {sum_r}?"
+ ],
+ "ask_es_round": [
+  "Canto é {n} redondeado á {to} máis próxima?"
+ ],
+ "ask_fill_to_ten": [
+  "Primeiro enchemos ata o dez. Cantos lle faltan a {big}?"
+ ],
+ "ask_five_times_n": [
+  "Canto é cinco por {n}?"
+ ],
+ "ask_fo_add_tops": [
+  "Os denominadores son iguais. Canto é {a} máis {b}?"
+ ],
+ "ask_fo_add_tops_related": [
+  "Agora os denominadores son iguais. Canto é {a2} máis {b}?"
+ ],
+ "ask_fo_common_bottom": [
+  "Primeiro partes do mesmo tamaño. Cal é o número máis pequeno que se pode dividir entre {d1} e entre {d2}?"
+ ],
+ "ask_fo_factor": [
+  "Por canto multiplicamos {b} para obter {c}?"
+ ],
+ "ask_fo_same_parts": [
+  "Primeiro partes do mesmo tamaño: {frac1} é cantos de {d2}?"
+ ],
+ "ask_fo_sub_tops": [
+  "Os denominadores son iguais. Canto é {a} menos {b}?"
+ ],
+ "ask_fo_times": [
+  "O numerador tamén se multiplica por {k}. Canto é {a} por {k}?"
+ ],
+ "ask_fo_times_bottoms": [
+  "Denominador por denominador. Canto é {d1} por {d2}?"
+ ],
+ "ask_fo_times_tops": [
+  "Numerador por numerador. Canto é {n1} por {n2}?"
+ ],
+ "ask_fo_times_whole_top": [
+  "Só se multiplica o numerador. Canto é {n1} por {n2}?"
+ ],
+ "ask_four_times_n": [
+  "Canto é catro por {n}?"
+ ],
+ "ask_fr_share": [
+  "Canto é {amount} repartido en {den} partes iguais?"
+ ],
+ "ask_fr_take": [
+  "Queremos {num} partes. Entón, canto é {num} por {part}?"
+ ],
+ "ask_fs_coloured": [
+  "E cantas partes están pintadas?"
+ ],
+ "ask_fs_parts": [
+  "En cantas partes iguais está cortada a figura?"
+ ],
+ "ask_half_ones": [
+  "E a metade de {ones}?"
+ ],
+ "ask_half_tens": [
+  "Comeza polas decenas: canto é a metade de {tens}?"
+ ],
+ "ask_join_parts": [
+  "Canto é {to_ten} máis {tens}?"
+ ],
+ "ask_mn_turn_add_first": [
+  "Dálle a volta: canto é {c} menos {b}?"
+ ],
+ "ask_mn_turn_add_second": [
+  "Dálle a volta: canto é {c} menos {a}?"
+ ],
+ "ask_mn_turn_mult_first": [
+  "Cantos {b} fan {c}?"
+ ],
+ "ask_mn_turn_mult_second": [
+  "Cantos {a} fan {c}?"
+ ],
+ "ask_mn_turn_sub_first": [
+  "Quitamos {b} e quedaron {c}. Entón, canto é {c} máis {b}?"
+ ],
+ "ask_mn_turn_sub_second": [
+  "Canto hai dende {a} baixando ata {c}? Canto é {a} menos {c}?"
+ ],
+ "ask_mo_join": [
+  "Agora suma os saltos: canto é {jumps}?"
+ ],
+ "ask_mo_jump": [
+  "Canto hai dende {up_from} ata {up_to}?"
+ ],
+ "ask_mul2_add": [
+  "Por último sumamos as dúas liñas. Canto é {p1} máis {p2}?"
+ ],
+ "ask_mul2_ones": [
+  "Primeiro polas unidades. Canto é {a} por {ones}?"
+ ],
+ "ask_mul2_tens": [
+  "Agora as decenas: o {tens} en realidade é {tens_value}. Canto é {a} por {tens_value}?"
+ ],
+ "ask_mul_column": [
+  "Nas {place}: canto é {x} por {b}?"
+ ],
+ "ask_mul_with_carry": [
+  "Nas {place}: {x} por {b}, e lembra o {carry_in} que levabamos. Canto che dá?"
+ ],
+ "ask_neg_rest_down": [
+  "Quédannos {rest} para baixar dende o cero. Onde caemos?"
+ ],
+ "ask_neg_rest_up": [
+  "Quédannos {rest} para subir dende o cero. Onde caemos?"
+ ],
+ "ask_neg_to_zero": [
+  "Canto hai dende {a} ata o cero?"
+ ],
+ "ask_nl_add": [
+  "Entón, canto é {a} máis {half}?"
+ ],
+ "ask_nl_count": [
+  "Conta {k} saltos de {step} dende {start}. Onde está a frecha?"
+ ],
+ "ask_nl_gap": [
+  "Canto hai dende {a} ata {b}?"
+ ],
+ "ask_nl_half": [
+  "Canto é a metade de {gap}?"
+ ],
+ "ask_nl_step": [
+  "De {start} a {end} en {jumps} saltos: canto mide cada salto?"
+ ],
+ "ask_np_fill_down": [
+  "Entón, canto é {prev} menos {step}?"
+ ],
+ "ask_np_fill_up": [
+  "Entón, canto é {prev} máis {step}?"
+ ],
+ "ask_np_step": [
+  "Canto hai dende {a} ata {b}?"
+ ],
+ "ask_oo_brackets": [
+  "Primeiro as parénteses: canto é {part}?"
+ ],
+ "ask_oo_last": [
+  "E por último: canto é {part}?"
+ ],
+ "ask_oo_left_to_right": [
+  "Sumas e restas dende a esquerda: canto é {part}?"
+ ],
+ "ask_oo_times_first": [
+  "Multiplicacións e divisións van primeiro: canto é {part}?"
+ ],
+ "ask_pb_all": [
+  "Cantas bólas hai en total, {n} máis {m}?"
+ ],
+ "ask_pb_dice_good": [
+  "Que números nos serven? Cantos son?"
+ ],
+ "ask_pb_good": [
+  "Cantas bólas {colour} hai?"
+ ],
+ "ask_pc_divide_hundred": [
+  "Por cento quere dicir centésimas. Canto é {pct} entre 100?"
+ ],
+ "ask_pc_divide_times_hundred": [
+  "Canto é {part} entre {whole}, por 100?"
+ ],
+ "ask_pc_five": [
+  "O 5 por cento é a metade do 10 por cento. Canto é a metade de {ten}?"
+ ],
+ "ask_pc_half": [
+  "O 50 por cento é a metade. Canto é a metade de {amount}?"
+ ],
+ "ask_pc_hundredths": [
+  "{N} por {k} son {pct} centésimas. Como se escribe iso en número decimal?"
+ ],
+ "ask_pc_join": [
+  "Xúntaos: canto é {tens} máis {five}?"
+ ],
+ "ask_pc_one": [
+  "Comeza polo 1 por cento: canto é {amount} entre 100?"
+ ],
+ "ask_pc_part_to_hundred": [
+  "Fai que o denominador sexa 100: {sd} por {k} é 100. Canto é {sn} por {k}?"
+ ],
+ "ask_pc_quarter": [
+  "O 25 por cento é a metade da metade. Canto é a metade de {half}?"
+ ],
+ "ask_pc_shorten": [
+  "{Pct} de 100: os dous pódense dividir entre {g}. Como queda simplificada?"
+ ],
+ "ask_pc_ten": [
+  "Comeza polo 10 por cento: canto é {amount} entre 10?"
+ ],
+ "ask_pc_three_quarters": [
+  "O 75 por cento son tres cuartos. Canto é 3 por {quarter}?"
+ ],
+ "ask_pc_times_hundred": [
+  "Por 100: a coma móvese dúas posicións. Canto é {dec} por 100?"
+ ],
+ "ask_pc_times_one": [
+  "O {p} por cento é {p} veces o 1 por cento. Canto é {p} por {one}?"
+ ],
+ "ask_pc_times_ten": [
+  "O {p} por cento é {k} veces o 10 por cento. Canto é {k} por {ten}?"
+ ],
+ "ask_pc_to_hundred": [
+  "Por cento quere dicir de cada cen. Por canto multiplicamos {d} para obter 100?"
+ ],
+ "ask_pc_top_too": [
+  "O numerador tamén se multiplica por {k}. Canto é {n} por {k}?"
+ ],
+ "ask_pie_add_others": [
+  "Suma as outras porcións: {nums}. Canto dan?"
+ ],
+ "ask_pie_percent_of": [
+  "Canto é o {pc} por cento de {total}?"
+ ],
+ "ask_pie_rest": [
+  "O círculo enteiro é o 100 por cento. Canto é 100 menos {sum}?"
+ ],
+ "ask_pie_share": [
+  "O círculo son os {total} nenos. Cantos hai nunha parte, se os repartes en tantas partes como di o denominador?"
+ ],
+ "ask_pie_take": [
+  "Unha parte son {part}. Cantos nenos son {frac}?"
+ ],
+ "ask_pr_found": [
+  "Proba a dividir entre {d}: canto é {n} entre {d}?"
+ ],
+ "ask_pv_which_digit": [
+  "Que cifra vai nas {place} para {part}?"
+ ],
+ "ask_pw_last": [
+  "Unha vez máis: canto é {last} por {a}?"
+ ],
+ "ask_pw_square": [
+  "{A} ao cadrado é {a} por {a}. Canto é?"
+ ],
+ "ask_ra_common": [
+  "Que número divide a {a} e tamén a {b}?"
+ ],
+ "ask_ra_first_gets": [
+  "Uxía leva {a} partes. Canto é {a} por {one}?"
+ ],
+ "ask_ra_for_m": [
+  "Para {m} persoas: canto é {m} por {per}?"
+ ],
+ "ask_ra_one_part": [
+  "Canto é unha parte: {total} entre {parts}?"
+ ],
+ "ask_ra_parts": [
+  "Cantas partes hai en total, {a} máis {b}?"
+ ],
+ "ask_ra_per_one": [
+  "Primeiro para unha persoa. Canto é {amount} entre {n}?"
+ ],
+ "ask_rd_look": [
+  "Que cifra hai nas {next_place}?"
+ ],
+ "ask_rdd_down": [
+  "{Next} é menor ca 5, así que redondeamos cara abaixo. Canto nos dá?"
+ ],
+ "ask_rdd_up": [
+  "{Next} é 5 ou máis, así que redondeamos cara arriba. Canto nos dá?"
+ ],
+ "ask_rt_cbrt": [
+  "Que número, multiplicado tres veces por si mesmo, dá {value}?"
+ ],
+ "ask_rt_distance": [
+  "Canto é {hours} por {speed}?"
+ ],
+ "ask_rt_many": [
+  "Canto é {n} por {one}?"
+ ],
+ "ask_rt_share": [
+  "Canto é {total} entre {n}?"
+ ],
+ "ask_rt_sqrt": [
+  "Que número multiplicado por si mesmo dá {value}?"
+ ],
+ "ask_rt_time": [
+  "Cantas veces cabe {speed} en {km}?"
+ ],
+ "ask_sc_divide": [
+  "Cantas veces cabe {per} en {real}?"
+ ],
+ "ask_sc_enlarge": [
+  "Canto é {mm} por {s}?"
+ ],
+ "ask_sc_model": [
+  "Canto é {cm} por {s}?"
+ ],
+ "ask_sc_times": [
+  "Canto é {cm} por {per}?"
+ ],
+ "ask_sd_digit": [
+  "Cantas veces cabe {b} en {cur}?"
+ ],
+ "ask_sg_value": [
+  "Primeiro sen o menos: canto é {a} elevado á {nth} potencia?"
+ ],
+ "ask_sh_count_corners": [
+  "Conta os vértices. Cantos hai?"
+ ],
+ "ask_sh_count_sides": [
+  "Conta os lados. Cantos hai?"
+ ],
+ "ask_sh_faces": [
+  "Conta as caras, as partes planas, tamén as de atrás. Cantas hai?"
+ ],
+ "ask_split_rest": [
+  "Xa collemos {first} dos {b}. Cantos faltan?"
+ ],
+ "ask_sub_column": [
+  "Nas {place}: canto é {x} menos {y}?"
+ ],
+ "ask_sub_column_borrowed": [
+  "Agora, canto é {x10} menos {y}?"
+ ],
+ "ask_sub_down_to_ten": [
+  "Primeiro baixamos á decena enteira: canto é {mid} menos {part}?"
+ ],
+ "ask_sub_ones": [
+  "E {mid} menos {ones_b}?"
+ ],
+ "ask_sub_rest": [
+  "E despois {rest} máis: canto é {down} menos {rest}?"
+ ],
+ "ask_sub_tens": [
+  "Comeza polas decenas: canto é {a} menos {tens_b}?"
+ ],
+ "ask_sym_far": [
+  "A cantos cadradiños está o punto da liña?"
+ ],
+ "ask_sym_missing": [
+  "Canto é {left} menos {right}?"
+ ],
+ "ask_teen_back_ones": [
+  "Quítallo ás unidades: canto é {a_ones} menos {b}?"
+ ],
+ "ask_ten_minus": [
+  "Canto é dez menos {rest}?"
+ ],
+ "ask_ten_plus": [
+  "Canto é dez máis {rest}?"
+ ],
+ "ask_ten_times_n": [
+  "Canto é dez por {n}?"
+ ],
+ "ask_ten_to_whole": [
+  "E dende {next_ten} ata {whole}?"
+ ],
+ "ask_tens_to_whole": [
+  "Canto lle sumas a {part} para chegar a {whole}?"
+ ],
+ "ask_tm_hours": [
+  "Despois as horas enteiras: cantos minutos hai dende as {hour} ata as {last_hour}?"
+ ],
+ "ask_tm_join": [
+  "Cantos minutos son {parts} en total?"
+ ],
+ "ask_tm_rest": [
+  "E o resto: cantos minutos hai dende as {last_hour} ata as {end}?"
+ ],
+ "ask_tm_to_hour": [
+  "Primeiro ata a hora en punto: cantos minutos hai dende as {start} ata as {hour}?"
+ ],
+ "ask_tm_within": [
+  "Cantos minutos hai dende as {start} ata as {end}?"
+ ],
+ "ask_to_next_ten": [
+  "Canto hai dende {part} ata {next_ten}?"
+ ],
+ "ask_two_times_n": [
+  "Canto é dous por {n}?"
+ ],
+ "ask_un_add": [
+  "E agora os {rest} {small}: canto é {m} máis {rest}?"
+ ],
+ "ask_un_divide": [
+  "Entón, canto é {m} entre {factor}?"
+ ],
+ "ask_un_how_many": [
+  "Cantos {small} hai en {big1}?"
+ ],
+ "ask_un_times": [
+  "Entón, canto é {n} por {factor}?"
+ ],
+ "ask_venn_in_rings": [
+  "Canto é {a_only} máis {both} máis {b_only}?"
+ ],
+ "ask_venn_only": [
+  "Canto é {in_a} menos {both}?"
+ ],
+ "ask_venn_outside": [
+  "Canto é {total} menos {in_rings}?"
+ ],
+ "ask_venn_ring": [
+  "Canto é {a_only} máis {both}?"
+ ],
+ "ask_venn_twice": [
+  "Canto é {sum} menos {in_rings}?"
+ ],
+ "ask_vo_layer": [
+  "Primeiro unha capa no fondo. Canto é {l} por {w}?"
+ ],
+ "ask_vo_layers": [
+  "Hai {h} capas. Canto é {h} por {layer}?"
+ ],
+ "ask_vo_layers_needed": [
+  "Cantas capas de {layer} fan {vol}? Canto é {vol} entre {layer}?"
+ ],
+ "ask_vo_litres": [
+  "Un litro son 1000 centímetros cúbicos. Canto é {vol} entre 1000?"
+ ],
+ "ask_vo_surface": [
+  "{Lw} máis {lh} máis {wh} é {sum}. Canto é dous por {sum}?"
+ ],
+ "ask_what_is_left": [
+  "Se lle quitamos {fill} a {small}, cantos quedan?"
+ ],
+ "ask_wp_calc": [
+  "Entón, canto é {sum}?"
+ ],
+ "ask_wph_sum_add": [
+  "Entón a conta é {a} máis {b}. Canto é?"
+ ],
+ "ask_wph_sum_div": [
+  "Entón a conta é {a} entre {b}. Canto é?"
+ ],
+ "ask_wph_sum_mult": [
+  "Entón a conta é {a} por {b}. Canto é?"
+ ],
+ "ask_wph_sum_sub": [
+  "Entón a conta é {a} menos {b}. Canto é?"
+ ],
+ "choice_acute": [
+  "agudo"
+ ],
+ "choice_apples": [
+  "mazás"
+ ],
+ "choice_april": [
+  "abril"
+ ],
+ "choice_august": [
+  "agosto"
+ ],
+ "choice_bananas": [
+  "plátanos"
+ ],
+ "choice_cats": [
+  "gatos"
+ ],
+ "choice_circle": [
+  "círculo"
+ ],
+ "choice_cone": [
+  "cono"
+ ],
+ "choice_cube": [
+  "cubo"
+ ],
+ "choice_cuboid": [
+  "ortoedro"
+ ],
+ "choice_cylinder": [
+  "cilindro"
+ ],
+ "choice_dancing": [
+  "baile"
+ ],
+ "choice_december": [
+  "decembro"
+ ],
+ "choice_dogs": [
+  "cans"
+ ],
+ "choice_even": [
+  "par"
+ ],
+ "choice_february": [
+  "febreiro"
+ ],
+ "choice_fish": [
+  "peixes"
+ ],
+ "choice_football": [
+  "fútbol"
+ ],
+ "choice_friday": [
+  "venres"
+ ],
+ "choice_hamsters": [
+  "hámsteres"
+ ],
+ "choice_handball": [
+  "balonmán"
+ ],
+ "choice_hexagon": [
+  "hexágono"
+ ],
+ "choice_january": [
+  "xaneiro"
+ ],
+ "choice_july": [
+  "xullo"
+ ],
+ "choice_june": [
+  "xuño"
+ ],
+ "choice_march": [
+  "marzo"
+ ],
+ "choice_may": [
+  "maio"
+ ],
+ "choice_monday": [
+  "luns"
+ ],
+ "choice_no": [
+  "non"
+ ],
+ "choice_november": [
+  "novembro"
+ ],
+ "choice_obtuse": [
+  "obtuso"
+ ],
+ "choice_octagon": [
+  "octógono"
+ ],
+ "choice_october": [
+  "outubro"
+ ],
+ "choice_odd": [
+  "impar"
+ ],
+ "choice_oranges": [
+  "laranxas"
+ ],
+ "choice_pears": [
+  "peras"
+ ],
+ "choice_pentagon": [
+  "pentágono"
+ ],
+ "choice_plums": [
+  "ameixas"
+ ],
+ "choice_prism": [
+  "prisma triangular"
+ ],
+ "choice_pyramid": [
+  "pirámide"
+ ],
+ "choice_rabbits": [
+  "coellos"
+ ],
+ "choice_rectangle": [
+  "rectángulo"
+ ],
+ "choice_reflex": [
+  "cóncavo"
+ ],
+ "choice_riding": [
+  "equitación"
+ ],
+ "choice_right": [
+  "recto"
+ ],
+ "choice_saturday": [
+  "sábado"
+ ],
+ "choice_september": [
+  "setembro"
+ ],
+ "choice_sphere": [
+  "esfera"
+ ],
+ "choice_square": [
+  "cadrado"
+ ],
+ "choice_straight": [
+  "chan"
+ ],
+ "choice_sunday": [
+  "domingo"
+ ],
+ "choice_swimming": [
+  "natación"
+ ],
+ "choice_thursday": [
+  "xoves"
+ ],
+ "choice_triangle": [
+  "triángulo"
+ ],
+ "choice_tuesday": [
+  "martes"
+ ],
+ "choice_wednesday": [
+  "mércores"
+ ],
+ "choice_yes": [
+  "si"
+ ],
+ "clock_half_counts_next": [
+  "0"
+ ],
+ "clock_one": [
+  "unha"
+ ],
+ "clock_say_15": [
+  "as {h} e cuarto"
+ ],
+ "clock_say_15_one": [
+  "a {h} e cuarto"
+ ],
+ "clock_say_30": [
+  "as {h} e media"
+ ],
+ "clock_say_30_one": [
+  "a {h} e media"
+ ],
+ "clock_say_45": [
+  "as {next} menos cuarto"
+ ],
+ "clock_say_45_one": [
+  "a {next} menos cuarto"
+ ],
+ "clock_say_past": [
+  "as {h} e {m}"
+ ],
+ "clock_say_past_one": [
+  "a {h} e {m}"
+ ],
+ "clock_say_to": [
+  "as {next} menos {to}"
+ ],
+ "clock_say_to_one": [
+  "a {next} menos {to}"
+ ],
+ "clock_say_whole": [
+  "as {h} en punto"
+ ],
+ "clock_say_whole_one": [
+  "a {h} en punto"
+ ],
+ "clock_whole": [
+  "{h} en punto"
+ ],
+ "clock_whole_one": [
+  "a unha en punto"
+ ],
+ "clock_zero": [
+  "cero"
+ ],
+ "colour1_blue": [
+  "azul"
+ ],
+ "colour1_green": [
+  "verde"
+ ],
+ "colour1_red": [
+  "vermella"
+ ],
+ "colour1_yellow": [
+  "amarela"
+ ],
+ "colour_blue": [
+  "azuis"
+ ],
+ "colour_green": [
+  "verdes"
+ ],
+ "colour_red": [
+  "vermellas"
+ ],
+ "colour_yellow": [
+  "amarelas"
+ ],
+ "concept_acute": [
+  "Un ángulo agudo mide menos de 90 graos: é máis pechado ca a esquina dun libro."
+ ],
+ "concept_angle": [
+  "Un ángulo indica canto está aberto un lado respecto do outro, e mídese en graos. Un ángulo recto mide 90 graos, e unha liña recta 180."
+ ],
+ "concept_area": [
+  "A área é o espazo que hai dentro dunha figura: cantos cadradiños caben nela. A área dun rectángulo é longo por ancho, en centímetros cadrados ou metros cadrados."
+ ],
+ "concept_bar_chart": [
+  "Un diagrama de barras mostra con barras cantos hai de cada cousa. Para lelo, vai dende o alto dunha barra en liña recta ata os números, e mira primeiro canto vale cada liña."
+ ],
+ "concept_borrow": [
+  "Cando a cifra de arriba é máis pequena ca a de abaixo, collemos unha decena da columna seguinte: esa cifra baixa un, e esta recibe dez máis."
+ ],
+ "concept_brackets": [
+  "As parénteses din: fai isto primeiro. En (3 + 4) × 2, o 3 + 4 vai primeiro."
+ ],
+ "concept_carry": [
+  "Cando unha columna suma 10 ou máis, escribes as unidades e levas a decena: un 1 pequeniño enriba da columna seguinte, e alí súmalo."
+ ],
+ "concept_common_denominator": [
+  "Un denominador común é un denominador que poden ter as dúas fraccións: un número que se pode dividir entre os dous denominadores. Con el as partes teñen o mesmo tamaño, e así pódense sumar."
+ ],
+ "concept_decimal": [
+  "Un número decimal ten unha coma: as cifras que van despois son décimas, centésimas e milésimas. 3,5 é tres unidades e cinco décimas."
+ ],
+ "concept_denominator": [
+  "O denominador é o número de abaixo dunha fracción. Di en cantas partes iguais se divide o enteiro: en tres cuartos, o 4."
+ ],
+ "concept_difference": [
+  "A diferenza é o que obtés cando lle restas un número a outro: canto se separan. A diferenza entre 12 e 7 é 5."
+ ],
+ "concept_equation": [
+  "Unha ecuación di que dúas cousas son iguais, e ten unha incógnita, como 3x + 5 = 20. Para resolvela, busca o número que representa a x, facendo o mesmo nos dous lados."
+ ],
+ "concept_estimate": [
+  "Estimar é calcular aproximadamente: primeiro redondeas os números e despois fas a conta de cabeza. Así sabes se unha solución está máis ou menos ben."
+ ],
+ "concept_even_odd": [
+  "Os números pares pódense repartir en dous grupos iguais: rematan en 0, 2, 4, 6 ou 8. Os números impares rematan en 1, 3, 5, 7 ou 9."
+ ],
+ "concept_factor": [
+  "Os factores son os números que multiplicas. En 6 por 7, o 6 e o 7 son os factores."
+ ],
+ "concept_fraction": [
+  "Unha fracción é unha parte dun enteiro, e escríbese cun número enriba doutro: o de abaixo, o denominador, di en cantas partes iguais se divide o enteiro; o de arriba, o numerador, cantas temos."
+ ],
+ "concept_mean": [
+  "A media é a suma de todos os números repartida entre cantos números hai."
+ ],
+ "concept_median": [
+  "A mediana é o número que queda no medio cando ordenamos os números. Se hai dous no medio, é o que está xusto entre eles."
+ ],
+ "concept_mode": [
+  "A moda é o número que máis se repite."
+ ],
+ "concept_negative": [
+  "Os números negativos son menores ca cero e escríbense cun menos diante: menos 3 está tres por debaixo do cero, como a temperatura nun día moi frío."
+ ],
+ "concept_number_line": [
+  "A recta numérica é unha liña cos números en orde, os máis pequenos á esquerda. Saltar cara á dereita é sumar, saltar cara á esquerda é restar."
+ ],
+ "concept_numerator": [
+  "O numerador é o número de arriba dunha fracción. Di cantas partes temos: en tres cuartos, o 3."
+ ],
+ "concept_obtuse": [
+  "Un ángulo obtuso mide máis de 90 graos pero menos de 180: é máis aberto ca a esquina dun libro."
+ ],
+ "concept_order_of_operations": [
+  "A orde das operacións: primeiro as parénteses, despois multiplicacións e divisións, e ao final sumas e restas dende a esquerda."
+ ],
+ "concept_percent": [
+  "Por cento quere dicir de cada cen. O 25 por cento son 25 de cada 100: o mesmo ca un cuarto."
+ ],
+ "concept_perimeter": [
+  "O perímetro é o camiño arredor de todo o bordo dunha figura: suma todos os lados."
+ ],
+ "concept_pie_chart": [
+  "Un diagrama de sectores é un círculo cortado en porcións. O círculo enteiro é todo, o 100 por cento, e cada porción mostra o grande que é unha parte."
+ ],
+ "concept_place_value": [
+  "O lugar onde está unha cifra di canto vale: unidades, decenas, centenas, unidades de milleiro. En 352, o 3 son 3 centenas, o 5 son 5 decenas e o 2 son 2 unidades."
+ ],
+ "concept_power": [
+  "Unha potencia é un número multiplicado por si mesmo varias veces. 2 elevado a 3 é 2 por 2 por 2, que dá 8: o numeriño de arriba, o expoñente, di cantas veces."
+ ],
+ "concept_prime": [
+  "Un número primo só se pode dividir entre 1 e entre si mesmo, como o 2, o 3, o 5, o 7, o 11 e o 13. O 1 non é primo."
+ ],
+ "concept_product": [
+  "O produto é o que obtés ao multiplicar. 6 por 7 son 42: 42 é o produto."
+ ],
+ "concept_quotient": [
+  "O cociente é o que obtés ao dividir. 20 entre 4 son 5: 5 é o cociente."
+ ],
+ "concept_range": [
+  "O rango é o número máis grande menos o máis pequeno: indica canto se espallan os números."
+ ],
+ "concept_remainder": [
+  "O resto é o que sobra cando unha división non é exacta. 17 entre 5 dá 3, e sobran 2: o 2 é o resto."
+ ],
+ "concept_right_angle": [
+  "Un ángulo recto mide exactamente 90 graos, coma a esquina dun libro. Márcase cun cadradiño."
+ ],
+ "concept_rounding": [
+  "Redondear é facer un número máis doado: á decena, á centena ou á unidade de milleiro máis próxima. Mira a cifra que vén xusto despois: se é 5 ou máis, redondeas cara arriba; se é menos, cara abaixo."
+ ],
+ "concept_scale": [
+  "Unha escala di canto máis pequeno ou máis grande é un debuxo ca a realidade. 1 a 100 quere dicir que 1 centímetro no papel son 100 centímetros, un metro, na realidade."
+ ],
+ "concept_simplify": [
+  "Para simplificar unha fracción divides o numerador e o denominador entre o mesmo número. Segue sendo igual de grande, só que as partes son máis grandes: seis oitavos son tres cuartos."
+ ],
+ "concept_square_number": [
+  "Un cadrado perfecto é un número multiplicado por si mesmo: 7 por 7 son 49, así que 49 é un cadrado perfecto. Os primeiros son 1, 4, 9, 16 e 25."
+ ],
+ "concept_square_root": [
+  "A raíz cadrada pregunta: que número multiplicado por si mesmo dá isto? A raíz cadrada de 49 é 7, porque 7 por 7 son 49."
+ ],
+ "concept_sum": [
+  "A suma é o que obtés ao sumar. 8 máis 5 son 13: 13 é a suma."
+ ],
+ "concept_symmetry": [
+  "Unha figura é simétrica cando a podes dobrar por unha liña e as dúas metades quedan exactamente unha enriba da outra. Esa liña é o eixe de simetría: un cadrado ten 4 e un rectángulo 2."
+ ],
+ "concept_unknown": [
+  "A incógnita é o número que aínda non sabemos, que adoita escribirse x. En x + 7 = 12, x é 5."
+ ],
+ "concept_venn_diagram": [
+  "Un diagrama de Venn mostra grupos como aneis. Onde os aneis se cruzan están as cousas que pertencen aos dous grupos; fóra dos aneis, as que non están en ningún."
+ ],
+ "decimals_as_number": [
+  "1"
+ ],
+ "den_word_10": [
+  "décimo"
+ ],
+ "den_word_100": [
+  "centésimo"
+ ],
+ "den_word_11": [
+  "onceavo"
+ ],
+ "den_word_12": [
+  "doceavo"
+ ],
+ "den_word_15": [
+  "quinceavo"
+ ],
+ "den_word_16": [
+  "dezaseisavo"
+ ],
+ "den_word_2": [
+  "medio"
+ ],
+ "den_word_20": [
+  "vinteavo"
+ ],
+ "den_word_24": [
+  "vinte e catroavo"
+ ],
+ "den_word_25": [
+  "vinte e cincoavo"
+ ],
+ "den_word_3": [
+  "terzo"
+ ],
+ "den_word_4": [
+  "cuarto"
+ ],
+ "den_word_5": [
+  "quinto"
+ ],
+ "den_word_50": [
+  "cincuentavo"
+ ],
+ "den_word_6": [
+  "sexto"
+ ],
+ "den_word_7": [
+  "sétimo"
+ ],
+ "den_word_8": [
+  "oitavo"
+ ],
+ "den_word_9": [
+  "noveno"
+ ],
+ "den_words_10": [
+  "décimos"
+ ],
+ "den_words_100": [
+  "centésimos"
+ ],
+ "den_words_11": [
+  "onceavos"
+ ],
+ "den_words_12": [
+  "doceavos"
+ ],
+ "den_words_15": [
+  "quinceavos"
+ ],
+ "den_words_16": [
+  "dezaseisavos"
+ ],
+ "den_words_2": [
+  "medios"
+ ],
+ "den_words_20": [
+  "vinteavos"
+ ],
+ "den_words_24": [
+  "vinte e catroavos"
+ ],
+ "den_words_25": [
+  "vinte e cincoavos"
+ ],
+ "den_words_3": [
+  "terzos"
+ ],
+ "den_words_4": [
+  "cuartos"
+ ],
+ "den_words_5": [
+  "quintos"
+ ],
+ "den_words_50": [
+  "cincuentavos"
+ ],
+ "den_words_6": [
+  "sextos"
+ ],
+ "den_words_7": [
+  "sétimos"
+ ],
+ "den_words_8": [
+  "oitavos"
+ ],
+ "den_words_9": [
+  "novenos"
+ ],
+ "event_even": [
+  "un número par"
+ ],
+ "event_odd": [
+  "un número impar"
+ ],
+ "event_one_or_two": [
+  "un un ou un dous"
+ ],
+ "event_over_four": [
+  "máis de catro"
+ ],
+ "event_six": [
+  "un seis"
+ ],
+ "event_three": [
+  "un tres"
+ ],
+ "event_under_three": [
+  "menos de tres"
+ ],
+ "frac_1_10": [
+  "un décimo"
+ ],
+ "frac_1_2": [
+  "un medio"
+ ],
+ "frac_1_3": [
+  "un terzo"
+ ],
+ "frac_1_4": [
+  "un cuarto"
+ ],
+ "frac_1_5": [
+  "un quinto"
+ ],
+ "frac_1_6": [
+  "un sexto"
+ ],
+ "frac_1_8": [
+  "un oitavo"
+ ],
+ "frac_2_10": [
+  "dous décimos"
+ ],
+ "frac_2_3": [
+  "dous terzos"
+ ],
+ "frac_2_4": [
+  "dous cuartos"
+ ],
+ "frac_2_5": [
+  "dous quintos"
+ ],
+ "frac_2_6": [
+  "dous sextos"
+ ],
+ "frac_2_8": [
+  "dous oitavos"
+ ],
+ "frac_3_10": [
+  "tres décimos"
+ ],
+ "frac_3_4": [
+  "tres cuartos"
+ ],
+ "frac_3_5": [
+  "tres quintos"
+ ],
+ "frac_3_6": [
+  "tres sextos"
+ ],
+ "frac_3_8": [
+  "tres oitavos"
+ ],
+ "frac_4_10": [
+  "catro décimos"
+ ],
+ "frac_4_5": [
+  "catro quintos"
+ ],
+ "frac_4_6": [
+  "catro sextos"
+ ],
+ "frac_4_8": [
+  "catro oitavos"
+ ],
+ "frac_5_10": [
+  "cinco décimos"
+ ],
+ "frac_5_6": [
+  "cinco sextos"
+ ],
+ "frac_5_8": [
+  "cinco oitavos"
+ ],
+ "frac_6_10": [
+  "seis décimos"
+ ],
+ "frac_6_8": [
+  "seis oitavos"
+ ],
+ "frac_7_10": [
+  "sete décimos"
+ ],
+ "frac_7_8": [
+  "sete oitavos"
+ ],
+ "frac_8_10": [
+  "oito décimos"
+ ],
+ "frac_9_10": [
+  "nove décimos"
+ ],
+ "frac_one": [
+  "un"
+ ],
+ "frac_over": [
+  "entre"
+ ],
+ "hint_an_name": [
+  "Mide menos de 90, exactamente 90 ou máis?"
+ ],
+ "hint_an_point": [
+  "A volta enteira son 360 graos."
+ ],
+ "hint_an_right": [
+  "Xuntos forman un ángulo recto: 90 graos."
+ ],
+ "hint_an_straight": [
+  "Xuntos forman unha liña recta: 180 graos."
+ ],
+ "hint_an_triangle": [
+  "Os tres ángulos dun triángulo suman 180 graos."
+ ],
+ "hint_ap_area": [
+  "Cantos cadradiños dun {unit} de lado caberían? Filas por cantos hai en cada fila."
+ ],
+ "hint_ap_grid": [
+  "Conta unha fila, e despois cantas filas hai."
+ ],
+ "hint_ap_missing_side": [
+  "A área é un lado polo outro, así que divide."
+ ],
+ "hint_ap_perimeter": [
+  "Dá a volta enteira: {w}, {h}, {w} e {h}."
+ ],
+ "hint_ap_triangle": [
+  "Base por altura, e despois a metade."
+ ],
+ "hint_arr_count": [
+  "Conta unha fila, e despois conta as filas."
+ ],
+ "hint_arr_rows": [
+  "Conta de {cols} en {cols} ata chegar a {total}."
+ ],
+ "hint_arr_turn": [
+  "Desapareceu algún punto ao darlle a volta?"
+ ],
+ "hint_av_mean": [
+  "Súmaos todos, e despois divide entre cantos hai."
+ ],
+ "hint_av_median": [
+  "Primeiro ordénaos, e despois busca o do medio."
+ ],
+ "hint_av_mode": [
+  "Que número oes máis dunha vez?"
+ ],
+ "hint_av_range": [
+  "Busca o máis grande e o máis pequeno, e resta un do outro."
+ ],
+ "hint_back_to_ten": [
+  "Baixa primeiro ata o dez, e despois quita o resto."
+ ],
+ "hint_bond_part": [
+  "Comeza en {part} e conta ata {whole}."
+ ],
+ "hint_bond_whole": [
+  "Xunta as dúas partes."
+ ],
+ "hint_cal_between": [
+  "Réstalle o primeiro día ao último."
+ ],
+ "hint_cal_knuckles": [
+  "Usa os nós dos dedos: xaneiro no primeiro nó."
+ ],
+ "hint_cal_months": [
+  "Di os meses en orde dende {month}."
+ ],
+ "hint_cal_seven": [
+  "Usa a táboa do sete."
+ ],
+ "hint_cal_week": [
+  "Comeza contando mañá como un."
+ ],
+ "hint_ch_difference": [
+  "Le as dúas barras, e despois réstalle a pequena á grande."
+ ],
+ "hint_ch_least": [
+  "Cal é a barra máis baixa?"
+ ],
+ "hint_ch_most": [
+  "Cal é a barra máis alta?"
+ ],
+ "hint_ch_read": [
+  "Pon o dedo no alto da barra de {item} e desprázao cara aos números."
+ ],
+ "hint_ch_total": [
+  "Le todas as barras e súmaas."
+ ],
+ "hint_cmp": [
+  "Primeiro conta as cifras. Teñen as mesmas? Entón mira dende a esquerda."
+ ],
+ "hint_cnt_back": [
+  "Di {n}, e conta un cara atrás."
+ ],
+ "hint_cnt_frame": [
+  "Conta as caixas baleiras."
+ ],
+ "hint_cnt_on": [
+  "Di {n}, e conta un máis."
+ ],
+ "hint_cnt_touch": [
+  "Sinala cada punto e cóntao unha soa vez."
+ ],
+ "hint_column_carry": [
+  "Lembra: se unha columna suma dez ou máis, escribe as unidades e leva a decena."
+ ],
+ "hint_column_start": [
+  "Comeza polas unidades: {x} máis {y}."
+ ],
+ "hint_count_back": [
+  "Comeza en {a} e conta cara atrás."
+ ],
+ "hint_count_on": [
+  "Comeza polo número máis grande, {big}, e segue contando."
+ ],
+ "hint_cr": [
+  "A agulla pequena marca a hora. Onde está a agulla grande? Cada número son cinco minutos."
+ ],
+ "hint_dc_line_up": [
+  "Pon as comas unha debaixo da outra: dálles aos dous números as mesmas cifras despois da coma."
+ ],
+ "hint_dc_move": [
+  "Por 10 faise máis grande, entre 10 máis pequeno. Cantos ceros ten {f}?"
+ ],
+ "hint_div_count": [
+  "Conta de {b} en {b} ata {a}: {count}."
+ ],
+ "hint_div_table": [
+  "Pensa na táboa do {b}. Que resultado remata en {a}?"
+ ],
+ "hint_double": [
+  "O dobre quere dicir o número máis el mesmo."
+ ],
+ "hint_eq_goal": [
+  "O obxectivo é deixar a x soa. Fai o mesmo nos dous lados."
+ ],
+ "hint_es": [
+  "Primeiro redondea os dous números: despois é doado de cabeza."
+ ],
+ "hint_fo_any": [
+  "Primeiro fai que as partes sexan do mesmo tamaño: busca un número que se poida dividir entre os dous denominadores."
+ ],
+ "hint_fo_compare": [
+  "Primeiro fai que as partes sexan do mesmo tamaño, e despois compara os numeradores."
+ ],
+ "hint_fo_equivalent": [
+  "Por canto multiplicamos o denominador? Fai o mesmo co numerador."
+ ],
+ "hint_fo_related": [
+  "{D1} cabe en {d2}: primeiro pasa {frac1} a partes de {d2}."
+ ],
+ "hint_fo_same": [
+  "As partes son do mesmo tamaño: suma só os numeradores."
+ ],
+ "hint_fo_simplify": [
+  "Que número divide a {n} e tamén a {d}?"
+ ],
+ "hint_fo_times": [
+  "Numerador por numerador, denominador por denominador: un número enteiro ten un 1 debaixo."
+ ],
+ "hint_fr": [
+  "Primeiro reparte {amount} en {den} partes iguais."
+ ],
+ "hint_fs": [
+  "Primeiro conta todas as partes iguais, e despois as pintadas."
+ ],
+ "hint_half": [
+  "Que número máis el mesmo dá {n}?"
+ ],
+ "hint_make_ten_fill": [
+  "Primeiro enche ata o dez. Cantos lle faltan a {big}?"
+ ],
+ "hint_mn_add": [
+  "A suma e a resta desfanse unha á outra: usa a resta para atopar a parte que falta."
+ ],
+ "hint_mn_mult": [
+  "Que número da táboa do {known} dá {c}?"
+ ],
+ "hint_mn_sub": [
+  "Pensa na recta numérica: canto se separan os números?"
+ ],
+ "hint_mo": [
+  "Conta cara arriba dende {price}, coma nunha tenda: primeiro ata {first}."
+ ],
+ "hint_mul": [
+  "Comeza polas unidades: canto é a cifra das unidades por {b}? Lembra levar."
+ ],
+ "hint_mul2": [
+  "Dúas liñas: {a} por {ones}, e {a} por {tens_value}. Despois súmaas."
+ ],
+ "hint_neg": [
+  "Imaxina un termómetro. Vai primeiro ata o cero, e despois o resto do camiño."
+ ],
+ "hint_nl_arrow": [
+  "Canto mide un salto? A distancia entre {jumps}."
+ ],
+ "hint_nl_half": [
+  "Primeiro busca a distancia, e despois a metade."
+ ],
+ "hint_np_step": [
+  "Canto hai dende {a} ata {b}? Todos os pasos son iguais."
+ ],
+ "hint_oe": [
+  "Mira só a última cifra. Pódese repartir xusto entre dous?"
+ ],
+ "hint_oo": [
+  "Primeiro as parénteses, despois multiplicacións e divisións, e despois sumas e restas."
+ ],
+ "hint_ord_biggest_first": [
+  "O máis grande é {first}. Cal vén despois?"
+ ],
+ "hint_ord_smallest_first": [
+  "O máis pequeno é {first}. Cal vén despois?"
+ ],
+ "hint_pb": [
+  "Os que nos serven enriba, todos debaixo."
+ ],
+ "hint_pc": [
+  "Por cento quere dicir de cada cen."
+ ],
+ "hint_pc_what": [
+  "Escríbeo como fracción, {part} entre {whole}, e fai que o denominador sexa 100."
+ ],
+ "hint_pie_biggest": [
+  "Busca a porción máis grande."
+ ],
+ "hint_pie_fraction": [
+  "Primeiro busca unha parte: divide entre o denominador."
+ ],
+ "hint_pie_missing": [
+  "Todas as porcións xuntas fan o 100 por cento."
+ ],
+ "hint_pie_percent": [
+  "Primeiro busca o un por cento, ou o dez por cento."
+ ],
+ "hint_pr": [
+  "Pódese dividir {n} entre 2, 3, 5 ou 7?"
+ ],
+ "hint_pv_build": [
+  "Escribe primeiro o máis grande, e pon cada cifra no seu lugar."
+ ],
+ "hint_pv_digit": [
+  "Conta as posicións dende a dereita: as unidades son as últimas."
+ ],
+ "hint_pv_value": [
+  "Busca en que posición está o {digit}. Conta dende a dereita: unidades, decenas, centenas."
+ ],
+ "hint_pw": [
+  "Multiplica {a} por si mesmo: {n} veces o {a} en total."
+ ],
+ "hint_ra_scale": [
+  "Canto é para unha persoa?"
+ ],
+ "hint_ra_share": [
+  "Primeiro suma as partes, e despois busca canto é unha parte."
+ ],
+ "hint_ra_simplify": [
+  "Coma nunha fracción: que número divide aos dous?"
+ ],
+ "hint_rd": [
+  "Mira a cifra que vén xusto despois da última que gardas."
+ ],
+ "hint_rd_between": [
+  "{N} está entre {low} e {high}. De cal está máis cerca?"
+ ],
+ "hint_rd_rule": [
+  "Mira a cifra das {next_place}: se é cinco ou máis, redondeas cara arriba."
+ ],
+ "hint_rt_cbrt": [
+  "Proba co 2, o 3, o 4…: cal, multiplicado por si mesmo e outra vez por si mesmo, dá {value}?"
+ ],
+ "hint_rt_hour": [
+  "Canto percorre nunha hora? E logo en {hours}?"
+ ],
+ "hint_rt_how_many": [
+  "Cantas horas de {speed} quilómetros fan {km}?"
+ ],
+ "hint_rt_one": [
+  "Canto custa un?"
+ ],
+ "hint_rt_sqrt": [
+  "Pensa nas táboas de multiplicar: que número por si mesmo dá {value}?"
+ ],
+ "hint_sc_back": [
+  "1 centímetro no mapa son {per} {unit}. Cantos deses fan {real}?"
+ ],
+ "hint_sc_enlarge": [
+  "{S} a 1: o debuxo é {s} veces máis grande ca a formiga."
+ ],
+ "hint_sc_model": [
+  "1 a {s}: o obxecto de verdade é {s} veces máis grande."
+ ],
+ "hint_sc_one_cm": [
+  "Primeiro busca canto representa 1 centímetro do mapa, en {unit}."
+ ],
+ "hint_sd": [
+  "Comeza pola esquerda: cantas veces cabe {b} na primeira cifra?"
+ ],
+ "hint_sd_table": [
+  "Usa a táboa do {b}: {table}…"
+ ],
+ "hint_sg_bracket": [
+  "Busca a paréntese: está o menos dentro dela?"
+ ],
+ "hint_sh_corners": [
+  "Un vértice é onde se xuntan dous lados."
+ ],
+ "hint_sh_faces": [
+  "Non esquezas as caras que non se ven: as liñas descontinuas están detrás."
+ ],
+ "hint_sh_sides": [
+  "Conta os lados. Miden todos o mesmo?"
+ ],
+ "hint_sh_solid": [
+  "Mira as súas caras: son planas ou curvas?"
+ ],
+ "hint_sub_borrow": [
+  "Se a cifra de arriba é demasiado pequena, colle unha decena da columna seguinte."
+ ],
+ "hint_sub_start": [
+  "Comeza polas unidades: {x} menos {y}."
+ ],
+ "hint_sub_tens": [
+  "Primeiro quita as decenas, e despois as unidades."
+ ],
+ "hint_sym_complete": [
+  "Cada cadradiño da esquerda necesita a súa parella á dereita."
+ ],
+ "hint_sym_far": [
+  "Primeiro conta a que distancia está o punto da liña."
+ ],
+ "hint_sym_fold": [
+  "Proba a dobralo de arriba abaixo, de lado a lado e de esquina a esquina."
+ ],
+ "hint_teen_back_ones": [
+  "Mira as unidades. Deixa a decena tranquila."
+ ],
+ "hint_teen_ones": [
+  "Mira as unidades. Deixa a decena tranquila."
+ ],
+ "hint_tens_add": [
+  "Fai as decenas por unha banda e as unidades pola outra."
+ ],
+ "hint_tm": [
+  "Primeiro vai ata a seguinte hora en punto."
+ ],
+ "hint_tt_factor": [
+  "Conta de {table} en {table} ata chegar a {product}."
+ ],
+ "hint_tt_turn": [
+  "Podes darlle a volta: {b} por {a} dá o mesmo."
+ ],
+ "hint_un": [
+  "Cantos {small} hai en {big1}?"
+ ],
+ "hint_venn_middle": [
+  "Non esquezas o medio: eses tamén gustan de {item}."
+ ],
+ "hint_venn_only": [
+  "Quita os que están no medio."
+ ],
+ "hint_venn_outside": [
+  "Busca cantos hai dentro dos aneis, e réstallos á clase."
+ ],
+ "hint_venn_twice": [
+  "Suma os dous aneis: os que están nos dous cóntanse dúas veces."
+ ],
+ "hint_vo": [
+  "Primeiro unha capa: longo por ancho. Despois, pola altura."
+ ],
+ "hint_wp_add": [
+  "Hai máis ca antes? Entón é unha suma."
+ ],
+ "hint_wp_div": [
+  "Repártese a partes iguais? Entón é unha división."
+ ],
+ "hint_wp_mult": [
+  "Grupos iguais? Entón é unha multiplicación."
+ ],
+ "hint_wp_sub": [
+  "Hai menos ca antes, ou queremos a diferenza? Entón é unha resta."
+ ],
+ "intro_addition_facts": [
+  "Agora sumamos de cabeza. A conta queda nunha soa liña, e usamos trucos espertos: como encher ata o dez, ou facer primeiro as decenas e despois as unidades."
+ ],
+ "intro_angles": [
+  "Un ángulo indica canto está aberto un lado respecto do outro, e mídese en graos. Un ángulo recto mide 90 graos, coma a esquina dun libro. Se é máis pequeno é agudo, se é máis grande é obtuso, unha liña recta son 180, e a volta enteira 360. Os tres ángulos dun triángulo sempre suman 180."
+ ],
+ "intro_area_perimeter": [
+  "O perímetro é o camiño arredor de todo o bordo: suma todos os lados. A área é o espazo de dentro: cantos cadradiños caben. Nun rectángulo é o longo polo ancho. Un triángulo é a metade do rectángulo que o rodea."
+ ],
+ "intro_arrays": [
+  "Os puntos colocados en filas son un debuxo dunha multiplicación: conta unha fila, e despois conta as filas. Tres filas de catro son tres por catro."
+ ],
+ "intro_averages": [
+  "A media: súmaos todos e divide entre cantos hai. A mediana: ordénaos e colle o do medio. A moda: o que máis se repite. O rango: o máis grande menos o máis pequeno."
+ ],
+ "intro_calendar": [
+  "Unha semana ten sete días e un ano doce meses. Conta no calendario, e os nós dos dedos din que meses teñen 31 días: un mes nun nó ten 31, un nun oco ten 30, ou febreiro, con 28."
+ ],
+ "intro_charts": [
+  "Un diagrama de barras mostra cantos hai de cada cousa. Para lelo, vai dende o alto da barra en liña recta ata os números do lado. Primeiro mira canto vale cada liña: non sempre é un."
+ ],
+ "intro_clock_reading": [
+  "A agulla pequena marca a hora e a grande os minutos. Cada número do reloxo son cinco minutos para a agulla grande: o 3 é e cuarto, o 6 é e media, o 9 é menos cuarto."
+ ],
+ "intro_clock_time": [
+  "Para saber canto dura algo, vai primeiro ata a seguinte hora en punto, despois as horas enteiras, e despois o resto, e suma os minutos. Lembra que unha hora ten 60 minutos."
+ ],
+ "intro_column_addition": [
+  "Agora poñémolo en columna, como o escribes no caderno: os números un debaixo do outro, unidades debaixo de unidades, decenas debaixo de decenas. Sempre comezamos polas unidades, e se unha columna suma dez ou máis, levamos a decena á columna seguinte."
+ ],
+ "intro_column_subtraction": [
+  "Agora poñémolo en columna: o número máis grande arriba, unidades debaixo de unidades. Comezamos polas unidades. Se a cifra de arriba é demasiado pequena, collemos unha decena da columna seguinte: riscamos a súa cifra, escribimos unha menos enriba, e poñemos un 1 pequeniño diante da cifra que a recibiu."
+ ],
+ "intro_comparing": [
+  "Para saber que número é maior, primeiro conta as cifras: con máis cifras é maior. Teñen as mesmas cifras? Entón compáraos dende a esquerda, posición por posición."
+ ],
+ "intro_counting": [
+  "Toca cada un unha vez mentres contas. O último número que dis é cantos hai."
+ ],
+ "intro_decimals": [
+  "Os números decimais teñen unha coma: as cifras de despois son décimas, centésimas, milésimas. Para sumar ou restar, pon as comas unhas debaixo das outras, e entón é igual ca cos números enteiros. Por 10 move cada cifra unha posición cara á esquerda."
+ ],
+ "intro_division_facts": [
+  "A división é a táboa de multiplicar ao revés: 56 entre 8 pregunta cantos oitos fan 56."
+ ],
+ "intro_doubles_halves": [
+  "O dobre é o número máis el mesmo. A metade é repartilo a partes iguais entre dous."
+ ],
+ "intro_estimating": [
+  "Unha estimación é unha resposta rápida e aproximada. Redondeamos os números para que sexan doados, e calculamos cos números redondos. É unha boa maneira de comprobar se unha solución pode estar ben."
+ ],
+ "intro_fraction_ops": [
+  "O denominador, o número de abaixo, di en cantas partes se divide o enteiro; o numerador, o de arriba, cantas temos. Para obter outras partes, multiplica o numerador e o denominador polo mesmo número. Para sumar, as partes teñen que ser do mesmo tamaño, co mesmo denominador, e entón sumamos os numeradores."
+ ],
+ "intro_fraction_shapes": [
+  "Unha fracción di canto temos de algo. O número de debaixo da raia é en cantas partes iguais se divide o enteiro; o número de enriba da raia é cantas desas partes temos."
+ ],
+ "intro_fractions_of_amounts": [
+  "Para calcular a fracción dun número, primeiro repartímolo en partes iguais: o denominador di cantas. Despois collemos tantas partes como di o numerador."
+ ],
+ "intro_linear_equations": [
+  "Unha ecuación é coma unha balanza: os dous lados pesan o mesmo. Podemos facer o que queiramos, sempre que fagamos o mesmo nos dous lados, ata que a x quede soa."
+ ],
+ "intro_long_multiplication": [
+  "Agora poñemos a multiplicación como a escribes ti. Comezamos polas unidades: cada cifra polo número pequeno. Escríbese a cifra das unidades, e as decenas lévanse: escríbense pequeniñas enriba da columna seguinte e súmanse alí."
+ ],
+ "intro_missing_numbers": [
+  "Cando falta un número, dámoslle a volta á conta: unha parte que falta nunha suma búscase cunha resta, e un factor que falta cunha división. Despois comprobámolo poñéndoo no seu sitio."
+ ],
+ "intro_money": [
+  "Cando pagas, o tendeiro conta dende o prezo ata o que pagaches: primeiro ata unha decena enteira, despois ata unha centena enteira. Así atopamos o cambio."
+ ],
+ "intro_negatives": [
+  "Por debaixo do cero os números continúan: menos un, menos dous, coma nun termómetro no inverno. Sempre imos primeiro ata o cero, e despois o resto do camiño."
+ ],
+ "intro_number_bonds": [
+  "As parellas de números son dous números que xuntos fan un enteiro, como o 7 e o 3, que fan 10. Sabelas de memoria fai moito máis doado sumar e restar."
+ ],
+ "intro_number_line": [
+  "Na recta numérica os números están en fila, con saltos iguais. Primeiro busca canto vale un salto, e despois conta os saltos."
+ ],
+ "intro_number_patterns": [
+  "Nunha serie numérica cada número aumenta ou diminúe sempre o mesmo. Busca ese paso, e poderás atopar calquera número que falte."
+ ],
+ "intro_odd_even": [
+  "Os números pares pódense repartir a partes iguais entre dous. Só decide a última cifra: 0, 2, 4, 6 e 8 son pares; 1, 3, 5, 7 e 9 son impares."
+ ],
+ "intro_order_of_operations": [
+  "Cando hai máis dun signo, hai unha orde: primeiro as parénteses, despois multiplicacións e divisións, e despois sumas e restas dende a esquerda."
+ ],
+ "intro_ordering": [
+  "Agora ordenamos números. Busca primeiro o máis pequeno, despois o seguinte, e así: igual que comparando de dous en dous."
+ ],
+ "intro_percent_conversions": [
+  "Unha fracción, un número decimal e unha porcentaxe poden ser a mesma cantidade. Por cento quere dicir de cada cen: fai que o denominador sexa 100, e o numerador é a porcentaxe. En decimal son centésimas: dúas cifras despois da coma."
+ ],
+ "intro_percentages": [
+  "Por cento quere dicir de cada cen. O 50 por cento é a metade, o 10 por cento é unha décima parte, e con eses dous podemos calcular case calquera porcentaxe."
+ ],
+ "intro_pie_charts": [
+  "Un diagrama de sectores é un círculo cortado en porcións. O círculo enteiro son todos, o cen por cento, e cada porción é unha parte."
+ ],
+ "intro_place_value": [
+  "Un número está feito de cifras, e o lugar de cada cifra di canto vale. Le as posicións dende a dereita: primeiro as unidades, despois as decenas, despois as centenas. Cada posición vale dez veces máis ca a que ten á dereita."
+ ],
+ "intro_powers_roots": [
+  "O numeriño de arriba, o expoñente, di cantas veces se multiplica o número por si mesmo. 7 ao cadrado é 7 por 7. 2 elevado a 3 é 2 por 2 por 2. A raíz cadrada pregunta ao revés: que número multiplicado por si mesmo dá isto?"
+ ],
+ "intro_primes": [
+  "Un número primo só se pode dividir entre 1 e entre si mesmo, como o 2, o 3, o 5, o 7 e o 11. Para comprobalo, proba a dividir entre 2, 3, 5, 7…, pero só ata que o divisor multiplicado por si mesmo sexa maior ca o número."
+ ],
+ "intro_probability": [
+  "A probabilidade é a posibilidade de que algo pase. Escríbese como unha fracción: enriba, de cantas maneiras pode pasar; debaixo, cantas maneiras hai en total."
+ ],
+ "intro_rates": [
+  "Unha taxa é canto corresponde a un: unha hora, unha peza. Busca primeiro o de un, e despois multiplica ou divide."
+ ],
+ "intro_ratios": [
+  "Unha razón di cantas partes leva cada un: 2 a 3 quere dicir dúas partes por cada tres. Simplifícase coma unha fracción. Para repartir nunha razón, suma as partes, busca canto vale unha parte e colle tantas partes como leva cada un."
+ ],
+ "intro_rounding": [
+  "Redondear é buscar a decena, a centena ou a unidade de milleiro enteira máis próxima. Buscamos as dúas entre as que está, e miramos a cifra que vén xusto despois: se é cinco ou máis, sobe; se é menos, baixa."
+ ],
+ "intro_rounding_decimals": [
+  "Para redondear un número decimal, busca a última cifra que gardas e mira a que vén xusto despois: se é 5 ou máis, redondeas cara arriba; se é menos, déixala como está."
+ ],
+ "intro_scale": [
+  "Unha escala di canto máis pequeno, ou máis grande, é un debuxo ca a realidade. 1 a 1000 quere dicir que 1 centímetro no papel son 1000 centímetros na realidade."
+ ],
+ "intro_shapes": [
+  "As figuras planas teñen lados, as liñas rectas, e vértices, onde se xuntan dous lados. Un triángulo ten tres lados, un cadrado catro que miden o mesmo. Os corpos xeométricos son figuras que podes coller na man: teñen caras, as partes planas, arestas e vértices."
+ ],
+ "intro_short_division": [
+  "Agora facemos a división. Comezamos pola esquerda: cantas veces cabe o divisor na primeira cifra? O que sobra escríbese pequeniño diante da cifra seguinte e vai con ela."
+ ],
+ "intro_subtraction_facts": [
+  "Agora restamos de cabeza. A conta queda nunha soa liña, e usamos trucos: como contar cara atrás, ou baixar primeiro ata o dez."
+ ],
+ "intro_symmetry": [
+  "Unha figura é simétrica cando a podes dobrar por unha liña e as dúas metades quedan exactamente unha enriba da outra. A dobra é o eixe de simetría, coma un espello."
+ ],
+ "intro_times_tables": [
+  "Multiplicar é sumar varias veces o mesmo: 3 por 4 son tres veces catro. Aprendemos cada táboa a partir das que xa sabemos: o dobre, a metade da do dez, e así."
+ ],
+ "intro_units": [
+  "Para cambiar de unidade, busca cantas unidades pequenas fan unha grande. Se pasas á unidade máis pequena, o número faise máis grande, así que multiplicamos. Se pasas á unidade máis grande, dividimos."
+ ],
+ "intro_venn": [
+  "Un diagrama de Venn ten dous aneis que se cruzan. O medio pertence aos dous aneis: cóntase unha soa vez. Os que están fóra dos aneis non están en ningún."
+ ],
+ "intro_volume": [
+  "O volume é o espazo que ocupa algo: cantos cubiños caben dentro. Primeiro unha capa: longo por ancho cubiños no fondo. Despois tantas capas como mide de alto. Unha caixa de 10 por 10 por 10 centímetros cóllelle un litro."
+ ],
+ "intro_word_problems": [
+  "Nun problema, a historia dinos que conta hai que facer. Hai máis? Suma. Hai menos? Resta. Grupos iguais? Multiplicación. Repartir? División. Primeiro a conta, e despois a solución."
+ ],
+ "label_hundred_thousands": [
+  "CM"
+ ],
+ "label_hundreds": [
+  "C"
+ ],
+ "label_ones": [
+  "U"
+ ],
+ "label_ten_thousands": [
+  "DM"
+ ],
+ "label_tens": [
+  "D"
+ ],
+ "label_thousands": [
+  "UM"
+ ],
+ "measure_cm": [
+  "centímetros"
+ ],
+ "measure_dl": [
+  "decilitros"
+ ],
+ "measure_g": [
+  "gramos"
+ ],
+ "measure_h": [
+  "horas"
+ ],
+ "measure_kg": [
+  "quilogramos"
+ ],
+ "measure_km": [
+  "quilómetros"
+ ],
+ "measure_l": [
+  "litros"
+ ],
+ "measure_m": [
+  "metros"
+ ],
+ "measure_min": [
+  "minutos"
+ ],
+ "measure_ml": [
+  "mililitros"
+ ],
+ "measure_mm": [
+  "milímetros"
+ ],
+ "measure_one_cm": [
+  "un centímetro"
+ ],
+ "measure_one_dl": [
+  "un decilitro"
+ ],
+ "measure_one_g": [
+  "un gramo"
+ ],
+ "measure_one_h": [
+  "unha hora"
+ ],
+ "measure_one_kg": [
+  "un quilogramo"
+ ],
+ "measure_one_km": [
+  "un quilómetro"
+ ],
+ "measure_one_l": [
+  "un litro"
+ ],
+ "measure_one_m": [
+  "un metro"
+ ],
+ "measure_one_min": [
+  "un minuto"
+ ],
+ "measure_one_ml": [
+  "un mililitro"
+ ],
+ "measure_one_mm": [
+  "un milímetro"
+ ],
+ "mistake_acute_is_small": [
+  "Un ángulo obtuso mide máis de 90. Este é máis pequeno: é agudo."
+ ],
+ "mistake_added": [
+  "Parece que sumaches os números."
+ ],
+ "mistake_added_as_is": [
+  "Non podemos sumar {big} e {small} así sen máis: primeiro pasa os {big} a {small}."
+ ],
+ "mistake_added_digits": [
+  "Coidado: non sumamos as cifras entre si, poñemos cada unha no seu lugar."
+ ],
+ "mistake_added_instead": [
+  "Sumaches, pero o número que falta é máis pequeno. Proba cunha resta."
+ ],
+ "mistake_added_not_multiplied": [
+  "Sumaches, pero o numerador e o denominador multiplícanse polo mesmo número."
+ ],
+ "mistake_added_not_took": [
+  "Sumáchelos, pero 'cantos máis' é unha resta."
+ ],
+ "mistake_added_one": [
+  "O dobre é o número máis el mesmo, non máis un."
+ ],
+ "mistake_added_the_bottoms": [
+  "Coidado: o denominador non se suma. As partes seguen tendo o mesmo tamaño."
+ ],
+ "mistake_added_the_sides": [
+  "Os lados non se suman: o volume é longo por ancho por alto."
+ ],
+ "mistake_added_the_small_number": [
+  "O numeriño de arriba non se suma: di cantas veces hai que multiplicar."
+ ],
+ "mistake_answered_the_percent": [
+  "Esa é a porcentaxe mesma: quero o {p} por cento de {amount}."
+ ],
+ "mistake_area_not_perimeter": [
+  "Esa é a área, o espazo de dentro. O perímetro é a volta arredor do bordo."
+ ],
+ "mistake_arr_added": [
+  "Iso é sumar: son {rows} filas de {cols} cada unha, así que é unha multiplicación."
+ ],
+ "mistake_arr_took_away": [
+  "Quitaches unha fila: cantas filas de {cols} fan {total}?"
+ ],
+ "mistake_bigger_bottom_smaller_parts": [
+  "Coidado: un denominador máis grande quere dicir partes máis pequenas. Primeiro fai que sexan do mesmo tamaño."
+ ],
+ "mistake_cal_both_days": [
+  "Así contaches os dous días: o primeiro día non conta."
+ ],
+ "mistake_cal_counted_back": [
+  "Iso é ir cara atrás: conta cara adiante."
+ ],
+ "mistake_cal_counted_today": [
+  "Hoxe non conta: comeza contando mañá como un."
+ ],
+ "mistake_cnt_counted_full": [
+  "Esas son as caixas cheas: conta as baleiras."
+ ],
+ "mistake_cnt_missed": [
+  "Case: saltaches un. Conta outra vez amodo."
+ ],
+ "mistake_cnt_twice": [
+  "Case: contaches un dúas veces. Toca cada un unha soa vez."
+ ],
+ "mistake_comma_wrong_way": [
+  "A coma foi cara ao lado equivocado: multiplicar fai o número máis grande, dividir faino máis pequeno."
+ ],
+ "mistake_commas_not_lined_up": [
+  "Creo que as comas non estaban unha debaixo da outra. Primeiro dálles aos dous números as mesmas cifras despois da coma."
+ ],
+ "mistake_counted_a_ten_too_many": [
+  "Case: revisa outra vez as decenas."
+ ],
+ "mistake_counted_corners": [
+  "Eses son os vértices: as caras son as partes planas."
+ ],
+ "mistake_counted_edges": [
+  "Esas son as arestas: as caras son as partes planas."
+ ],
+ "mistake_counted_from_left": [
+  "Lembra contar as posicións dende a dereita."
+ ],
+ "mistake_counted_in_ones": [
+  "Contaches de un en un, pero esta serie salta de {step} en {step}."
+ ],
+ "mistake_counted_like_hundreds": [
+  "Coidado: unha hora ten 60 minutos, non 100."
+ ],
+ "mistake_counted_ones": [
+  "Contaches cada salto como un, pero aquí cada salto vale {step}."
+ ],
+ "mistake_counted_start": [
+  "Coidado, non contes o número dende o que comezas."
+ ],
+ "mistake_counted_the_edge": [
+  "Contaches arredor do bordo: a área son todos os cadradiños de dentro."
+ ],
+ "mistake_counted_the_lines": [
+  "Contaches as liñas, pero cada liña vale {scale}."
+ ],
+ "mistake_counted_the_white": [
+  "Contaches as partes brancas: cales son as pintadas?"
+ ],
+ "mistake_did_not_sort": [
+  "Primeiro ordénaos, e despois busca o do medio."
+ ],
+ "mistake_digit_not_value": [
+  "Esa é a cifra, pero canto vale no seu lugar?"
+ ],
+ "mistake_divided_by_one_part": [
+  "Dividiches entre as partes de Uxía: primeiro suma todas as partes."
+ ],
+ "mistake_divided_by_three": [
+  "Iso é {value} entre 3. A raíz cúbica, multiplicada por si mesma e outra vez por si mesma, ten que dar {value}."
+ ],
+ "mistake_divided_by_top": [
+  "Primeiro reparte en {den} partes, e despois colle {num} delas."
+ ],
+ "mistake_doubled_instead": [
+  "Ese é o dobre: pedín a metade."
+ ],
+ "mistake_even_is_not_prime": [
+  "O {n} é par, así que se pode dividir entre 2: non é primo. O único primo par é o propio 2."
+ ],
+ "mistake_exact_not_estimate": [
+  "Esa é a solución exacta. Moi ben! Pero unha estimación usa números redondos: primeiro redondea."
+ ],
+ "mistake_extra_ten": [
+  "Ollo coas decenas: cando as unidades enchen ata o dez, queda unha decena menos."
+ ],
+ "mistake_forgot_carry": [
+  "Creo que esqueciches a que levabas."
+ ],
+ "mistake_forgot_carry_mul": [
+  "Case! Pero creo que esqueciches sumar o que levabas."
+ ],
+ "mistake_forgot_divide": [
+  "Xa levas a metade! Agora divide tamén."
+ ],
+ "mistake_forgot_first_jump": [
+  "Case: lembra o primeiro saltiño."
+ ],
+ "mistake_forgot_rest": [
+  "Case, pero creo que esqueciches o que sobraba. Vai coa cifra seguinte."
+ ],
+ "mistake_forgot_the_half": [
+  "Ese é o rectángulo enteiro: o triángulo só é a metade."
+ ],
+ "mistake_forgot_the_rest": [
+  "Case: lembra tamén os {rest} {small}."
+ ],
+ "mistake_forgot_the_top": [
+  "Esa é unha parte: necesitamos {num} delas."
+ ],
+ "mistake_forgot_the_zero": [
+  "Case, pero a liña das decenas necesita o seu 0: é {a} por {tens_value}, non {a} por {tens}."
+ ],
+ "mistake_forgot_to_pay_back": [
+  "Case! Lembra que a columna seguinte prestou unha."
+ ],
+ "mistake_forgot_to_share": [
+  "Iso é todo sumado: agora divídeo entre {count}."
+ ],
+ "mistake_gave_half_the_gap": [
+  "Esa é a metade da distancia: agora cóntaa dende {a}."
+ ],
+ "mistake_gave_the_biggest": [
+  "Ese é o máis grande: o rango é o máis grande menos o máis pequeno."
+ ],
+ "mistake_gave_the_gap": [
+  "Esa é a distancia enteira: queremos o medio."
+ ],
+ "mistake_gave_the_total": [
+  "Ese é o número enteiro: pregunto polo que falta."
+ ],
+ "mistake_good_over_bad": [
+  "Debaixo van todos, non só os outros."
+ ],
+ "mistake_half_the_wrong_hour": [
+  "Case! A agulla pequena xa pasou das {h}, camiño das {next_h}."
+ ],
+ "mistake_halved_instead": [
+  "Esa é a metade: pedín o dobre."
+ ],
+ "mistake_halved_not_root": [
+  "Esa é a metade de {value}. A raíz multiplicada por si mesma ten que dar {value}."
+ ],
+ "mistake_hands_swapped": [
+  "Trocaches as agullas: a pequena é a hora, a grande os minutos."
+ ],
+ "mistake_kept_the_bottom": [
+  "Cando multiplicas fraccións, os denominadores tamén se multiplican."
+ ],
+ "mistake_kept_the_top": [
+  "Cando as partes se fan máis pequenas, necesitamos máis delas: multiplica tamén o numerador."
+ ],
+ "mistake_left_to_right": [
+  "Iso é o que dá se vas directamente da esquerda á dereita, pero multiplicacións e divisións van primeiro."
+ ],
+ "mistake_most_and_least": [
+  "Ese é o outro extremo do gráfico: mira outra vez as barras."
+ ],
+ "mistake_moved_x_wrong": [
+  "Cando a x pasa ao outro lado, réstase, non se suma."
+ ],
+ "mistake_multiplied": [
+  "Iso é multiplicar: aquí dividimos."
+ ],
+ "mistake_multiplied_instead": [
+  "Multiplicar faino máis grande: esta vez dividimos."
+ ],
+ "mistake_multiplied_the_bottom_too": [
+  "Por un número enteiro, só se multiplica o numerador."
+ ],
+ "mistake_neighbour_fact": [
+  "Esa é a solución da multiplicación veciña."
+ ],
+ "mistake_not_all_the_way": [
+  "Ata aquí ben, pero aínda se pode simplificar máis."
+ ],
+ "mistake_obtuse_is_big": [
+  "Agudo é menos de 90: este mide máis de 90."
+ ],
+ "mistake_obtuse_under_180": [
+  "Cóncavo é máis de 180: este mide menos."
+ ],
+ "mistake_odd_is_not_always_prime": [
+  "Coidado: non todos os números impares son primos. O {n} pódese dividir entre {d}."
+ ],
+ "mistake_one_layer_only": [
+  "Esa é unha capa: cantas capas hai?"
+ ],
+ "mistake_one_part_only": [
+  "Esa é unha parte: cantas partes hai?"
+ ],
+ "mistake_one_place_only": [
+  "Case: a coma móvese dúas posicións, non unha."
+ ],
+ "mistake_only_ten_percent": [
+  "Ese é o 10 por cento: agora cólleo {k} veces."
+ ],
+ "mistake_only_two_sides": [
+  "Iso son só dous dos lados: hai catro."
+ ],
+ "mistake_other_one": [
+  "Ese é o outro: escoita se pedín o maior ou o menor."
+ ],
+ "mistake_part_to_part": [
+  "Debaixo da raia van todas as partes, non só as brancas."
+ ],
+ "mistake_perimeter_not_area": [
+  "Ese é o perímetro, a volta arredor. A área é o espazo de dentro: multiplica."
+ ],
+ "mistake_pie_added_others": [
+  "Iso son as outras porcións xuntas: canto queda do 100 por cento?"
+ ],
+ "mistake_pie_one_part": [
+  "Esa é unha parte: colle tantas partes como di o numerador."
+ ],
+ "mistake_pie_percent_is_not_count": [
+  "Esa é a porcentaxe: cantos nenos son de {total}?"
+ ],
+ "mistake_pie_smallest": [
+  "Esa é a porción máis pequena: busca a máis grande."
+ ],
+ "mistake_prime_said_no": [
+  "Próbao: pódese dividir {n} entre algún número que non sexa 1 nin {n}?"
+ ],
+ "mistake_ratio_one_part": [
+  "Esa é unha parte: Uxía leva {a} partes."
+ ],
+ "mistake_recipe_added": [
+  "Máis persoas non quere dicir sumar o mesmo: busca o que necesita unha persoa, e despois multiplica."
+ ],
+ "mistake_rectangle_not_square": [
+  "Dous lados son máis longos ca os outros: así que é un rectángulo."
+ ],
+ "mistake_reflex_over_180": [
+  "O obtuso remata en 180: este vai máis alá."
+ ],
+ "mistake_right_is_90": [
+  "Iso sería para un ángulo recto, 90 graos. Aquí son {whole}."
+ ],
+ "mistake_round_is_360": [
+  "Só a volta enteira son 360 graos. Aquí son {whole}."
+ ],
+ "mistake_rounded_the_wrong_way": [
+  "Mira outra vez a cifra seguinte: se é 5 ou máis, sobe; se é menos, baixa."
+ ],
+ "mistake_rounded_to_ten": [
+  "Iso está redondeado á decena: pedín redondear á {to} máis próxima."
+ ],
+ "mistake_rounded_wrong_way": [
+  "Case, pero mira outra vez a cifra das {next_place}: se é cinco ou máis, sobe; se é menos, baixa."
+ ],
+ "mistake_rt_added": [
+  "Iso é sumar: é a mesma cantidade unha e outra vez, así que é unha multiplicación."
+ ],
+ "mistake_rt_multiplied": [
+  "A viaxe é máis curta: divide, non multipliques."
+ ],
+ "mistake_rt_took_away": [
+  "Iso é restar: reparte o prezo entre eles."
+ ],
+ "mistake_said_the_part": [
+  "Esa é a parte: que porcentaxe do total é?"
+ ],
+ "mistake_said_the_price": [
+  "Ese é o prezo: canto che devolven?"
+ ],
+ "mistake_same_number": [
+  "Cando a unidade se fai máis pequena, o número faise máis grande."
+ ],
+ "mistake_sc_added": [
+  "Escala quere dicir multiplicar, non sumar."
+ ],
+ "mistake_sc_divided": [
+  "{S} a 1 faino máis grande: multiplica."
+ ],
+ "mistake_sc_forgot_units": [
+  "Iso está en centímetros: pásao a {unit}."
+ ],
+ "mistake_sc_multiplied": [
+  "O mapa é máis pequeno ca a realidade: divide, non multipliques."
+ ],
+ "mistake_sg_wrong_sign": [
+  "Revisa o signo: está o menos dentro da paréntese?"
+ ],
+ "mistake_sign_error": [
+  "Revisa o signo: máis ou menos?"
+ ],
+ "mistake_sign_wrong": [
+  "Case, pero en que lado do cero caemos?"
+ ],
+ "mistake_smaller_from_bigger": [
+  "Coidado: en cada columna é a cifra de arriba menos a de abaixo. Cando a de arriba é máis pequena, levamos."
+ ],
+ "mistake_square_is_special": [
+  "Case, pero os catro lados miden o mesmo, así que é un cadrado."
+ ],
+ "mistake_straight_is_180": [
+  "Iso sería para unha liña recta, 180 graos. Aquí son {whole}."
+ ],
+ "mistake_subtracted": [
+  "Parece que restaches. Aquí xuntamos."
+ ],
+ "mistake_subtracted_instead": [
+  "Proba a sumar: o número ao que lle quitamos ten que ser o máis grande."
+ ],
+ "mistake_sym_added_line": [
+  "Conta a distancia dende a liña, non dende o bordo."
+ ],
+ "mistake_sym_corner_lines": [
+  "Dobra un rectángulo de esquina a esquina: as metades non quedan unha enriba da outra, así que as diagonais non contan."
+ ],
+ "mistake_sym_counted_line": [
+  "Case: comeza a contar xusto na liña."
+ ],
+ "mistake_sym_diagonals": [
+  "Non esquezas as diagonais: un cadrado tamén se dobra de esquina a esquina."
+ ],
+ "mistake_sym_forgot_coloured": [
+  "Algúns xa están pintados á dereita: réstaos."
+ ],
+ "mistake_the_rest": [
+  "Iso é o que queda: pedín o {p} por cento."
+ ],
+ "mistake_the_top_is_not_percent": [
+  "O numerador non é a porcentaxe: primeiro fai que o denominador sexa 100."
+ ],
+ "mistake_times_the_small_number": [
+  "Iso é {a} por {n}, pero o numeriño di cantas veces se multiplica o {a} por si mesmo."
+ ],
+ "mistake_took_away_not_divided": [
+  "A área non é un lado máis o outro: é unha multiplicación, así que dividimos."
+ ],
+ "mistake_took_the_middle": [
+  "Ese é o do medio, a mediana. A media é todos sumados e repartidos."
+ ],
+ "mistake_top_after_comma": [
+  "Non exactamente: primeiro pásao a centésimas."
+ ],
+ "mistake_upside_down": [
+  "Está ao revés: as partes pintadas van enriba da raia, e todas as partes debaixo."
+ ],
+ "mistake_value_not_digit": [
+  "Pregunto pola cifra mesma, non polo que vale."
+ ],
+ "mistake_venn_added_rings": [
+  "Así contas o medio dúas veces: cantos nenos hai dentro dos aneis?"
+ ],
+ "mistake_venn_answered_rings": [
+  "Eses son os que están dentro dos aneis: cantos hai fóra?"
+ ],
+ "mistake_venn_counted_middle": [
+  "Iso inclúe o medio: quítaos."
+ ],
+ "mistake_venn_forgot_middle": [
+  "Case: os do medio tamén gustan de {item}."
+ ],
+ "mistake_vo_gave_volume": [
+  "Iso é o que cabe dentro: o papel son as caras de fóra."
+ ],
+ "mistake_vo_half_faces": [
+  "Case: iso son tres caras. Hai dúas de cada."
+ ],
+ "mistake_wrong_direction": [
+  "Coidado: mira se os números aumentan ou diminúen."
+ ],
+ "mistake_wrong_factor": [
+  "Comproba cantos {small} hai en {big1}."
+ ],
+ "mistake_wrong_inverse": [
+  "Lembra facer o contrario: onde pon máis, resta nos dous lados."
+ ],
+ "mistake_wrong_operation": [
+  "Mira outra vez a historia: que pasa? Hai máis, hai menos, son grupos ou é repartir?"
+ ],
+ "mistake_wrong_place": [
+  "Case: comproba en que posición está."
+ ],
+ "mistake_wrong_way": [
+  "Se pasas a unha unidade máis grande, o número faise máis pequeno: divide."
+ ],
+ "mistake_wrote_whole_column": [
+  "En cada columna só vai unha cifra: o resto lévase."
+ ],
+ "name_n1": [
+  "Antía"
+ ],
+ "name_n2": [
+  "Brais"
+ ],
+ "name_n3": [
+  "Noa"
+ ],
+ "name_n4": [
+  "Xoel"
+ ],
+ "name_n5": [
+  "Iria"
+ ],
+ "name_n6": [
+  "Iago"
+ ],
+ "nth_n10": [
+  "décima"
+ ],
+ "nth_n2": [
+  "segunda"
+ ],
+ "nth_n3": [
+  "terceira"
+ ],
+ "nth_n4": [
+  "cuarta"
+ ],
+ "nth_n5": [
+  "quinta"
+ ],
+ "nth_n6": [
+  "sexta"
+ ],
+ "nth_n7": [
+  "sétima"
+ ],
+ "nth_n8": [
+  "oitava"
+ ],
+ "nth_n9": [
+  "novena"
+ ],
+ "pattern_counted_start": [
+  "Moitas veces contas tamén o primeiro número. Comeza a contar polo seguinte."
+ ],
+ "pattern_forgot_carry": [
+  "Decateime de que a levada se che escapa a miúdo. A próxima vez, practicamos só iso?"
+ ],
+ "pattern_neighbour_fact": [
+  "Moitas veces quedas a un paso nas táboas. Dicir unha táboa en voz alta axuda a lembrala."
+ ],
+ "pattern_rounded_wrong_way": [
+  "Decateime de que se che mesturan o cara arriba e o cara abaixo. A próxima vez practicaremos a regra do cinco."
+ ],
+ "place_hundred_thousands": [
+  "centenas de milleiro"
+ ],
+ "place_hundreds": [
+  "centenas"
+ ],
+ "place_ones": [
+  "unidades"
+ ],
+ "place_ten_thousands": [
+  "decenas de milleiro"
+ ],
+ "place_tens": [
+  "decenas"
+ ],
+ "place_thousands": [
+  "unidades de milleiro"
+ ],
+ "q_addition": [
+  "Canto é {a} máis {b}?",
+  "{A} máis {b}: canto dá?",
+  "Canto suman {a} e {b}?"
+ ],
+ "q_angle_name": [
+  "Un ángulo de {a} graos: que tipo de ángulo é?"
+ ],
+ "q_angle_point": [
+  "Arredor dun punto hai tres ángulos. Dous deles miden {a} e {b} graos. Canto mide o terceiro?"
+ ],
+ "q_angle_right": [
+  "Un ángulo recto está dividido en dous. Unha parte mide {a} graos. Canto mide a outra?"
+ ],
+ "q_angle_straight": [
+  "Nunha liña recta, un ángulo mide {a} graos. Canto mide o ángulo do lado?"
+ ],
+ "q_angle_triangle": [
+  "Nun triángulo, dous ángulos miden {a} e {b} graos. Canto mide o terceiro?"
+ ],
+ "q_area": [
+  "Un rectángulo mide {w} {unit} de longo e {h} {unit} de ancho. Cal é a súa área?"
+ ],
+ "q_area_grid": [
+  "Cantos cadradiños hai na figura?"
+ ],
+ "q_area_missing_side": [
+  "Un rectángulo ten unha área de {area} {sq_unit}. Un lado mide {w} {unit}. Canto mide o outro?"
+ ],
+ "q_area_triangle": [
+  "Un triángulo ten unha base de {w} {unit} e unha altura de {h} {unit}. Cal é a súa área?"
+ ],
+ "q_arr_count": [
+  "Hai {rows} filas con {cols} puntos en cada unha. Cantos puntos hai en total?"
+ ],
+ "q_arr_rows": [
+  "Hai {total} puntos colocados con {cols} en cada fila. Cantas filas hai?"
+ ],
+ "q_arr_turn": [
+  "{Rows} filas de {cols} puntos fan {answer}. Agora dámoslles a volta aos puntos: {cols} filas de {rows}. Cantos puntos hai agora?"
+ ],
+ "q_av_mean": [
+  "Cal é a media de {nums}?"
+ ],
+ "q_av_median": [
+  "Cal é a mediana de {nums}?"
+ ],
+ "q_av_mode": [
+  "Cal é a moda de {nums}, o número que máis se repite?"
+ ],
+ "q_av_range": [
+  "Cal é o rango de {nums}?"
+ ],
+ "q_bond_part": [
+  "{Whole} é {part} máis canto?",
+  "Canto lle sumas a {part} para chegar a {whole}?"
+ ],
+ "q_bond_whole": [
+  "Canto fan {part} e {other} xuntos?",
+  "Canto é {part} máis {other}?"
+ ],
+ "q_cal_days_between": [
+  "Cantos días hai dende o día {a} ata o día {b} de {month}?"
+ ],
+ "q_cal_days_in_month": [
+  "Cantos días ten {month}?"
+ ],
+ "q_cal_month_after": [
+  "Que mes vén despois de {month}?"
+ ],
+ "q_cal_months_after": [
+  "Que mes é {n} meses despois de {month}?"
+ ],
+ "q_cal_weekday_after": [
+  "Se hoxe é {day}, que día será dentro de {n} días?"
+ ],
+ "q_cal_weeks": [
+  "Cantas semanas enteiras son {days} días?"
+ ],
+ "q_chart_difference": [
+  "O gráfico mostra que {theme} prefiren os nenos. Cantos máis escolleron {item} ca {item2}?"
+ ],
+ "q_chart_least": [
+  "O gráfico mostra que {theme} prefiren os nenos. Cal escolleron menos nenos?"
+ ],
+ "q_chart_most": [
+  "O gráfico mostra que {theme} prefiren os nenos. Cal escolleron máis nenos?"
+ ],
+ "q_chart_read": [
+  "O gráfico mostra que {theme} prefiren os nenos. Cantos escolleron {item}?"
+ ],
+ "q_chart_total": [
+  "O gráfico mostra que {theme} prefiren os nenos. Cantos nenos hai en total?"
+ ],
+ "q_clock_reading": [
+  "Que hora marca o reloxo?",
+  "Mira o reloxo. Que hora é?"
+ ],
+ "q_cmp_biggest": [
+  "Cal é maior: {a} ou {b}?"
+ ],
+ "q_cmp_smallest": [
+  "Cal é menor: {a} ou {b}?"
+ ],
+ "q_cnt_count": [
+  "Cantos puntos {colour} hai?"
+ ],
+ "q_cnt_make_ten": [
+  "Hai {n} puntos no cadro de dez. Cantos faltan para facer dez?"
+ ],
+ "q_cnt_one_less": [
+  "Hai {n} puntos {colour}. Vaise un. Cantos quedan?"
+ ],
+ "q_cnt_one_more": [
+  "Hai {n} puntos {colour}. Vén un máis. Cantos hai agora?"
+ ],
+ "q_column_addition": [
+  "Fai en columna: {a} máis {b}.",
+  "En columna: canto é {a} máis {b}?"
+ ],
+ "q_column_subtraction": [
+  "Fai en columna: {a} menos {b}.",
+  "En columna: canto é {a} menos {b}?"
+ ],
+ "q_dec_to_pct": [
+  "Que porcentaxe é {dec}?"
+ ],
+ "q_decimals_add": [
+  "Canto é {a} máis {b}?"
+ ],
+ "q_decimals_divide": [
+  "Canto é {a} entre {f}?"
+ ],
+ "q_decimals_sub": [
+  "Canto é {a} menos {b}?"
+ ],
+ "q_decimals_times": [
+  "Canto é {a} por {f}?"
+ ],
+ "q_division": [
+  "Canto é {a} entre {b}?",
+  "Cantos {b} fan {a}?"
+ ],
+ "q_double": [
+  "Canto é o dobre de {n}?",
+  "O dobre de {n}: canto é?"
+ ],
+ "q_equation": [
+  "Resolve a ecuación {eq}. Canto vale x?",
+  "Aquí tes unha ecuación: {eq}. Canto vale x?"
+ ],
+ "q_estimate": [
+  "Máis ou menos, canto é {sum}? Fai unha estimación.",
+  "Fai unha estimación: aproximadamente, canto é {sum}?"
+ ],
+ "q_frac_to_dec": [
+  "Como se escribe {frac} en número decimal?"
+ ],
+ "q_frac_to_pct": [
+  "Que porcentaxe é {frac}?"
+ ],
+ "q_fraction_add": [
+  "Canto é {frac1} máis {frac2}?"
+ ],
+ "q_fraction_add_any": [
+  "Canto é {frac1} máis {frac2}?"
+ ],
+ "q_fraction_add_related": [
+  "Canto é {frac1} máis {frac2}?"
+ ],
+ "q_fraction_compare": [
+  "Cal é maior, {frac1} ou {frac2}?"
+ ],
+ "q_fraction_equivalent": [
+  "{Frac} é o mesmo que cantas partes de {c}? Que vai no numerador?"
+ ],
+ "q_fraction_of": [
+  "Canto é {frac} de {amount}?"
+ ],
+ "q_fraction_shape": [
+  "Que parte da figura está pintada?",
+  "Mira a figura. Que fracción está pintada?"
+ ],
+ "q_fraction_simplify": [
+  "Simplifica {frac} todo o que poidas."
+ ],
+ "q_fraction_sub": [
+  "Canto é {frac1} menos {frac2}?"
+ ],
+ "q_fraction_sub_any": [
+  "Canto é {frac1} menos {frac2}?"
+ ],
+ "q_fraction_times": [
+  "Canto é {frac1} por {frac2}?"
+ ],
+ "q_fraction_times_whole": [
+  "Canto é {frac1} por {n2}?"
+ ],
+ "q_half": [
+  "Canto é a metade de {n}?",
+  "A metade de {n}: canto é?"
+ ],
+ "q_long_multiplication": [
+  "Canto é {a} por {b}? Poñámolo en columna.",
+  "Fai en columna: {a} por {b}."
+ ],
+ "q_missing_add_first": [
+  "Que número máis {b} dá {c}?"
+ ],
+ "q_missing_add_second": [
+  "{A} máis que número dá {c}?"
+ ],
+ "q_missing_mult_first": [
+  "Que número por {b} dá {c}?"
+ ],
+ "q_missing_mult_second": [
+  "{A} por que número dá {c}?"
+ ],
+ "q_missing_sub_first": [
+  "Que número menos {b} dá {c}?"
+ ],
+ "q_missing_sub_second": [
+  "{A} menos que número dá {c}?"
+ ],
+ "q_money_change": [
+  "Un cómic custa {price} euros e pagas con {paid}. Canto che devolven?",
+  "Un xeado custa {price} euros. Pagas con {paid} euros. Canto che devolven?"
+ ],
+ "q_neg_sum": [
+  "Canto é {sum}?"
+ ],
+ "q_neg_temp_fall": [
+  "Estamos a {a} graos. A temperatura baixa {d} graos. A cantos graos estamos agora?"
+ ],
+ "q_neg_temp_rise": [
+  "Estamos a {a} graos. A temperatura sobe {d} graos. A cantos graos estamos agora?"
+ ],
+ "q_number_line_arrow": [
+  "A recta numérica vai de {start} a {end} en {jumps} saltos iguais. A frecha está na marca {k}. Que número é?"
+ ],
+ "q_number_line_halfway": [
+  "Que número está xusto no medio entre {a} e {b}?"
+ ],
+ "q_odd_even": [
+  "O {n} é par ou impar?"
+ ],
+ "q_ord_biggest_first": [
+  "Ordena estes números, do maior ao menor: {nums}."
+ ],
+ "q_ord_smallest_first": [
+  "Ordena estes números, do menor ao maior: {nums}."
+ ],
+ "q_order_of_operations": [
+  "Canto é {expr}?"
+ ],
+ "q_pattern": [
+  "Que falta: {seq}?",
+  "Que número falta aquí: {seq}?"
+ ],
+ "q_pct_to_dec": [
+  "Como se escribe o {pct} por cento en número decimal?"
+ ],
+ "q_pct_to_frac": [
+  "Como se escribe o {pct} por cento en fracción, o máis simplificada posible?"
+ ],
+ "q_percent_of": [
+  "Canto é o {p} por cento de {amount}?"
+ ],
+ "q_perimeter": [
+  "Un rectángulo mide {w} {unit} de longo e {h} {unit} de ancho. Cal é o seu perímetro?"
+ ],
+ "q_pie_biggest": [
+  "O diagrama de sectores mostra que {theme} prefiren os nenos. Cal escolleron máis nenos?"
+ ],
+ "q_pie_fraction": [
+  "Preguntóuselles a {total} nenos que {theme} prefiren. {Frac} do círculo é {item}. Cantos escolleron {item}?"
+ ],
+ "q_pie_missing": [
+  "No diagrama de sectores sobre que {theme} prefiren os nenos, a porción de {item} perdeu o seu número. Que porcentaxe é?"
+ ],
+ "q_pie_percent": [
+  "Preguntóuselles a {total} nenos que {theme} prefiren, e o {pc} por cento escolleu {item}. Cantos nenos son?"
+ ],
+ "q_power_cube": [
+  "Canto é {a} ao cubo?"
+ ],
+ "q_power_n": [
+  "Canto é {a} elevado á {nth} potencia?"
+ ],
+ "q_power_signed": [
+  "Canto é menos {a} elevado á {nth} potencia, sen paréntese?"
+ ],
+ "q_power_signed_bracket": [
+  "Canto é menos {a}, entre parénteses, elevado á {nth} potencia?"
+ ],
+ "q_power_square": [
+  "Canto é {a} ao cadrado?"
+ ],
+ "q_prime_no": [
+  "É o {n} un número primo?"
+ ],
+ "q_prime_yes": [
+  "É o {n} un número primo?"
+ ],
+ "q_probability_bag": [
+  "Nunha bolsa hai {n} bólas {colour} e {m} bólas {other}. Colles unha sen mirar. Que probabilidade hai de que sexa {colour1}?"
+ ],
+ "q_probability_dice": [
+  "Tiras un dado. Que probabilidade hai de sacar {event}?"
+ ],
+ "q_pv_build": [
+  "Que número é {parts}?",
+  "Xúntaos: {parts}. Que número é?"
+ ],
+ "q_pv_digit": [
+  "Que cifra hai nas {place} de {number}?"
+ ],
+ "q_pv_value": [
+  "Canto vale o {digit} en {number}?",
+  "En {number}, canto vale o {digit}?"
+ ],
+ "q_rate_distance": [
+  "Un coche vai a {speed} quilómetros por hora. Canto percorre en {hours} horas?"
+ ],
+ "q_rate_for_many": [
+  "Un bolo custa {one}. Canto custan {n} bolos?"
+ ],
+ "q_rate_per_one": [
+  "{N} bolos custan {total} en total. Canto custa un bolo?"
+ ],
+ "q_rate_time": [
+  "Unha ruta en bicicleta ten {km} quilómetros, e ti vas a {speed} quilómetros por hora. Cantas horas tardas?"
+ ],
+ "q_ratio_scale": [
+  "Unha receita para {n} persoas leva {amount} {thing}. Cantos fan falta para {m} persoas?"
+ ],
+ "q_ratio_share": [
+  "Repártense {total} caramelos entre Uxía e Martín na razón {a} a {b}. Cantos leva Uxía?"
+ ],
+ "q_ratio_simplify": [
+  "Simplifica a razón {a} a {b} todo o que poidas."
+ ],
+ "q_root_cbrt": [
+  "Canto é a raíz cúbica de {value}?"
+ ],
+ "q_root_sqrt": [
+  "Canto é a raíz cadrada de {value}?"
+ ],
+ "q_round_decimal_hundredth": [
+  "Redondea {x} ás centésimas."
+ ],
+ "q_round_decimal_tenth": [
+  "Redondea {x} ás décimas."
+ ],
+ "q_round_decimal_whole": [
+  "Redondea {x} á unidade máis próxima."
+ ],
+ "q_rounding": [
+  "Canto é {n} redondeado á {to} máis próxima?",
+  "Redondea {n} á {to} máis próxima."
+ ],
+ "q_sc_back": [
+  "Nun mapa a escala 1 a {s}, cantos centímetros son {real} {unit} na realidade?"
+ ],
+ "q_sc_enlarge": [
+  "Unha formiga mide {mm} milímetros. Está debuxada a escala {s} a 1. Canto mide o debuxo, en milímetros?"
+ ],
+ "q_sc_map": [
+  "Nun mapa a escala 1 a {s}, unha estrada mide {cm} centímetros. Canto mide na realidade, en {unit}?"
+ ],
+ "q_sc_model": [
+  "Unha maqueta dun coche está feita a escala 1 a {s}. A maqueta mide {cm} centímetros. Canto mide o coche de verdade, en centímetros?"
+ ],
+ "q_shape_corners": [
+  "Cantos vértices ten {a_shape}?"
+ ],
+ "q_shape_name": [
+  "Como se chama esta figura?"
+ ],
+ "q_shape_sides": [
+  "Cantos lados ten {a_shape}?"
+ ],
+ "q_short_division": [
+  "Canto é {a} entre {b}? Imos facer a división.",
+  "Fai a división: {a} entre {b}."
+ ],
+ "q_solid_faces": [
+  "Cantas caras ten {a_shape}?"
+ ],
+ "q_solid_name": [
+  "Como se chama este corpo xeométrico?"
+ ],
+ "q_subtraction": [
+  "Canto é {a} menos {b}?",
+  "Se a {a} lle quitas {b}, canto queda?",
+  "Canto queda se a {a} lle restas {b}?"
+ ],
+ "q_sym_complete": [
+  "Á esquerda do eixe de simetría está debuxada a metade da figura. Cantos cadradiños máis tes que pintar á dereita para que sexa simétrica?"
+ ],
+ "q_sym_lines": [
+  "Cantos eixes de simetría ten {a_shape}?"
+ ],
+ "q_sym_mirror": [
+  "O eixe de simetría está no {line}. Un punto está no {x}. Onde está a súa imaxe no espello?"
+ ],
+ "q_time_between": [
+  "A película comeza ás {start} e remata ás {end}. Cantos minutos dura?",
+  "Dende as {start} ata as {end}: cantos minutos son?"
+ ],
+ "q_times": [
+  "Canto é {a} por {b}?",
+  "{A} por {b}?",
+  "Canto dá {a} por {b}?"
+ ],
+ "q_times_factor": [
+  "{Table} por canto dá {product}?",
+  "Cantas veces cabe {table} en {product}?"
+ ],
+ "q_units_to_big": [
+  "Cantos {big} son {m} {small}?"
+ ],
+ "q_units_to_small": [
+  "Cantos {small} son {n} {big}?"
+ ],
+ "q_units_two": [
+  "Cantos {small} son {n} {big} e {rest} {small}?"
+ ],
+ "q_venn_both": [
+  "Nunha clase de {total}, {in_a} gustan de {item}, {in_b} gustan de {item2}, e {neither} non gustan de ningunha das dúas. Cantos gustan das dúas?"
+ ],
+ "q_venn_neither": [
+  "Na clase hai {total} nenos. {A_only} gustan só de {item}, {both} gustan das dúas, e {b_only} gustan só de {item2}. Cantos non gustan de ningunha?"
+ ],
+ "q_venn_only": [
+  "{In_a} nenos gustan de {item}, e {both} deles tamén gustan de {item2}. Cantos gustan só de {item}?"
+ ],
+ "q_venn_ring": [
+  "O diagrama mostra de que gustan os nenos: {a_only} gustan só de {item}, {both} gustan das dúas, e {b_only} gustan só de {item2}. Cantos nenos gustan de {item}?"
+ ],
+ "q_volume_box": [
+  "Unha caixa mide {l} cm de longo, {w} cm de ancho e {h} cm de alto. Cal é o seu volume?"
+ ],
+ "q_volume_count": [
+  "De cantos cubiños está feita a caixa?"
+ ],
+ "q_volume_litres": [
+  "Un depósito mide {l} cm de longo, {w} cm de ancho e {h} cm de alto. Cantos litros lle caben?"
+ ],
+ "q_volume_missing": [
+  "Nunha caixa caben {vol} centímetros cúbicos. Mide {l} cm de longo e {w} cm de ancho. Canto mide de alto?"
+ ],
+ "q_volume_surface": [
+  "Unha caixa mide {l} por {w} por {h} centímetros. Cantos centímetros cadrados de papel fan falta para cubrila toda?"
+ ],
+ "q_what_percent": [
+  "Que porcentaxe é {part} de {whole}?"
+ ],
+ "q_word_problem_homework": [
+  "Imos buscar a conta que hai na túa historia."
+ ],
+ "q_wp_add_1": [
+  "{Kid} ten {a} canicas e dánlle {b} máis. Cantas canicas ten {kid} agora?"
+ ],
+ "q_wp_add_2": [
+  "No patio hai {a} nenos. Chegan {b} máis. Cantos nenos hai agora?"
+ ],
+ "q_wp_add_3": [
+  "{Kid} leu {a} páxinas onte e {b} páxinas hoxe. Cantas páxinas son en total?"
+ ],
+ "q_wp_div_1": [
+  "{Kid} reparte {a} caramelos a partes iguais entre {b} amigos. Cantos lle tocan a cada amigo?"
+ ],
+ "q_wp_div_2": [
+  "{A} nenos fan equipos de {b}. Cantos equipos son?"
+ ],
+ "q_wp_div_3": [
+  "Gardamos {a} ovos en caixas de {b}. Cantas caixas necesitamos?"
+ ],
+ "q_wp_mult_1": [
+  "Hai {a} bolsas con {b} mazás en cada unha. Cantas mazás son?"
+ ],
+ "q_wp_mult_2": [
+  "{Kid} compra {a} sobres de cromos con {b} cromos en cada un. Cantos cromos son?"
+ ],
+ "q_wp_mult_3": [
+  "Nun salón hai {a} filas con {b} cadeiras en cada unha. Cantas cadeiras hai?"
+ ],
+ "q_wp_sub_1": [
+  "{Kid} ten {a} caramelos e come {b}. Cantos quedan?"
+ ],
+ "q_wp_sub_2": [
+  "Hai {a} paxaros no tellado. Saen voando {b}. Cantos quedan aínda?"
+ ],
+ "q_wp_sub_3": [
+  "{Kid} ten {a} adhesivos. Un amigo ten {b}. Cantos máis ten {kid}?"
+ ],
+ "sign_decimal": [
+  ","
+ ],
+ "sign_divide": [
+  ":"
+ ],
+ "sign_time": [
+  ":"
+ ],
+ "square_cm": [
+  "centímetros cadrados"
+ ],
+ "square_m": [
+  "metros cadrados"
+ ],
+ "step_an_add_known": [
+  "Primeiro os dous que coñecemos: {a} máis {b} son {used} graos."
+ ],
+ "step_an_is_acute": [
+  "{A} graos é menos de 90, así que é un ángulo agudo."
+ ],
+ "step_an_is_obtuse": [
+  "{A} graos é máis de 90 pero menos de 180, así que é un ángulo obtuso."
+ ],
+ "step_an_is_reflex": [
+  "{A} graos é máis de 180, así que é un ángulo cóncavo."
+ ],
+ "step_an_is_right": [
+  "Exactamente 90 graos é un ángulo recto: márcase cun cadradiño."
+ ],
+ "step_an_is_straight": [
+  "180 graos é un ángulo chan: os lados forman unha liña recta."
+ ],
+ "step_an_left_point": [
+  "A volta enteira son 360 graos, así que 360 menos {used} son {answer} graos."
+ ],
+ "step_an_left_right": [
+  "Un ángulo recto mide 90 graos, así que 90 menos {used} son {answer} graos."
+ ],
+ "step_an_left_straight": [
+  "Unha liña recta son 180 graos, así que 180 menos {used} son {answer} graos."
+ ],
+ "step_an_left_triangle": [
+  "Os ángulos dun triángulo suman 180 graos, así que 180 menos {used} son {answer} graos."
+ ],
+ "step_ap_area": [
+  "Longo por ancho: {w} por {h} son {answer} {sq_unit}."
+ ],
+ "step_ap_grid_rows": [
+  "Hai {h} filas con {w} cadradiños en cada unha: {h} por {w} son {answer} cadradiños."
+ ],
+ "step_ap_missing_side": [
+  "{W} por canto dá {area}? {Area} entre {w} é {answer}, así que o lado mide {answer} {unit}."
+ ],
+ "step_ap_perimeter_double": [
+  "Hai dous de cada, así que o dobre de {half} son {answer} {unit}."
+ ],
+ "step_ap_perimeter_half": [
+  "Un lado longo e un lado curto: {w} máis {h} son {half}."
+ ],
+ "step_ap_tri_half": [
+  "O triángulo é a metade: a metade de {rect} son {answer} {sq_unit}."
+ ],
+ "step_ap_tri_rect": [
+  "O rectángulo que o rodea é {w} por {h}, que son {rect} {sq_unit}."
+ ],
+ "step_arr_one_row": [
+  "Unha fila ten {cols} puntos."
+ ],
+ "step_arr_same": [
+  "Así que {cols} por {rows} tamén son {answer}."
+ ],
+ "step_arr_share": [
+  "{Total} entre {cols} son {answer} filas."
+ ],
+ "step_arr_times": [
+  "{Rows} filas de {cols} é {rows} por {cols}: {answer}."
+ ],
+ "step_arr_turned": [
+  "Ao darlle a volta non aparece nin desaparece ningún punto."
+ ],
+ "step_av_ends": [
+  "O máis grande é {big}, o máis pequeno {small}."
+ ],
+ "step_av_middle": [
+  "O do medio é o número {place} da lista: {answer}."
+ ],
+ "step_av_middle_two": [
+  "Con cantidade par hai dous no medio, {lo} e {hi}. A mediana está xusto entre eles: {answer}."
+ ],
+ "step_av_most": [
+  "O {answer} aparece {times} veces, máis ca calquera outro."
+ ],
+ "step_av_range": [
+  "{Big} menos {small} son {answer}."
+ ],
+ "step_av_share": [
+  "Hai {count} números, así que {total} entre {count} son {answer}."
+ ],
+ "step_av_sort": [
+  "Ordenados: {sorted}."
+ ],
+ "step_av_sum": [
+  "Todos xuntos: {total}."
+ ],
+ "step_back_to_ten": [
+  "Primeiro baixamos ata o dez: {a} menos {first} son dez."
+ ],
+ "step_bond_count_down": [
+  "É máis rápido contar cara atrás: comeza en {whole} e conta {part} cara atrás: {count}."
+ ],
+ "step_bond_count_up": [
+  "Conta dende {part} ata {whole}: {count}."
+ ],
+ "step_bond_done": [
+  "{Part} máis {other} son {whole}."
+ ],
+ "step_bond_join": [
+  "{To_ten} máis {tens} son {other}."
+ ],
+ "step_bond_ten_to_whole": [
+  "Dende {next_ten} ata {whole} hai {tens}."
+ ],
+ "step_bond_tens": [
+  "{Part} son decenas enteiras, así que é doado: {part} máis {other} son {whole}."
+ ],
+ "step_bond_to_next_ten": [
+  "Dende {part} ata {next_ten} hai {to_ten}."
+ ],
+ "step_bond_whole": [
+  "{Part} e {other} xuntos fan {whole}."
+ ],
+ "step_cal_between": [
+  "{B} menos {a} son {answer} días."
+ ],
+ "step_cal_count_days": [
+  "Conta {n} días dende o {day}: {answer}."
+ ],
+ "step_cal_count_months": [
+  "Dende {month}, {n} meses despois, é {answer}."
+ ],
+ "step_cal_day_is": [
+  "É {answer}."
+ ],
+ "step_cal_days_are": [
+  "{Month} ten {answer} días."
+ ],
+ "step_cal_knuckles": [
+  "Conta nos nós dos dedos: un nó son 31, un oco son 30, e febreiro ten 28."
+ ],
+ "step_cal_next_month": [
+  "Despois de {month} vén {answer}."
+ ],
+ "step_cal_rest": [
+  "E sobran {r} días."
+ ],
+ "step_cal_seven": [
+  "Unha semana son 7 días: {days} entre 7 son {w}."
+ ],
+ "step_cal_week_round": [
+  "Sete días son unha semana enteira: volvemos ao {day}. Despois {rest} días máis: {answer}."
+ ],
+ "step_ch_difference": [
+  "{A} menos {b} son {answer}, así que {answer} máis escolleron {item}."
+ ],
+ "step_ch_least": [
+  "A barra máis baixa é {item}: só {value} nenos."
+ ],
+ "step_ch_most": [
+  "A barra máis alta é {item}: {value} nenos."
+ ],
+ "step_ch_read": [
+  "Imos dende o alto da barra de {item} en liña recta cara ao lado: chega a {answer}."
+ ],
+ "step_ch_read_all": [
+  "As barras son {nums}."
+ ],
+ "step_ch_read_scale": [
+  "Cada liña vale {scale}. A barra de {item} chega a {lines} liñas, así que son {answer}."
+ ],
+ "step_ch_read_two": [
+  "{Item} chega a {a}, e {item2} chega a {b}."
+ ],
+ "step_ch_total": [
+  "En total son {answer} nenos."
+ ],
+ "step_cmp_done_biggest": [
+  "Así que {answer} é o maior."
+ ],
+ "step_cmp_done_smallest": [
+  "Así que {answer} é o menor."
+ ],
+ "step_cmp_more_digits": [
+  "{Big} ten máis cifras ca {small}, así que é maior."
+ ],
+ "step_cmp_place": [
+  "Teñen as mesmas cifras. Nas {place}, {big} ten un {x} e {small} ten un {y}, así que {big} é maior."
+ ],
+ "step_cnt_empty": [
+  "Conta as caixas baleiras: faltan {answer} para facer dez."
+ ],
+ "step_cnt_last": [
+  "O último número que dixeches é {answer}: hai {answer}."
+ ],
+ "step_cnt_one_less": [
+  "{N} e un menos son {answer}."
+ ],
+ "step_cnt_one_more": [
+  "{N} e un máis son {answer}."
+ ],
+ "step_cnt_touch": [
+  "Toca cada punto unha vez mentres contas: un, dous, tres…"
+ ],
+ "step_column": [
+  "Nas {place}: {x} máis {y} son {col}."
+ ],
+ "step_column_carry_in": [
+  "Nas {place}: {x} máis {y} máis o {carry_in} que levabamos son {col}."
+ ],
+ "step_column_done": [
+  "{A} máis {b} son {sum}."
+ ],
+ "step_column_final_carry": [
+  "E ao final, a que levamos vai diante."
+ ],
+ "step_column_write_carry": [
+  "Escribe {write} e leva {carry_out}."
+ ],
+ "step_count_back": [
+  "Comeza en {a} e conta {b} cara atrás: {count}."
+ ],
+ "step_count_on": [
+  "Comeza en {big} e conta {small} máis: {count}."
+ ],
+ "step_cr_hour_after": [
+  "A agulla pequena acaba de pasar das {h}."
+ ],
+ "step_cr_hour_between": [
+  "A agulla pequena está entre as {h} e as {next_h}: aínda non chegou ás {next_h}, así que a hora segue sendo as {h}."
+ ],
+ "step_cr_hour_on": [
+  "A agulla pequena está nas {h}."
+ ],
+ "step_cr_minutes_any": [
+  "A agulla grande está {m} marquiñas despois do doce: {m} minutos."
+ ],
+ "step_cr_minutes_fives": [
+  "A agulla grande está no {mark}. Cada número son cinco minutos: {mark} por 5 son {m} minutos."
+ ],
+ "step_cr_say": [
+  "Así que son {time}."
+ ],
+ "step_dc_comma_back": [
+  "A coma volve, {places} posicións dende a dereita: {answer}."
+ ],
+ "step_dc_divide": [
+  "Entre {f} move cada cifra {moves} posicións cara á dereita: a coma móvese {moves} cara á esquerda: {answer}."
+ ],
+ "step_dc_line_up": [
+  "Pon as comas unha debaixo da outra: os dous números teñen {places} cifras despois da coma."
+ ],
+ "step_dc_times": [
+  "Por {f} move cada cifra {moves} posicións cara á esquerda: a coma móvese {moves} cara á dereita: {answer}."
+ ],
+ "step_dc_whole_add": [
+  "Sen a coma é {ai} máis {bi}, que son {si}."
+ ],
+ "step_dc_whole_sub": [
+  "Sen a coma é {ai} menos {bi}, que son {si}."
+ ],
+ "step_div_check": [
+  "Comprobación: {q} por {b} son {a}. Así que {a} entre {b} son {q}."
+ ],
+ "step_div_think_table": [
+  "Pensa na táboa do {b}: que número por {b} dá {a}? É {q}."
+ ],
+ "step_double_join": [
+  "{Dt} máis {do} son {answer}."
+ ],
+ "step_double_ones": [
+  "O dobre das unidades: o dobre de {ones} son {do}."
+ ],
+ "step_double_plus_itself": [
+  "O dobre de {n} é {n} máis {n}: {answer}."
+ ],
+ "step_double_tens": [
+  "O dobre das decenas: o dobre de {tens} son {dt}."
+ ],
+ "step_eq_add": [
+  "Suma {n} nos dous lados: {eq_after}."
+ ],
+ "step_eq_check": [
+  "Compróbao: se pos x igual a {x}, o lado esquerdo dá {left}, xusto como debe ser."
+ ],
+ "step_eq_divide": [
+  "Divide os dous lados entre {n}: {eq_after}."
+ ],
+ "step_eq_move_x": [
+  "Resta {n} x nos dous lados. Entón queda {eq_after}."
+ ],
+ "step_eq_subtract": [
+  "Resta {n} nos dous lados: {eq_after}."
+ ],
+ "step_es_calc": [
+  "Agora cos números redondos: {sum_r} son {answer}."
+ ],
+ "step_es_round": [
+  "{N} redondeado á {to} máis próxima é {r}."
+ ],
+ "step_fo_add_tops": [
+  "Os denominadores son iguais, así que sumamos os numeradores: {a} máis {b} son {top}."
+ ],
+ "step_fo_add_tops_related": [
+  "Agora os denominadores son iguais: {a2} máis {b} son {top}."
+ ],
+ "step_fo_both_into": [
+  "Así que {frac1} son {frac1b}, e {frac2} son {frac2b}."
+ ],
+ "step_fo_common": [
+  "Tanto {n} como {d} pódense dividir entre {g}."
+ ],
+ "step_fo_common_bottom": [
+  "Primeiro partes do mesmo tamaño: o número máis pequeno que se pode dividir entre {d1} e entre {d2} é {d}."
+ ],
+ "step_fo_compare_tops": [
+  "Agora as partes son do mesmo tamaño: {a} partes contra {b} partes, así que {big} é maior."
+ ],
+ "step_fo_divide": [
+  "{N} entre {g} son {sn}, e {d} entre {g} son {sd}: {frac} é igual a {answer}."
+ ],
+ "step_fo_factor": [
+  "{B} por {k} son {c}, así que as partes córtanse {k} veces máis pequenas."
+ ],
+ "step_fo_result": [
+  "O denominador segue sendo {d}: {result}."
+ ],
+ "step_fo_same_parts": [
+  "Primeiro partes do mesmo tamaño: {d1} por {k} son {d2}, así que {frac1} son {frac1b}."
+ ],
+ "step_fo_shorten": [
+  "E {frac} pódese simplificar a {answer}."
+ ],
+ "step_fo_sub_tops": [
+  "Os denominadores son iguais, así que restamos os numeradores: {a} menos {b} son {top}."
+ ],
+ "step_fo_times": [
+  "Así que o numerador tamén se multiplica por {k}: {a} por {k} son {answer}."
+ ],
+ "step_fo_times_bottoms": [
+  "Denominador por denominador: {d1} por {d2} son {bottom}. Iso dá {result}."
+ ],
+ "step_fo_times_shorten": [
+  "E {frac} é igual a {answer}."
+ ],
+ "step_fo_times_tops": [
+  "Numerador por numerador: {n1} por {n2} son {top}."
+ ],
+ "step_fo_times_whole_top": [
+  "Só se multiplica o numerador: {n1} por {n2} son {top}, así que dá {result}."
+ ],
+ "step_fr_share": [
+  "Reparte {amount} en {den} partes iguais: cada parte son {part}."
+ ],
+ "step_fr_take": [
+  "Queremos {num} partes: {num} por {part} son {answer}."
+ ],
+ "step_fs_coloured": [
+  "Hai {k} pintadas. Ese é o número de enriba da raia."
+ ],
+ "step_fs_parts": [
+  "A figura está cortada en {n} partes iguais. Ese é o número de debaixo da raia."
+ ],
+ "step_fs_same_as": [
+  "Iso é o mesmo ca {simple}: a mesma cantidade, cortada doutra maneira."
+ ],
+ "step_fs_say": [
+  "Así que está pintado {frac} da figura."
+ ],
+ "step_half_join": [
+  "{Ht} máis {ho} son {answer}."
+ ],
+ "step_half_ones": [
+  "A metade das unidades: a metade de {ones} son {ho}."
+ ],
+ "step_half_tens": [
+  "A metade das decenas: a metade de {tens} son {ht}."
+ ],
+ "step_half_what_doubled": [
+  "A metade de {n}: que número máis el mesmo dá {n}? É {answer}."
+ ],
+ "step_make_ten_done": [
+  "Dez máis {rest} son {sum}."
+ ],
+ "step_make_ten_fill": [
+  "A {big} fáltanlle {fill} para chegar a dez."
+ ],
+ "step_make_ten_split": [
+  "Así que partimos {small} en {fill} e {rest}. Quedan {rest}."
+ ],
+ "step_mn_check_add": [
+  "Comprobación: {a} máis {b} son {c}."
+ ],
+ "step_mn_check_mult": [
+  "Comprobación: {a} por {b} son {c}."
+ ],
+ "step_mn_check_sub": [
+  "Comprobación: {a} menos {b} son {c}."
+ ],
+ "step_mn_turn_add_first": [
+  "Dálle a volta: {c} menos {b} son {answer}."
+ ],
+ "step_mn_turn_add_second": [
+  "Dálle a volta: {c} menos {a} son {answer}."
+ ],
+ "step_mn_turn_mult_first": [
+  "{C} entre {b} son {answer}."
+ ],
+ "step_mn_turn_mult_second": [
+  "{C} entre {a} son {answer}."
+ ],
+ "step_mn_turn_sub_first": [
+  "Quitamos {b} e quedaron {c}, así que ao principio había {c} máis {b}, que son {answer}."
+ ],
+ "step_mn_turn_sub_second": [
+  "Dende {a} baixando ata {c} é {a} menos {c}, que son {answer}."
+ ],
+ "step_mo_join": [
+  "Suma os saltos: {sum}."
+ ],
+ "step_mo_jump": [
+  "Dende {up_from} ata {up_to} hai {jump}."
+ ],
+ "step_mul2_add": [
+  "Por último sumamos as dúas liñas: {p1} máis {p2} son {answer}."
+ ],
+ "step_mul2_ones": [
+  "Primeiro polas unidades: {a} por {ones} son {p1}. Esa é a primeira liña."
+ ],
+ "step_mul2_tens": [
+  "Despois as decenas: o {tens} en realidade é {tens_value}, así que primeiro escribimos un 0 e despois {a} por {tens}, que son {q}: {p2}."
+ ],
+ "step_mul_column": [
+  "Nas {place}: {x} por {b} son {col}."
+ ],
+ "step_mul_column_carry_in": [
+  "Nas {place}: {x} por {b} son {product}, máis o {carry_in} que levabamos son {col}."
+ ],
+ "step_mul_done": [
+  "{A} por {b} son {product_all}."
+ ],
+ "step_mul_last": [
+  "Esa era a última cifra, así que escribimos o {col} enteiro."
+ ],
+ "step_mul_write_carry": [
+  "Escribimos {write} e levamos {carry_out}: escríbese pequeniño enriba das {next_place}."
+ ],
+ "step_neg_rest_down": [
+  "Quedan {rest}, baixando por debaixo do cero: {answer}."
+ ],
+ "step_neg_rest_up": [
+  "Quedan {rest}, subindo dende o cero: {answer}."
+ ],
+ "step_neg_to_zero_down": [
+  "Dende {a} baixando ata o cero hai {first}."
+ ],
+ "step_neg_to_zero_up": [
+  "Dende {a} subindo ata o cero hai {first}."
+ ],
+ "step_nl_add": [
+  "{A} máis {half} son {answer}: xusto no medio."
+ ],
+ "step_nl_count": [
+  "{K} saltos de {step} dende {start}: a frecha está no {answer}."
+ ],
+ "step_nl_gap": [
+  "Dende {a} ata {b} hai {gap}."
+ ],
+ "step_nl_half": [
+  "A metade de {gap} son {half}."
+ ],
+ "step_nl_step": [
+  "De {start} a {end} en {jumps} saltos: cada salto vale {step}."
+ ],
+ "step_np_fill_down": [
+  "{Prev} menos {step} son {answer}."
+ ],
+ "step_np_fill_up": [
+  "{Prev} máis {step} son {answer}."
+ ],
+ "step_np_step_down": [
+  "De {a} a {b} hai {step} menos. Cada número diminúe {step}."
+ ],
+ "step_np_step_up": [
+  "De {a} a {b} hai {step} máis. Cada número aumenta {step}."
+ ],
+ "step_oe_done": [
+  "O {last} é {kind}, así que o {n} é {kind}."
+ ],
+ "step_oe_look": [
+  "Só conta a última cifra: é un {last}."
+ ],
+ "step_ones_add": [
+  "Despois as unidades: {ones_a} máis {ones_b} son {ones}."
+ ],
+ "step_oo_brackets": [
+  "Primeiro as parénteses: {part} son {value}. Queda {now}."
+ ],
+ "step_oo_last": [
+  "E por último: {part} son {value}."
+ ],
+ "step_oo_left_to_right": [
+  "Sumas e restas dende a esquerda: {part} son {value}. Queda {now}."
+ ],
+ "step_oo_times_first": [
+  "Multiplicacións e divisións van antes ca sumas e restas: {part} son {value}. Queda {now}."
+ ],
+ "step_ord_done_biggest_first": [
+  "Do maior ao menor: {sorted}."
+ ],
+ "step_ord_done_smallest_first": [
+  "Do menor ao maior: {sorted}."
+ ],
+ "step_pb_all": [
+  "En total hai {n} máis {m}, que son {total} bólas."
+ ],
+ "step_pb_chance": [
+  "Así que a probabilidade é {frac}: os que nos serven entre todos."
+ ],
+ "step_pb_dice_all": [
+  "Un dado ten 6 caras."
+ ],
+ "step_pb_dice_good": [
+  "Os que nos serven son {good}: iso son {n}."
+ ],
+ "step_pb_good": [
+  "Os que nos serven: hai {n} bólas {colour}."
+ ],
+ "step_pb_shorten": [
+  "{Frac} é o mesmo ca {answer}."
+ ],
+ "step_pc_as_fraction": [
+  "{Part} de {whole} é a fracción {frac}."
+ ],
+ "step_pc_divide_hundred": [
+  "Por cento son centésimas: {pct} entre 100 son {dec}."
+ ],
+ "step_pc_divide_times_hundred": [
+  "{Part} entre {whole}, por 100, é o {answer} por cento."
+ ],
+ "step_pc_five": [
+  "O 5 por cento é a metade do 10 por cento: a metade de {ten} son {five}."
+ ],
+ "step_pc_half": [
+  "O 50 por cento é a metade: a metade de {amount} son {half}."
+ ],
+ "step_pc_hundredths": [
+  "{Pct} centésimas son {dec}."
+ ],
+ "step_pc_join": [
+  "Xuntos: {tens} máis {five} son {answer}."
+ ],
+ "step_pc_one": [
+  "O 1 por cento é unha centésima: {amount} entre 100 son {one}."
+ ],
+ "step_pc_part_to_hundred": [
+  "Fai que o denominador sexa 100: {sd} por {k} son 100, e {sn} por {k} son {answer}. Así que é o {answer} por cento."
+ ],
+ "step_pc_per_hundred": [
+  "O {pct} por cento son {pct} de cada 100."
+ ],
+ "step_pc_quarter": [
+  "O 25 por cento é a metade da metade: a metade de {half} son {quarter}."
+ ],
+ "step_pc_shorten": [
+  "Os dous pódense dividir entre {g}: queda {simple}."
+ ],
+ "step_pc_simplest": [
+  "Simplificado, queda {simple}."
+ ],
+ "step_pc_ten": [
+  "O 10 por cento é unha décima parte: {amount} entre 10 son {ten}."
+ ],
+ "step_pc_three_quarters": [
+  "O 75 por cento son tres cuartos: 3 por {quarter} son {answer}."
+ ],
+ "step_pc_times_hundred": [
+  "Por 100, a coma móvese dúas posicións: {dec} é o {pct} por cento."
+ ],
+ "step_pc_times_one": [
+  "O {p} por cento é {p} veces o 1 por cento: {p} por {one} son {answer}."
+ ],
+ "step_pc_times_ten": [
+  "O {p} por cento é {k} veces o 10 por cento: {k} por {ten} son {tens}."
+ ],
+ "step_pc_to_hundred": [
+  "Por cento quere dicir de cada cen: {d} por {k} son 100."
+ ],
+ "step_pc_top_too": [
+  "O numerador tamén: {n} por {k} son {pct}, así que son {pct} de cada 100, o {pct} por cento."
+ ],
+ "step_pie_add_others": [
+  "Suma as outras porcións: {nums} fan o {sum} por cento."
+ ],
+ "step_pie_biggest": [
+  "A porción máis grande é {item}."
+ ],
+ "step_pie_hundred": [
+  "O círculo enteiro é o cen por cento: os {total} nenos."
+ ],
+ "step_pie_look": [
+  "A porción máis grande é onde hai máis nenos."
+ ],
+ "step_pie_percent_of": [
+  "O {pc} por cento de {total} son {answer}."
+ ],
+ "step_pie_rest": [
+  "O total é o 100 por cento: 100 menos {sum} é o {answer} por cento."
+ ],
+ "step_pie_share": [
+  "Reparte {total} nas partes: {part} en cada unha."
+ ],
+ "step_pie_take": [
+  "{Frac} son tantas partes como di o numerador: {answer} nenos."
+ ],
+ "step_pie_whole": [
+  "O círculo enteiro son os {total} nenos."
+ ],
+ "step_pr_found": [
+  "O {n} pódese dividir entre {d}: {d} por {q} son {n}. Así que o {n} non é primo."
+ ],
+ "step_pr_none_go": [
+  "Probamos con {tried}. Ningún divide a {n}, e podemos parar no {limit}, porque {limit} por {limit} é máis ca {n}."
+ ],
+ "step_pr_small_prime": [
+  "O {n} só se pode dividir entre 1 e entre si mesmo."
+ ],
+ "step_pv_build_done": [
+  "Así que o número é {number}."
+ ],
+ "step_pv_name_places": [
+  "Le as posicións dende a dereita: primeiro as unidades, despois as decenas, despois as centenas, e así."
+ ],
+ "step_pv_part": [
+  "{Part} é un {digit} nas {place}."
+ ],
+ "step_pv_place": [
+  "O {digit} está nas {place}."
+ ],
+ "step_pv_value": [
+  "Así que vale {value}."
+ ],
+ "step_pv_zero": [
+  "Onde non hai nada escribimos un cero, para que as outras cifras queden no seu lugar."
+ ],
+ "step_pw_chain": [
+  "Multiplicamos por {a} unha e outra vez: {chain}…"
+ ],
+ "step_pw_last": [
+  "… e unha vez máis: {last} por {a} son {answer}."
+ ],
+ "step_pw_square": [
+  "{A} ao cadrado é {a} por {a}, que son {answer}."
+ ],
+ "step_ra_common": [
+  "Tanto {a} como {b} pódense dividir entre {g}."
+ ],
+ "step_ra_divide": [
+  "{A} entre {g} son {sa}, e {b} entre {g} son {sb}: a razón é {sa} a {sb}."
+ ],
+ "step_ra_first_gets": [
+  "Uxía leva {a} partes: {a} por {one} son {answer}. Martín leva os outros {other}."
+ ],
+ "step_ra_for_m": [
+  "Para {m} persoas: {m} por {per} son {answer} {thing}."
+ ],
+ "step_ra_one_part": [
+  "Unha parte é {total} entre {parts}, que son {one}."
+ ],
+ "step_ra_parts": [
+  "{A} partes e {b} partes son {parts} partes en total."
+ ],
+ "step_ra_per_one": [
+  "Para unha persoa: {amount} entre {n} son {per}."
+ ],
+ "step_rd_between": [
+  "{N} está entre {low} e {high}."
+ ],
+ "step_rd_down": [
+  "{Digit} é menos de cinco, así que redondeamos cara abaixo a {answer}."
+ ],
+ "step_rd_keep_hundredth": [
+  "Gardamos dúas cifras decimais e miramos a terceira: {next}."
+ ],
+ "step_rd_keep_tenth": [
+  "Gardamos unha cifra decimal e miramos a segunda: {next}."
+ ],
+ "step_rd_keep_whole": [
+  "Gardamos o número enteiro e miramos a primeira cifra despois da coma: {next}."
+ ],
+ "step_rd_look": [
+  "Mira as {next_place}: a cifra é {digit}."
+ ],
+ "step_rd_up": [
+  "{Digit} é cinco ou máis, así que redondeamos cara arriba a {answer}."
+ ],
+ "step_rdd_down": [
+  "{Next} é menos de 5, así que queda igual: {answer}."
+ ],
+ "step_rdd_up": [
+  "{Next} é 5 ou máis, así que redondeamos cara arriba: {answer}."
+ ],
+ "step_rt_cbrt": [
+  "{Answer} por {answer} por {answer} son {value}, así que a raíz cúbica de {value} é {answer}."
+ ],
+ "step_rt_distance": [
+  "{Hours} horas a {speed} é {hours} por {speed}: {answer} quilómetros."
+ ],
+ "step_rt_each_hour": [
+  "Cada hora percorre {speed} quilómetros."
+ ],
+ "step_rt_many": [
+  "{N} por {one} son {answer}."
+ ],
+ "step_rt_share": [
+  "Reparte {total} entre {n}: {answer} para cada un."
+ ],
+ "step_rt_sqrt": [
+  "{Answer} por {answer} son {value}, así que a raíz cadrada de {value} é {answer}."
+ ],
+ "step_rt_time": [
+  "Cantas veces cabe {speed} en {km}? {Answer}, así que son {answer} horas."
+ ],
+ "step_sc_divide": [
+  "{Real} entre {per} son {answer} centímetros no mapa."
+ ],
+ "step_sc_enlarge": [
+  "O debuxo é {s} veces máis grande: {mm} por {s} son {answer} milímetros."
+ ],
+ "step_sc_model": [
+  "Na realidade é {s} veces máis grande: {cm} por {s} son {answer} centímetros."
+ ],
+ "step_sc_one_cm": [
+  "1 centímetro no mapa son {s} centímetros na realidade: iso son {per} {unit}."
+ ],
+ "step_sc_times": [
+  "{Cm} por {per} son {answer} {unit}."
+ ],
+ "step_sd_carry": [
+  "O que sobra escríbese pequeniño diante da cifra seguinte, así que agora é {next_cur}."
+ ],
+ "step_sd_digit": [
+  "{B} cabe en {cur} {q} veces: {q} por {b} son {used}, e sobran {rest}."
+ ],
+ "step_sd_digit_even": [
+  "{B} cabe en {cur} {q} veces: {q} por {b} son {used}, e non sobra nada."
+ ],
+ "step_sd_done": [
+  "{A} entre {b} son {answer}."
+ ],
+ "step_sd_too_small": [
+  "{B} non cabe en {digit}, así que collemos o {digit} xunto coa cifra seguinte: {cur_next}."
+ ],
+ "step_sg_even": [
+  "Coa paréntese, o menos tamén se multiplica: menos por menos é máis, así que é {answer}."
+ ],
+ "step_sg_no_bracket": [
+  "Sen paréntese só se eleva {a} á {nth} potencia, e o menos vai despois: {answer}."
+ ],
+ "step_sg_odd": [
+  "Coa paréntese, o menos multiplícase {n} veces: un número impar de menos dá menos, así que é {answer}."
+ ],
+ "step_sg_value": [
+  "{A} elevado á {nth} potencia é {value}."
+ ],
+ "step_sh_count_corners": [
+  "{A_shape} ten {n} vértices: tantos como lados."
+ ],
+ "step_sh_count_sides": [
+  "Ten {n} lados."
+ ],
+ "step_sh_count_sides_ask": [
+  "{A_shape} ten {n} lados."
+ ],
+ "step_sh_faces": [
+  "{A_shape} ten {faces} caras."
+ ],
+ "step_sh_is": [
+  "É {a_shape}."
+ ],
+ "step_sh_round": [
+  "É redondo por todas partes: non ten lados nin vértices."
+ ],
+ "step_sh_solid_is": [
+  "É {a_shape}."
+ ],
+ "step_split_rest": [
+  "{B} é {first} e {rest}, así que aínda hai que quitar {rest}."
+ ],
+ "step_sub_borrow": [
+  "Nas {place}: a {x} non se lle pode quitar {y}. Collemos unha decena das {next_place}: o {next_top} pasa a ser {next_new}, e o {x} pasa a ser {x10}."
+ ],
+ "step_sub_column": [
+  "Nas {place}: {x} menos {y} son {col}."
+ ],
+ "step_sub_column_after_borrow": [
+  "Nas {place}: prestamos unha, así que o {was} agora é {x}. {x} menos {y} son {col}."
+ ],
+ "step_sub_column_borrowed": [
+  "{X10} menos {y} son {col}."
+ ],
+ "step_sub_done": [
+  "{A} menos {b} son {diff}."
+ ],
+ "step_sub_down_to_ten": [
+  "Despois baixamos á decena enteira: {mid} menos {part} son {down}."
+ ],
+ "step_sub_ones": [
+  "Despois as unidades: {mid} menos {ones_b} son {diff}."
+ ],
+ "step_sub_rest": [
+  "E {rest} máis: {down} menos {rest} son {diff}."
+ ],
+ "step_sub_tens": [
+  "Primeiro as decenas: {a} menos {tens_b} son {mid}."
+ ],
+ "step_sym_count_left": [
+  "Á esquerda hai {left} cadradiños, á dereita {right}."
+ ],
+ "step_sym_far": [
+  "O punto está a {far} cadradiños da liña."
+ ],
+ "step_sym_fold": [
+  "Dóbraa na túa cabeza: onde quedan as dúas metades unha enriba da outra?"
+ ],
+ "step_sym_lines_hexagon": [
+  "Un hexágono regular ten 6: tres que pasan por vértices opostos e tres polo medio de lados opostos."
+ ],
+ "step_sym_lines_octagon": [
+  "Un octógono regular ten 8: catro que pasan por vértices opostos e catro polo medio de lados opostos."
+ ],
+ "step_sym_lines_pentagon": [
+  "Un pentágono regular ten 5: un por cada vértice."
+ ],
+ "step_sym_lines_rectangle": [
+  "Un rectángulo ten 2: un vertical e un horizontal. As diagonais non serven: as metades non quedan unha enriba da outra."
+ ],
+ "step_sym_lines_square": [
+  "Un cadrado ten 4: un vertical, un horizontal e as dúas diagonais."
+ ],
+ "step_sym_lines_triangle": [
+  "Un triángulo cos lados iguais ten 3: un dende cada vértice ata o medio do lado oposto."
+ ],
+ "step_sym_missing": [
+  "{Left} menos {right} son {answer} cadradiños máis."
+ ],
+ "step_sym_other_side": [
+  "A imaxe no espello está á mesma distancia no outro lado: {line} máis {far} son {answer}."
+ ],
+ "step_teen_back_done": [
+  "A decena queda igual, así que a solución é {diff}."
+ ],
+ "step_teen_back_ones": [
+  "Quítallo ás unidades: {a_ones} menos {b} son {ones}."
+ ],
+ "step_teen_done": [
+  "A decena queda igual, así que a solución é {sum}."
+ ],
+ "step_teen_ones": [
+  "Suma as unidades: {big_ones} máis {small} son {ones}."
+ ],
+ "step_ten_minus": [
+  "Dez menos {rest} son {diff}."
+ ],
+ "step_tens_add": [
+  "Primeiro as decenas: {tens_a} máis {tens_b} son {tens}."
+ ],
+ "step_tens_ones_done": [
+  "{Tens} máis {ones} son {sum}."
+ ],
+ "step_tm_hours": [
+  "Dende as {hour} ata as {last_hour} son {hour_minutes} minutos."
+ ],
+ "step_tm_join": [
+  "Súmaos: {sum} minutos."
+ ],
+ "step_tm_rest": [
+  "Dende as {last_hour} ata as {end} son {last} minutos."
+ ],
+ "step_tm_to_hour": [
+  "Dende as {start} ata as {hour} son {first} minutos."
+ ],
+ "step_tm_within": [
+  "Dende as {start} ata as {end} son {answer} minutos."
+ ],
+ "step_tt_done": [
+  "{A} por {b} son {product}."
+ ],
+ "step_tt_double": [
+  "Dúas veces {n} é o dobre de {n}: {product}."
+ ],
+ "step_tt_double_double": [
+  "Catro veces é o dobre, e outra vez o dobre: o dobre de {n} son {double}, e o dobre diso son {product}."
+ ],
+ "step_tt_double_four": [
+  "Oito veces é o dobre de catro veces: catro por {n} son {four}, e o dobre diso son {product}."
+ ],
+ "step_tt_factor_count": [
+  "Conta de {table} en {table} ata {product}: {count}."
+ ],
+ "step_tt_factor_done": [
+  "Son {n} veces. {table} por {n} son {product}."
+ ],
+ "step_tt_five_plus_one": [
+  "Seis veces é cinco veces e unha máis: {five} máis {n} son {product}."
+ ],
+ "step_tt_five_plus_two": [
+  "Sete veces é cinco veces máis dúas veces: {five} máis {two} son {product}."
+ ],
+ "step_tt_half_ten": [
+  "Cinco veces é a metade de dez veces: dez por {n} son {ten}, e a metade diso son {product}."
+ ],
+ "step_tt_one": [
+  "Un por un número é o propio número: {product}."
+ ],
+ "step_tt_ten": [
+  "Dez por {n}: pon un cero ao final. Iso son {product}."
+ ],
+ "step_tt_ten_minus": [
+  "Nove veces é dez veces menos unha vez: dez por {n} son {ten}, quítalle {n} e dá {product}."
+ ],
+ "step_tt_ten_plus": [
+  "{Table} veces é dez veces máis {rest} veces: {ten} máis {rest_product} son {product}."
+ ],
+ "step_tt_two_plus_one": [
+  "Tres veces é dúas veces e unha máis: {two} máis {n} son {product}."
+ ],
+ "step_un_add": [
+  "Máis os {rest} {small}: {m} máis {rest} son {answer}."
+ ],
+ "step_un_divide": [
+  "{M} entre {factor} son {answer}."
+ ],
+ "step_un_how_many": [
+  "En {big1} hai {factor} {small}."
+ ],
+ "step_un_times": [
+  "{N} por {factor} son {answer}."
+ ],
+ "step_venn_add_rings": [
+  "{In_a} máis {in_b} son {sum}. Pero só hai {in_rings} nenos dentro dos aneis: {total} menos {neither}."
+ ],
+ "step_venn_in_rings": [
+  "Dentro dos aneis: {a_only} máis {both} máis {b_only} son {in_rings}."
+ ],
+ "step_venn_only": [
+  "{In_a} menos os {both} do medio son {answer}."
+ ],
+ "step_venn_outside": [
+  "{Total} menos {in_rings} son {answer} fóra dos aneis."
+ ],
+ "step_venn_ring": [
+  "O anel enteiro de {item}: {a_only} máis os {both} do medio son {answer}."
+ ],
+ "step_venn_twice": [
+  "{Sum} menos {in_rings} son {answer}: contáronse dúas veces, así que gustan das dúas cousas."
+ ],
+ "step_vo_faces": [
+  "Unha caixa ten seis caras, dúas de cada: a de arriba e a de abaixo son {l} por {w}, {lw}; a de diante e a de atrás {l} por {h}, {lh}; os dous lados {w} por {h}, {wh}."
+ ],
+ "step_vo_layer": [
+  "Unha capa no fondo: {l} por {w} son {layer} cubiños."
+ ],
+ "step_vo_layers": [
+  "{H} capas de {layer}: {h} por {layer} son {vol}."
+ ],
+ "step_vo_layers_needed": [
+  "Cantas capas de {layer} fan {vol}? {Vol} entre {layer} son {answer}, así que mide {answer} cm de alto."
+ ],
+ "step_vo_litres": [
+  "Un litro son 1000 centímetros cúbicos: {vol} entre 1000 son {answer} litros."
+ ],
+ "step_vo_surface": [
+  "{Lw} máis {lh} máis {wh} son {sum}, e dúas de cada son {answer} centímetros cadrados."
+ ],
+ "step_wp_calc": [
+  "{Sum} son {answer}."
+ ],
+ "step_wp_which_add": [
+  "Engádese algo, así que é unha suma: {sum}."
+ ],
+ "step_wp_which_div": [
+  "Repártese en partes iguais, así que é unha división: {sum}."
+ ],
+ "step_wp_which_mult": [
+  "Grupos iguais, así que é unha multiplicación: {sum}."
+ ],
+ "step_wp_which_sub": [
+  "Quítase algo, ou queremos a diferenza, así que é unha resta: {sum}."
+ ],
+ "step_wph_cue_add": [
+  "\"{cue}\" dinos que hai máis: iso é sumar."
+ ],
+ "step_wph_cue_div": [
+  "\"{cue}\" dinos que se reparte a partes iguais: iso é dividir."
+ ],
+ "step_wph_cue_mult": [
+  "\"{cue}\" dinos que hai grupos iguais: iso é multiplicar."
+ ],
+ "step_wph_cue_sub": [
+  "\"{cue}\" dinos que algúns se van: iso é restar."
+ ],
+ "step_wph_numbers": [
+  "Os números que aparecen son {a} e {b}."
+ ],
+ "step_wph_sum_add": [
+  "Entón a conta é {a} máis {b}, que son {answer}."
+ ],
+ "step_wph_sum_div": [
+  "Entón a conta é {a} entre {b}, que son {answer}."
+ ],
+ "step_wph_sum_mult": [
+  "Entón a conta é {a} por {b}, que son {answer}."
+ ],
+ "step_wph_sum_sub": [
+  "Entón a conta é {a} menos {b}, que son {answer}."
+ ],
+ "subject": [
+  "Matemáticas"
+ ],
+ "symbol_cm": [
+  "cm"
+ ],
+ "symbol_dl": [
+  "dl"
+ ],
+ "symbol_g": [
+  "g"
+ ],
+ "symbol_h": [
+  "h"
+ ],
+ "symbol_kg": [
+  "kg"
+ ],
+ "symbol_km": [
+  "km"
+ ],
+ "symbol_l": [
+  "l"
+ ],
+ "symbol_m": [
+  "m"
+ ],
+ "symbol_min": [
+  "min"
+ ],
+ "symbol_ml": [
+  "ml"
+ ],
+ "symbol_mm": [
+  "mm"
+ ],
+ "theme_fruit": [
+  "froita"
+ ],
+ "theme_pets": [
+  "mascota"
+ ],
+ "theme_sports": [
+  "deporte"
+ ],
+ "thing_t1": [
+  "ovos"
+ ],
+ "thing_t2": [
+  "decilitros de leite"
+ ],
+ "thing_t3": [
+  "patacas"
+ ],
+ "topic_addition_facts": [
+  "sumar de cabeza"
+ ],
+ "topic_angles": [
+  "os ángulos"
+ ],
+ "topic_area_perimeter": [
+  "o perímetro e a área"
+ ],
+ "topic_arrays": [
+  "os puntos en filas"
+ ],
+ "topic_averages": [
+  "a media, a mediana e a moda"
+ ],
+ "topic_calendar": [
+  "o calendario"
+ ],
+ "topic_charts": [
+  "os diagramas de barras"
+ ],
+ "topic_clock_reading": [
+  "ler o reloxo"
+ ],
+ "topic_clock_time": [
+  "canto dura algo"
+ ],
+ "topic_column_addition": [
+  "as sumas en columna"
+ ],
+ "topic_column_subtraction": [
+  "as restas en columna"
+ ],
+ "topic_comparing": [
+  "comparar números"
+ ],
+ "topic_counting": [
+  "contar"
+ ],
+ "topic_decimals": [
+  "os números decimais"
+ ],
+ "topic_division_facts": [
+  "a división"
+ ],
+ "topic_doubles_halves": [
+  "os dobres e as metades"
+ ],
+ "topic_estimating": [
+  "estimar"
+ ],
+ "topic_fraction_ops": [
+  "as operacións con fraccións"
+ ],
+ "topic_fraction_shapes": [
+  "as fraccións en figuras"
+ ],
+ "topic_fractions_of_amounts": [
+  "a fracción dun número"
+ ],
+ "topic_linear_equations": [
+  "as ecuacións"
+ ],
+ "topic_long_multiplication": [
+  "a multiplicación en columna"
+ ],
+ "topic_missing_numbers": [
+  "os números que faltan"
+ ],
+ "topic_money": [
+  "o diñeiro e o cambio"
+ ],
+ "topic_negatives": [
+  "os números por debaixo do cero"
+ ],
+ "topic_number_bonds": [
+  "as parellas de números"
+ ],
+ "topic_number_line": [
+  "a recta numérica"
+ ],
+ "topic_number_patterns": [
+  "as series numéricas"
+ ],
+ "topic_odd_even": [
+  "os pares e impares"
+ ],
+ "topic_order_of_operations": [
+  "a orde das operacións"
+ ],
+ "topic_ordering": [
+  "ordenar números"
+ ],
+ "topic_percent_conversions": [
+  "as fraccións, os decimais e as porcentaxes"
+ ],
+ "topic_percentages": [
+  "as porcentaxes"
+ ],
+ "topic_pie_charts": [
+  "os diagramas de sectores"
+ ],
+ "topic_place_value": [
+  "as unidades, decenas e centenas"
+ ],
+ "topic_powers_roots": [
+  "as potencias e as raíces"
+ ],
+ "topic_primes": [
+  "os números primos"
+ ],
+ "topic_probability": [
+  "a probabilidade"
+ ],
+ "topic_rates": [
+  "a velocidade e o prezo por unidade"
+ ],
+ "topic_ratios": [
+  "as razóns"
+ ],
+ "topic_rounding": [
+  "redondear"
+ ],
+ "topic_rounding_decimals": [
+  "redondear decimais"
+ ],
+ "topic_scale": [
+  "a escala"
+ ],
+ "topic_shapes": [
+  "as figuras e os corpos xeométricos"
+ ],
+ "topic_short_division": [
+  "a división en columna"
+ ],
+ "topic_subtraction_facts": [
+  "restar de cabeza"
+ ],
+ "topic_symmetry": [
+  "a simetría"
+ ],
+ "topic_times_tables": [
+  "as táboas de multiplicar"
+ ],
+ "topic_units": [
+  "as unidades de medida"
+ ],
+ "topic_venn": [
+  "os diagramas de Venn"
+ ],
+ "topic_volume": [
+  "o volume"
+ ],
+ "topic_word_problems": [
+  "os problemas"
+ ],
+ "unit_10": [
+  "decena"
+ ],
+ "unit_100": [
+  "centena"
+ ],
+ "unit_1000": [
+  "unidade de milleiro"
+ ],
+ "which_fractions": [
+  "Queres ver fraccións en figuras, calcular a fracción dun número ou facer operacións con fraccións, sumándoas e simplificándoas?"
+ ],
+ "which_minus": [
+  "Queres restar de cabeza ou facer a resta en columna?"
+ ],
+ "which_plus": [
+  "Queres sumar de cabeza ou facer a suma en columna?"
+ ],
+ "word_blank": [
+  "cal"
+ ],
+ "word_close_bracket": [
+  "pecha paréntese"
+ ],
+ "word_comma": [
+  "coma"
+ ],
+ "word_divided_by": [
+  "entre"
+ ],
+ "word_equals": [
+  "igual a"
+ ],
+ "word_minus": [
+  "menos"
+ ],
+ "word_open_bracket": [
+  "abre paréntese"
+ ],
+ "word_plus": [
+  "máis"
+ ],
+ "word_times": [
+  "por"
+ ],
+ "word_x": [
+  "x"
+ ],
+ "write_answer_angle_name": [
+  "{a}°: {kind}"
+ ],
+ "write_answer_arr_count": [
+  "{answer}"
+ ],
+ "write_answer_arr_rows": [
+  "{answer}"
+ ],
+ "write_answer_arr_turn": [
+  "{answer}"
+ ],
+ "write_answer_cal_days_in_month": [
+  "{month}: {answer}"
+ ],
+ "write_answer_cal_month_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_months_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_weekday_after": [
+  "{answer}"
+ ],
+ "write_answer_chart_least": [
+  "{item}"
+ ],
+ "write_answer_chart_most": [
+  "{item}"
+ ],
+ "write_answer_clock_reading": [
+  "{time}"
+ ],
+ "write_answer_cnt_count": [
+  "{answer}"
+ ],
+ "write_answer_cnt_make_ten": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_less": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_more": [
+  "{answer}"
+ ],
+ "write_answer_dec_to_pct": [
+  "{dec} = {answer} %"
+ ],
+ "write_answer_division": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_answer_equation": [
+  "x = {answer}"
+ ],
+ "write_answer_frac_to_pct": [
+  "{frac} = {answer} %"
+ ],
+ "write_answer_fraction_compare": [
+  "{big}"
+ ],
+ "write_answer_fraction_shape": [
+  "{frac}"
+ ],
+ "write_answer_pct_to_frac": [
+  "{pct} % = {answer}"
+ ],
+ "write_answer_pie_biggest": [
+  "{answer}"
+ ],
+ "write_answer_pie_fraction": [
+  "{item}: {answer}"
+ ],
+ "write_answer_pie_missing": [
+  "{item}: {answer} %"
+ ],
+ "write_answer_pie_percent": [
+  "{item}: {answer}"
+ ],
+ "write_answer_power_signed": [
+  "−{a}{up} = {answer}"
+ ],
+ "write_answer_power_signed_bracket": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_answer_prime_no": [
+  "{n}: non é primo"
+ ],
+ "write_answer_prime_yes": [
+  "{n}: primo"
+ ],
+ "write_answer_probability_bag": [
+  "P = {answer}"
+ ],
+ "write_answer_probability_dice": [
+  "P = {answer}"
+ ],
+ "write_answer_rate_distance": [
+  "{answer} km"
+ ],
+ "write_answer_rate_for_many": [
+  "{answer}"
+ ],
+ "write_answer_rate_per_one": [
+  "{answer}"
+ ],
+ "write_answer_rate_time": [
+  "{answer} h"
+ ],
+ "write_answer_ratio_scale": [
+  "{m} → {answer}"
+ ],
+ "write_answer_ratio_share": [
+  "{answer} – {other}"
+ ],
+ "write_answer_ratio_simplify": [
+  "{sa} : {sb}"
+ ],
+ "write_answer_root_cbrt": [
+  "∛{value} = {answer}"
+ ],
+ "write_answer_root_sqrt": [
+  "√{value} = {answer}"
+ ],
+ "write_answer_round_decimal_hundredth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_tenth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_whole": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_sc_back": [
+  "{answer} cm"
+ ],
+ "write_answer_sc_enlarge": [
+  "{answer} mm"
+ ],
+ "write_answer_sc_map": [
+  "{answer} {unit}"
+ ],
+ "write_answer_sc_model": [
+  "{answer} cm"
+ ],
+ "write_answer_shape_name": [
+  "{shape}"
+ ],
+ "write_answer_solid_name": [
+  "{shape}"
+ ],
+ "write_answer_sym_complete": [
+  "{answer}"
+ ],
+ "write_answer_sym_lines": [
+  "{shape}: {answer}"
+ ],
+ "write_answer_sym_mirror": [
+  "{answer}"
+ ],
+ "write_answer_venn_both": [
+  "{answer}"
+ ],
+ "write_answer_venn_neither": [
+  "{answer}"
+ ],
+ "write_answer_venn_only": [
+  "{answer}"
+ ],
+ "write_answer_venn_ring": [
+  "{item}: {answer}"
+ ],
+ "write_answer_volume_box": [
+  "{answer} cm³"
+ ],
+ "write_answer_volume_count": [
+  "{answer}"
+ ],
+ "write_answer_volume_litres": [
+  "{answer} l"
+ ],
+ "write_answer_volume_missing": [
+  "{answer} cm"
+ ],
+ "write_answer_volume_surface": [
+  "{answer} cm²"
+ ],
+ "write_answer_what_percent": [
+  "{answer} %"
+ ],
+ "write_ask_add_ones": [
+  "{big_ones} + {small} = ?"
+ ],
+ "write_ask_add_ones_ab": [
+  "{ones_a} + {ones_b} = ?"
+ ],
+ "write_ask_add_tens": [
+  "{tens_a} + {tens_b} = ?"
+ ],
+ "write_ask_an_add_known": [
+  "{a}° + {b}° = ?"
+ ],
+ "write_ask_an_left_point": [
+  "360° − {used}° = ?"
+ ],
+ "write_ask_an_left_right": [
+  "90° − {used}° = ?"
+ ],
+ "write_ask_an_left_straight": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_an_left_triangle": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_ap_area": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_ap_grid_rows": [
+  "{h} × {w} = ?"
+ ],
+ "write_ask_ap_missing_side": [
+  "{area} ÷ {w} = ?"
+ ],
+ "write_ask_ap_perimeter_double": [
+  "2 × {half} = ?"
+ ],
+ "write_ask_ap_perimeter_half": [
+  "{w} + {h} = ?"
+ ],
+ "write_ask_ap_tri_half": [
+  "{rect} ÷ 2 = ?"
+ ],
+ "write_ask_ap_tri_rect": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_arith": [
+  "{ask_expr} = ?"
+ ],
+ "write_ask_arr_share": [
+  "{total} : {cols} = ?"
+ ],
+ "write_ask_arr_times": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_ask_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = ?"
+ ],
+ "write_ask_av_range": [
+  "{big} − {small} = ?"
+ ],
+ "write_ask_av_share": [
+  "{total} ÷ {count} = ?"
+ ],
+ "write_ask_back_to_ten": [
+  "{a} − ? = 10"
+ ],
+ "write_ask_cal_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_cal_seven": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_ask_ch_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_ch_read": [
+  "{item}: ?"
+ ],
+ "write_ask_ch_read_scale": [
+  "{item}: ?  (1 liña = {scale})"
+ ],
+ "write_ask_ch_total": [
+  "En total: ?"
+ ],
+ "write_ask_cnt_empty": [
+  "{n} + ? = 10"
+ ],
+ "write_ask_column_sum": [
+  "{Place}: {x} + {y} = ?"
+ ],
+ "write_ask_column_with_carry": [
+  "{x} + {y} + {carry_in} = ?"
+ ],
+ "write_ask_cr_minutes": [
+  "? min"
+ ],
+ "write_ask_dc_comma_back": [
+  "{si} → ?"
+ ],
+ "write_ask_dc_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_ask_dc_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_ask_dc_whole_add": [
+  "{ai} + {bi} = ?"
+ ],
+ "write_ask_dc_whole_sub": [
+  "{ai} − {bi} = ?"
+ ],
+ "write_ask_div_think_table": [
+  "? × {b} = {a}"
+ ],
+ "write_ask_double_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_double_ones": [
+  "2 × {ones} = ?"
+ ],
+ "write_ask_double_tens": [
+  "2 × {tens} = ?"
+ ],
+ "write_ask_es_calc": [
+  "{sum_r} = ?"
+ ],
+ "write_ask_es_round": [
+  "{n} ≈ ?"
+ ],
+ "write_ask_fill_to_ten": [
+  "{big} + ? = 10"
+ ],
+ "write_ask_five_times_n": [
+  "5 × {n} = ?"
+ ],
+ "write_ask_fo_add_tops": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_fo_add_tops_related": [
+  "{a2} + {b} = ?"
+ ],
+ "write_ask_fo_common_bottom": [
+  "{d1}, {d2}  →  ?"
+ ],
+ "write_ask_fo_factor": [
+  "{b} × ? = {c}"
+ ],
+ "write_ask_fo_same_parts": [
+  "{frac1} = ?/{d2}"
+ ],
+ "write_ask_fo_sub_tops": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_fo_times": [
+  "{a} × {k} = ?"
+ ],
+ "write_ask_fo_times_bottoms": [
+  "{d1} × {d2} = ?"
+ ],
+ "write_ask_fo_times_tops": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_fo_times_whole_top": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_four_times_n": [
+  "4 × {n} = ?"
+ ],
+ "write_ask_fr_share": [
+  "{amount} ÷ {den} = ?"
+ ],
+ "write_ask_fr_take": [
+  "{num} × {part} = ?"
+ ],
+ "write_ask_fs_coloured": [
+  "? pintadas"
+ ],
+ "write_ask_fs_parts": [
+  "? partes"
+ ],
+ "write_ask_half_ones": [
+  "{ones} ÷ 2 = ?"
+ ],
+ "write_ask_half_tens": [
+  "{tens} ÷ 2 = ?"
+ ],
+ "write_ask_join_parts": [
+  "{to_ten} + {tens} = ?"
+ ],
+ "write_ask_mn_turn_add_first": [
+  "{c} − {b} = ?"
+ ],
+ "write_ask_mn_turn_add_second": [
+  "{c} − {a} = ?"
+ ],
+ "write_ask_mn_turn_mult_first": [
+  "{c} ÷ {b} = ?"
+ ],
+ "write_ask_mn_turn_mult_second": [
+  "{c} ÷ {a} = ?"
+ ],
+ "write_ask_mn_turn_sub_first": [
+  "{c} + {b} = ?"
+ ],
+ "write_ask_mn_turn_sub_second": [
+  "{a} − {c} = ?"
+ ],
+ "write_ask_mo_join": [
+  "{jumps} = ?"
+ ],
+ "write_ask_mo_jump": [
+  "{up_from} → {up_to}:  ?"
+ ],
+ "write_ask_mul2_add": [
+  "{p1} + {p2} = ?"
+ ],
+ "write_ask_mul2_ones": [
+  "{a} × {ones} = ?"
+ ],
+ "write_ask_mul2_tens": [
+  "{a} × {tens_value} = ?"
+ ],
+ "write_ask_mul_column": [
+  "{x} × {b} = ?"
+ ],
+ "write_ask_mul_with_carry": [
+  "{x} × {b} + {carry_in} = ?"
+ ],
+ "write_ask_neg_rest_down": [
+  "0 − {rest} = ?"
+ ],
+ "write_ask_neg_rest_up": [
+  "0 + {rest} = ?"
+ ],
+ "write_ask_neg_to_zero": [
+  "{a} → 0:  ?"
+ ],
+ "write_ask_nl_add": [
+  "{a} + {half} = ?"
+ ],
+ "write_ask_nl_count": [
+  "{start} + {k} × {step} = ?"
+ ],
+ "write_ask_nl_gap": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_nl_half": [
+  "{gap} ÷ 2 = ?"
+ ],
+ "write_ask_nl_step": [
+  "({end} − {start}) ÷ {jumps} = ?"
+ ],
+ "write_ask_np_fill_down": [
+  "{prev} − {step} = ?"
+ ],
+ "write_ask_np_fill_up": [
+  "{prev} + {step} = ?"
+ ],
+ "write_ask_np_step": [
+  "{a} → {b}:  ?"
+ ],
+ "write_ask_oo_brackets": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_last": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_left_to_right": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_times_first": [
+  "{part} = ?"
+ ],
+ "write_ask_pb_all": [
+  "{n} + {m} = ?"
+ ],
+ "write_ask_pb_dice_good": [
+  "?"
+ ],
+ "write_ask_pb_good": [
+  "?"
+ ],
+ "write_ask_pc_divide_hundred": [
+  "{pct} ÷ 100 = ?"
+ ],
+ "write_ask_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = ?"
+ ],
+ "write_ask_pc_five": [
+  "{ten} ÷ 2 = ?"
+ ],
+ "write_ask_pc_half": [
+  "{amount} ÷ 2 = ?"
+ ],
+ "write_ask_pc_hundredths": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_join": [
+  "{tens} + {five} = ?"
+ ],
+ "write_ask_pc_one": [
+  "{amount} ÷ 100 = ?"
+ ],
+ "write_ask_pc_part_to_hundred": [
+  "{sn} × {k} = ?"
+ ],
+ "write_ask_pc_quarter": [
+  "{half} ÷ 2 = ?"
+ ],
+ "write_ask_pc_shorten": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_ten": [
+  "{amount} ÷ 10 = ?"
+ ],
+ "write_ask_pc_three_quarters": [
+  "3 × {quarter} = ?"
+ ],
+ "write_ask_pc_times_hundred": [
+  "{dec} × 100 = ?"
+ ],
+ "write_ask_pc_times_one": [
+  "{p} × {one} = ?"
+ ],
+ "write_ask_pc_times_ten": [
+  "{k} × {ten} = ?"
+ ],
+ "write_ask_pc_to_hundred": [
+  "{d} × ? = 100"
+ ],
+ "write_ask_pc_top_too": [
+  "{n} × {k} = ?"
+ ],
+ "write_ask_pie_add_others": [
+  "{nums} → ?"
+ ],
+ "write_ask_pie_percent_of": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_ask_pie_rest": [
+  "100 % − {sum} % = ?"
+ ],
+ "write_ask_pie_take": [
+  "{frac} · {total} = ?"
+ ],
+ "write_ask_pr_found": [
+  "{n} ÷ {d} = ?"
+ ],
+ "write_ask_pw_last": [
+  "{last} × {a} = ?"
+ ],
+ "write_ask_pw_square": [
+  "{a} × {a} = ?"
+ ],
+ "write_ask_ra_common": [
+  "{a}, {b}: ÷ ?"
+ ],
+ "write_ask_ra_first_gets": [
+  "{a} × {one} = ?"
+ ],
+ "write_ask_ra_for_m": [
+  "{m} × {per} = ?"
+ ],
+ "write_ask_ra_one_part": [
+  "{total} ÷ {parts} = ?"
+ ],
+ "write_ask_ra_parts": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_ra_per_one": [
+  "{amount} ÷ {n} = ?"
+ ],
+ "write_ask_rd_look": [
+  "{n}:  cifra das {next_place} = ?"
+ ],
+ "write_ask_rdd_down": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rdd_up": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rt_cbrt": [
+  "? × ? × ? = {value}"
+ ],
+ "write_ask_rt_distance": [
+  "{hours} · {speed} = ?"
+ ],
+ "write_ask_rt_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_ask_rt_share": [
+  "{total} : {n} = ?"
+ ],
+ "write_ask_rt_sqrt": [
+  "? × ? = {value}"
+ ],
+ "write_ask_rt_time": [
+  "{km} : {speed} = ?"
+ ],
+ "write_ask_sc_divide": [
+  "{real} : {per} = ?"
+ ],
+ "write_ask_sc_enlarge": [
+  "{mm} · {s} = ?"
+ ],
+ "write_ask_sc_model": [
+  "{cm} · {s} = ?"
+ ],
+ "write_ask_sc_times": [
+  "{cm} · {per} = ?"
+ ],
+ "write_ask_sd_digit": [
+  "{cur} ÷ {b} = ?"
+ ],
+ "write_ask_sg_value": [
+  "{a}{up} = ?"
+ ],
+ "write_ask_sh_count_corners": [
+  "?"
+ ],
+ "write_ask_sh_count_sides": [
+  "?"
+ ],
+ "write_ask_sh_faces": [
+  "?"
+ ],
+ "write_ask_split_rest": [
+  "{b} = {first} + ?"
+ ],
+ "write_ask_sub_column": [
+  "{Place}: {x} − {y} = ?"
+ ],
+ "write_ask_sub_column_borrowed": [
+  "{x10} − {y} = ?"
+ ],
+ "write_ask_sub_down_to_ten": [
+  "{mid} − {part} = ?"
+ ],
+ "write_ask_sub_ones": [
+  "{mid} − {ones_b} = ?"
+ ],
+ "write_ask_sub_rest": [
+  "{down} − {rest} = ?"
+ ],
+ "write_ask_sub_tens": [
+  "{a} − {tens_b} = ?"
+ ],
+ "write_ask_sym_far": [
+  "{line} − {x} = ?"
+ ],
+ "write_ask_sym_missing": [
+  "{left} − {right} = ?"
+ ],
+ "write_ask_teen_back_ones": [
+  "{a_ones} − {b} = ?"
+ ],
+ "write_ask_ten_minus": [
+  "10 − {rest} = ?"
+ ],
+ "write_ask_ten_plus": [
+  "10 + {rest} = ?"
+ ],
+ "write_ask_ten_times_n": [
+  "10 × {n} = ?"
+ ],
+ "write_ask_ten_to_whole": [
+  "{next_ten} → {whole} = ?"
+ ],
+ "write_ask_tens_to_whole": [
+  "{part} + ? = {whole}"
+ ],
+ "write_ask_tm_hours": [
+  "{hour} → {last_hour}:  ? min"
+ ],
+ "write_ask_tm_join": [
+  "{parts} = ? min"
+ ],
+ "write_ask_tm_rest": [
+  "{last_hour} → {end}:  ? min"
+ ],
+ "write_ask_tm_to_hour": [
+  "{start} → {hour}:  ? min"
+ ],
+ "write_ask_tm_within": [
+  "{start} → {end}:  ? min"
+ ],
+ "write_ask_to_next_ten": [
+  "{part} → {next_ten} = ?"
+ ],
+ "write_ask_two_times_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_un_add": [
+  "{m} + {rest} = ?"
+ ],
+ "write_ask_un_divide": [
+  "{m} ÷ {factor} = ?"
+ ],
+ "write_ask_un_how_many": [
+  "1 {big} = ? {small}"
+ ],
+ "write_ask_un_times": [
+  "{n} × {factor} = ?"
+ ],
+ "write_ask_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = ?"
+ ],
+ "write_ask_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_ask_venn_outside": [
+  "{total} − {in_rings} = ?"
+ ],
+ "write_ask_venn_ring": [
+  "{a_only} + {both} = ?"
+ ],
+ "write_ask_venn_twice": [
+  "{sum} − {in_rings} = ?"
+ ],
+ "write_ask_vo_layer": [
+  "{l} × {w} = ?"
+ ],
+ "write_ask_vo_layers": [
+  "{h} × {layer} = ?"
+ ],
+ "write_ask_vo_layers_needed": [
+  "{vol} ÷ {layer} = ?"
+ ],
+ "write_ask_vo_litres": [
+  "{vol} ÷ 1000 = ?"
+ ],
+ "write_ask_vo_surface": [
+  "2 · {sum} = ?"
+ ],
+ "write_ask_what_is_left": [
+  "{small} − {fill} = ?"
+ ],
+ "write_ask_wp_calc": [
+  "{sum} = ?"
+ ],
+ "write_ask_wph_sum_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_wph_sum_div": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_ask_wph_sum_mult": [
+  "{a} × {b} = ?"
+ ],
+ "write_ask_wph_sum_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_angle_name": [
+  "{a}° ?"
+ ],
+ "write_q_angle_point": [
+  "360° − {a}° − {b}° = ?"
+ ],
+ "write_q_angle_right": [
+  "90° − {a}° = ?"
+ ],
+ "write_q_angle_straight": [
+  "180° − {a}° = ?"
+ ],
+ "write_q_angle_triangle": [
+  "180° − {a}° − {b}° = ?"
+ ],
+ "write_q_area": [
+  "Área = ?"
+ ],
+ "write_q_area_grid": [
+  "Cantos cadradiños?"
+ ],
+ "write_q_area_missing_side": [
+  "{w} × ? = {area}"
+ ],
+ "write_q_area_triangle": [
+  "Área = ?"
+ ],
+ "write_q_arr_count": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_q_arr_rows": [
+  "{total} : {cols} = ?"
+ ],
+ "write_q_arr_turn": [
+  "{cols} · {rows} = ?"
+ ],
+ "write_q_av_mean": [
+  "{nums}"
+ ],
+ "write_q_av_median": [
+  "{nums}"
+ ],
+ "write_q_av_mode": [
+  "{nums}"
+ ],
+ "write_q_av_range": [
+  "{nums}"
+ ],
+ "write_q_bond_part": [
+  "{whole} = {part} + ?"
+ ],
+ "write_q_bond_whole": [
+  "? = {part} + {other}"
+ ],
+ "write_q_cal_days_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_q_cal_days_in_month": [
+  "{month}: ?"
+ ],
+ "write_q_cal_month_after": [
+  "{month} → ?"
+ ],
+ "write_q_cal_months_after": [
+  "{month} + {n} → ?"
+ ],
+ "write_q_cal_weekday_after": [
+  "{day} + {n} → ?"
+ ],
+ "write_q_cal_weeks": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_q_chart_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_chart_least": [
+  "Cal escolleron menos?"
+ ],
+ "write_q_chart_most": [
+  "Cal escolleron máis?"
+ ],
+ "write_q_chart_read": [
+  "Cantos escolleron {item}?"
+ ],
+ "write_q_chart_total": [
+  "Cantos en total?"
+ ],
+ "write_q_clock_reading": [
+  "Que hora é?"
+ ],
+ "write_q_cmp_biggest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cmp_smallest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cnt_count": [
+  "?"
+ ],
+ "write_q_cnt_make_ten": [
+  "{n} + ? = 10"
+ ],
+ "write_q_cnt_one_less": [
+  "{n} − 1 = ?"
+ ],
+ "write_q_cnt_one_more": [
+  "{n} + 1 = ?"
+ ],
+ "write_q_column_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_column_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_dec_to_pct": [
+  "{dec} = ? %"
+ ],
+ "write_q_decimals_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_decimals_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_q_decimals_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_decimals_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_q_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_double": [
+  "2 × {n} = ?"
+ ],
+ "write_q_equation": [
+  "{eq}"
+ ],
+ "write_q_estimate": [
+  "{sum} ≈ ?"
+ ],
+ "write_q_frac_to_dec": [
+  "{frac} = ?"
+ ],
+ "write_q_frac_to_pct": [
+  "{frac} = ? %"
+ ],
+ "write_q_fraction_add": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_any": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_related": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_compare": [
+  "{frac1}  ?  {frac2}"
+ ],
+ "write_q_fraction_equivalent": [
+  "{frac} = ?/{c}"
+ ],
+ "write_q_fraction_of": [
+  "{frac} de {amount} = ?"
+ ],
+ "write_q_fraction_shape": [
+  "Que parte está pintada?"
+ ],
+ "write_q_fraction_simplify": [
+  "{frac} = ?"
+ ],
+ "write_q_fraction_sub": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_sub_any": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_times": [
+  "{frac1} × {frac2} = ?"
+ ],
+ "write_q_fraction_times_whole": [
+  "{frac1} × {n2} = ?"
+ ],
+ "write_q_half": [
+  "{n} ÷ 2 = ?"
+ ],
+ "write_q_long_multiplication": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_missing_add_first": [
+  "? + {b} = {c}"
+ ],
+ "write_q_missing_add_second": [
+  "{a} + ? = {c}"
+ ],
+ "write_q_missing_mult_first": [
+  "? × {b} = {c}"
+ ],
+ "write_q_missing_mult_second": [
+  "{a} × ? = {c}"
+ ],
+ "write_q_missing_sub_first": [
+  "? − {b} = {c}"
+ ],
+ "write_q_missing_sub_second": [
+  "{a} − ? = {c}"
+ ],
+ "write_q_money_change": [
+  "{paid} − {price} = ?"
+ ],
+ "write_q_neg_sum": [
+  "{sum} = ?"
+ ],
+ "write_q_neg_temp_fall": [
+  "{a}° − {d}° = ?"
+ ],
+ "write_q_neg_temp_rise": [
+  "{a}° + {d}° = ?"
+ ],
+ "write_q_number_line_arrow": [
+  "{start} → {end}:  ?"
+ ],
+ "write_q_number_line_halfway": [
+  "{a} … ? … {b}"
+ ],
+ "write_q_odd_even": [
+  "{n}"
+ ],
+ "write_q_ord_biggest_first": [
+  "{nums}"
+ ],
+ "write_q_ord_smallest_first": [
+  "{nums}"
+ ],
+ "write_q_order_of_operations": [
+  "{expr} = ?"
+ ],
+ "write_q_pattern": [
+  "{seq}"
+ ],
+ "write_q_pct_to_dec": [
+  "{pct} % = ?"
+ ],
+ "write_q_pct_to_frac": [
+  "{pct} % = ?"
+ ],
+ "write_q_percent_of": [
+  "{p} % de {amount} = ?"
+ ],
+ "write_q_perimeter": [
+  "Perímetro = ?"
+ ],
+ "write_q_pie_biggest": [
+  "?"
+ ],
+ "write_q_pie_fraction": [
+  "{frac} · {total} = ?"
+ ],
+ "write_q_pie_missing": [
+  "100 % − … = ?"
+ ],
+ "write_q_pie_percent": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_q_power_cube": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_n": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_signed": [
+  "−{a}{up} = ?"
+ ],
+ "write_q_power_signed_bracket": [
+  "(−{a}){up} = ?"
+ ],
+ "write_q_power_square": [
+  "{a}{up} = ?"
+ ],
+ "write_q_prime_no": [
+  "{n}"
+ ],
+ "write_q_prime_yes": [
+  "{n}"
+ ],
+ "write_q_probability_bag": [
+  "P = ?"
+ ],
+ "write_q_probability_dice": [
+  "P = ?"
+ ],
+ "write_q_pv_build": [
+  "{parts} = ?"
+ ],
+ "write_q_rate_distance": [
+  "{speed} km/h · {hours} h = ?"
+ ],
+ "write_q_rate_for_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_q_rate_per_one": [
+  "{total} : {n} = ?"
+ ],
+ "write_q_rate_time": [
+  "{km} km : {speed} km/h = ?"
+ ],
+ "write_q_ratio_scale": [
+  "{n} → {amount}    {m} → ?"
+ ],
+ "write_q_ratio_share": [
+  "{total} → {a} : {b}"
+ ],
+ "write_q_ratio_simplify": [
+  "{a} : {b} = ?"
+ ],
+ "write_q_root_cbrt": [
+  "∛{value} = ?"
+ ],
+ "write_q_root_sqrt": [
+  "√{value} = ?"
+ ],
+ "write_q_round_decimal_hundredth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_tenth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_whole": [
+  "{x} ≈ ?"
+ ],
+ "write_q_rounding": [
+  "{n} ≈ ?"
+ ],
+ "write_q_sc_back": [
+  "{real} {unit} → ? cm"
+ ],
+ "write_q_sc_enlarge": [
+  "{mm} mm · {s} = ?"
+ ],
+ "write_q_sc_map": [
+  "1 : {s} · {cm} cm = ? {unit}"
+ ],
+ "write_q_sc_model": [
+  "{cm} cm · {s} = ?"
+ ],
+ "write_q_shape_corners": [
+  "{shape}: ?"
+ ],
+ "write_q_shape_name": [
+  "?"
+ ],
+ "write_q_shape_sides": [
+  "{shape}: ?"
+ ],
+ "write_q_short_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_solid_faces": [
+  "{shape}: ?"
+ ],
+ "write_q_solid_name": [
+  "?"
+ ],
+ "write_q_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_sym_complete": [
+  "?"
+ ],
+ "write_q_sym_lines": [
+  "{shape}: ?"
+ ],
+ "write_q_sym_mirror": [
+  "{line} | {x} → ?"
+ ],
+ "write_q_time_between": [
+  "{start} → {end}"
+ ],
+ "write_q_times": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_times_factor": [
+  "{table} × ? = {product}"
+ ],
+ "write_q_units_to_big": [
+  "{m} {small} = ? {big}"
+ ],
+ "write_q_units_to_small": [
+  "{n} {big} = ? {small}"
+ ],
+ "write_q_units_two": [
+  "{n} {big} {rest} {small} = ? {small}"
+ ],
+ "write_q_venn_both": [
+  "{total} · {in_a} · {in_b} · {neither}"
+ ],
+ "write_q_venn_neither": [
+  "{total} − ?"
+ ],
+ "write_q_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_q_venn_ring": [
+  "{item}: ?"
+ ],
+ "write_q_volume_box": [
+  "{l} × {w} × {h} = ?"
+ ],
+ "write_q_volume_count": [
+  "?"
+ ],
+ "write_q_volume_litres": [
+  "{l} × {w} × {h} cm³ = ? l"
+ ],
+ "write_q_volume_missing": [
+  "{l} × {w} × ? = {vol}"
+ ],
+ "write_q_volume_surface": [
+  "2 · ({l}·{w} + {l}·{h} + {w}·{h}) = ?"
+ ],
+ "write_q_what_percent": [
+  "{part} / {whole} = ? %"
+ ],
+ "write_q_word_problem_homework": [
+  "A túa historia"
+ ],
+ "write_step_an_add_known": [
+  "{a}° + {b}° = {used}°"
+ ],
+ "write_step_an_is_acute": [
+  "{a}° < 90°: agudo"
+ ],
+ "write_step_an_is_obtuse": [
+  "90° < {a}° < 180°: obtuso"
+ ],
+ "write_step_an_is_reflex": [
+  "{a}° > 180°: cóncavo"
+ ],
+ "write_step_an_is_right": [
+  "90°: recto"
+ ],
+ "write_step_an_is_straight": [
+  "180°: chan"
+ ],
+ "write_step_an_left_point": [
+  "360° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_right": [
+  "90° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_straight": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_triangle": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_ap_area": [
+  "{w} × {h} = {answer} {sq_unit}"
+ ],
+ "write_step_ap_grid_rows": [
+  "{h} × {w} = {answer}"
+ ],
+ "write_step_ap_missing_side": [
+  "{area} ÷ {w} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_double": [
+  "2 × {half} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_half": [
+  "{w} + {h} = {half}"
+ ],
+ "write_step_ap_tri_half": [
+  "{rect} ÷ 2 = {answer} {sq_unit}"
+ ],
+ "write_step_ap_tri_rect": [
+  "{w} × {h} = {rect} {sq_unit}"
+ ],
+ "write_step_arr_one_row": [
+  "{cols}"
+ ],
+ "write_step_arr_same": [
+  "{cols} · {rows} = {answer}"
+ ],
+ "write_step_arr_share": [
+  "{total} : {cols} = {answer}"
+ ],
+ "write_step_arr_times": [
+  "{rows} · {cols} = {answer}"
+ ],
+ "write_step_av_ends": [
+  "{small} … {big}"
+ ],
+ "write_step_av_middle": [
+  "mediana = {answer}"
+ ],
+ "write_step_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = {answer}"
+ ],
+ "write_step_av_most": [
+  "moda = {answer}"
+ ],
+ "write_step_av_range": [
+  "{big} − {small} = {answer}"
+ ],
+ "write_step_av_share": [
+  "{total} ÷ {count} = {answer}"
+ ],
+ "write_step_av_sort": [
+  "{sorted}"
+ ],
+ "write_step_av_sum": [
+  "{nums} → {total}"
+ ],
+ "write_step_back_to_ten": [
+  "{a} − {first} = 10"
+ ],
+ "write_step_bond_count_down": [
+  "{whole} → {count}"
+ ],
+ "write_step_bond_count_up": [
+  "{part} → {count}"
+ ],
+ "write_step_bond_done": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_join": [
+  "{to_ten} + {tens} = {other}"
+ ],
+ "write_step_bond_ten_to_whole": [
+  "{next_ten} → {whole}: {tens}"
+ ],
+ "write_step_bond_tens": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_to_next_ten": [
+  "{part} → {next_ten}: {to_ten}"
+ ],
+ "write_step_bond_whole": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_cal_between": [
+  "{b} − {a} = {answer}"
+ ],
+ "write_step_cal_count_days": [
+  "{day} + {n} → {answer}"
+ ],
+ "write_step_cal_count_months": [
+  "{month} + {n} → {answer}"
+ ],
+ "write_step_cal_day_is": [
+  "{answer}"
+ ],
+ "write_step_cal_days_are": [
+  "{month}: {answer}"
+ ],
+ "write_step_cal_knuckles": [
+  "31 · 30 · 28"
+ ],
+ "write_step_cal_next_month": [
+  "{month} → {answer}"
+ ],
+ "write_step_cal_rest": [
+  "{w} semanas + {r}"
+ ],
+ "write_step_cal_seven": [
+  "{days} ÷ 7 = {w}"
+ ],
+ "write_step_ch_difference": [
+  "{a} − {b} = {answer}"
+ ],
+ "write_step_ch_least": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_most": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_read": [
+  "{item}: {answer}"
+ ],
+ "write_step_ch_read_all": [
+  "{nums}"
+ ],
+ "write_step_ch_read_scale": [
+  "{lines} × {scale} = {answer}"
+ ],
+ "write_step_ch_read_two": [
+  "{a}, {b}"
+ ],
+ "write_step_ch_total": [
+  "En total: {answer}"
+ ],
+ "write_step_cmp_done_biggest": [
+  "{answer}"
+ ],
+ "write_step_cmp_done_smallest": [
+  "{answer}"
+ ],
+ "write_step_cnt_empty": [
+  "{n} + {answer} = 10"
+ ],
+ "write_step_cnt_last": [
+  "{answer}"
+ ],
+ "write_step_cnt_one_less": [
+  "{n} − 1 = {answer}"
+ ],
+ "write_step_cnt_one_more": [
+  "{n} + 1 = {answer}"
+ ],
+ "write_step_column": [
+  "{Place}: {x} + {y} = {col}"
+ ],
+ "write_step_column_carry_in": [
+  "{Place}: {x} + {y} + {carry_in} = {col}"
+ ],
+ "write_step_column_done": [
+  "{a} + {b} = {sum}"
+ ],
+ "write_step_count_back": [
+  "{a} → {count}"
+ ],
+ "write_step_count_on": [
+  "{big} → {count}"
+ ],
+ "write_step_cr_minutes_any": [
+  "{m} min"
+ ],
+ "write_step_cr_minutes_fives": [
+  "{mark} × 5 = {m} min"
+ ],
+ "write_step_cr_say": [
+  "{time}"
+ ],
+ "write_step_dc_comma_back": [
+  "{si} → {answer}"
+ ],
+ "write_step_dc_divide": [
+  "{a} ÷ {f} = {answer}"
+ ],
+ "write_step_dc_line_up": [
+  "{a_w}  {b_w}"
+ ],
+ "write_step_dc_times": [
+  "{a} × {f} = {answer}"
+ ],
+ "write_step_dc_whole_add": [
+  "{ai} + {bi} = {si}"
+ ],
+ "write_step_dc_whole_sub": [
+  "{ai} − {bi} = {si}"
+ ],
+ "write_step_div_check": [
+  "{q} × {b} = {a},  entón  {a} : {b} = {q}"
+ ],
+ "write_step_div_think_table": [
+  "? × {b} = {a}  →  {q}"
+ ],
+ "write_step_double_join": [
+  "{dt} + {do} = {answer}"
+ ],
+ "write_step_double_ones": [
+  "2 × {ones} = {do}"
+ ],
+ "write_step_double_plus_itself": [
+  "2 × {n} = {n} + {n} = {answer}"
+ ],
+ "write_step_double_tens": [
+  "2 × {tens} = {dt}"
+ ],
+ "write_step_eq_add": [
+  "+ {n}:   {eq_after}"
+ ],
+ "write_step_eq_check": [
+  "x = {x}:   {eq}  ✓"
+ ],
+ "write_step_eq_divide": [
+  "÷ {n}:   {eq_after}"
+ ],
+ "write_step_eq_move_x": [
+  "− {n}x:   {eq_after}"
+ ],
+ "write_step_eq_subtract": [
+  "− {n}:   {eq_after}"
+ ],
+ "write_step_es_calc": [
+  "{sum_r} = {answer}"
+ ],
+ "write_step_es_round": [
+  "{n} ≈ {r}"
+ ],
+ "write_step_fo_add_tops": [
+  "{a} + {b} = {top}"
+ ],
+ "write_step_fo_add_tops_related": [
+  "{frac1b} + {frac2} = {result}"
+ ],
+ "write_step_fo_both_into": [
+  "{frac1} = {frac1b}    {frac2} = {frac2b}"
+ ],
+ "write_step_fo_common": [
+  "{n} e {d}: os dous : {g}"
+ ],
+ "write_step_fo_common_bottom": [
+  "{d1}, {d2}  →  {d}"
+ ],
+ "write_step_fo_compare_tops": [
+  "{frac1b}  ,  {frac2b}  →  {big}"
+ ],
+ "write_step_fo_divide": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_factor": [
+  "{b} × {k} = {c}"
+ ],
+ "write_step_fo_result": [
+  "{result}"
+ ],
+ "write_step_fo_same_parts": [
+  "{frac1} = {frac1b}"
+ ],
+ "write_step_fo_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_sub_tops": [
+  "{a} − {b} = {top}"
+ ],
+ "write_step_fo_times": [
+  "{a} × {k} = {answer}"
+ ],
+ "write_step_fo_times_bottoms": [
+  "{d1} × {d2} = {bottom}  →  {result}"
+ ],
+ "write_step_fo_times_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_times_tops": [
+  "{n1} × {n2} = {top}"
+ ],
+ "write_step_fo_times_whole_top": [
+  "{n1} × {n2} = {top}  →  {result}"
+ ],
+ "write_step_fr_share": [
+  "{amount} ÷ {den} = {part}"
+ ],
+ "write_step_fr_take": [
+  "{num} × {part} = {answer}"
+ ],
+ "write_step_fs_coloured": [
+  "{k}/{n}"
+ ],
+ "write_step_fs_parts": [
+  "{n} partes iguais"
+ ],
+ "write_step_fs_same_as": [
+  "{frac} = {simple}"
+ ],
+ "write_step_fs_say": [
+  "{frac}"
+ ],
+ "write_step_half_join": [
+  "{ht} + {ho} = {answer}"
+ ],
+ "write_step_half_ones": [
+  "{ones} ÷ 2 = {ho}"
+ ],
+ "write_step_half_tens": [
+  "{tens} ÷ 2 = {ht}"
+ ],
+ "write_step_half_what_doubled": [
+  "{n} ÷ 2 = {answer},  {answer} + {answer} = {n}"
+ ],
+ "write_step_make_ten_done": [
+  "10 + {rest} = {sum}"
+ ],
+ "write_step_make_ten_fill": [
+  "{big} + {fill} = 10"
+ ],
+ "write_step_make_ten_split": [
+  "{small} = {fill} + {rest}"
+ ],
+ "write_step_mn_check_add": [
+  "{a} + {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_mult": [
+  "{a} × {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_sub": [
+  "{a} − {b} = {c}  ✓"
+ ],
+ "write_step_mn_turn_add_first": [
+  "{c} − {b} = {answer}"
+ ],
+ "write_step_mn_turn_add_second": [
+  "{c} − {a} = {answer}"
+ ],
+ "write_step_mn_turn_mult_first": [
+  "{c} ÷ {b} = {answer}"
+ ],
+ "write_step_mn_turn_mult_second": [
+  "{c} ÷ {a} = {answer}"
+ ],
+ "write_step_mn_turn_sub_first": [
+  "{c} + {b} = {answer}"
+ ],
+ "write_step_mn_turn_sub_second": [
+  "{a} − {c} = {answer}"
+ ],
+ "write_step_mo_join": [
+  "{sum}"
+ ],
+ "write_step_mo_jump": [
+  "{up_from} → {up_to}:  {jump}"
+ ],
+ "write_step_mul2_add": [
+  "{p1} + {p2} = {answer}"
+ ],
+ "write_step_mul2_ones": [
+  "{a} × {ones} = {p1}"
+ ],
+ "write_step_mul2_tens": [
+  "{a} × {tens_value} = {p2}"
+ ],
+ "write_step_mul_column": [
+  "{x} × {b} = {col}"
+ ],
+ "write_step_mul_column_carry_in": [
+  "{x} × {b} + {carry_in} = {col}"
+ ],
+ "write_step_mul_done": [
+  "{a} × {b} = {product_all}"
+ ],
+ "write_step_neg_rest_down": [
+  "0 − {rest} = {answer}"
+ ],
+ "write_step_neg_rest_up": [
+  "0 + {rest} = {answer}"
+ ],
+ "write_step_neg_to_zero_down": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_neg_to_zero_up": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_nl_add": [
+  "{a} + {half} = {answer}"
+ ],
+ "write_step_nl_count": [
+  "{start} + {k} × {step} = {answer}"
+ ],
+ "write_step_nl_gap": [
+  "{b} − {a} = {gap}"
+ ],
+ "write_step_nl_half": [
+  "{gap} ÷ 2 = {half}"
+ ],
+ "write_step_nl_step": [
+  "({end} − {start}) ÷ {jumps} = {step}"
+ ],
+ "write_step_np_fill_down": [
+  "{prev} − {step} = {answer}"
+ ],
+ "write_step_np_fill_up": [
+  "{prev} + {step} = {answer}"
+ ],
+ "write_step_np_step_down": [
+  "{a} − {step} = {b}"
+ ],
+ "write_step_np_step_up": [
+  "{a} + {step} = {b}"
+ ],
+ "write_step_oe_look": [
+  "{n}  →  {last}"
+ ],
+ "write_step_ones_add": [
+  "{ones_a} + {ones_b} = {ones}"
+ ],
+ "write_step_oo_brackets": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_last": [
+  "{part} = {value}"
+ ],
+ "write_step_oo_left_to_right": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_times_first": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_ord_done_biggest_first": [
+  "{sorted}"
+ ],
+ "write_step_ord_done_smallest_first": [
+  "{sorted}"
+ ],
+ "write_step_pb_all": [
+  "{n} + {m} = {total}"
+ ],
+ "write_step_pb_chance": [
+  "P = {frac}"
+ ],
+ "write_step_pb_dice_all": [
+  "6"
+ ],
+ "write_step_pb_dice_good": [
+  "{good}"
+ ],
+ "write_step_pb_good": [
+  "{n}"
+ ],
+ "write_step_pb_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_pc_as_fraction": [
+  "{part} / {whole} = {frac}"
+ ],
+ "write_step_pc_divide_hundred": [
+  "{pct} ÷ 100 = {dec}"
+ ],
+ "write_step_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = {answer} %"
+ ],
+ "write_step_pc_five": [
+  "5 % = {ten} ÷ 2 = {five}"
+ ],
+ "write_step_pc_half": [
+  "50 % = {amount} ÷ 2 = {half}"
+ ],
+ "write_step_pc_hundredths": [
+  "{pct100} = {dec}"
+ ],
+ "write_step_pc_join": [
+  "{tens} + {five} = {answer}"
+ ],
+ "write_step_pc_one": [
+  "1 % = {amount} ÷ 100 = {one}"
+ ],
+ "write_step_pc_part_to_hundred": [
+  "{simple} = {answer}/100 = {answer} %"
+ ],
+ "write_step_pc_per_hundred": [
+  "{pct} % = {pct100}"
+ ],
+ "write_step_pc_quarter": [
+  "25 % = {half} ÷ 2 = {quarter}"
+ ],
+ "write_step_pc_shorten": [
+  "{pct100} = {simple}"
+ ],
+ "write_step_pc_simplest": [
+  "{frac} = {simple}"
+ ],
+ "write_step_pc_ten": [
+  "10 % = {amount} ÷ 10 = {ten}"
+ ],
+ "write_step_pc_three_quarters": [
+  "75 % = 3 × {quarter} = {answer}"
+ ],
+ "write_step_pc_times_hundred": [
+  "{dec} × 100 = {pct} %"
+ ],
+ "write_step_pc_times_one": [
+  "{p} % = {p} × {one} = {answer}"
+ ],
+ "write_step_pc_times_ten": [
+  "{p} % = {k} × {ten} = {tens}"
+ ],
+ "write_step_pc_to_hundred": [
+  "{d} × {k} = 100"
+ ],
+ "write_step_pc_top_too": [
+  "{n} × {k} = {pct}  →  {pct} %"
+ ],
+ "write_step_pie_add_others": [
+  "{nums} → {sum} %"
+ ],
+ "write_step_pie_biggest": [
+  "{item}"
+ ],
+ "write_step_pie_hundred": [
+  "100 % = {total}"
+ ],
+ "write_step_pie_percent_of": [
+  "{pc} % · {total} = {answer}"
+ ],
+ "write_step_pie_rest": [
+  "100 % − {sum} % = {answer} %"
+ ],
+ "write_step_pie_share": [
+  "{total} : □ = {part}"
+ ],
+ "write_step_pie_take": [
+  "{frac} · {total} = {answer}"
+ ],
+ "write_step_pie_whole": [
+  "{total}"
+ ],
+ "write_step_pr_found": [
+  "{n} = {d} × {q}"
+ ],
+ "write_step_pr_none_go": [
+  "{tried} ✗"
+ ],
+ "write_step_pr_small_prime": [
+  "{n} = 1 × {n}"
+ ],
+ "write_step_pw_chain": [
+  "{times}"
+ ],
+ "write_step_pw_last": [
+  "{a}{up} = {last} × {a} = {answer}"
+ ],
+ "write_step_pw_square": [
+  "{a}{up} = {a} × {a} = {answer}"
+ ],
+ "write_step_ra_common": [
+  "{a}, {b}: ÷ {g}"
+ ],
+ "write_step_ra_divide": [
+  "{a} : {b} = {sa} : {sb}"
+ ],
+ "write_step_ra_first_gets": [
+  "{a} × {one} = {answer}"
+ ],
+ "write_step_ra_for_m": [
+  "{m} × {per} = {answer}"
+ ],
+ "write_step_ra_one_part": [
+  "{total} ÷ {parts} = {one}"
+ ],
+ "write_step_ra_parts": [
+  "{a} + {b} = {parts}"
+ ],
+ "write_step_ra_per_one": [
+  "{amount} ÷ {n} = {per}"
+ ],
+ "write_step_rd_between": [
+  "{low} < {n} < {high}"
+ ],
+ "write_step_rd_down": [
+  "{digit} < 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rd_keep_hundredth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_tenth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_whole": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_look": [
+  "{n}:  cifra das {next_place} = {digit}"
+ ],
+ "write_step_rd_up": [
+  "{digit} ≥ 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rdd_down": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rdd_up": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rt_cbrt": [
+  "{answer} × {answer} × {answer} = {value}"
+ ],
+ "write_step_rt_distance": [
+  "{hours} · {speed} = {answer} km"
+ ],
+ "write_step_rt_each_hour": [
+  "1 h → {speed} km"
+ ],
+ "write_step_rt_many": [
+  "{n} · {one} = {answer}"
+ ],
+ "write_step_rt_share": [
+  "{total} : {n} = {answer}"
+ ],
+ "write_step_rt_sqrt": [
+  "{answer} × {answer} = {value}"
+ ],
+ "write_step_rt_time": [
+  "{km} : {speed} = {answer} h"
+ ],
+ "write_step_sc_divide": [
+  "{real} : {per} = {answer} cm"
+ ],
+ "write_step_sc_enlarge": [
+  "{mm} · {s} = {answer} mm"
+ ],
+ "write_step_sc_model": [
+  "{cm} · {s} = {answer} cm"
+ ],
+ "write_step_sc_one_cm": [
+  "1 cm → {per} {unit}"
+ ],
+ "write_step_sc_times": [
+  "{cm} · {per} = {answer} {unit}"
+ ],
+ "write_step_sd_carry": [
+  "{rest} → {next_cur}"
+ ],
+ "write_step_sd_digit": [
+  "{cur} = {q} × {b} + {rest}"
+ ],
+ "write_step_sd_digit_even": [
+  "{cur} = {q} × {b}"
+ ],
+ "write_step_sd_done": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_sd_too_small": [
+  "{digit} < {b}  →  {cur_next}"
+ ],
+ "write_step_sg_even": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_no_bracket": [
+  "−{a}{up} = −({a}{up}) = {answer}"
+ ],
+ "write_step_sg_odd": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_value": [
+  "{a}{up} = {value}"
+ ],
+ "write_step_sh_count_corners": [
+  "{n}"
+ ],
+ "write_step_sh_count_sides": [
+  "{n}"
+ ],
+ "write_step_sh_faces": [
+  "{faces}"
+ ],
+ "write_step_sh_is": [
+  "{shape}"
+ ],
+ "write_step_sh_round": [
+  "0"
+ ],
+ "write_step_sh_solid_is": [
+  "{shape}"
+ ],
+ "write_step_split_rest": [
+  "{b} = {first} + {rest}"
+ ],
+ "write_step_sub_borrow": [
+  "{Place}: {x} − {y} non se pode.  Collemos 1 decena:  {next_top} → {next_new},  {x} → {x10}"
+ ],
+ "write_step_sub_column": [
+  "{Place}: {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_after_borrow": [
+  "{Place}: {was} → {x},  {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_borrowed": [
+  "{x10} − {y} = {col}"
+ ],
+ "write_step_sub_done": [
+  "{a} − {b} = {diff}"
+ ],
+ "write_step_sub_down_to_ten": [
+  "{mid} − {part} = {down}"
+ ],
+ "write_step_sub_ones": [
+  "{mid} − {ones_b} = {diff}"
+ ],
+ "write_step_sub_rest": [
+  "{down} − {rest} = {diff}"
+ ],
+ "write_step_sub_tens": [
+  "{a} − {tens_b} = {mid}"
+ ],
+ "write_step_sym_count_left": [
+  "{left} | {right}"
+ ],
+ "write_step_sym_far": [
+  "{line} − {x} = {far}"
+ ],
+ "write_step_sym_missing": [
+  "{left} − {right} = {answer}"
+ ],
+ "write_step_sym_other_side": [
+  "{line} + {far} = {answer}"
+ ],
+ "write_step_teen_back_done": [
+  "= {diff}"
+ ],
+ "write_step_teen_back_ones": [
+  "{a_ones} − {b} = {ones}"
+ ],
+ "write_step_teen_done": [
+  "= {sum}"
+ ],
+ "write_step_teen_ones": [
+  "{big_ones} + {small} = {ones}"
+ ],
+ "write_step_ten_minus": [
+  "10 − {rest} = {diff}"
+ ],
+ "write_step_tens_add": [
+  "{tens_a} + {tens_b} = {tens}"
+ ],
+ "write_step_tens_ones_done": [
+  "{tens} + {ones} = {sum}"
+ ],
+ "write_step_tm_hours": [
+  "{hour} → {last_hour}:  {hour_minutes} min"
+ ],
+ "write_step_tm_join": [
+  "{sum} min"
+ ],
+ "write_step_tm_rest": [
+  "{last_hour} → {end}:  {last} min"
+ ],
+ "write_step_tm_to_hour": [
+  "{start} → {hour}:  {first} min"
+ ],
+ "write_step_tm_within": [
+  "{start} → {end}:  {answer} min"
+ ],
+ "write_step_tt_done": [
+  "{a} × {b} = {product}"
+ ],
+ "write_step_tt_double": [
+  "2 × {n} = {n} + {n} = {product}"
+ ],
+ "write_step_tt_double_double": [
+  "2 × {n} = {double},  2 × {double} = {product}"
+ ],
+ "write_step_tt_double_four": [
+  "4 × {n} = {four},  2 × {four} = {product}"
+ ],
+ "write_step_tt_factor_count": [
+  "{count}"
+ ],
+ "write_step_tt_factor_done": [
+  "{table} × {n} = {product}"
+ ],
+ "write_step_tt_five_plus_one": [
+  "5 × {n} + {n} = {five} + {n} = {product}"
+ ],
+ "write_step_tt_five_plus_two": [
+  "5 × {n} + 2 × {n} = {five} + {two} = {product}"
+ ],
+ "write_step_tt_one": [
+  "1 × {n} = {product}"
+ ],
+ "write_step_tt_ten": [
+  "10 × {n} = {product}"
+ ],
+ "write_step_tt_ten_minus": [
+  "10 × {n} − {n} = {ten} − {n} = {product}"
+ ],
+ "write_step_tt_ten_plus": [
+  "10 × {n} + {rest} × {n} = {ten} + {rest_product} = {product}"
+ ],
+ "write_step_tt_two_plus_one": [
+  "2 × {n} + {n} = {two} + {n} = {product}"
+ ],
+ "write_step_un_add": [
+  "{m} + {rest} = {answer}"
+ ],
+ "write_step_un_divide": [
+  "{m} ÷ {factor} = {answer}"
+ ],
+ "write_step_un_how_many": [
+  "1 {big} = {factor} {small}"
+ ],
+ "write_step_un_times": [
+  "{n} × {factor} = {answer}"
+ ],
+ "write_step_venn_add_rings": [
+  "{in_a} + {in_b} = {sum} | {total} − {neither} = {in_rings}"
+ ],
+ "write_step_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = {in_rings}"
+ ],
+ "write_step_venn_only": [
+  "{in_a} − {both} = {answer}"
+ ],
+ "write_step_venn_outside": [
+  "{total} − {in_rings} = {answer}"
+ ],
+ "write_step_venn_ring": [
+  "{a_only} + {both} = {answer}"
+ ],
+ "write_step_venn_twice": [
+  "{sum} − {in_rings} = {answer}"
+ ],
+ "write_step_vo_faces": [
+  "{lw} + {lh} + {wh}"
+ ],
+ "write_step_vo_layer": [
+  "{l} × {w} = {layer}"
+ ],
+ "write_step_vo_layers": [
+  "{h} × {layer} = {vol}"
+ ],
+ "write_step_vo_layers_needed": [
+  "{vol} ÷ {layer} = {answer}"
+ ],
+ "write_step_vo_litres": [
+  "{vol} cm³ = {answer} l"
+ ],
+ "write_step_vo_surface": [
+  "2 · {sum} = {answer} cm²"
+ ],
+ "write_step_wp_calc": [
+  "{sum} = {answer}"
+ ],
+ "write_step_wp_which_add": [
+  "{sum}"
+ ],
+ "write_step_wp_which_div": [
+  "{sum}"
+ ],
+ "write_step_wp_which_mult": [
+  "{sum}"
+ ],
+ "write_step_wp_which_sub": [
+  "{sum}"
+ ],
+ "write_step_wph_cue_add": [
+  "\"{cue}\" → +"
+ ],
+ "write_step_wph_cue_div": [
+  "\"{cue}\" → ÷"
+ ],
+ "write_step_wph_cue_mult": [
+  "\"{cue}\" → ×"
+ ],
+ "write_step_wph_cue_sub": [
+  "\"{cue}\" → −"
+ ],
+ "write_step_wph_numbers": [
+  "{a}, {b}"
+ ],
+ "write_step_wph_sum_add": [
+  "{a} + {b} = {answer}"
+ ],
+ "write_step_wph_sum_div": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_wph_sum_mult": [
+  "{a} × {b} = {answer}"
+ ],
+ "write_step_wph_sum_sub": [
+  "{a} − {b} = {answer}"
+ ]
+}

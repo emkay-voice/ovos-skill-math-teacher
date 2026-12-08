@@ -1,1 +1,0 @@
-Un nombre premier ne peut se diviser que par 1 et par lui-même – comme 2, 3, 5, 7 et 11. Pour vérifier, essaie de diviser par 2, 3, 5, 7 … mais seulement jusqu'à ce que le diviseur fois lui-même soit plus grand que le nombre.

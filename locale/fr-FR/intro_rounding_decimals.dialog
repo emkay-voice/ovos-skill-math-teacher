@@ -1,1 +1,0 @@
-Pour arrondir un nombre décimal, trouve le dernier chiffre qu'on garde et regarde celui juste après : à partir de 5 on arrondit au-dessus, en dessous de 5 on le laisse comme il est.

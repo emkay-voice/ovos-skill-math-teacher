@@ -1,1 +1,0 @@
-When the top digit is smaller than the one below it, you borrow a ten from the next column: the next digit goes down by one, and this one gets ten more.

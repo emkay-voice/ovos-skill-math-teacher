@@ -1,0 +1,6422 @@
+{
+ "a_shape_circle": [
+  "en sirkel"
+ ],
+ "a_shape_cone": [
+  "en kjegle"
+ ],
+ "a_shape_cube": [
+  "en kube"
+ ],
+ "a_shape_cuboid": [
+  "et rett prisme"
+ ],
+ "a_shape_cylinder": [
+  "en sylinder"
+ ],
+ "a_shape_hexagon": [
+  "en sekskant"
+ ],
+ "a_shape_octagon": [
+  "en åttekant"
+ ],
+ "a_shape_pentagon": [
+  "en femkant"
+ ],
+ "a_shape_prism": [
+  "et trekantet prisme"
+ ],
+ "a_shape_pyramid": [
+  "en pyramide"
+ ],
+ "a_shape_rectangle": [
+  "et rektangel"
+ ],
+ "a_shape_sphere": [
+  "en kule"
+ ],
+ "a_shape_square": [
+  "et kvadrat"
+ ],
+ "a_shape_triangle": [
+  "en trekant"
+ ],
+ "activity_count_things": [
+  "Tell ting hjemme sammen: skjeer i skuffen, sko i gangen, trappetrinn på vei opp."
+ ],
+ "activity_explain_steps": [
+  "Be barnet forklare hvert steg i en likning høyt – hvorfor akkurat det steget, og hva det gjør."
+ ],
+ "activity_more_fewer": [
+  "Legg fram to hauger med ting – hvilken har flest, hvilken har færrest, og hvor mange flere?"
+ ],
+ "activity_shop": [
+  "Lek butikk med ekte mynter: La barnet betale og gi vekslepenger."
+ ],
+ "answer_angle_name": [
+  "En vinkel på {a} grader er {kind}."
+ ],
+ "answer_angle_point": [
+  "Vinkelen som mangler, er {answer} grader."
+ ],
+ "answer_angle_right": [
+  "Vinkelen som mangler, er {answer} grader."
+ ],
+ "answer_angle_straight": [
+  "Vinkelen som mangler, er {answer} grader."
+ ],
+ "answer_angle_triangle": [
+  "Vinkelen som mangler, er {answer} grader."
+ ],
+ "answer_arr_count": [
+  "{Answer} prikker."
+ ],
+ "answer_arr_rows": [
+  "{Answer} rader."
+ ],
+ "answer_arr_turn": [
+  "Fortsatt {answer}."
+ ],
+ "answer_cal_days_in_month": [
+  "{Month} har {answer} dager."
+ ],
+ "answer_cal_month_after": [
+  "{Answer}."
+ ],
+ "answer_cal_months_after": [
+  "{Answer}."
+ ],
+ "answer_cal_weekday_after": [
+  "Det er {answer}."
+ ],
+ "answer_chart_least": [
+  "Færrest barn valgte {item}."
+ ],
+ "answer_chart_most": [
+  "Flest barn valgte {item}."
+ ],
+ "answer_clock_reading": [
+  "Den er {time}."
+ ],
+ "answer_cnt_count": [
+  "Det er {answer}."
+ ],
+ "answer_cnt_make_ten": [
+  "{Answer} til."
+ ],
+ "answer_cnt_one_less": [
+  "{Answer}."
+ ],
+ "answer_cnt_one_more": [
+  "{Answer}."
+ ],
+ "answer_dec_to_pct": [
+  "{Dec} er {answer} prosent."
+ ],
+ "answer_division": [
+  "{A} delt på {b} er {answer}."
+ ],
+ "answer_equation": [
+  "x er {answer}.",
+  "Så x er {answer}."
+ ],
+ "answer_frac_to_pct": [
+  "{Frac} er {answer} prosent."
+ ],
+ "answer_fraction_compare": [
+  "{Big} er størst."
+ ],
+ "answer_fraction_shape": [
+  "{Frac} er fargelagt."
+ ],
+ "answer_odd_even": [
+  "{N} er {kind}."
+ ],
+ "answer_pct_to_frac": [
+  "{Pct} prosent er {answer}."
+ ],
+ "answer_pie_biggest": [
+  "{Item}."
+ ],
+ "answer_pie_fraction": [
+  "{Answer} barn valgte {item}."
+ ],
+ "answer_pie_missing": [
+  "{Item} er {answer} prosent."
+ ],
+ "answer_pie_percent": [
+  "{Answer} barn valgte {item}."
+ ],
+ "answer_power_signed": [
+  "{Answer}."
+ ],
+ "answer_power_signed_bracket": [
+  "{Answer}."
+ ],
+ "answer_prime_no": [
+  "Nei – {n} er ikke et primtall."
+ ],
+ "answer_prime_yes": [
+  "Ja – {n} er et primtall."
+ ],
+ "answer_probability_bag": [
+  "Sannsynligheten er {answer}."
+ ],
+ "answer_probability_dice": [
+  "Sannsynligheten er {answer}."
+ ],
+ "answer_rate_distance": [
+  "{Answer} kilometer."
+ ],
+ "answer_rate_for_many": [
+  "De koster {answer}."
+ ],
+ "answer_rate_per_one": [
+  "Én koster {answer}."
+ ],
+ "answer_rate_time": [
+  "{Answer} timer."
+ ],
+ "answer_ratio_scale": [
+  "{Answer} {thing} til {m} personer."
+ ],
+ "answer_ratio_share": [
+  "Emma får {answer}, og Noah får {other}."
+ ],
+ "answer_ratio_simplify": [
+  "{A} til {b} er det samme som {sa} til {sb}."
+ ],
+ "answer_root_cbrt": [
+  "Kubikkroten av {value} er {answer}."
+ ],
+ "answer_root_sqrt": [
+  "Kvadratroten av {value} er {answer}."
+ ],
+ "answer_round_decimal_hundredth": [
+  "{X} avrundet blir {answer}."
+ ],
+ "answer_round_decimal_tenth": [
+  "{X} avrundet blir {answer}."
+ ],
+ "answer_round_decimal_whole": [
+  "{X} avrundet blir {answer}."
+ ],
+ "answer_sc_back": [
+  "{Answer} centimeter på kartet."
+ ],
+ "answer_sc_enlarge": [
+  "{Answer} millimeter."
+ ],
+ "answer_sc_map": [
+  "{Answer} {unit}."
+ ],
+ "answer_sc_model": [
+  "{Answer} centimeter."
+ ],
+ "answer_shape_name": [
+  "Det er {a_shape}."
+ ],
+ "answer_solid_name": [
+  "Det er {a_shape}."
+ ],
+ "answer_sym_complete": [
+  "{Answer} ruter til."
+ ],
+ "answer_sym_lines": [
+  "{A_shape} har {answer} symmetrilinjer."
+ ],
+ "answer_sym_mirror": [
+  "Speilbildet er på {answer}."
+ ],
+ "answer_venn_both": [
+  "{Answer} liker begge."
+ ],
+ "answer_venn_neither": [
+  "{Answer} liker ingen av dem."
+ ],
+ "answer_venn_only": [
+  "{Answer} liker bare {item}."
+ ],
+ "answer_venn_ring": [
+  "{Answer} barn liker {item}."
+ ],
+ "answer_volume_box": [
+  "Volumet er {answer} kubikkcentimeter."
+ ],
+ "answer_volume_count": [
+  "{Answer} små kuber."
+ ],
+ "answer_volume_litres": [
+  "Den rommer {answer} liter."
+ ],
+ "answer_volume_missing": [
+  "Den er {answer} cm høy."
+ ],
+ "answer_volume_surface": [
+  "{Answer} kvadratcentimeter."
+ ],
+ "answer_what_percent": [
+  "{Part} er {answer} prosent av {whole}."
+ ],
+ "answer_word_problem_homework": [
+  "Svaret er {answer}. Sjekk at det passer med fortellingen!"
+ ],
+ "ask_add_ones": [
+  "Begynn med enerne: Hva er {big_ones} pluss {small}?"
+ ],
+ "ask_add_ones_ab": [
+  "Og {ones_a} pluss {ones_b}?"
+ ],
+ "ask_add_tens": [
+  "Begynn med tierne: Hva er {tens_a} pluss {tens_b}?"
+ ],
+ "ask_an_add_known": [
+  "Først de to vi kjenner. Hva er {a} pluss {b}?"
+ ],
+ "ask_an_left_point": [
+  "En hel runde er 360 grader. Hva er 360 minus {used}?"
+ ],
+ "ask_an_left_right": [
+  "En rett vinkel er 90 grader. Hva er 90 minus {used}?"
+ ],
+ "ask_an_left_straight": [
+  "En rett linje er 180 grader. Hva er 180 minus {used}?"
+ ],
+ "ask_an_left_triangle": [
+  "Vinklene i en trekant er til sammen 180 grader. Hva er 180 minus {used}?"
+ ],
+ "ask_ap_area": [
+  "Lengde ganger bredde. Hva er {w} ganger {h}?"
+ ],
+ "ask_ap_grid_rows": [
+  "Det er {h} rader med {w} ruter i hver. Hvor mange blir det?"
+ ],
+ "ask_ap_missing_side": [
+  "{W} ganger hva er {area}? Hva er {area} delt på {w}?"
+ ],
+ "ask_ap_perimeter_double": [
+  "Det er to av hver. Hva er to ganger {half}?"
+ ],
+ "ask_ap_perimeter_half": [
+  "Først én lang side og én kort side. Hva er {w} pluss {h}?"
+ ],
+ "ask_ap_tri_half": [
+  "Trekanten er halvparten av rektangelet. Hva er halvparten av {rect}?"
+ ],
+ "ask_ap_tri_rect": [
+  "Først rektangelet rundt. Hva er {w} ganger {h}?"
+ ],
+ "ask_arith": [
+  "Hva er {ask_expr}?"
+ ],
+ "ask_arr_share": [
+  "Hvor mange ganger går {cols} opp i {total}?"
+ ],
+ "ask_arr_times": [
+  "Hva er {rows} ganger {cols}?"
+ ],
+ "ask_av_middle": [
+  "I rekkefølge er de {sorted}. Hvilket står i midten?"
+ ],
+ "ask_av_middle_two": [
+  "Det er to i midten, {lo} og {hi}. Hva ligger midt mellom dem?"
+ ],
+ "ask_av_most": [
+  "I rekkefølge er de {sorted}. Hvilket tall kommer oftest?"
+ ],
+ "ask_av_range": [
+  "Hva er {big} minus {small}?"
+ ],
+ "ask_av_share": [
+  "Det er {count} tall. Hva er {total} delt på {count}?"
+ ],
+ "ask_av_sum": [
+  "Legg dem sammen først. Hva får du?"
+ ],
+ "ask_back_to_ten": [
+  "Hvor mye må vi ta bort fra {a} for å komme ned til ti?"
+ ],
+ "ask_cal_between": [
+  "Hva er {b} minus {a}?"
+ ],
+ "ask_cal_seven": [
+  "En uke er 7 dager. Hvor mange sjuere går opp i {days}?"
+ ],
+ "ask_ch_difference": [
+  "{Item} er {a} og {item2} er {b}. Hva er {a} minus {b}?"
+ ],
+ "ask_ch_read": [
+  "Gå fra toppen av søylen for {item} rett bort. Hvilket tall kommer du til?"
+ ],
+ "ask_ch_read_scale": [
+  "Hver strek teller {scale}. Hvor mange valgte {item}?"
+ ],
+ "ask_ch_total": [
+  "Søylene er {nums}. Hva blir de til sammen?"
+ ],
+ "ask_cnt_empty": [
+  "Hvor mange ruter er tomme?"
+ ],
+ "ask_column_sum": [
+  "På {place}: Hva er {x} pluss {y}?"
+ ],
+ "ask_column_with_carry": [
+  "Hva er {x} pluss {y}, pluss {carry_in} i mente?"
+ ],
+ "ask_cr_minutes": [
+  "Hvor mange minutter viser den store viseren? Hvert tall er fem minutter."
+ ],
+ "ask_dc_comma_back": [
+  "Sett kommaet tilbake nå, {places} plasser fra høyre. Hva får du?"
+ ],
+ "ask_dc_divide": [
+  "Delt på {f}: Kommaet flytter seg {moves} plasser til venstre. Hva får du?"
+ ],
+ "ask_dc_times": [
+  "Ganger {f}: Kommaet flytter seg {moves} plasser til høyre. Hva får du?"
+ ],
+ "ask_dc_whole_add": [
+  "Uten komma: Hva er {ai} pluss {bi}?"
+ ],
+ "ask_dc_whole_sub": [
+  "Uten komma: Hva er {ai} minus {bi}?"
+ ],
+ "ask_div_think_table": [
+  "Tenk på {b}-gangen: Hva ganger {b} blir {a}?"
+ ],
+ "ask_double_n": [
+  "Hva er det dobbelte av {n}?"
+ ],
+ "ask_double_ones": [
+  "Og det dobbelte av {ones}?"
+ ],
+ "ask_double_tens": [
+  "Begynn med tierne: Hva er det dobbelte av {tens}?"
+ ],
+ "ask_es_calc": [
+  "Nå med de runde tallene: Hva er {sum_r}?"
+ ],
+ "ask_es_round": [
+  "Hva er {n} avrundet til nærmeste {to}?"
+ ],
+ "ask_fill_to_ten": [
+  "La oss fylle opp til ti først. Hvor mange trenger {big} til?"
+ ],
+ "ask_five_times_n": [
+  "Hva er fem ganger {n}?"
+ ],
+ "ask_fo_add_tops": [
+  "Nevnerne er like. Hva er {a} pluss {b}?"
+ ],
+ "ask_fo_add_tops_related": [
+  "Nå er nevnerne like. Hva er {a2} pluss {b}?"
+ ],
+ "ask_fo_common_bottom": [
+  "Først like store deler. Hva er det minste tallet som både {d1} og {d2} går opp i?"
+ ],
+ "ask_fo_factor": [
+  "Hva må vi gange {b} med for å få {c}?"
+ ],
+ "ask_fo_same_parts": [
+  "Først like store deler: {frac1} er hvor mange {d2}-deler?"
+ ],
+ "ask_fo_sub_tops": [
+  "Nevnerne er like. Hva er {a} minus {b}?"
+ ],
+ "ask_fo_times": [
+  "Telleren ganges også med {k}. Hva er {a} ganger {k}?"
+ ],
+ "ask_fo_times_bottoms": [
+  "Nevner ganger nevner. Hva er {d1} ganger {d2}?"
+ ],
+ "ask_fo_times_tops": [
+  "Teller ganger teller. Hva er {n1} ganger {n2}?"
+ ],
+ "ask_fo_times_whole_top": [
+  "Bare telleren ganges. Hva er {n1} ganger {n2}?"
+ ],
+ "ask_four_times_n": [
+  "Hva er fire ganger {n}?"
+ ],
+ "ask_fr_share": [
+  "Hva er {amount} delt i {den} like store deler?"
+ ],
+ "ask_fr_take": [
+  "Vi vil ha {num} deler. Hva er da {num} ganger {part}?"
+ ],
+ "ask_fs_coloured": [
+  "Og hvor mange av delene er fargelagt?"
+ ],
+ "ask_fs_parts": [
+  "Hvor mange like store deler er figuren delt i?"
+ ],
+ "ask_half_ones": [
+  "Og halvparten av {ones}?"
+ ],
+ "ask_half_tens": [
+  "Begynn med tierne: Hva er halvparten av {tens}?"
+ ],
+ "ask_join_parts": [
+  "Hva er {to_ten} pluss {tens}?"
+ ],
+ "ask_mn_turn_add_first": [
+  "Snu det: Hva er {c} minus {b}?"
+ ],
+ "ask_mn_turn_add_second": [
+  "Snu det: Hva er {c} minus {a}?"
+ ],
+ "ask_mn_turn_mult_first": [
+  "Hvor mange ganger {b} blir {c}?"
+ ],
+ "ask_mn_turn_mult_second": [
+  "Hvor mange ganger {a} blir {c}?"
+ ],
+ "ask_mn_turn_sub_first": [
+  "Vi tok bort {b} og fikk {c}. Hva er da {c} pluss {b}?"
+ ],
+ "ask_mn_turn_sub_second": [
+  "Hvor langt er det fra {a} ned til {c}? Hva er {a} minus {c}?"
+ ],
+ "ask_mo_join": [
+  "Legg sammen hoppene nå: Hva er {jumps}?"
+ ],
+ "ask_mo_jump": [
+  "Hvor mye er det fra {up_from} opp til {up_to}?"
+ ],
+ "ask_mul2_add": [
+  "Til slutt legger vi sammen de to linjene. Hva er {p1} pluss {p2}?"
+ ],
+ "ask_mul2_ones": [
+  "Først ganger enerne. Hva er {a} ganger {ones}?"
+ ],
+ "ask_mul2_tens": [
+  "Nå tierne: {tens} er egentlig {tens_value}. Hva er {a} ganger {tens_value}?"
+ ],
+ "ask_mul_column": [
+  "På {place}: Hva er {x} ganger {b}?"
+ ],
+ "ask_mul_with_carry": [
+  "På {place}: {x} ganger {b} – og husk {carry_in} i mente. Hva får du?"
+ ],
+ "ask_neg_rest_down": [
+  "Vi har {rest} igjen å gå ned fra null. Hvor lander vi?"
+ ],
+ "ask_neg_rest_up": [
+  "Vi har {rest} igjen å gå opp fra null. Hvor lander vi?"
+ ],
+ "ask_neg_to_zero": [
+  "Hvor langt er det fra {a} til null?"
+ ],
+ "ask_nl_add": [
+  "Hva er da {a} pluss {half}?"
+ ],
+ "ask_nl_count": [
+  "Tell {k} hopp på {step} fra {start}. Hvor er pilen?"
+ ],
+ "ask_nl_gap": [
+  "Hvor langt er det fra {a} til {b}?"
+ ],
+ "ask_nl_half": [
+  "Hva er halvparten av {gap}?"
+ ],
+ "ask_nl_step": [
+  "Fra {start} til {end} på {jumps} hopp – hvor langt er hvert hopp?"
+ ],
+ "ask_np_fill_down": [
+  "Hva er da {prev} minus {step}?"
+ ],
+ "ask_np_fill_up": [
+  "Hva er da {prev} pluss {step}?"
+ ],
+ "ask_np_step": [
+  "Hvor mye er det fra {a} til {b}?"
+ ],
+ "ask_oo_brackets": [
+  "Parentesene først: Hva er {part}?"
+ ],
+ "ask_oo_last": [
+  "Helt til slutt: Hva er {part}?"
+ ],
+ "ask_oo_left_to_right": [
+  "Pluss og minus fra venstre: Hva er {part}?"
+ ],
+ "ask_oo_times_first": [
+  "Gange og dele kommer først: Hva er {part}?"
+ ],
+ "ask_pb_all": [
+  "Hvor mange kuler er det i alt, {n} pluss {m}?"
+ ],
+ "ask_pb_dice_good": [
+  "Hvilke tall er gode – hvor mange av dem er det?"
+ ],
+ "ask_pb_good": [
+  "Hvor mange {colour} kuler er det?"
+ ],
+ "ask_pc_divide_hundred": [
+  "Prosent er hundredeler. Hva er {pct} delt på 100?"
+ ],
+ "ask_pc_divide_times_hundred": [
+  "Hva er {part} delt på {whole}, ganger 100?"
+ ],
+ "ask_pc_five": [
+  "5 prosent er halvparten av 10 prosent. Hva er halvparten av {ten}?"
+ ],
+ "ask_pc_half": [
+  "50 prosent er halvparten. Hva er halvparten av {amount}?"
+ ],
+ "ask_pc_hundredths": [
+  "{N} ganger {k} er {pct} hundredeler. Hvordan skrives det som desimaltall?"
+ ],
+ "ask_pc_join": [
+  "Legg dem sammen: Hva er {tens} pluss {five}?"
+ ],
+ "ask_pc_one": [
+  "Begynn med 1 prosent: Hva er {amount} delt på 100?"
+ ],
+ "ask_pc_part_to_hundred": [
+  "Gjør nevneren til 100: {sd} ganger {k} er 100. Hva er {sn} ganger {k}?"
+ ],
+ "ask_pc_quarter": [
+  "25 prosent er halvparten av halvparten. Hva er halvparten av {half}?"
+ ],
+ "ask_pc_shorten": [
+  "{Pct} av 100 – begge kan deles på {g}. Hva blir det forkortet?"
+ ],
+ "ask_pc_ten": [
+  "Begynn med 10 prosent: Hva er {amount} delt på 10?"
+ ],
+ "ask_pc_three_quarters": [
+  "75 prosent er tre fjerdedeler. Hva er 3 ganger {quarter}?"
+ ],
+ "ask_pc_times_hundred": [
+  "Ganger 100 – kommaet flytter seg to plasser. Hva er {dec} ganger 100?"
+ ],
+ "ask_pc_times_one": [
+  "{P} prosent er {p} ganger 1 prosent. Hva er {p} ganger {one}?"
+ ],
+ "ask_pc_times_ten": [
+  "{P} prosent er {k} ganger 10 prosent. Hva er {k} ganger {ten}?"
+ ],
+ "ask_pc_to_hundred": [
+  "Prosent betyr per hundre. Hva må vi gange {d} med for å få 100?"
+ ],
+ "ask_pc_top_too": [
+  "Telleren ganges også med {k}. Hva er {n} ganger {k}?"
+ ],
+ "ask_pie_add_others": [
+  "Legg sammen de andre bitene: {nums}. Hva blir det?"
+ ],
+ "ask_pie_percent_of": [
+  "Hva er {pc} prosent av {total}?"
+ ],
+ "ask_pie_rest": [
+  "Hele sirkelen er 100 prosent. Hva er 100 minus {sum}?"
+ ],
+ "ask_pie_share": [
+  "Sirkelen er alle de {total} barna. Hvor mange er én del, hvis du deler dem i så mange deler som nevneren sier?"
+ ],
+ "ask_pie_take": [
+  "Én del er {part}. Hvor mange barn er {frac}?"
+ ],
+ "ask_pr_found": [
+  "Prøv å dele på {d}: Hva er {n} delt på {d}?"
+ ],
+ "ask_pv_which_digit": [
+  "Hvilket siffer står på {place} i {part}?"
+ ],
+ "ask_pw_last": [
+  "Én gang til: Hva er {last} ganger {a}?"
+ ],
+ "ask_pw_square": [
+  "{A} i andre er {a} ganger {a}. Hva blir det?"
+ ],
+ "ask_ra_common": [
+  "Hvilket tall går opp i både {a} og {b}?"
+ ],
+ "ask_ra_first_gets": [
+  "Emma får {a} deler. Hva er {a} ganger {one}?"
+ ],
+ "ask_ra_for_m": [
+  "Til {m} personer: Hva er {m} ganger {per}?"
+ ],
+ "ask_ra_one_part": [
+  "Hva er én del: {total} delt på {parts}?"
+ ],
+ "ask_ra_parts": [
+  "Hvor mange deler er det i alt, {a} pluss {b}?"
+ ],
+ "ask_ra_per_one": [
+  "Først for én person. Hva er {amount} delt på {n}?"
+ ],
+ "ask_rd_look": [
+  "Hvilket siffer står på {next_place}?"
+ ],
+ "ask_rdd_down": [
+  "{Next} er mindre enn 5, så vi runder ned. Hva får vi?"
+ ],
+ "ask_rdd_up": [
+  "{Next} er 5 eller mer, så vi runder opp. Hva får vi?"
+ ],
+ "ask_rt_cbrt": [
+  "Hvilket tall, ganget med seg selv tre ganger, blir {value}?"
+ ],
+ "ask_rt_distance": [
+  "Hva er {hours} ganger {speed}?"
+ ],
+ "ask_rt_many": [
+  "Hva er {n} ganger {one}?"
+ ],
+ "ask_rt_share": [
+  "Hva er {total} delt på {n}?"
+ ],
+ "ask_rt_sqrt": [
+  "Hvilket tall ganger seg selv blir {value}?"
+ ],
+ "ask_rt_time": [
+  "Hvor mange ganger går {speed} opp i {km}?"
+ ],
+ "ask_sc_divide": [
+  "Hvor mange ganger går {per} opp i {real}?"
+ ],
+ "ask_sc_enlarge": [
+  "Hva er {mm} ganger {s}?"
+ ],
+ "ask_sc_model": [
+  "Hva er {cm} ganger {s}?"
+ ],
+ "ask_sc_times": [
+  "Hva er {cm} ganger {per}?"
+ ],
+ "ask_sd_digit": [
+  "Hvor mange ganger går {b} opp i {cur}?"
+ ],
+ "ask_sg_value": [
+  "Først uten minus: Hva er {a} opphøyd i {nth}?"
+ ],
+ "ask_sh_count_corners": [
+  "Tell hjørnene. Hvor mange er det?"
+ ],
+ "ask_sh_count_sides": [
+  "Tell sidene. Hvor mange er det?"
+ ],
+ "ask_sh_faces": [
+  "Tell flatene – de flate sidene, også de bak. Hvor mange?"
+ ],
+ "ask_split_rest": [
+  "Vi har tatt {first} av de {b}. Hvor mange til?"
+ ],
+ "ask_sub_column": [
+  "På {place}: Hva er {x} minus {y}?"
+ ],
+ "ask_sub_column_borrowed": [
+  "Hva er {x10} minus {y} nå?"
+ ],
+ "ask_sub_down_to_ten": [
+  "Først ned til hel tier: Hva er {mid} minus {part}?"
+ ],
+ "ask_sub_ones": [
+  "Og {mid} minus {ones_b}?"
+ ],
+ "ask_sub_rest": [
+  "Og så {rest} til: Hva er {down} minus {rest}?"
+ ],
+ "ask_sub_tens": [
+  "Begynn med tierne: Hva er {a} minus {tens_b}?"
+ ],
+ "ask_sym_far": [
+  "Hvor mange ruter er prikken fra linjen?"
+ ],
+ "ask_sym_missing": [
+  "Hva er {left} minus {right}?"
+ ],
+ "ask_teen_back_ones": [
+  "Ta bort fra enerne: Hva er {a_ones} minus {b}?"
+ ],
+ "ask_ten_minus": [
+  "Hva er ti minus {rest}?"
+ ],
+ "ask_ten_plus": [
+  "Hva er ti pluss {rest}?"
+ ],
+ "ask_ten_times_n": [
+  "Hva er ti ganger {n}?"
+ ],
+ "ask_ten_to_whole": [
+  "Og fra {next_ten} opp til {whole}?"
+ ],
+ "ask_tens_to_whole": [
+  "Hva må du legge til {part} for å få {whole}?"
+ ],
+ "ask_tm_hours": [
+  "Så hele timer: Hvor mange minutter er det fra {hour} til {last_hour}?"
+ ],
+ "ask_tm_join": [
+  "Hvor mange minutter er {parts} til sammen?"
+ ],
+ "ask_tm_rest": [
+  "Og resten: Hvor mange minutter er det fra {last_hour} til {end}?"
+ ],
+ "ask_tm_to_hour": [
+  "Først til hel time: Hvor mange minutter er det fra {start} opp til {hour}?"
+ ],
+ "ask_tm_within": [
+  "Hvor mange minutter er det fra {start} til {end}?"
+ ],
+ "ask_to_next_ten": [
+  "Hvor langt er det fra {part} opp til {next_ten}?"
+ ],
+ "ask_two_times_n": [
+  "Hva er to ganger {n}?"
+ ],
+ "ask_un_add": [
+  "Og nå resten, {rest} {small}: Hva er {m} pluss {rest}?"
+ ],
+ "ask_un_divide": [
+  "Hva er da {m} delt på {factor}?"
+ ],
+ "ask_un_how_many": [
+  "Hvor mange {small} er det i {big1}?"
+ ],
+ "ask_un_times": [
+  "Hva er da {n} ganger {factor}?"
+ ],
+ "ask_venn_in_rings": [
+  "Hva er {a_only} pluss {both} pluss {b_only}?"
+ ],
+ "ask_venn_only": [
+  "Hva er {in_a} minus {both}?"
+ ],
+ "ask_venn_outside": [
+  "Hva er {total} minus {in_rings}?"
+ ],
+ "ask_venn_ring": [
+  "Hva er {a_only} pluss {both}?"
+ ],
+ "ask_venn_twice": [
+  "Hva er {sum} minus {in_rings}?"
+ ],
+ "ask_vo_layer": [
+  "Først ett lag i bunnen. Hva er {l} ganger {w}?"
+ ],
+ "ask_vo_layers": [
+  "Det er {h} lag. Hva er {h} ganger {layer}?"
+ ],
+ "ask_vo_layers_needed": [
+  "Hvor mange lag med {layer} blir {vol}? Hva er {vol} delt på {layer}?"
+ ],
+ "ask_vo_litres": [
+  "En liter er 1000 kubikkcentimeter. Hva er {vol} delt på 1000?"
+ ],
+ "ask_vo_surface": [
+  "{Lw} pluss {lh} pluss {wh} er {sum}. Hva er to ganger {sum}?"
+ ],
+ "ask_what_is_left": [
+  "Hvis vi tar {fill} fra {small}, hvor mange er det igjen?"
+ ],
+ "ask_wp_calc": [
+  "Hva er da {sum}?"
+ ],
+ "ask_wph_sum_add": [
+  "Regnestykket er altså {a} pluss {b}. Hva blir det?"
+ ],
+ "ask_wph_sum_div": [
+  "Regnestykket er altså {a} delt på {b}. Hva blir det?"
+ ],
+ "ask_wph_sum_mult": [
+  "Regnestykket er altså {a} ganger {b}. Hva blir det?"
+ ],
+ "ask_wph_sum_sub": [
+  "Regnestykket er altså {a} minus {b}. Hva blir det?"
+ ],
+ "choice_acute": [
+  "spiss"
+ ],
+ "choice_apples": [
+  "epler"
+ ],
+ "choice_april": [
+  "april"
+ ],
+ "choice_august": [
+  "august"
+ ],
+ "choice_bananas": [
+  "bananer"
+ ],
+ "choice_cats": [
+  "katter"
+ ],
+ "choice_circle": [
+  "sirkel"
+ ],
+ "choice_cone": [
+  "kjegle"
+ ],
+ "choice_cube": [
+  "kube"
+ ],
+ "choice_cuboid": [
+  "rett prisme"
+ ],
+ "choice_cylinder": [
+  "sylinder"
+ ],
+ "choice_dancing": [
+  "dans"
+ ],
+ "choice_december": [
+  "desember"
+ ],
+ "choice_dogs": [
+  "hunder"
+ ],
+ "choice_even": [
+  "partall"
+ ],
+ "choice_february": [
+  "februar"
+ ],
+ "choice_fish": [
+  "fisker"
+ ],
+ "choice_football": [
+  "fotball"
+ ],
+ "choice_friday": [
+  "fredag"
+ ],
+ "choice_hamsters": [
+  "hamstere"
+ ],
+ "choice_handball": [
+  "håndball"
+ ],
+ "choice_hexagon": [
+  "sekskant"
+ ],
+ "choice_january": [
+  "januar"
+ ],
+ "choice_july": [
+  "juli"
+ ],
+ "choice_june": [
+  "juni"
+ ],
+ "choice_march": [
+  "mars"
+ ],
+ "choice_may": [
+  "mai"
+ ],
+ "choice_monday": [
+  "mandag"
+ ],
+ "choice_no": [
+  "nei"
+ ],
+ "choice_november": [
+  "november"
+ ],
+ "choice_obtuse": [
+  "stump"
+ ],
+ "choice_octagon": [
+  "åttekant"
+ ],
+ "choice_october": [
+  "oktober"
+ ],
+ "choice_odd": [
+  "oddetall"
+ ],
+ "choice_oranges": [
+  "appelsiner"
+ ],
+ "choice_pears": [
+  "pærer"
+ ],
+ "choice_pentagon": [
+  "femkant"
+ ],
+ "choice_plums": [
+  "plommer"
+ ],
+ "choice_prism": [
+  "trekantet prisme"
+ ],
+ "choice_pyramid": [
+  "pyramide"
+ ],
+ "choice_rabbits": [
+  "kaniner"
+ ],
+ "choice_rectangle": [
+  "rektangel"
+ ],
+ "choice_reflex": [
+  "konkav"
+ ],
+ "choice_riding": [
+  "ridning"
+ ],
+ "choice_right": [
+  "rett"
+ ],
+ "choice_saturday": [
+  "lørdag"
+ ],
+ "choice_september": [
+  "september"
+ ],
+ "choice_sphere": [
+  "kule"
+ ],
+ "choice_square": [
+  "kvadrat"
+ ],
+ "choice_straight": [
+  "rett linje"
+ ],
+ "choice_sunday": [
+  "søndag"
+ ],
+ "choice_swimming": [
+  "svømming"
+ ],
+ "choice_thursday": [
+  "torsdag"
+ ],
+ "choice_triangle": [
+  "trekant"
+ ],
+ "choice_tuesday": [
+  "tirsdag"
+ ],
+ "choice_wednesday": [
+  "onsdag"
+ ],
+ "choice_yes": [
+  "ja"
+ ],
+ "clock_half_counts_next": [
+  "1"
+ ],
+ "clock_one": [
+  "ett"
+ ],
+ "clock_say_15": [
+  "kvart over {h}"
+ ],
+ "clock_say_30": [
+  "halv {h}"
+ ],
+ "clock_say_45": [
+  "kvart på {next}"
+ ],
+ "clock_say_past": [
+  "{m} minutter over {h}"
+ ],
+ "clock_say_to": [
+  "{to} minutter på {next}"
+ ],
+ "clock_say_whole": [
+  "{h}"
+ ],
+ "clock_whole": [
+  "{h}"
+ ],
+ "clock_zero": [
+  "null"
+ ],
+ "colour1_blue": [
+  "blå"
+ ],
+ "colour1_green": [
+  "grønn"
+ ],
+ "colour1_red": [
+  "rød"
+ ],
+ "colour1_yellow": [
+  "gul"
+ ],
+ "colour_blue": [
+  "blå"
+ ],
+ "colour_green": [
+  "grønne"
+ ],
+ "colour_red": [
+  "røde"
+ ],
+ "colour_yellow": [
+  "gule"
+ ],
+ "concept_acute": [
+  "En spiss vinkel er mindre enn 90 grader – spissere enn hjørnet på en bok."
+ ],
+ "concept_angle": [
+  "En vinkel er hvor mye det ene vinkelbeinet er dreid bort fra det andre, og den måles i grader. En rett vinkel er 90 grader, en rett linje 180."
+ ],
+ "concept_area": [
+  "Arealet er plassen inni en figur – hvor mange ruter som får plass i den. Arealet av et rektangel er lengde ganger bredde, i kvadratcentimeter eller kvadratmeter."
+ ],
+ "concept_bar_chart": [
+  "Et søylediagram viser med søyler hvor mange det er av hver ting. Du leser det ved å gå fra toppen av en søyle rett bort til tallene – og sjekk først hva én strek teller."
+ ],
+ "concept_borrow": [
+  "Når det øverste sifferet er mindre enn det under, låner du en tier fra neste kolonne: Neste siffer blir én mindre, og dette sifferet får ti mer."
+ ],
+ "concept_brackets": [
+  "Parenteser sier: Regn ut dette først. I (3 + 4) · 2 kommer 3 + 4 først."
+ ],
+ "concept_carry": [
+  "Når en kolonne blir 10 eller mer, skriver du eneren og har tieren i mente – et lite 1-tall over neste kolonne – og legger den til der."
+ ],
+ "concept_common_denominator": [
+  "En fellesnevner er en nevner som begge brøkene kan få – et tall som begge nevnerne går opp i. Da er delene like store, og brøkene kan legges sammen."
+ ],
+ "concept_decimal": [
+  "Et desimaltall har et komma – sifrene etter kommaet er tideler, hundredeler og tusendeler. 3,5 er tre hele og fem tideler."
+ ],
+ "concept_denominator": [
+  "Nevneren er tallet under brøkstreken. Den sier hvor mange like store deler det hele er delt i – i tre fjerdedeler er det 4-tallet."
+ ],
+ "concept_difference": [
+  "Differansen er det du får når du trekker et tall fra et annet – hvor langt det er mellom dem. Differansen mellom 12 og 7 er 5."
+ ],
+ "concept_equation": [
+  "En likning sier at to ting er like store, og det er en ukjent i den – som 3x + 5 = 20. Å løse den er å finne tallet som x står for, ved å gjøre det samme på begge sider."
+ ],
+ "concept_estimate": [
+  "Et overslag er å regne omtrent – rund av tallene først, og regn så i hodet. Det forteller deg om et svar er omtrent riktig."
+ ],
+ "concept_even_odd": [
+  "Partall kan deles i to like store grupper – de slutter på 0, 2, 4, 6 eller 8. Oddetall slutter på 1, 3, 5, 7 eller 9."
+ ],
+ "concept_factor": [
+  "Faktorene er tallene du ganger med hverandre. I 6 ganger 7 er 6 og 7 faktorene."
+ ],
+ "concept_fraction": [
+  "En brøk er en del av en helhet, skrevet som et tall over et annet: Nevneren under streken sier hvor mange like store deler det hele er delt i, telleren over hvor mange vi har."
+ ],
+ "concept_mean": [
+  "Gjennomsnittet er alle tallene lagt sammen og delt på hvor mange det er."
+ ],
+ "concept_median": [
+  "Medianen er det midterste tallet når tallene står i rekkefølge. Er det to i midten, er medianen midt mellom dem."
+ ],
+ "concept_mode": [
+  "Typetallet er det tallet som kommer flest ganger."
+ ],
+ "concept_negative": [
+  "Negative tall er mindre enn null og skrives med minus foran: minus 3 er tre under null – som temperaturen en kald dag."
+ ],
+ "concept_number_line": [
+  "En tallinje er en strek med tallene i rekkefølge, de minste til venstre. Hopp til høyre er pluss, hopp til venstre er minus."
+ ],
+ "concept_numerator": [
+  "Telleren er tallet over brøkstreken. Den sier hvor mange deler vi har – i tre fjerdedeler er det 3-tallet."
+ ],
+ "concept_obtuse": [
+  "En stump vinkel er mer enn 90 grader, men mindre enn 180 – bredere enn hjørnet på en bok."
+ ],
+ "concept_order_of_operations": [
+  "Regnerekkefølgen: parenteser først, så gange og dele, så pluss og minus fra venstre."
+ ],
+ "concept_percent": [
+  "Prosent betyr hundredeler – av hundre. 25 prosent er 25 av hver 100 – det samme som en fjerdedel."
+ ],
+ "concept_perimeter": [
+  "Omkretsen er veien hele veien rundt kanten av en figur – legg sammen alle sidene."
+ ],
+ "concept_pie_chart": [
+  "Et sektordiagram er en sirkel delt i biter. Hele sirkelen er alt sammen – 100 prosent – og hver bit viser hvor stor en del er."
+ ],
+ "concept_place_value": [
+  "Hvor et siffer står, sier hva det er verdt: enere, tiere, hundrere, tusenere. I 352 er 3-tallet 3 hundrere, 5-tallet 5 tiere og 2-tallet 2 enere."
+ ],
+ "concept_power": [
+  "En potens er et tall ganget med seg selv et antall ganger. 2 i tredje er 2 ganger 2 ganger 2, som er 8 – det lille tallet oppe i hjørnet sier hvor mange."
+ ],
+ "concept_prime": [
+  "Et primtall kan bare deles på 1 og seg selv – som 2, 3, 5, 7, 11 og 13. 1 er ikke et primtall."
+ ],
+ "concept_product": [
+  "Produktet er det du får når du ganger. 6 ganger 7 er 42 – 42 er produktet."
+ ],
+ "concept_quotient": [
+  "Kvotienten er det du får når du deler. 20 delt på 4 er 5 – 5 er kvotienten."
+ ],
+ "concept_range": [
+  "Variasjonsbredden er det største tallet minus det minste – hvor spredt tallene er."
+ ],
+ "concept_remainder": [
+  "Resten er det som blir til overs når en divisjon ikke går opp. 17 delt på 5 er 3, og 2 til overs – 2 er resten."
+ ],
+ "concept_right_angle": [
+  "En rett vinkel er nøyaktig 90 grader – som hjørnet på en bok. Den markeres med en liten firkant."
+ ],
+ "concept_rounding": [
+  "Å avrunde er å gjøre et tall enklere: til nærmeste tier, hundrer eller tusen. Se på sifferet rett etter – 5 eller mer runder opp, mindre runder ned."
+ ],
+ "concept_scale": [
+  "Målestokken sier hvor mye mindre eller større en tegning er enn virkeligheten. 1 til 100 betyr at 1 centimeter på papiret er 100 centimeter – én meter – i virkeligheten."
+ ],
+ "concept_simplify": [
+  "Å forkorte en brøk er å dele telleren og nevneren på det samme tallet. Brøken er like stor – det er bare delene som blir større: seks åttedeler er tre fjerdedeler."
+ ],
+ "concept_square_number": [
+  "Et kvadrattall er et tall ganget med seg selv: 7 ganger 7 er 49, så 49 er et kvadrattall. 1, 4, 9, 16 og 25 er de første."
+ ],
+ "concept_square_root": [
+  "Kvadratroten spør: Hvilket tall ganger seg selv blir dette? Kvadratroten av 49 er 7, fordi 7 ganger 7 er 49."
+ ],
+ "concept_sum": [
+  "Summen er det du får når du legger sammen. 8 pluss 5 er 13 – 13 er summen."
+ ],
+ "concept_symmetry": [
+  "En figur er symmetrisk når du kan brette den langs en linje så de to halvdelene dekker hverandre helt. Den linjen er symmetrilinjen – et kvadrat har 4, et rektangel 2."
+ ],
+ "concept_unknown": [
+  "Den ukjente er tallet vi ikke kjenner ennå – ofte skrevet x. I x + 7 = 12 er x 5."
+ ],
+ "concept_venn_diagram": [
+  "Et venndiagram viser grupper som ringer. Der ringene overlapper, er det som hører til begge gruppene; utenfor ringene er det som ikke hører til noen av dem."
+ ],
+ "decimals_as_number": [
+  "1"
+ ],
+ "den_word_10": [
+  "tidel"
+ ],
+ "den_word_100": [
+  "hundredel"
+ ],
+ "den_word_11": [
+  "ellevedel"
+ ],
+ "den_word_12": [
+  "tolvdel"
+ ],
+ "den_word_15": [
+  "femtendel"
+ ],
+ "den_word_16": [
+  "sekstendel"
+ ],
+ "den_word_2": [
+  "halv"
+ ],
+ "den_word_20": [
+  "tjuedel"
+ ],
+ "den_word_24": [
+  "tjuefiredel"
+ ],
+ "den_word_25": [
+  "tjuefemdel"
+ ],
+ "den_word_3": [
+  "tredjedel"
+ ],
+ "den_word_4": [
+  "fjerdedel"
+ ],
+ "den_word_5": [
+  "femdel"
+ ],
+ "den_word_50": [
+  "femtidel"
+ ],
+ "den_word_6": [
+  "seksdel"
+ ],
+ "den_word_7": [
+  "sjudel"
+ ],
+ "den_word_8": [
+  "åttedel"
+ ],
+ "den_word_9": [
+  "nidel"
+ ],
+ "den_words_10": [
+  "tideler"
+ ],
+ "den_words_100": [
+  "hundredeler"
+ ],
+ "den_words_11": [
+  "ellevedeler"
+ ],
+ "den_words_12": [
+  "tolvdeler"
+ ],
+ "den_words_15": [
+  "femtendeler"
+ ],
+ "den_words_16": [
+  "sekstendeler"
+ ],
+ "den_words_2": [
+  "halve"
+ ],
+ "den_words_20": [
+  "tjuedeler"
+ ],
+ "den_words_24": [
+  "tjuefiredeler"
+ ],
+ "den_words_25": [
+  "tjuefemdeler"
+ ],
+ "den_words_3": [
+  "tredjedeler"
+ ],
+ "den_words_4": [
+  "fjerdedeler"
+ ],
+ "den_words_5": [
+  "femdeler"
+ ],
+ "den_words_50": [
+  "femtideler"
+ ],
+ "den_words_6": [
+  "seksdeler"
+ ],
+ "den_words_7": [
+  "sjudeler"
+ ],
+ "den_words_8": [
+  "åttedeler"
+ ],
+ "den_words_9": [
+  "nideler"
+ ],
+ "event_even": [
+  "et partall"
+ ],
+ "event_odd": [
+  "et oddetall"
+ ],
+ "event_one_or_two": [
+  "en ener eller en toer"
+ ],
+ "event_over_four": [
+  "mer enn fire"
+ ],
+ "event_six": [
+  "en sekser"
+ ],
+ "event_three": [
+  "en treer"
+ ],
+ "event_under_three": [
+  "mindre enn tre"
+ ],
+ "frac_1_10": [
+  "en tidel"
+ ],
+ "frac_1_2": [
+  "en halv"
+ ],
+ "frac_1_3": [
+  "en tredjedel"
+ ],
+ "frac_1_4": [
+  "en fjerdedel"
+ ],
+ "frac_1_5": [
+  "en femdel"
+ ],
+ "frac_1_6": [
+  "en seksdel"
+ ],
+ "frac_1_8": [
+  "en åttedel"
+ ],
+ "frac_2_10": [
+  "to tideler"
+ ],
+ "frac_2_3": [
+  "to tredjedeler"
+ ],
+ "frac_2_4": [
+  "to fjerdedeler"
+ ],
+ "frac_2_5": [
+  "to femdeler"
+ ],
+ "frac_2_6": [
+  "to seksdeler"
+ ],
+ "frac_2_8": [
+  "to åttedeler"
+ ],
+ "frac_3_10": [
+  "tre tideler"
+ ],
+ "frac_3_4": [
+  "tre fjerdedeler"
+ ],
+ "frac_3_5": [
+  "tre femdeler"
+ ],
+ "frac_3_6": [
+  "tre seksdeler"
+ ],
+ "frac_3_8": [
+  "tre åttedeler"
+ ],
+ "frac_4_10": [
+  "fire tideler"
+ ],
+ "frac_4_5": [
+  "fire femdeler"
+ ],
+ "frac_4_6": [
+  "fire seksdeler"
+ ],
+ "frac_4_8": [
+  "fire åttedeler"
+ ],
+ "frac_5_10": [
+  "fem tideler"
+ ],
+ "frac_5_6": [
+  "fem seksdeler"
+ ],
+ "frac_5_8": [
+  "fem åttedeler"
+ ],
+ "frac_6_10": [
+  "seks tideler"
+ ],
+ "frac_6_8": [
+  "seks åttedeler"
+ ],
+ "frac_7_10": [
+  "sju tideler"
+ ],
+ "frac_7_8": [
+  "sju åttedeler"
+ ],
+ "frac_8_10": [
+  "åtte tideler"
+ ],
+ "frac_9_10": [
+  "ni tideler"
+ ],
+ "frac_one": [
+  "en"
+ ],
+ "frac_over": [
+  "over"
+ ],
+ "hint_an_name": [
+  "Er den mindre enn 90, nøyaktig 90 eller mer?"
+ ],
+ "hint_an_point": [
+  "En hel runde er 360 grader."
+ ],
+ "hint_an_right": [
+  "Til sammen blir de en rett vinkel – 90 grader."
+ ],
+ "hint_an_straight": [
+  "Til sammen blir de en rett linje – 180 grader."
+ ],
+ "hint_an_triangle": [
+  "De tre vinklene i en trekant er til sammen 180 grader."
+ ],
+ "hint_ap_area": [
+  "Hvor mange ruter på én {unit} får plass? Rader ganger hvor mange det er i en rad."
+ ],
+ "hint_ap_grid": [
+  "Tell én rad, og så hvor mange rader det er."
+ ],
+ "hint_ap_missing_side": [
+  "Arealet er den ene siden ganger den andre – så vi må dele."
+ ],
+ "hint_ap_perimeter": [
+  "Gå hele veien rundt: {w}, {h}, {w} og {h}."
+ ],
+ "hint_ap_triangle": [
+  "Grunnlinje ganger høyde, og så halvparten."
+ ],
+ "hint_arr_count": [
+  "Tell én rad, og tell så radene."
+ ],
+ "hint_arr_rows": [
+  "Tell {cols} om gangen til du kommer til {total}."
+ ],
+ "hint_arr_turn": [
+  "Forsvant det noen prikker da den ble snudd?"
+ ],
+ "hint_av_mean": [
+  "Legg dem sammen alle sammen, og del så på hvor mange det er."
+ ],
+ "hint_av_median": [
+  "Sett dem i rekkefølge først, og finn så den i midten."
+ ],
+ "hint_av_mode": [
+  "Hvilket tall hører du mer enn én gang?"
+ ],
+ "hint_av_range": [
+  "Finn det største og det minste, og trekk det ene fra det andre."
+ ],
+ "hint_back_to_ten": [
+  "Gå ned til ti først, og trekk så fra resten."
+ ],
+ "hint_bond_part": [
+  "Begynn på {part} og tell opp til {whole}."
+ ],
+ "hint_bond_whole": [
+  "Legg de to delene sammen."
+ ],
+ "hint_cal_between": [
+  "Trekk den første dagen fra den siste."
+ ],
+ "hint_cal_knuckles": [
+  "Bruk knokene: januar på den første knoken."
+ ],
+ "hint_cal_months": [
+  "Si månedene i rekkefølge fra {month}."
+ ],
+ "hint_cal_seven": [
+  "Bruk sju-gangen."
+ ],
+ "hint_cal_week": [
+  "Begynn med i morgen som én."
+ ],
+ "hint_ch_difference": [
+  "Les av begge søylene, og trekk så den lille fra den store."
+ ],
+ "hint_ch_least": [
+  "Hvilken søyle er lavest?"
+ ],
+ "hint_ch_most": [
+  "Hvilken søyle er høyest?"
+ ],
+ "hint_ch_read": [
+  "Sett fingeren på toppen av søylen for {item}, og før den bort til tallene."
+ ],
+ "hint_ch_total": [
+  "Les av alle søylene, og legg dem sammen."
+ ],
+ "hint_cmp": [
+  "Tell sifrene først. Like mange? Se da fra venstre."
+ ],
+ "hint_cnt_back": [
+  "Si {n}, og tell én tilbake."
+ ],
+ "hint_cnt_frame": [
+  "Tell de tomme rutene."
+ ],
+ "hint_cnt_on": [
+  "Si {n}, og tell én fram."
+ ],
+ "hint_cnt_touch": [
+  "Pek på hver prikk, og tell den én gang."
+ ],
+ "hint_column_carry": [
+  "Husk: Blir en kolonne ti eller mer, skriver du eneren og har tieren i mente."
+ ],
+ "hint_column_start": [
+  "Begynn med enerne: {x} pluss {y}."
+ ],
+ "hint_count_back": [
+  "Begynn på {a} og tell baklengs."
+ ],
+ "hint_count_on": [
+  "Begynn på det største tallet, {big}, og tell videre."
+ ],
+ "hint_cr": [
+  "Den lille viseren viser timen. Hvor står den store – hvert tall er fem minutter."
+ ],
+ "hint_dc_line_up": [
+  "Sett kommaene under hverandre – gi begge tallene like mange sifre etter kommaet."
+ ],
+ "hint_dc_move": [
+  "Ganger 10 gjør det større, delt på 10 mindre. Hvor mange nuller har {f}?"
+ ],
+ "hint_div_count": [
+  "Tell {b} om gangen opp til {a}: {count}."
+ ],
+ "hint_div_table": [
+  "Tenk på {b}-gangen. Hvilket gangestykke blir {a}?"
+ ],
+ "hint_double": [
+  "Det dobbelte er tallet pluss seg selv."
+ ],
+ "hint_eq_goal": [
+  "Målet er å få x til å stå alene. Gjør det samme på begge sider."
+ ],
+ "hint_es": [
+  "Rund av begge tallene først – da er det lett å regne i hodet."
+ ],
+ "hint_fo_any": [
+  "Gjør delene like store først: Finn et tall som begge nevnerne går opp i."
+ ],
+ "hint_fo_compare": [
+  "Gjør delene like store først, og sammenlign så tellerne."
+ ],
+ "hint_fo_equivalent": [
+  "Hva blir nevneren ganget med? Gjør det samme med telleren."
+ ],
+ "hint_fo_related": [
+  "{D1} går opp i {d2}: Gjør {frac1} om til {d2}-deler først."
+ ],
+ "hint_fo_same": [
+  "Delene er like store – legg bare sammen tellerne."
+ ],
+ "hint_fo_simplify": [
+  "Hvilket tall går opp i både {n} og {d}?"
+ ],
+ "hint_fo_times": [
+  "Teller ganger teller, nevner ganger nevner – et helt tall har 1 i nevneren."
+ ],
+ "hint_fr": [
+  "Del først {amount} i {den} like store deler."
+ ],
+ "hint_fs": [
+  "Tell alle de like store delene først – og så de fargelagte."
+ ],
+ "hint_half": [
+  "Hvilket tall pluss seg selv blir {n}?"
+ ],
+ "hint_make_ten_fill": [
+  "Fyll opp til ti først. Hvor mange mangler {big}?"
+ ],
+ "hint_mn_add": [
+  "Pluss og minus opphever hverandre – bruk minus for å finne delen som mangler."
+ ],
+ "hint_mn_mult": [
+  "Hvilket tall i {known}-gangen blir {c}?"
+ ],
+ "hint_mn_sub": [
+  "Tenk på tallinjen: Hvor langt er det mellom tallene?"
+ ],
+ "hint_mo": [
+  "Tell opp fra {price}, slik som en butikkekspeditør – først opp til {first}."
+ ],
+ "hint_mul": [
+  "Begynn med enerne: Hva er enersifferet ganger {b}? Husk mente."
+ ],
+ "hint_mul2": [
+  "To linjer: {a} ganger {ones} og {a} ganger {tens_value}. Legg dem så sammen."
+ ],
+ "hint_neg": [
+  "Tenk på et termometer. Gå til null først, og så resten av veien."
+ ],
+ "hint_nl_arrow": [
+  "Hvor langt er ett hopp? Avstanden delt på {jumps}."
+ ],
+ "hint_nl_half": [
+  "Finn avstanden først, og så halvparten av den."
+ ],
+ "hint_np_step": [
+  "Hvor mye er det fra {a} til {b}? Alle hoppene er like store."
+ ],
+ "hint_oe": [
+  "Se bare på det siste sifferet. Kan det deles rettferdig mellom to?"
+ ],
+ "hint_oo": [
+  "Parenteser først, så gange og dele, så pluss og minus."
+ ],
+ "hint_ord_biggest_first": [
+  "Det største er {first}. Hvilket kommer så?"
+ ],
+ "hint_ord_smallest_first": [
+  "Det minste er {first}. Hvilket kommer så?"
+ ],
+ "hint_pb": [
+  "De gode i telleren, alle sammen i nevneren."
+ ],
+ "hint_pc": [
+  "Prosent betyr av hundre."
+ ],
+ "hint_pc_what": [
+  "Skriv det som en brøk, {part} over {whole}, og gjør nevneren til 100."
+ ],
+ "hint_pie_biggest": [
+  "Se etter den største biten."
+ ],
+ "hint_pie_fraction": [
+  "Finn én del først: Del på nevneren."
+ ],
+ "hint_pie_missing": [
+  "Alle bitene til sammen blir 100 prosent."
+ ],
+ "hint_pie_percent": [
+  "Finn én prosent først – eller ti prosent."
+ ],
+ "hint_pr": [
+  "Går 2, 3, 5 eller 7 opp i {n}?"
+ ],
+ "hint_pv_build": [
+  "Skriv det største først, og sett hvert siffer på sin egen plass."
+ ],
+ "hint_pv_digit": [
+  "Tell plassene fra høyre – enerne står sist."
+ ],
+ "hint_pv_value": [
+  "Finn plassen sifferet {digit} står på. Tell fra høyre: enere, tiere, hundrere."
+ ],
+ "hint_pw": [
+  "Gang {a} med seg selv – {n} {a}-tall i alt."
+ ],
+ "hint_ra_scale": [
+  "Hvor mye til én person?"
+ ],
+ "hint_ra_share": [
+  "Legg sammen delene først, og finn så ut hva én del er."
+ ],
+ "hint_ra_simplify": [
+  "Som en brøk: Hvilket tall går opp i begge?"
+ ],
+ "hint_rd": [
+  "Se på sifferet rett etter det siste du beholder."
+ ],
+ "hint_rd_between": [
+  "{N} ligger mellom {low} og {high}. Hvilket er det nærmest?"
+ ],
+ "hint_rd_rule": [
+  "Se på sifferet på {next_place}: fem eller mer runder opp."
+ ],
+ "hint_rt_cbrt": [
+  "Prøv 2, 3, 4 …: Hvilket tall ganger seg selv ganger seg selv er {value}?"
+ ],
+ "hint_rt_hour": [
+  "Hvor langt kommer den på én time? Og så på {hours}?"
+ ],
+ "hint_rt_how_many": [
+  "Hvor mange timer med {speed} kilometer blir {km}?"
+ ],
+ "hint_rt_one": [
+  "Hva koster én?"
+ ],
+ "hint_rt_sqrt": [
+  "Tenk på gangetabellen: Hvilket tall ganger seg selv er {value}?"
+ ],
+ "hint_sc_back": [
+  "1 centimeter på kartet er {per} {unit}. Hvor mange av dem blir {real}?"
+ ],
+ "hint_sc_enlarge": [
+  "{S} til 1: Tegningen er {s} ganger så stor som maura."
+ ],
+ "hint_sc_model": [
+  "1 til {s}: Den virkelige er {s} ganger så stor."
+ ],
+ "hint_sc_one_cm": [
+  "Finn først hvor langt 1 centimeter på kartet er, i {unit}."
+ ],
+ "hint_sd": [
+  "Begynn fra venstre: Hvor mange ganger går {b} opp i det første sifferet?"
+ ],
+ "hint_sd_table": [
+  "Bruk {b}-gangen: {table} …"
+ ],
+ "hint_sg_bracket": [
+  "Se etter parentesen: Står minus inni den?"
+ ],
+ "hint_sh_corners": [
+  "Et hjørne er der to sider møtes."
+ ],
+ "hint_sh_faces": [
+  "Ikke glem flatene du ikke ser – de stiplede strekene er bak."
+ ],
+ "hint_sh_sides": [
+  "Tell sidene. Er de like lange?"
+ ],
+ "hint_sh_solid": [
+  "Se på flatene: Er de flate eller buede?"
+ ],
+ "hint_sub_borrow": [
+  "Er det øverste sifferet for lite, låner du en tier fra neste kolonne."
+ ],
+ "hint_sub_start": [
+  "Begynn med enerne: {x} minus {y}."
+ ],
+ "hint_sub_tens": [
+  "Trekk fra tierne først, og så enerne."
+ ],
+ "hint_sym_complete": [
+  "Hver rute til venstre trenger en makker til høyre."
+ ],
+ "hint_sym_far": [
+  "Tell først hvor langt prikken er fra linjen."
+ ],
+ "hint_sym_fold": [
+  "Prøv å brette den loddrett, vannrett og fra hjørne til hjørne."
+ ],
+ "hint_teen_back_ones": [
+  "Se på enerne. Tieren skal du ikke røre."
+ ],
+ "hint_teen_ones": [
+  "Se på enerne. Tieren skal du ikke røre."
+ ],
+ "hint_tens_add": [
+  "Ta tierne for seg og enerne for seg."
+ ],
+ "hint_tm": [
+  "Gå først til neste hele time."
+ ],
+ "hint_tt_factor": [
+  "Tell {table} om gangen til du kommer til {product}."
+ ],
+ "hint_tt_turn": [
+  "Du kan snu det: {b} ganger {a} blir det samme."
+ ],
+ "hint_un": [
+  "Hvor mange {small} er det på {big1}?"
+ ],
+ "hint_venn_middle": [
+  "Ikke glem midten – de liker også {item}."
+ ],
+ "hint_venn_only": [
+  "Trekk fra dem i midten."
+ ],
+ "hint_venn_outside": [
+  "Finn ut hvor mange som er i ringene, og trekk dem fra klassen."
+ ],
+ "hint_venn_twice": [
+  "Legg sammen de to ringene – de som er i begge, blir telt to ganger."
+ ],
+ "hint_vo": [
+  "Først ett lag: lengde ganger bredde. Så ganger høyden."
+ ],
+ "hint_wp_add": [
+  "Blir det flere? Da er det pluss."
+ ],
+ "hint_wp_div": [
+  "Deles det rettferdig ut? Da er det deling."
+ ],
+ "hint_wp_mult": [
+  "Like store grupper? Da er det gange."
+ ],
+ "hint_wp_sub": [
+  "Blir det færre, eller skal vi finne forskjellen? Da er det minus."
+ ],
+ "intro_addition_facts": [
+  "Nå regner vi i hodet. Regnestykket står på én linje, og vi bruker lure snarveier – som å fylle opp til ti, eller ta tierne først og så enerne."
+ ],
+ "intro_angles": [
+  "En vinkel er hvor mye det ene vinkelbeinet er dreid bort fra det andre, og den måles i grader. En rett vinkel er 90 grader – som hjørnet på en bok. Mindre er spiss, større er stump, en rett linje er 180, og en hel runde er 360. De tre vinklene i en trekant er alltid 180 til sammen."
+ ],
+ "intro_area_perimeter": [
+  "Omkretsen er veien hele veien rundt kanten – legg sammen alle sidene. Arealet er plassen inni: hvor mange ruter som får plass. For et rektangel er det lengden ganger bredden. En trekant er halvparten av rektangelet rundt den."
+ ],
+ "intro_arrays": [
+  "Prikker satt opp i rader er et bilde på gange: Tell én rad, og tell så radene. Tre rader med fire er tre ganger fire."
+ ],
+ "intro_averages": [
+  "Gjennomsnittet: Legg dem sammen alle sammen, og del på hvor mange det er. Medianen: Sett dem i rekkefølge, og ta den i midten. Typetallet: det som kommer flest ganger. Variasjonsbredden: det største minus det minste."
+ ],
+ "intro_calendar": [
+  "En uke har sju dager, et år tolv måneder. Tell fram i kalenderen – og knokene forteller hvilke måneder som har 31 dager: En måned på en knoke har 31, en i en dal har 30, eller februar med 28."
+ ],
+ "intro_charts": [
+  "Et søylediagram viser hvor mange det er av hver ting. For å lese det går vi fra toppen av søylen rett bort til tallene på siden. Sjekk først hva én strek teller – det er ikke alltid én."
+ ],
+ "intro_clock_reading": [
+  "Den lille viseren viser timene, den store viseren minuttene. Hvert tall på klokka er fem minutter for den store viseren: 3 er kvart over, 6 er halv – og husk at halv fire betyr halv time før fire – og 9 er kvart på."
+ ],
+ "intro_clock_time": [
+  "For å finne hvor lang tid det går, går vi først til neste hele time, så hele timer og så resten – og legger sammen minuttene. Husk at en time har 60 minutter."
+ ],
+ "intro_column_addition": [
+  "Nå setter vi opp i oppstilling, slik du skriver det i boka: tallene under hverandre, enere under enere og tiere under tiere. Vi begynner alltid med enerne, og blir en kolonne ti eller mer, får vi tieren i mente over neste kolonne."
+ ],
+ "intro_column_subtraction": [
+  "Nå setter vi opp i oppstilling: det største tallet øverst, enere under enere. Vi begynner med enerne. Er det øverste sifferet for lite, låner vi en tier fra neste kolonne: Vi stryker ut sifferet, skriver én mindre over det og setter et lite 1-tall foran sifferet som lånte."
+ ],
+ "intro_comparing": [
+  "For å se hvilket tall som er størst, teller vi først sifrene – flere sifre er størst. Like mange? Da sammenligner vi fra venstre, plass for plass."
+ ],
+ "intro_counting": [
+  "Ta på hver enkelt én gang mens du teller. Det siste tallet du sier, er hvor mange det er."
+ ],
+ "intro_decimals": [
+  "Desimaltall har et komma: Sifrene etter det er tideler, hundredeler og tusendeler. Når vi legger sammen eller trekker fra, setter vi kommaene under hverandre – da er det akkurat som med hele tall. Ganger 10 flytter hvert siffer én plass til venstre."
+ ],
+ "intro_division_facts": [
+  "Deling er gangetabellen baklengs: 56 delt på 8 spør hvor mange åttere som går opp i 56."
+ ],
+ "intro_doubles_halves": [
+  "Det dobbelte er tallet pluss seg selv. Halvparten er å dele likt mellom to."
+ ],
+ "intro_estimating": [
+  "Et overslag er et raskt omtrentlig svar. Vi runder av tallene så de er lette å regne med, og regner med de runde tallene. Det er lurt for å sjekke om et svar kan stemme."
+ ],
+ "intro_fraction_ops": [
+  "Nevneren sier hvor mange deler det hele er delt i, telleren hvor mange vi har. Vil vi ha andre deler, ganger vi teller og nevner med det samme tallet. Skal vi legge sammen, må delene være like store – samme nevner – og så legger vi sammen tellerne."
+ ],
+ "intro_fraction_shapes": [
+  "En brøk forteller hvor mye vi har av noe. Tallet under brøkstreken – nevneren – er hvor mange like store deler det hele er delt i; tallet over streken – telleren – er hvor mange av dem vi har."
+ ],
+ "intro_fractions_of_amounts": [
+  "For å finne en brøkdel av et tall deler vi det først i like store deler – nevneren sier hvor mange. Så tar vi så mange deler som telleren sier."
+ ],
+ "intro_linear_equations": [
+  "En likning er som en vekt: Begge sidene veier like mye. Vi kan gjøre hva vi vil, bare vi gjør det samme på begge sider – helt til x står alene."
+ ],
+ "intro_long_multiplication": [
+  "Nå setter vi opp gangestykket i oppstilling, slik du skriver det. Vi begynner med enerne: hvert siffer ganger det lille tallet. Eneren skrives ned, tierne har vi i mente – skrevet lite over neste kolonne – og legges til der."
+ ],
+ "intro_missing_numbers": [
+  "Når et tall mangler, snur vi regnestykket: En del som mangler i et plusstykke, finner vi med minus, og en faktor som mangler, med deling. Etterpå sjekker vi ved å sette tallet inn igjen."
+ ],
+ "intro_money": [
+  "Når du betaler, teller ekspeditøren opp fra prisen til det du betalte – først til en hel tier, så til en hel hundrer. Slik finner vi vekslepengene."
+ ],
+ "intro_negatives": [
+  "Under null fortsetter tallene: minus én, minus to – akkurat som et termometer om vinteren. Vi går alltid til null først, og så resten av veien."
+ ],
+ "intro_number_bonds": [
+  "Tallvenner er to tall som til sammen blir et helt tall – som 7 og 3, som blir 10. Kan du dem utenat, blir pluss og minus mye lettere."
+ ],
+ "intro_number_line": [
+  "På en tallinje står tallene på rekke med like store hopp. Finn først ut hva ett hopp er verdt, og tell så hoppene."
+ ],
+ "intro_number_patterns": [
+  "I en tallfølge blir hvert tall større eller mindre med like mye hver gang. Finn hoppet, så kan du finne tallet som mangler."
+ ],
+ "intro_odd_even": [
+  "Partall kan deles rettferdig mellom to. Bare det siste sifferet bestemmer: 0, 2, 4, 6 og 8 er partall – 1, 3, 5, 7 og 9 er oddetall."
+ ],
+ "intro_order_of_operations": [
+  "Når det er flere regnetegn, er det en rekkefølge: parenteser først, så gange og dele, så pluss og minus fra venstre."
+ ],
+ "intro_ordering": [
+  "Nå setter vi tall i rekkefølge. Finn det minste først, så det neste, og så videre – akkurat som å sammenligne to om gangen."
+ ],
+ "intro_percent_conversions": [
+  "En brøk, et desimaltall og en prosent kan være det samme. Prosent betyr hundredeler – gjør nevneren til 100, så er telleren prosenten. Som desimaltall er det hundredeler: to plasser etter kommaet."
+ ],
+ "intro_percentages": [
+  "Prosent betyr av hundre. 50 prosent er halvparten, 10 prosent er en tidel – og ut fra de to kan vi finne nesten alle prosenter."
+ ],
+ "intro_pie_charts": [
+  "Et sektordiagram er en sirkel delt i biter. Hele sirkelen er alle sammen – alt, hundre prosent – og hver bit er en del av det."
+ ],
+ "intro_place_value": [
+  "Et tall er bygd av sifre, og plassen et siffer står på, forteller hva det er verdt. Plassene leses fra høyre: først enerne, så tierne, så hundrerne. Hver plass er verdt ti ganger så mye som plassen til høyre for den."
+ ],
+ "intro_powers_roots": [
+  "Det lille tallet oppe i hjørnet sier hvor mange ganger tallet ganges med seg selv. 7 i andre er 7 ganger 7. 2 i tredje er 2 ganger 2 ganger 2. Kvadratroten spør den andre veien: Hvilket tall ganger seg selv blir dette?"
+ ],
+ "intro_primes": [
+  "Et primtall kan bare deles på 1 og seg selv – som 2, 3, 5, 7 og 11. For å sjekke prøver vi å dele på 2, 3, 5, 7 … men bare til divisoren ganger seg selv er større enn tallet."
+ ],
+ "intro_probability": [
+  "Sannsynlighet er sjansen for at noe skjer. Den skrives som en brøk: hvor mange måter det kan skje på i telleren, hvor mange måter det er i alt i nevneren."
+ ],
+ "intro_rates": [
+  "En rate er hvor mye for én – én time, én stykk. Finn den ene først, og gang eller del så."
+ ],
+ "intro_ratios": [
+  "Et forhold sier hvor mange deler hver får – 2 til 3 betyr to deler for hver tre. Det forkortes som en brøk. Skal noe deles i et forhold, legger vi sammen delene, finner ut hva én del er verdt, og tar så mange deler som hver skal ha."
+ ],
+ "intro_rounding": [
+  "Å avrunde er å finne nærmeste hele tier, hundrer eller tusen. Vi finner de to tallet ligger mellom, og ser på sifferet rett etter: fem eller mer runder opp, mindre runder ned."
+ ],
+ "intro_rounding_decimals": [
+  "Når vi avrunder et desimaltall, finner vi det siste sifferet vi beholder, og ser på sifferet rett etter: 5 eller mer runder opp, mindre lar det være som det er."
+ ],
+ "intro_scale": [
+  "Målestokken sier hvor mye mindre – eller større – en tegning er enn virkeligheten. 1 til 1000 betyr at 1 centimeter på papiret er 1000 centimeter i virkeligheten."
+ ],
+ "intro_shapes": [
+  "Flate figurer har sider – de rette strekene – og hjørner, der to sider møtes. En trekant har tre sider, et kvadrat fire like lange. Romfigurer er figurer du kan holde i hånden: De har flater – de flate sidene – kanter og hjørner."
+ ],
+ "intro_short_division": [
+  "Nå setter vi opp deling. Vi begynner fra venstre: Hvor mange ganger går divisoren opp i det første sifferet? Det som blir til overs, skrives lite foran neste siffer og blir med det."
+ ],
+ "intro_subtraction_facts": [
+  "Nå trekker vi fra i hodet. Regnestykket står på én linje, og vi bruker snarveier – som å telle baklengs, eller gå ned til ti først."
+ ],
+ "intro_symmetry": [
+  "En figur er symmetrisk når du kan brette den langs en linje så de to halvdelene dekker hverandre helt. Bretten er symmetrilinjen – den virker som et speil."
+ ],
+ "intro_times_tables": [
+  "Gange betyr så og så mange av: 3 ganger 4 er tre firere. Vi lærer hver gangetabell ut fra dem vi allerede kan – det dobbelte, halvparten av ti ganger og så videre."
+ ],
+ "intro_units": [
+  "For å bytte enhet finner vi ut hvor mange små enheter det går på én stor. Går vi til den mindre enheten, blir tallet større – så vi ganger. Går vi til den større, deler vi."
+ ],
+ "intro_venn": [
+  "Et venndiagram har to ringer som overlapper. Midten hører til begge ringene – tell den én gang. Alle utenfor ringene er i ingen av dem."
+ ],
+ "intro_volume": [
+  "Volum er hvor mye plass noe tar – hvor mange små kuber som får plass inni. Først ett lag: lengde ganger bredde kuber i bunnen. Så like mange lag som den er høy. En boks på 10 ganger 10 ganger 10 centimeter rommer én liter."
+ ],
+ "intro_word_problems": [
+  "I en tekstoppgave forteller historien hvilket regnestykke vi skal gjøre. Blir det flere? Pluss. Færre? Minus. Like store grupper? Gange. Deles det ut? Deling. Først regnestykket, så svaret."
+ ],
+ "label_hundred_thousands": [
+  "HT"
+ ],
+ "label_hundreds": [
+  "H"
+ ],
+ "label_ones": [
+  "E"
+ ],
+ "label_ten_thousands": [
+  "TT"
+ ],
+ "label_tens": [
+  "T"
+ ],
+ "label_thousands": [
+  "Tu"
+ ],
+ "measure_cm": [
+  "centimeter"
+ ],
+ "measure_dl": [
+  "desiliter"
+ ],
+ "measure_g": [
+  "gram"
+ ],
+ "measure_h": [
+  "timer"
+ ],
+ "measure_kg": [
+  "kilo"
+ ],
+ "measure_km": [
+  "kilometer"
+ ],
+ "measure_l": [
+  "liter"
+ ],
+ "measure_m": [
+  "meter"
+ ],
+ "measure_min": [
+  "minutter"
+ ],
+ "measure_ml": [
+  "milliliter"
+ ],
+ "measure_mm": [
+  "millimeter"
+ ],
+ "measure_one_cm": [
+  "en centimeter"
+ ],
+ "measure_one_dl": [
+  "en desiliter"
+ ],
+ "measure_one_g": [
+  "et gram"
+ ],
+ "measure_one_h": [
+  "en time"
+ ],
+ "measure_one_kg": [
+  "en kilo"
+ ],
+ "measure_one_km": [
+  "en kilometer"
+ ],
+ "measure_one_l": [
+  "en liter"
+ ],
+ "measure_one_m": [
+  "en meter"
+ ],
+ "measure_one_min": [
+  "ett minutt"
+ ],
+ "measure_one_ml": [
+  "en milliliter"
+ ],
+ "measure_one_mm": [
+  "en millimeter"
+ ],
+ "mistake_acute_is_small": [
+  "En stump vinkel er mer enn 90. Denne er mindre – spiss."
+ ],
+ "mistake_added": [
+  "Det ser ut som du la sammen tallene."
+ ],
+ "mistake_added_as_is": [
+  "Vi kan ikke legge sammen {big} og {small} med en gang – gjør {big} om til {small} først."
+ ],
+ "mistake_added_digits": [
+  "Pass på – vi legger ikke sammen sifrene, vi setter hvert av dem på sin egen plass."
+ ],
+ "mistake_added_instead": [
+  "Du la sammen – men tallet som mangler, er mindre. Prøv med minus."
+ ],
+ "mistake_added_not_multiplied": [
+  "Du la til – men teller og nevner skal ganges med det samme tallet."
+ ],
+ "mistake_added_not_took": [
+  "Du la dem sammen – men «hvor mange flere» er minus."
+ ],
+ "mistake_added_one": [
+  "Det dobbelte er tallet pluss seg selv, ikke pluss én."
+ ],
+ "mistake_added_the_bottoms": [
+  "Pass på – nevnerne skal ikke legges sammen. Delene er like store."
+ ],
+ "mistake_added_the_sides": [
+  "Sidene skal ikke legges sammen – volum er lengde ganger bredde ganger høyde."
+ ],
+ "mistake_added_the_small_number": [
+  "Det lille tallet skal ikke legges til – det sier hvor mange ganger vi skal gange."
+ ],
+ "mistake_answered_the_percent": [
+  "Det er selve prosenten – jeg vil ha {p} prosent av {amount}."
+ ],
+ "mistake_area_not_perimeter": [
+  "Det er arealet – plassen inni. Omkretsen er veien rundt kanten."
+ ],
+ "mistake_arr_added": [
+  "Det er pluss – det er {rows} rader med {cols} i hver, så det er gange."
+ ],
+ "mistake_arr_took_away": [
+  "Du tok bort én rad – hvor mange rader med {cols} blir {total}?"
+ ],
+ "mistake_bigger_bottom_smaller_parts": [
+  "Pass på – en større nevner betyr mindre deler. Gjør dem like store først."
+ ],
+ "mistake_cal_both_days": [
+  "Der telte du med begge dagene – den første dagen teller ikke."
+ ],
+ "mistake_cal_counted_back": [
+  "Det er å gå bakover – tell framover."
+ ],
+ "mistake_cal_counted_today": [
+  "I dag teller ikke – begynn med i morgen som én."
+ ],
+ "mistake_cnt_counted_full": [
+  "Det er de fulle rutene – tell de tomme."
+ ],
+ "mistake_cnt_missed": [
+  "Nesten – én ble hoppet over. Tell sakte igjen."
+ ],
+ "mistake_cnt_twice": [
+  "Nesten – én ble telt to ganger. Ta på hver enkelt én gang."
+ ],
+ "mistake_comma_wrong_way": [
+  "Kommaet flyttet seg feil vei – ganger gjør tallet større, delt på gjør det mindre."
+ ],
+ "mistake_commas_not_lined_up": [
+  "Jeg tror ikke kommaene sto under hverandre. Gi begge tallene like mange sifre etter kommaet først."
+ ],
+ "mistake_counted_a_ten_too_many": [
+  "Nesten – sjekk tierne igjen."
+ ],
+ "mistake_counted_corners": [
+  "Det er hjørnene – flatene er de flate sidene."
+ ],
+ "mistake_counted_edges": [
+  "Det er kantene – flatene er de flate sidene."
+ ],
+ "mistake_counted_from_left": [
+  "Husk å telle plassene fra høyre."
+ ],
+ "mistake_counted_in_ones": [
+  "Du telte én fram – men denne tallfølgen hopper {step} om gangen."
+ ],
+ "mistake_counted_like_hundreds": [
+  "Pass på – en time har 60 minutter, ikke 100."
+ ],
+ "mistake_counted_ones": [
+  "Du telte hvert hopp som én – men hvert hopp er {step} her."
+ ],
+ "mistake_counted_start": [
+  "Pass på at du ikke teller med tallet du begynner på."
+ ],
+ "mistake_counted_the_edge": [
+  "Du gikk rundt kanten – arealet er alle rutene inni."
+ ],
+ "mistake_counted_the_lines": [
+  "Du telte strekene – men hver strek teller {scale}."
+ ],
+ "mistake_counted_the_white": [
+  "Du telte de hvite delene – hvilke deler er fargelagt?"
+ ],
+ "mistake_did_not_sort": [
+  "Sett dem i rekkefølge først – og finn så midten."
+ ],
+ "mistake_digit_not_value": [
+  "Det er sifferet – men hva er det verdt på plassen sin?"
+ ],
+ "mistake_divided_by_one_part": [
+  "Du delte på Emmas deler – legg først sammen alle delene."
+ ],
+ "mistake_divided_by_three": [
+  "Det er {value} delt på 3. Kubikkroten ganger seg selv ganger seg selv må bli {value}."
+ ],
+ "mistake_divided_by_top": [
+  "Del i {den} deler først, og ta så {num} av dem."
+ ],
+ "mistake_doubled_instead": [
+  "Det er det dobbelte – jeg spurte etter halvparten."
+ ],
+ "mistake_even_is_not_prime": [
+  "{N} er et partall, så 2 går opp i det – det er ikke et primtall. Bare 2 selv er et primtall som er partall."
+ ],
+ "mistake_exact_not_estimate": [
+  "Det er det nøyaktige svaret – flott! Men et overslag regner med runde tall: Rund av først."
+ ],
+ "mistake_extra_ten": [
+  "Pass på tierne: Når enerne fyller opp til ti, er det én tier mindre igjen."
+ ],
+ "mistake_forgot_carry": [
+  "Jeg tror du glemte menten."
+ ],
+ "mistake_forgot_carry_mul": [
+  "Nesten! Men jeg tror du glemte å legge til det du hadde i mente."
+ ],
+ "mistake_forgot_divide": [
+  "Du er halvveis! Nå må vi dele også."
+ ],
+ "mistake_forgot_first_jump": [
+  "Nesten – husk det første lille hoppet."
+ ],
+ "mistake_forgot_rest": [
+  "Nesten – men jeg tror du glemte det som ble til overs. Det skal være med til neste siffer."
+ ],
+ "mistake_forgot_the_half": [
+  "Det er hele rektangelet – trekanten er bare halvparten av det."
+ ],
+ "mistake_forgot_the_rest": [
+  "Nesten – husk også de {rest} {small}."
+ ],
+ "mistake_forgot_the_top": [
+  "Det er én del – vi skal ha {num} av dem."
+ ],
+ "mistake_forgot_the_zero": [
+  "Nesten – men tierlinjen trenger sin 0: Det er {a} ganger {tens_value}, ikke {a} ganger {tens}."
+ ],
+ "mistake_forgot_to_pay_back": [
+  "Nesten! Husk at neste kolonne har lånt bort én."
+ ],
+ "mistake_forgot_to_share": [
+  "Det er alle lagt sammen – del det nå på {count}."
+ ],
+ "mistake_gave_half_the_gap": [
+  "Det er halvparten av avstanden – legg den nå til {a}."
+ ],
+ "mistake_gave_the_biggest": [
+  "Det er det største – variasjonsbredden er det største minus det minste."
+ ],
+ "mistake_gave_the_gap": [
+  "Det er hele avstanden – vi skal finne midten."
+ ],
+ "mistake_gave_the_total": [
+  "Det er hele tallet – jeg spør etter det som mangler."
+ ],
+ "mistake_good_over_bad": [
+  "I nevneren skal alle sammen stå – ikke bare de andre."
+ ],
+ "mistake_half_the_wrong_hour": [
+  "Nesten! Den lille viseren er forbi {h}, på vei mot {next_h}."
+ ],
+ "mistake_halved_instead": [
+  "Det er halvparten – jeg spurte etter det dobbelte."
+ ],
+ "mistake_halved_not_root": [
+  "Det er halvparten av {value}. Roten ganger seg selv må bli {value}."
+ ],
+ "mistake_hands_swapped": [
+  "Du byttet om viserne – den lille er timen, den store er minuttene."
+ ],
+ "mistake_kept_the_bottom": [
+  "Når du ganger brøker, ganges nevnerne også."
+ ],
+ "mistake_kept_the_top": [
+  "Når delene blir mindre, trenger vi flere av dem – gang telleren også."
+ ],
+ "mistake_left_to_right": [
+  "Det får du hvis du bare regner rett fra venstre – men gange og dele kommer først."
+ ],
+ "mistake_most_and_least": [
+  "Det er den andre enden av diagrammet – se på søylene igjen."
+ ],
+ "mistake_moved_x_wrong": [
+  "Når x flyttes over på den andre siden, trekkes det fra – det legges ikke til."
+ ],
+ "mistake_multiplied": [
+  "Det er gange – her skal vi dele."
+ ],
+ "mistake_multiplied_instead": [
+  "Gange gjør det større – denne gangen skal vi dele."
+ ],
+ "mistake_multiplied_the_bottom_too": [
+  "Ganger du med et helt tall, er det bare telleren som ganges."
+ ],
+ "mistake_neighbour_fact": [
+  "Det er svaret på nabostykket."
+ ],
+ "mistake_not_all_the_way": [
+  "Riktig så langt – men den kan forkortes mer."
+ ],
+ "mistake_obtuse_is_big": [
+  "Spiss er mindre enn 90 – denne er mer enn 90."
+ ],
+ "mistake_obtuse_under_180": [
+  "Konkav er mer enn 180 – denne er mindre."
+ ],
+ "mistake_odd_is_not_always_prime": [
+  "Pass på – ikke alle oddetall er primtall. {N} kan deles på {d}."
+ ],
+ "mistake_one_layer_only": [
+  "Det er ett lag – hvor mange lag er det?"
+ ],
+ "mistake_one_part_only": [
+  "Det er én del – hvor mange deler er det?"
+ ],
+ "mistake_one_place_only": [
+  "Nesten – kommaet flytter seg to plasser, ikke én."
+ ],
+ "mistake_only_ten_percent": [
+  "Det er 10 prosent – ta det nå {k} ganger."
+ ],
+ "mistake_only_two_sides": [
+  "Det er bare to av sidene – det er fire."
+ ],
+ "mistake_other_one": [
+  "Det er det andre – hør etter om jeg spurte etter det største eller det minste."
+ ],
+ "mistake_part_to_part": [
+  "I nevneren skal alle delene stå – ikke bare de hvite."
+ ],
+ "mistake_perimeter_not_area": [
+  "Det er omkretsen – veien rundt. Arealet er plassen inni: gange."
+ ],
+ "mistake_pie_added_others": [
+  "Det er de andre bitene til sammen – hvor mye er igjen av de 100 prosentene?"
+ ],
+ "mistake_pie_one_part": [
+  "Det er én del – ta så mange deler som telleren sier."
+ ],
+ "mistake_pie_percent_is_not_count": [
+  "Det er prosenten – hvor mange barn er det av {total}?"
+ ],
+ "mistake_pie_smallest": [
+  "Det er den minste biten – se etter den største."
+ ],
+ "mistake_prime_said_no": [
+  "Prøv selv: Går noe annet enn 1 og {n} opp i {n}?"
+ ],
+ "mistake_ratio_one_part": [
+  "Det er én del – Emma får {a} deler."
+ ],
+ "mistake_recipe_added": [
+  "Flere personer betyr ikke at vi legger til det samme – finn ut hva én person trenger, og gang så."
+ ],
+ "mistake_rectangle_not_square": [
+  "To av sidene er lengre enn de andre – så det er et rektangel."
+ ],
+ "mistake_reflex_over_180": [
+  "Stump stopper ved 180 – denne går lenger rundt."
+ ],
+ "mistake_right_is_90": [
+  "Det ville passet til en rett vinkel, 90 grader. Her er det {whole}."
+ ],
+ "mistake_round_is_360": [
+  "Bare en hel runde er 360 grader. Her er det {whole}."
+ ],
+ "mistake_rounded_the_wrong_way": [
+  "Se igjen på neste siffer: 5 eller mer går opp, mindre går ned."
+ ],
+ "mistake_rounded_to_ten": [
+  "Det er nærmeste tier – jeg spurte etter nærmeste {to}."
+ ],
+ "mistake_rounded_wrong_way": [
+  "Nesten – men se på sifferet på {next_place} igjen: fem eller mer går opp, mindre går ned."
+ ],
+ "mistake_rt_added": [
+  "Det er pluss – det er det samme igjen og igjen, så det er gange."
+ ],
+ "mistake_rt_multiplied": [
+  "Turen er kortere enn det – del, ikke gang."
+ ],
+ "mistake_rt_took_away": [
+  "Det er minus – del prisen på dem."
+ ],
+ "mistake_said_the_part": [
+  "Det er delen – hvor mange prosent av det hele er det?"
+ ],
+ "mistake_said_the_price": [
+  "Det er prisen – hvor mye får du tilbake?"
+ ],
+ "mistake_same_number": [
+  "Når enheten blir mindre, blir tallet større."
+ ],
+ "mistake_sc_added": [
+  "Målestokk betyr gange – ikke pluss."
+ ],
+ "mistake_sc_divided": [
+  "{S} til 1 gjør den større – gang."
+ ],
+ "mistake_sc_forgot_units": [
+  "Det er i centimeter – gjør det om til {unit}."
+ ],
+ "mistake_sc_multiplied": [
+  "Kartet er mindre enn virkeligheten – del, ikke gang."
+ ],
+ "mistake_sg_wrong_sign": [
+  "Sjekk fortegnet – står minus inni parentesen?"
+ ],
+ "mistake_sign_error": [
+  "Sjekk fortegnet – pluss eller minus?"
+ ],
+ "mistake_sign_wrong": [
+  "Nesten – men hvilken side av null lander vi på?"
+ ],
+ "mistake_smaller_from_bigger": [
+  "Pass på – i hver kolonne er det det øverste sifferet minus det nederste. Er det øverste minst, låner vi."
+ ],
+ "mistake_square_is_special": [
+  "Nesten – men alle fire sidene er like lange, så det er et kvadrat."
+ ],
+ "mistake_straight_is_180": [
+  "Det ville passet til en rett linje, 180 grader. Her er det {whole}."
+ ],
+ "mistake_subtracted": [
+  "Det ser ut som du trakk fra. Her skal vi legge sammen."
+ ],
+ "mistake_subtracted_instead": [
+  "Prøv med pluss: Tallet vi trakk fra, må være det største."
+ ],
+ "mistake_sym_added_line": [
+  "Tell avstanden fra linjen, ikke fra kanten."
+ ],
+ "mistake_sym_corner_lines": [
+  "Brett et rektangel fra hjørne til hjørne – halvdelene dekker ikke hverandre, så diagonalene teller ikke."
+ ],
+ "mistake_sym_counted_line": [
+  "Nesten – begynn å telle ved selve linjen."
+ ],
+ "mistake_sym_diagonals": [
+  "Ikke glem diagonalene – et kvadrat kan også brettes fra hjørne til hjørne."
+ ],
+ "mistake_sym_forgot_coloured": [
+  "Noen av dem er allerede fargelagt til høyre – trekk dem fra."
+ ],
+ "mistake_the_rest": [
+  "Det er det som er igjen – jeg spurte etter de {p} prosentene."
+ ],
+ "mistake_the_top_is_not_percent": [
+  "Telleren er ikke prosenten – gjør først nevneren til 100."
+ ],
+ "mistake_times_the_small_number": [
+  "Det er {a} ganger {n} – men det lille tallet sier hvor mange {a}-tall som skal ganges sammen."
+ ],
+ "mistake_took_away_not_divided": [
+  "Arealet er ikke den ene siden pluss den andre – det er gange, så vi deler."
+ ],
+ "mistake_took_the_middle": [
+  "Det er det midterste – medianen. Gjennomsnittet er alle lagt sammen og delt."
+ ],
+ "mistake_top_after_comma": [
+  "Ikke helt – gjør det om til hundredeler først."
+ ],
+ "mistake_upside_down": [
+  "Den står på hodet – de fargelagte delene står over streken, alle delene under."
+ ],
+ "mistake_value_not_digit": [
+  "Jeg spør etter selve sifferet, ikke hva det er verdt."
+ ],
+ "mistake_venn_added_rings": [
+  "Da teller midten to ganger – hvor mange barn er i ringene?"
+ ],
+ "mistake_venn_answered_rings": [
+  "Det er de som er i ringene – hvor mange er utenfor?"
+ ],
+ "mistake_venn_counted_middle": [
+  "Der er midten med – trekk dem fra."
+ ],
+ "mistake_venn_forgot_middle": [
+  "Nesten – de i midten liker også {item}."
+ ],
+ "mistake_vo_gave_volume": [
+  "Det er hvor mye som får plass inni – papiret er flatene utenpå."
+ ],
+ "mistake_vo_half_faces": [
+  "Nesten – det er tre flater. Det er to av hver."
+ ],
+ "mistake_wrong_direction": [
+  "Pass på – se om tallene blir større eller mindre."
+ ],
+ "mistake_wrong_factor": [
+  "Sjekk hvor mange {small} det er på {big1}."
+ ],
+ "mistake_wrong_inverse": [
+  "Husk å gjøre det motsatte: Står det pluss, trekker vi fra på begge sider."
+ ],
+ "mistake_wrong_operation": [
+  "Se på historien igjen – hva skjer: flere, færre, grupper eller deling?"
+ ],
+ "mistake_wrong_place": [
+  "Nesten – sjekk hvilken plass det står på."
+ ],
+ "mistake_wrong_way": [
+  "Går vi til en større enhet, blir tallet mindre – del."
+ ],
+ "mistake_wrote_whole_column": [
+  "Det skal bare stå ett siffer i hver kolonne – resten har vi i mente."
+ ],
+ "name_n1": [
+  "Nora"
+ ],
+ "name_n2": [
+  "Ali"
+ ],
+ "name_n3": [
+  "Ingrid"
+ ],
+ "name_n4": [
+  "Jakob"
+ ],
+ "name_n5": [
+  "Sara"
+ ],
+ "name_n6": [
+  "Filip"
+ ],
+ "nth_n10": [
+  "tiende"
+ ],
+ "nth_n2": [
+  "andre"
+ ],
+ "nth_n3": [
+  "tredje"
+ ],
+ "nth_n4": [
+  "fjerde"
+ ],
+ "nth_n5": [
+  "femte"
+ ],
+ "nth_n6": [
+  "sjette"
+ ],
+ "nth_n7": [
+  "sjuende"
+ ],
+ "nth_n8": [
+  "åttende"
+ ],
+ "nth_n9": [
+  "niende"
+ ],
+ "pattern_counted_start": [
+  "Du teller ofte med det første tallet. Begynn å telle fra det neste."
+ ],
+ "pattern_forgot_carry": [
+  "Jeg har lagt merke til at menten ofte smetter unna. Skal vi øve på akkurat den neste gang?"
+ ],
+ "pattern_neighbour_fact": [
+  "Du bommer ofte med ett steg i gangetabellen. Det hjelper å si gangetabellen høyt."
+ ],
+ "pattern_rounded_wrong_way": [
+  "Jeg har lagt merke til at opp og ned blir blandet. Neste gang øver vi på femmerregelen."
+ ],
+ "place_hundred_thousands": [
+  "hundretusenerplassen"
+ ],
+ "place_hundreds": [
+  "hundrerplassen"
+ ],
+ "place_ones": [
+  "enerplassen"
+ ],
+ "place_ten_thousands": [
+  "titusenerplassen"
+ ],
+ "place_tens": [
+  "tierplassen"
+ ],
+ "place_thousands": [
+  "tusenerplassen"
+ ],
+ "q_addition": [
+  "Hva er {a} pluss {b}?",
+  "{A} pluss {b} – hva blir det?",
+  "Hvor mye er {a} pluss {b}?"
+ ],
+ "q_angle_name": [
+  "En vinkel på {a} grader – hva slags vinkel er det?"
+ ],
+ "q_angle_point": [
+  "Rundt et punkt er det tre vinkler. To av dem er {a} og {b} grader. Hvor stor er den tredje?"
+ ],
+ "q_angle_right": [
+  "En rett vinkel er delt i to. Den ene delen er {a} grader. Hvor stor er den andre?"
+ ],
+ "q_angle_straight": [
+  "På en rett linje er den ene vinkelen {a} grader. Hvor stor er vinkelen ved siden av?"
+ ],
+ "q_angle_triangle": [
+  "I en trekant er to av vinklene {a} og {b} grader. Hvor stor er den tredje?"
+ ],
+ "q_area": [
+  "Et rektangel er {w} {unit} langt og {h} {unit} bredt. Hva er arealet?"
+ ],
+ "q_area_grid": [
+  "Hvor mange ruter er det i figuren?"
+ ],
+ "q_area_missing_side": [
+  "Et rektangel har et areal på {area} {sq_unit}. Den ene siden er {w} {unit}. Hvor lang er den andre?"
+ ],
+ "q_area_triangle": [
+  "En trekant har en grunnlinje på {w} {unit} og en høyde på {h} {unit}. Hva er arealet?"
+ ],
+ "q_arr_count": [
+  "Det er {rows} rader med {cols} prikker i hver. Hvor mange prikker er det i alt?"
+ ],
+ "q_arr_rows": [
+  "{Total} prikker er satt opp med {cols} i hver rad. Hvor mange rader er det?"
+ ],
+ "q_arr_turn": [
+  "{Rows} rader med {cols} prikker blir {answer}. Nå blir prikkene snudd: {cols} rader med {rows}. Hvor mange prikker er det nå?"
+ ],
+ "q_av_mean": [
+  "Hva er gjennomsnittet av {nums}?"
+ ],
+ "q_av_median": [
+  "Hva er medianen av {nums}?"
+ ],
+ "q_av_mode": [
+  "Hva er typetallet av {nums} – tallet som kommer flest ganger?"
+ ],
+ "q_av_range": [
+  "Hva er variasjonsbredden av {nums}?"
+ ],
+ "q_bond_part": [
+  "{Whole} er {part} pluss hva?",
+  "Hva må du legge til {part} for å få {whole}?"
+ ],
+ "q_bond_whole": [
+  "Hva blir {part} og {other} til sammen?",
+  "Hva er {part} pluss {other}?"
+ ],
+ "q_cal_days_between": [
+  "Hvor mange dager er det fra den {a}. til den {b}. {month}?"
+ ],
+ "q_cal_days_in_month": [
+  "Hvor mange dager er det i {month}?"
+ ],
+ "q_cal_month_after": [
+  "Hvilken måned kommer etter {month}?"
+ ],
+ "q_cal_months_after": [
+  "Hvilken måned er det {n} måneder etter {month}?"
+ ],
+ "q_cal_weekday_after": [
+  "Hvis det er {day} i dag, hvilken dag er det om {n} dager?"
+ ],
+ "q_cal_weeks": [
+  "Hvor mange hele uker er {days} dager?"
+ ],
+ "q_chart_difference": [
+  "Diagrammet viser barnas favoritt{theme}. Hvor mange flere valgte {item} enn {item2}?"
+ ],
+ "q_chart_least": [
+  "Diagrammet viser barnas favoritt{theme}. Hva valgte færrest barn?"
+ ],
+ "q_chart_most": [
+  "Diagrammet viser barnas favoritt{theme}. Hva valgte flest barn?"
+ ],
+ "q_chart_read": [
+  "Diagrammet viser barnas favoritt{theme}. Hvor mange valgte {item}?"
+ ],
+ "q_chart_total": [
+  "Diagrammet viser barnas favoritt{theme}. Hvor mange barn er det i alt?"
+ ],
+ "q_clock_reading": [
+  "Hva er klokka på uret?",
+  "Se på klokka. Hva er klokka?"
+ ],
+ "q_cmp_biggest": [
+  "Hva er størst: {a} eller {b}?"
+ ],
+ "q_cmp_smallest": [
+  "Hva er minst: {a} eller {b}?"
+ ],
+ "q_cnt_count": [
+  "Hvor mange {colour} prikker er det?"
+ ],
+ "q_cnt_make_ten": [
+  "Det er {n} prikker i tierrammen. Hvor mange til trengs for å få ti?"
+ ],
+ "q_cnt_one_less": [
+  "Det er {n} {colour} prikker. Én forsvinner. Hvor mange er det igjen?"
+ ],
+ "q_cnt_one_more": [
+  "Det er {n} {colour} prikker. Det kommer én til. Hvor mange er det nå?"
+ ],
+ "q_column_addition": [
+  "Sett opp og regn: {a} pluss {b}.",
+  "I oppstilling: Hva er {a} pluss {b}?"
+ ],
+ "q_column_subtraction": [
+  "Sett opp og regn: {a} minus {b}.",
+  "I oppstilling: Hva er {a} minus {b}?"
+ ],
+ "q_dec_to_pct": [
+  "Hvor mange prosent er {dec}?"
+ ],
+ "q_decimals_add": [
+  "Hva er {a} pluss {b}?"
+ ],
+ "q_decimals_divide": [
+  "Hva er {a} delt på {f}?"
+ ],
+ "q_decimals_sub": [
+  "Hva er {a} minus {b}?"
+ ],
+ "q_decimals_times": [
+  "Hva er {a} ganger {f}?"
+ ],
+ "q_division": [
+  "Hva er {a} delt på {b}?",
+  "Hvor mange ganger går {b} opp i {a}?"
+ ],
+ "q_double": [
+  "Hva er det dobbelte av {n}?",
+  "Det dobbelte av {n} – hvor mye er det?"
+ ],
+ "q_equation": [
+  "Løs likningen {eq}. Hva er x?",
+  "Her er en likning: {eq}. Hva er x?"
+ ],
+ "q_estimate": [
+  "Omtrent hvor mye er {sum}? Gjør et overslag.",
+  "Gjør et overslag: Hva er {sum} omtrent?"
+ ],
+ "q_frac_to_dec": [
+  "Hva er {frac} som desimaltall?"
+ ],
+ "q_frac_to_pct": [
+  "Hvor mange prosent er {frac}?"
+ ],
+ "q_fraction_add": [
+  "Hva er {frac1} pluss {frac2}?"
+ ],
+ "q_fraction_add_any": [
+  "Hva er {frac1} pluss {frac2}?"
+ ],
+ "q_fraction_add_related": [
+  "Hva er {frac1} pluss {frac2}?"
+ ],
+ "q_fraction_compare": [
+  "Hva er størst, {frac1} eller {frac2}?"
+ ],
+ "q_fraction_equivalent": [
+  "{Frac} er det samme som hvor mange {c}-deler? Hva skal stå i telleren?"
+ ],
+ "q_fraction_of": [
+  "Hva er {frac} av {amount}?"
+ ],
+ "q_fraction_shape": [
+  "Hvor stor del av figuren er fargelagt?",
+  "Se på figuren. Hvor stor brøkdel er fargelagt?"
+ ],
+ "q_fraction_simplify": [
+  "Forkort {frac} så mye som mulig."
+ ],
+ "q_fraction_sub": [
+  "Hva er {frac1} minus {frac2}?"
+ ],
+ "q_fraction_sub_any": [
+  "Hva er {frac1} minus {frac2}?"
+ ],
+ "q_fraction_times": [
+  "Hva er {frac1} ganger {frac2}?"
+ ],
+ "q_fraction_times_whole": [
+  "Hva er {frac1} ganger {n2}?"
+ ],
+ "q_half": [
+  "Hva er halvparten av {n}?",
+  "Halvparten av {n} – hvor mye er det?"
+ ],
+ "q_long_multiplication": [
+  "Hva er {a} ganger {b}? Vi setter det opp.",
+  "Sett opp: {a} ganger {b}."
+ ],
+ "q_missing_add_first": [
+  "Hva pluss {b} blir {c}?"
+ ],
+ "q_missing_add_second": [
+  "{A} pluss hva blir {c}?"
+ ],
+ "q_missing_mult_first": [
+  "Hva ganger {b} blir {c}?"
+ ],
+ "q_missing_mult_second": [
+  "{A} ganger hva blir {c}?"
+ ],
+ "q_missing_sub_first": [
+  "Hva minus {b} blir {c}?"
+ ],
+ "q_missing_sub_second": [
+  "{A} minus hva blir {c}?"
+ ],
+ "q_money_change": [
+  "Et blad koster {price} kroner, og du betaler med {paid}. Hvor mye får du igjen?",
+  "En is koster {price} kroner. Du betaler med {paid} kroner. Hva får du tilbake?"
+ ],
+ "q_neg_sum": [
+  "Hva er {sum}?"
+ ],
+ "q_neg_temp_fall": [
+  "Det er {a} grader. Temperaturen synker {d} grader. Hvor mange grader er det nå?"
+ ],
+ "q_neg_temp_rise": [
+  "Det er {a} grader. Temperaturen stiger {d} grader. Hvor mange grader er det nå?"
+ ],
+ "q_number_line_arrow": [
+  "Tallinjen går fra {start} til {end} på {jumps} like store hopp. Pilen står ved strek nummer {k}. Hvilket tall er det?"
+ ],
+ "q_number_line_halfway": [
+  "Hvilket tall ligger midt mellom {a} og {b}?"
+ ],
+ "q_odd_even": [
+  "Er {n} et partall eller et oddetall?"
+ ],
+ "q_ord_biggest_first": [
+  "Sett dem i rekkefølge, største først: {nums}."
+ ],
+ "q_ord_smallest_first": [
+  "Sett dem i rekkefølge, minste først: {nums}."
+ ],
+ "q_order_of_operations": [
+  "Hva er {expr}?"
+ ],
+ "q_pattern": [
+  "Hva mangler: {seq}?",
+  "Hvilket tall mangler her: {seq}?"
+ ],
+ "q_pct_to_dec": [
+  "Hva er {pct} prosent som desimaltall?"
+ ],
+ "q_pct_to_frac": [
+  "Hva er {pct} prosent som brøk, forkortet så mye som mulig?"
+ ],
+ "q_percent_of": [
+  "Hva er {p} prosent av {amount}?"
+ ],
+ "q_perimeter": [
+  "Et rektangel er {w} {unit} langt og {h} {unit} bredt. Hva er omkretsen?"
+ ],
+ "q_pie_biggest": [
+  "Sektordiagrammet viser barnas favoritt{theme}. Hva valgte flest barn?"
+ ],
+ "q_pie_fraction": [
+  "{Total} barn valgte favoritt{theme}. {Frac} av sirkelen er {item}. Hvor mange valgte {item}?"
+ ],
+ "q_pie_missing": [
+  "I sektordiagrammet over favoritt{theme} mangler tallet på biten med {item}. Hvor mange prosent er det?"
+ ],
+ "q_pie_percent": [
+  "{Total} barn valgte favoritt{theme}, og {pc} prosent valgte {item}. Hvor mange barn er det?"
+ ],
+ "q_power_cube": [
+  "Hva er {a} i tredje?"
+ ],
+ "q_power_n": [
+  "Hva er {a} opphøyd i {nth}?"
+ ],
+ "q_power_signed": [
+  "Hva er minus {a} opphøyd i {nth} – uten parentes?"
+ ],
+ "q_power_signed_bracket": [
+  "Hva er minus {a} i parentes, opphøyd i {nth}?"
+ ],
+ "q_power_square": [
+  "Hva er {a} i andre?"
+ ],
+ "q_prime_no": [
+  "Er {n} et primtall?"
+ ],
+ "q_prime_yes": [
+  "Er {n} et primtall?"
+ ],
+ "q_probability_bag": [
+  "En pose har {n} {colour} kuler og {m} {other} kuler. Du trekker én uten å se. Hva er sannsynligheten for at den er {colour1}?"
+ ],
+ "q_probability_dice": [
+  "Du kaster en terning. Hva er sannsynligheten for å få {event}?"
+ ],
+ "q_pv_build": [
+  "Hvilket tall er {parts}?",
+  "Sett dem sammen: {parts}. Hvilket tall blir det?"
+ ],
+ "q_pv_digit": [
+  "Hvilket siffer står på {place} i {number}?"
+ ],
+ "q_pv_value": [
+  "Hva er sifferet {digit} verdt i tallet {number}?",
+  "I tallet {number} – hva er {digit} verdt?"
+ ],
+ "q_rate_distance": [
+  "En bil kjører {speed} kilometer i timen. Hvor langt kommer den på {hours} timer?"
+ ],
+ "q_rate_for_many": [
+  "Én bolle koster {one}. Hva koster {n} boller?"
+ ],
+ "q_rate_per_one": [
+  "{N} boller koster {total} til sammen. Hva koster én bolle?"
+ ],
+ "q_rate_time": [
+  "En sykkeltur er {km} kilometer, og du sykler {speed} kilometer i timen. Hvor mange timer tar det?"
+ ],
+ "q_ratio_scale": [
+  "En oppskrift til {n} personer bruker {amount} {thing}. Hvor mange trengs til {m} personer?"
+ ],
+ "q_ratio_share": [
+  "{Total} karameller deles mellom Emma og Noah i forholdet {a} til {b}. Hvor mange får Emma?"
+ ],
+ "q_ratio_simplify": [
+  "Forkort forholdet {a} til {b} så mye som mulig."
+ ],
+ "q_root_cbrt": [
+  "Hva er kubikkroten av {value}?"
+ ],
+ "q_root_sqrt": [
+  "Hva er kvadratroten av {value}?"
+ ],
+ "q_round_decimal_hundredth": [
+  "Rund av {x} til to desimaler."
+ ],
+ "q_round_decimal_tenth": [
+  "Rund av {x} til én desimal."
+ ],
+ "q_round_decimal_whole": [
+  "Rund av {x} til nærmeste hele tall."
+ ],
+ "q_rounding": [
+  "Hva er {n} avrundet til nærmeste {to}?",
+  "Rund av {n} til nærmeste {to}."
+ ],
+ "q_sc_back": [
+  "På et kart i målestokk 1 til {s} – hvor mange centimeter er {real} {unit} i virkeligheten?"
+ ],
+ "q_sc_enlarge": [
+  "En maur er {mm} millimeter lang. Den blir tegnet i målestokk {s} til 1. Hvor lang er tegningen, i millimeter?"
+ ],
+ "q_sc_map": [
+  "På et kart i målestokk 1 til {s} er en vei {cm} centimeter lang. Hvor lang er den i virkeligheten, i {unit}?"
+ ],
+ "q_sc_model": [
+  "En modellbil er laget i målestokk 1 til {s}. Modellen er {cm} centimeter lang. Hvor lang er den ekte bilen, i centimeter?"
+ ],
+ "q_shape_corners": [
+  "Hvor mange hjørner har {a_shape}?"
+ ],
+ "q_shape_name": [
+  "Hva heter denne figuren?"
+ ],
+ "q_shape_sides": [
+  "Hvor mange sider har {a_shape}?"
+ ],
+ "q_short_division": [
+  "Hva er {a} delt på {b}? Vi setter det opp.",
+  "Sett opp: {a} delt på {b}."
+ ],
+ "q_solid_faces": [
+  "Hvor mange flater har {a_shape}?"
+ ],
+ "q_solid_name": [
+  "Hva heter denne romfiguren?"
+ ],
+ "q_subtraction": [
+  "Hva er {a} minus {b}?",
+  "{A} minus {b} – hvor mye blir igjen?",
+  "Hvor mye er {a} minus {b}?"
+ ],
+ "q_sym_complete": [
+  "Halvparten av figuren er tegnet til venstre for symmetrilinjen. Hvor mange ruter til må du fargelegge til høyre for at den skal bli symmetrisk?"
+ ],
+ "q_sym_lines": [
+  "Hvor mange symmetrilinjer har {a_shape}?"
+ ],
+ "q_sym_mirror": [
+  "Symmetrilinjen er ved {line}. En prikk er ved {x}. Hvor er speilbildet?"
+ ],
+ "q_time_between": [
+  "Filmen begynner klokka {start} og slutter klokka {end}. Hvor mange minutter varer den?",
+  "Fra klokka {start} til klokka {end} – hvor mange minutter er det?"
+ ],
+ "q_times": [
+  "Hva er {a} ganger {b}?",
+  "{A} ganger {b}?",
+  "Hvor mye er {a} ganger {b}?"
+ ],
+ "q_times_factor": [
+  "{Table} ganger hva blir {product}?",
+  "Hvor mange ganger går {table} opp i {product}?"
+ ],
+ "q_units_to_big": [
+  "Hvor mange {big} er {m} {small}?"
+ ],
+ "q_units_to_small": [
+  "Hvor mange {small} er {n} {big}?"
+ ],
+ "q_units_two": [
+  "Hvor mange {small} er {n} {big} og {rest} {small}?"
+ ],
+ "q_venn_both": [
+  "I en klasse på {total} liker {in_a} {item}, {in_b} liker {item2}, og {neither} liker ingen av delene. Hvor mange liker begge deler?"
+ ],
+ "q_venn_neither": [
+  "Det er {total} barn i klassen. {A_only} liker bare {item}, {both} liker begge deler, og {b_only} liker bare {item2}. Hvor mange liker ingen av delene?"
+ ],
+ "q_venn_only": [
+  "{In_a} barn liker {item}, og {both} av dem liker også {item2}. Hvor mange liker bare {item}?"
+ ],
+ "q_venn_ring": [
+  "Diagrammet viser hva barn liker: {a_only} liker bare {item}, {both} liker begge deler, og {b_only} liker bare {item2}. Hvor mange barn liker {item}?"
+ ],
+ "q_volume_box": [
+  "En boks er {l} cm lang, {w} cm bred og {h} cm høy. Hva er volumet?"
+ ],
+ "q_volume_count": [
+  "Hvor mange små kuber er boksen bygd av?"
+ ],
+ "q_volume_litres": [
+  "Et akvarium er {l} cm langt, {w} cm bredt og {h} cm høyt. Hvor mange liter rommer det?"
+ ],
+ "q_volume_missing": [
+  "En boks rommer {vol} kubikkcentimeter. Den er {l} cm lang og {w} cm bred. Hvor høy er den?"
+ ],
+ "q_volume_surface": [
+  "En boks er {l} ganger {w} ganger {h} centimeter. Hvor mange kvadratcentimeter papir trengs for å dekke den hele veien rundt?"
+ ],
+ "q_what_percent": [
+  "Hvor mange prosent er {part} av {whole}?"
+ ],
+ "q_word_problem_homework": [
+  "La oss finne regnestykket i fortellingen din."
+ ],
+ "q_wp_add_1": [
+  "{Kid} har {a} klinkekuler og får {b} til. Hvor mange klinkekuler har {kid} nå?"
+ ],
+ "q_wp_add_2": [
+  "Det er {a} barn i skolegården. {B} til kommer. Hvor mange barn er det nå?"
+ ],
+ "q_wp_add_3": [
+  "{Kid} leste {a} sider i går og {b} sider i dag. Hvor mange sider er det i alt?"
+ ],
+ "q_wp_div_1": [
+  "{Kid} deler {a} karameller rettferdig mellom {b} venner. Hvor mange får hver venn?"
+ ],
+ "q_wp_div_2": [
+  "{A} barn skal deles i lag med {b} i hvert. Hvor mange lag blir det?"
+ ],
+ "q_wp_div_3": [
+  "{A} egg skal i esker med {b} i hver. Hvor mange esker trenger vi?"
+ ],
+ "q_wp_mult_1": [
+  "Det er {a} poser med {b} epler i hver. Hvor mange epler er det?"
+ ],
+ "q_wp_mult_2": [
+  "{Kid} kjøper {a} pakker med kort, med {b} kort i hver. Hvor mange kort er det?"
+ ],
+ "q_wp_mult_3": [
+  "I en sal er det {a} rader med {b} stoler i hver. Hvor mange stoler er det?"
+ ],
+ "q_wp_sub_1": [
+  "{Kid} har {a} karameller og spiser {b}. Hvor mange er igjen?"
+ ],
+ "q_wp_sub_2": [
+  "Det sitter {a} fugler på taket. {B} flyr bort. Hvor mange sitter der fortsatt?"
+ ],
+ "q_wp_sub_3": [
+  "{Kid} har {a} klistremerker. En venn har {b}. Hvor mange flere har {kid}?"
+ ],
+ "sign_decimal": [
+  ","
+ ],
+ "sign_divide": [
+  ":"
+ ],
+ "sign_time": [
+  ":"
+ ],
+ "square_cm": [
+  "kvadratcentimeter"
+ ],
+ "square_m": [
+  "kvadratmeter"
+ ],
+ "step_an_add_known": [
+  "Først de to vi kjenner: {a} pluss {b} er {used} grader."
+ ],
+ "step_an_is_acute": [
+  "{A} grader er mindre enn 90, så det er en spiss vinkel."
+ ],
+ "step_an_is_obtuse": [
+  "{A} grader er mer enn 90, men mindre enn 180, så det er en stump vinkel."
+ ],
+ "step_an_is_reflex": [
+  "{A} grader er mer enn 180, så det er en konkav vinkel."
+ ],
+ "step_an_is_right": [
+  "Nøyaktig 90 grader er en rett vinkel – den markerer vi med en liten firkant."
+ ],
+ "step_an_is_straight": [
+  "180 grader er en strak vinkel – vinkelbeina danner en rett linje."
+ ],
+ "step_an_left_point": [
+  "En hel runde er 360 grader, så 360 minus {used} er {answer} grader."
+ ],
+ "step_an_left_right": [
+  "En rett vinkel er 90 grader, så 90 minus {used} er {answer} grader."
+ ],
+ "step_an_left_straight": [
+  "En rett linje er 180 grader, så 180 minus {used} er {answer} grader."
+ ],
+ "step_an_left_triangle": [
+  "Vinklene i en trekant er til sammen 180 grader, så 180 minus {used} er {answer} grader."
+ ],
+ "step_ap_area": [
+  "Lengde ganger bredde: {w} ganger {h} er {answer} {sq_unit}."
+ ],
+ "step_ap_grid_rows": [
+  "Det er {h} rader med {w} ruter i hver: {h} ganger {w} er {answer} ruter."
+ ],
+ "step_ap_missing_side": [
+  "{W} ganger hva er {area}? {Area} delt på {w} er {answer}, så siden er {answer} {unit}."
+ ],
+ "step_ap_perimeter_double": [
+  "Det er to av hver, så to ganger {half} er {answer} {unit}."
+ ],
+ "step_ap_perimeter_half": [
+  "Én lang side og én kort side: {w} pluss {h} er {half}."
+ ],
+ "step_ap_tri_half": [
+  "Trekanten er halvparten: Halvparten av {rect} er {answer} {sq_unit}."
+ ],
+ "step_ap_tri_rect": [
+  "Rektangelet rundt den er {w} ganger {h}, som er {rect} {sq_unit}."
+ ],
+ "step_arr_one_row": [
+  "Én rad har {cols} prikker."
+ ],
+ "step_arr_same": [
+  "Så {cols} ganger {rows} er også {answer}."
+ ],
+ "step_arr_share": [
+  "{Total} delt på {cols} er {answer} rader."
+ ],
+ "step_arr_times": [
+  "{Rows} rader med {cols} er {rows} ganger {cols}: {answer}."
+ ],
+ "step_arr_turned": [
+  "Når vi snur den, kommer det ingen nye prikker, og ingen forsvinner."
+ ],
+ "step_av_ends": [
+  "Det største er {big}, det minste {small}."
+ ],
+ "step_av_middle": [
+  "Det i midten er nummer {place}: {answer}."
+ ],
+ "step_av_middle_two": [
+  "Når det er et partall antall tall, er det to i midten, {lo} og {hi}. Medianen er midt mellom dem: {answer}."
+ ],
+ "step_av_most": [
+  "{Answer} kommer {times} ganger – flere enn noe annet."
+ ],
+ "step_av_range": [
+  "{Big} minus {small} er {answer}."
+ ],
+ "step_av_share": [
+  "Det er {count} tall, så {total} delt på {count} er {answer}."
+ ],
+ "step_av_sort": [
+  "I rekkefølge: {sorted}."
+ ],
+ "step_av_sum": [
+  "Alle sammen: {total}."
+ ],
+ "step_back_to_ten": [
+  "Først ned til ti: {a} minus {first} er ti."
+ ],
+ "step_bond_count_down": [
+  "Det går fortere baklengs: Begynn på {whole} og tell {part} tilbake: {count}."
+ ],
+ "step_bond_count_up": [
+  "Tell opp fra {part} til {whole}: {count}."
+ ],
+ "step_bond_done": [
+  "{Part} pluss {other} er {whole}."
+ ],
+ "step_bond_join": [
+  "{To_ten} pluss {tens} er {other}."
+ ],
+ "step_bond_ten_to_whole": [
+  "Fra {next_ten} opp til {whole} er det {tens}."
+ ],
+ "step_bond_tens": [
+  "{Part} er hele tiere, så det er lett: {part} pluss {other} er {whole}."
+ ],
+ "step_bond_to_next_ten": [
+  "Fra {part} opp til {next_ten} er det {to_ten}."
+ ],
+ "step_bond_whole": [
+  "{Part} og {other} er {whole} til sammen."
+ ],
+ "step_cal_between": [
+  "{B} minus {a} er {answer} dager."
+ ],
+ "step_cal_count_days": [
+  "Tell {n} dager fram fra {day}: {answer}."
+ ],
+ "step_cal_count_months": [
+  "Fra {month} og {n} måneder fram er {answer}."
+ ],
+ "step_cal_day_is": [
+  "Det er {answer}."
+ ],
+ "step_cal_days_are": [
+  "{Month} har {answer} dager."
+ ],
+ "step_cal_knuckles": [
+  "Tell på knokene: En knoke er 31, en dal er 30 – februar har 28."
+ ],
+ "step_cal_next_month": [
+  "Etter {month} kommer {answer}."
+ ],
+ "step_cal_rest": [
+  "Og {r} dager til overs."
+ ],
+ "step_cal_seven": [
+  "En uke er 7 dager: {days} delt på 7 er {w}."
+ ],
+ "step_cal_week_round": [
+  "Sju dager er en hel uke – tilbake til {day}. Så {rest} dager til: {answer}."
+ ],
+ "step_ch_difference": [
+  "{A} minus {b} er {answer}, så {answer} flere valgte {item}."
+ ],
+ "step_ch_least": [
+  "Den laveste søylen er {item} – bare {value} barn."
+ ],
+ "step_ch_most": [
+  "Den høyeste søylen er {item} – {value} barn."
+ ],
+ "step_ch_read": [
+  "Vi går fra toppen av søylen for {item} rett bort: Den når opp til {answer}."
+ ],
+ "step_ch_read_all": [
+  "Søylene er {nums}."
+ ],
+ "step_ch_read_scale": [
+  "Hver strek teller {scale}. Søylen for {item} når opp til {lines} streker, så det er {answer}."
+ ],
+ "step_ch_read_two": [
+  "{Item} når opp til {a}, og {item2} når opp til {b}."
+ ],
+ "step_ch_total": [
+  "Til sammen er det {answer} barn."
+ ],
+ "step_cmp_done_biggest": [
+  "Så {answer} er størst."
+ ],
+ "step_cmp_done_smallest": [
+  "Så {answer} er minst."
+ ],
+ "step_cmp_more_digits": [
+  "{Big} har flere sifre enn {small}, så det er størst."
+ ],
+ "step_cmp_place": [
+  "Like mange sifre. På {place} har {big} {x}, og {small} har {y}, så {big} er størst."
+ ],
+ "step_cnt_empty": [
+  "Tell de tomme rutene: {answer} til blir ti."
+ ],
+ "step_cnt_last": [
+  "Det siste tallet du sa, er {answer} – det er {answer}."
+ ],
+ "step_cnt_one_less": [
+  "{N} og én mindre er {answer}."
+ ],
+ "step_cnt_one_more": [
+  "{N} og én til er {answer}."
+ ],
+ "step_cnt_touch": [
+  "Ta på hver prikk én gang mens du teller: én, to, tre …"
+ ],
+ "step_column": [
+  "På {place}: {x} pluss {y} er {col}."
+ ],
+ "step_column_carry_in": [
+  "På {place}: {x} pluss {y} pluss {carry_in} i mente er {col}."
+ ],
+ "step_column_done": [
+  "{A} pluss {b} er {sum}."
+ ],
+ "step_column_final_carry": [
+  "Til slutt skriver vi menten forrest."
+ ],
+ "step_column_write_carry": [
+  "Vi skriver {write} og har {carry_out} i mente."
+ ],
+ "step_count_back": [
+  "Begynn på {a} og tell {b} tilbake: {count}."
+ ],
+ "step_count_on": [
+  "Begynn på {big} og tell {small} videre: {count}."
+ ],
+ "step_cr_hour_after": [
+  "Den lille viseren har akkurat gått forbi {h}."
+ ],
+ "step_cr_hour_between": [
+  "Den lille viseren står mellom {h} og {next_h} – den har ikke kommet til {next_h} ennå, så timen er fortsatt {h}."
+ ],
+ "step_cr_hour_on": [
+  "Den lille viseren står på {h}."
+ ],
+ "step_cr_minutes_any": [
+  "Den store viseren står {m} små streker etter tolv: {m} minutter."
+ ],
+ "step_cr_minutes_fives": [
+  "Den store viseren står på {mark}. Hvert tall er fem minutter: {mark} ganger 5 er {m} minutter."
+ ],
+ "step_cr_say": [
+  "Da er klokka {time}."
+ ],
+ "step_dc_comma_back": [
+  "Kommaet settes tilbake, {places} plasser fra høyre: {answer}."
+ ],
+ "step_dc_divide": [
+  "Delt på {f} flytter hvert siffer {moves} plasser til høyre – kommaet flytter seg {moves} til venstre: {answer}."
+ ],
+ "step_dc_line_up": [
+  "Kommaene under hverandre: Begge tallene får {places} sifre etter kommaet."
+ ],
+ "step_dc_times": [
+  "Ganger {f} flytter hvert siffer {moves} plasser til venstre – kommaet flytter seg {moves} til høyre: {answer}."
+ ],
+ "step_dc_whole_add": [
+  "Uten komma er det {ai} pluss {bi}, og det er {si}."
+ ],
+ "step_dc_whole_sub": [
+  "Uten komma er det {ai} minus {bi}, og det er {si}."
+ ],
+ "step_div_check": [
+  "Sjekk: {q} ganger {b} er {a}. Så {a} delt på {b} er {q}."
+ ],
+ "step_div_think_table": [
+  "Tenk på {b}-gangen: Hva ganger {b} blir {a}? Det gjør {q}."
+ ],
+ "step_double_join": [
+  "{Dt} pluss {do} er {answer}."
+ ],
+ "step_double_ones": [
+  "Det dobbelte av enerne: Det dobbelte av {ones} er {do}."
+ ],
+ "step_double_plus_itself": [
+  "Det dobbelte av {n} er {n} pluss {n}: {answer}."
+ ],
+ "step_double_tens": [
+  "Det dobbelte av tierne: Det dobbelte av {tens} er {dt}."
+ ],
+ "step_eq_add": [
+  "Legg til {n} på begge sider: {eq_after}."
+ ],
+ "step_eq_check": [
+  "Sjekk: Sett inn x lik {x}, så blir venstre side {left}, akkurat som den skal."
+ ],
+ "step_eq_divide": [
+  "Del begge sider på {n}: {eq_after}."
+ ],
+ "step_eq_move_x": [
+  "Trekk {n} x fra på begge sider. Da står det {eq_after}."
+ ],
+ "step_eq_subtract": [
+  "Trekk {n} fra på begge sider: {eq_after}."
+ ],
+ "step_es_calc": [
+  "Nå med de runde tallene: {sum_r} er {answer}."
+ ],
+ "step_es_round": [
+  "{N} avrundet til nærmeste {to} er {r}."
+ ],
+ "step_fo_add_tops": [
+  "Nevnerne er like, så vi legger sammen tellerne: {a} pluss {b} er {top}."
+ ],
+ "step_fo_add_tops_related": [
+  "Nå er nevnerne like: {a2} pluss {b} er {top}."
+ ],
+ "step_fo_both_into": [
+  "Da er {frac1} det samme som {frac1b}, og {frac2} er {frac2b}."
+ ],
+ "step_fo_common": [
+  "Både {n} og {d} kan deles på {g}."
+ ],
+ "step_fo_common_bottom": [
+  "Først like store deler: Det minste tallet som både {d1} og {d2} går opp i, er {d}."
+ ],
+ "step_fo_compare_tops": [
+  "Nå er delene like store: {a} deler mot {b} deler – så {big} er størst."
+ ],
+ "step_fo_divide": [
+  "{N} delt på {g} er {sn}, og {d} delt på {g} er {sd}: {frac} er {answer}."
+ ],
+ "step_fo_factor": [
+  "{B} ganger {k} er {c}, så delene blir delt {k} ganger mindre."
+ ],
+ "step_fo_result": [
+  "Nevneren er fortsatt {d}: {result}."
+ ],
+ "step_fo_same_parts": [
+  "Først like store deler: {d1} ganger {k} er {d2}, så {frac1} er {frac1b}."
+ ],
+ "step_fo_shorten": [
+  "Og {frac} kan forkortes til {answer}."
+ ],
+ "step_fo_sub_tops": [
+  "Nevnerne er like, så vi trekker tellerne fra hverandre: {a} minus {b} er {top}."
+ ],
+ "step_fo_times": [
+  "Så telleren skal også ganges med {k}: {a} ganger {k} er {answer}."
+ ],
+ "step_fo_times_bottoms": [
+  "Nevner ganger nevner: {d1} ganger {d2} er {bottom}. Det blir {result}."
+ ],
+ "step_fo_times_shorten": [
+  "Og {frac} er {answer}."
+ ],
+ "step_fo_times_tops": [
+  "Teller ganger teller: {n1} ganger {n2} er {top}."
+ ],
+ "step_fo_times_whole_top": [
+  "Bare telleren ganges: {n1} ganger {n2} er {top}, så det blir {result}."
+ ],
+ "step_fr_share": [
+  "Del {amount} i {den} like store deler: Hver del er {part}."
+ ],
+ "step_fr_take": [
+  "Vi skal ha {num} deler: {num} ganger {part} er {answer}."
+ ],
+ "step_fs_coloured": [
+  "{K} av dem er fargelagt. Det er telleren, tallet over streken."
+ ],
+ "step_fs_parts": [
+  "Figuren er delt i {n} like store deler. Det er nevneren, tallet under streken."
+ ],
+ "step_fs_same_as": [
+  "Det er det samme som {simple} – like mye, bare delt på en annen måte."
+ ],
+ "step_fs_say": [
+  "Så {frac} av figuren er fargelagt."
+ ],
+ "step_half_join": [
+  "{Ht} pluss {ho} er {answer}."
+ ],
+ "step_half_ones": [
+  "Halvparten av enerne: Halvparten av {ones} er {ho}."
+ ],
+ "step_half_tens": [
+  "Halvparten av tierne: Halvparten av {tens} er {ht}."
+ ],
+ "step_half_what_doubled": [
+  "Halvparten av {n}: Hvilket tall pluss seg selv blir {n}? Det gjør {answer}."
+ ],
+ "step_make_ten_done": [
+  "Ti pluss {rest} er {sum}."
+ ],
+ "step_make_ten_fill": [
+  "{Big} mangler {fill} for å bli ti."
+ ],
+ "step_make_ten_split": [
+  "Så deler vi {small} i {fill} og {rest}. Da er det {rest} igjen."
+ ],
+ "step_mn_check_add": [
+  "Sjekk: {a} pluss {b} er {c}."
+ ],
+ "step_mn_check_mult": [
+  "Sjekk: {a} ganger {b} er {c}."
+ ],
+ "step_mn_check_sub": [
+  "Sjekk: {a} minus {b} er {c}."
+ ],
+ "step_mn_turn_add_first": [
+  "Snu det: {c} minus {b} er {answer}."
+ ],
+ "step_mn_turn_add_second": [
+  "Snu det: {c} minus {a} er {answer}."
+ ],
+ "step_mn_turn_mult_first": [
+  "{C} delt på {b} er {answer}."
+ ],
+ "step_mn_turn_mult_second": [
+  "{C} delt på {a} er {answer}."
+ ],
+ "step_mn_turn_sub_first": [
+  "Vi tok bort {b} og fikk {c}, så vi begynte med {c} pluss {b}, og det er {answer}."
+ ],
+ "step_mn_turn_sub_second": [
+  "Fra {a} ned til {c} er {a} minus {c}, og det er {answer}."
+ ],
+ "step_mo_join": [
+  "Legg sammen hoppene: {sum}."
+ ],
+ "step_mo_jump": [
+  "Fra {up_from} opp til {up_to} er {jump}."
+ ],
+ "step_mul2_add": [
+  "Til slutt legger vi sammen de to linjene: {p1} pluss {p2} er {answer}."
+ ],
+ "step_mul2_ones": [
+  "Først ganger enerne: {a} ganger {ones} er {p1}. Det er første linje."
+ ],
+ "step_mul2_tens": [
+  "Så tierne: {tens}-tallet er egentlig {tens_value}, så vi skriver en 0 først og så {a} ganger {tens}, som er {q}: {p2}."
+ ],
+ "step_mul_column": [
+  "På {place}: {x} ganger {b} er {col}."
+ ],
+ "step_mul_column_carry_in": [
+  "På {place}: {x} ganger {b} er {product}, pluss {carry_in} i mente er {col}."
+ ],
+ "step_mul_done": [
+  "{A} ganger {b} er {product_all}."
+ ],
+ "step_mul_last": [
+  "Det var det siste sifferet, så vi skriver hele {col}."
+ ],
+ "step_mul_write_carry": [
+  "Vi skriver {write} og har {carry_out} i mente – skrevet lite over {next_place}."
+ ],
+ "step_neg_rest_down": [
+  "Det er {rest} igjen, og vi går ned under null: {answer}."
+ ],
+ "step_neg_rest_up": [
+  "Det er {rest} igjen, og vi går opp fra null: {answer}."
+ ],
+ "step_neg_to_zero_down": [
+  "Fra {a} ned til null er {first}."
+ ],
+ "step_neg_to_zero_up": [
+  "Fra {a} opp til null er {first}."
+ ],
+ "step_nl_add": [
+  "{A} pluss {half} er {answer} – midt i mellom."
+ ],
+ "step_nl_count": [
+  "{K} hopp på {step} fra {start}: Pilen står på {answer}."
+ ],
+ "step_nl_gap": [
+  "Fra {a} til {b} er det {gap}."
+ ],
+ "step_nl_half": [
+  "Halvparten av {gap} er {half}."
+ ],
+ "step_nl_step": [
+  "Fra {start} til {end} på {jumps} hopp: Hvert hopp er {step}."
+ ],
+ "step_np_fill_down": [
+  "{Prev} minus {step} er {answer}."
+ ],
+ "step_np_fill_up": [
+  "{Prev} pluss {step} er {answer}."
+ ],
+ "step_np_step_down": [
+  "Fra {a} til {b} er {step} mindre. Hvert tall blir {step} mindre."
+ ],
+ "step_np_step_up": [
+  "Fra {a} til {b} er {step} mer. Hvert tall blir {step} større."
+ ],
+ "step_oe_done": [
+  "{Last} er et {kind}, så {n} er et {kind}."
+ ],
+ "step_oe_look": [
+  "Bare det siste sifferet teller: Det er {last}."
+ ],
+ "step_ones_add": [
+  "Så enerne: {ones_a} pluss {ones_b} er {ones}."
+ ],
+ "step_oo_brackets": [
+  "Parentesen først: {part} er {value}. Da har vi {now}."
+ ],
+ "step_oo_last": [
+  "Til slutt: {part} er {value}."
+ ],
+ "step_oo_left_to_right": [
+  "Pluss og minus fra venstre: {part} er {value}. Da har vi {now}."
+ ],
+ "step_oo_times_first": [
+  "Gange og dele kommer før pluss og minus: {part} er {value}. Da har vi {now}."
+ ],
+ "step_ord_done_biggest_first": [
+  "Største først: {sorted}."
+ ],
+ "step_ord_done_smallest_first": [
+  "Minste først: {sorted}."
+ ],
+ "step_pb_all": [
+  "I alt er det {n} pluss {m}, som er {total} kuler."
+ ],
+ "step_pb_chance": [
+  "Så sannsynligheten er {frac}: de gode over alle sammen."
+ ],
+ "step_pb_dice_all": [
+  "En terning har 6 sider."
+ ],
+ "step_pb_dice_good": [
+  "De gode er {good} – det er {n}."
+ ],
+ "step_pb_good": [
+  "De gode: Det er {n} {colour} kuler."
+ ],
+ "step_pb_shorten": [
+  "{Frac} er det samme som {answer}."
+ ],
+ "step_pc_as_fraction": [
+  "{Part} av {whole} er brøken {frac}."
+ ],
+ "step_pc_divide_hundred": [
+  "Prosent er hundredeler: {pct} delt på 100 er {dec}."
+ ],
+ "step_pc_divide_times_hundred": [
+  "{Part} delt på {whole}, ganger 100, er {answer} prosent."
+ ],
+ "step_pc_five": [
+  "5 prosent er halvparten av 10 prosent: Halvparten av {ten} er {five}."
+ ],
+ "step_pc_half": [
+  "50 prosent er halvparten: Halvparten av {amount} er {half}."
+ ],
+ "step_pc_hundredths": [
+  "{Pct} hundredeler er {dec}."
+ ],
+ "step_pc_join": [
+  "Til sammen: {tens} pluss {five} er {answer}."
+ ],
+ "step_pc_one": [
+  "1 prosent er en hundredel: {amount} delt på 100 er {one}."
+ ],
+ "step_pc_part_to_hundred": [
+  "Gjør nevneren til 100: {sd} ganger {k} er 100, og {sn} ganger {k} er {answer}. Altså {answer} prosent."
+ ],
+ "step_pc_per_hundred": [
+  "{Pct} prosent er {pct} av 100."
+ ],
+ "step_pc_quarter": [
+  "25 prosent er halvparten av halvparten: Halvparten av {half} er {quarter}."
+ ],
+ "step_pc_shorten": [
+  "Begge kan deles på {g}: Da blir det {simple}."
+ ],
+ "step_pc_simplest": [
+  "Forkortet blir det {simple}."
+ ],
+ "step_pc_ten": [
+  "10 prosent er en tidel: {amount} delt på 10 er {ten}."
+ ],
+ "step_pc_three_quarters": [
+  "75 prosent er tre fjerdedeler: 3 ganger {quarter} er {answer}."
+ ],
+ "step_pc_times_hundred": [
+  "Ganger 100 – kommaet flytter seg to plasser: {dec} er {pct} prosent."
+ ],
+ "step_pc_times_one": [
+  "{P} prosent er {p} ganger 1 prosent: {p} ganger {one} er {answer}."
+ ],
+ "step_pc_times_ten": [
+  "{P} prosent er {k} ganger 10 prosent: {k} ganger {ten} er {tens}."
+ ],
+ "step_pc_to_hundred": [
+  "Prosent betyr per hundre: {d} ganger {k} er 100."
+ ],
+ "step_pc_top_too": [
+  "Telleren også: {n} ganger {k} er {pct} – så det er {pct} av 100, {pct} prosent."
+ ],
+ "step_pie_add_others": [
+  "Legg sammen de andre bitene: {nums} blir {sum} prosent."
+ ],
+ "step_pie_biggest": [
+  "Den største biten er {item}."
+ ],
+ "step_pie_hundred": [
+  "Hele sirkelen er hundre prosent – alle de {total} barna."
+ ],
+ "step_pie_look": [
+  "Den største biten er flest barn."
+ ],
+ "step_pie_percent_of": [
+  "{Pc} prosent av {total} er {answer}."
+ ],
+ "step_pie_rest": [
+  "Det hele er 100 prosent: 100 minus {sum} er {answer} prosent."
+ ],
+ "step_pie_share": [
+  "Del {total} i delene: {part} i hver."
+ ],
+ "step_pie_take": [
+  "{Frac} er så mange deler som telleren sier: {answer} barn."
+ ],
+ "step_pie_whole": [
+  "Hele sirkelen er alle de {total} barna."
+ ],
+ "step_pr_found": [
+  "{D} går opp i {n}: {d} ganger {q} er {n}. Så {n} er ikke et primtall."
+ ],
+ "step_pr_none_go": [
+  "Vi prøver {tried}. Ingen av dem går opp i {n} – og vi kan stoppe ved {limit}, for {limit} ganger {limit} er mer enn {n}."
+ ],
+ "step_pr_small_prime": [
+  "{N} kan bare deles på 1 og seg selv."
+ ],
+ "step_pv_build_done": [
+  "Da blir tallet {number}."
+ ],
+ "step_pv_name_places": [
+  "Plassene leses fra høyre: først enerne, så tierne, så hundrerne og så videre."
+ ],
+ "step_pv_part": [
+  "{Part} er et {digit}-tall på {place}."
+ ],
+ "step_pv_place": [
+  "Sifferet {digit} står på {place}."
+ ],
+ "step_pv_value": [
+  "Så det er verdt {value}."
+ ],
+ "step_pv_zero": [
+  "Der det ikke er noe, skriver vi en null, så de andre sifrene blir på plassen sin."
+ ],
+ "step_pw_chain": [
+  "Vi ganger med {a} igjen og igjen: {chain} …"
+ ],
+ "step_pw_last": [
+  "… og én gang til: {last} ganger {a} er {answer}."
+ ],
+ "step_pw_square": [
+  "{A} i andre er {a} ganger {a}, og det er {answer}."
+ ],
+ "step_ra_common": [
+  "Både {a} og {b} kan deles på {g}."
+ ],
+ "step_ra_divide": [
+  "{A} delt på {g} er {sa}, og {b} delt på {g} er {sb}: Forholdet er {sa} til {sb}."
+ ],
+ "step_ra_first_gets": [
+  "Emma får {a} deler: {a} ganger {one} er {answer}. Noah får de andre {other}."
+ ],
+ "step_ra_for_m": [
+  "Til {m} personer: {m} ganger {per} er {answer} {thing}."
+ ],
+ "step_ra_one_part": [
+  "Én del er {total} delt på {parts}, som er {one}."
+ ],
+ "step_ra_parts": [
+  "{A} deler og {b} deler er {parts} deler i alt."
+ ],
+ "step_ra_per_one": [
+  "Til én person: {amount} delt på {n} er {per}."
+ ],
+ "step_rd_between": [
+  "{N} ligger mellom {low} og {high}."
+ ],
+ "step_rd_down": [
+  "{Digit} er mindre enn fem, så vi runder ned til {answer}."
+ ],
+ "step_rd_keep_hundredth": [
+  "Vi beholder to desimaler og ser på den tredje: {next}."
+ ],
+ "step_rd_keep_tenth": [
+  "Vi beholder én desimal og ser på den andre: {next}."
+ ],
+ "step_rd_keep_whole": [
+  "Vi beholder det hele tallet og ser på første siffer etter kommaet: {next}."
+ ],
+ "step_rd_look": [
+  "Se på {next_place}: Sifferet er {digit}."
+ ],
+ "step_rd_up": [
+  "{Digit} er fem eller mer, så vi runder opp til {answer}."
+ ],
+ "step_rdd_down": [
+  "{Next} er mindre enn 5, så det blir stående: {answer}."
+ ],
+ "step_rdd_up": [
+  "{Next} er 5 eller mer, så vi runder opp: {answer}."
+ ],
+ "step_rt_cbrt": [
+  "{Answer} ganger {answer} ganger {answer} er {value}, så kubikkroten av {value} er {answer}."
+ ],
+ "step_rt_distance": [
+  "{Hours} timer med {speed} er {hours} ganger {speed}: {answer} kilometer."
+ ],
+ "step_rt_each_hour": [
+  "Hver time kjører den {speed} kilometer."
+ ],
+ "step_rt_many": [
+  "{N} ganger {one} er {answer}."
+ ],
+ "step_rt_share": [
+  "Del {total} på {n}: {answer} på hver."
+ ],
+ "step_rt_sqrt": [
+  "{Answer} ganger {answer} er {value}, så kvadratroten av {value} er {answer}."
+ ],
+ "step_rt_time": [
+  "Hvor mange ganger går {speed} opp i {km}? {Answer} – så {answer} timer."
+ ],
+ "step_sc_divide": [
+  "{Real} delt på {per} er {answer} centimeter på kartet."
+ ],
+ "step_sc_enlarge": [
+  "Tegningen er {s} ganger større: {mm} ganger {s} er {answer} millimeter."
+ ],
+ "step_sc_model": [
+  "Virkeligheten er {s} ganger større: {cm} ganger {s} er {answer} centimeter."
+ ],
+ "step_sc_one_cm": [
+  "1 centimeter på kartet er {s} centimeter i virkeligheten – det er {per} {unit}."
+ ],
+ "step_sc_times": [
+  "{Cm} ganger {per} er {answer} {unit}."
+ ],
+ "step_sd_carry": [
+  "Det som blir til overs, skrives lite foran neste siffer, så nå er det {next_cur}."
+ ],
+ "step_sd_digit": [
+  "{B} går opp i {cur} {q} ganger – {q} ganger {b} er {used}, og {rest} blir til overs."
+ ],
+ "step_sd_digit_even": [
+  "{B} går opp i {cur} {q} ganger – {q} ganger {b} er {used}, og ingenting blir til overs."
+ ],
+ "step_sd_done": [
+  "{A} delt på {b} er {answer}."
+ ],
+ "step_sd_too_small": [
+  "{B} går ikke opp i {digit}, så vi tar {digit} sammen med neste siffer: {cur_next}."
+ ],
+ "step_sg_even": [
+  "Med parentes blir minus også ganget: minus ganger minus er pluss, så det blir {answer}."
+ ],
+ "step_sg_no_bracket": [
+  "Uten parentes er det bare {a} som blir opphøyd i {nth}, og minus kommer etterpå: {answer}."
+ ],
+ "step_sg_odd": [
+  "Med parentes blir minus ganget {n} ganger: Et odde antall minuser gir minus, så det blir {answer}."
+ ],
+ "step_sg_value": [
+  "{A} opphøyd i {nth} er {value}."
+ ],
+ "step_sh_count_corners": [
+  "{A_shape} har {n} hjørner – like mange som den har sider."
+ ],
+ "step_sh_count_sides": [
+  "Den har {n} sider."
+ ],
+ "step_sh_count_sides_ask": [
+  "{A_shape} har {n} sider."
+ ],
+ "step_sh_faces": [
+  "{A_shape} har {faces} flater."
+ ],
+ "step_sh_is": [
+  "Det er {a_shape}."
+ ],
+ "step_sh_round": [
+  "Den er rund hele veien rundt – ingen sider og ingen hjørner."
+ ],
+ "step_sh_solid_is": [
+  "Det er {a_shape}."
+ ],
+ "step_split_rest": [
+  "{B} er {first} og {rest}, så det er {rest} til å trekke fra."
+ ],
+ "step_sub_borrow": [
+  "På {place}: {x} minus {y} går ikke. Vi låner en tier fra {next_place}: {next_top} blir til {next_new}, og {x} blir til {x10}."
+ ],
+ "step_sub_column": [
+  "På {place}: {x} minus {y} er {col}."
+ ],
+ "step_sub_column_after_borrow": [
+  "På {place}: Vi har lånt bort én, så {was} er nå {x}. {X} minus {y} er {col}."
+ ],
+ "step_sub_column_borrowed": [
+  "{X10} minus {y} er {col}."
+ ],
+ "step_sub_done": [
+  "{A} minus {b} er {diff}."
+ ],
+ "step_sub_down_to_ten": [
+  "Så ned til hel tier: {mid} minus {part} er {down}."
+ ],
+ "step_sub_ones": [
+  "Så enerne: {mid} minus {ones_b} er {diff}."
+ ],
+ "step_sub_rest": [
+  "Og {rest} til: {down} minus {rest} er {diff}."
+ ],
+ "step_sub_tens": [
+  "Først tierne: {a} minus {tens_b} er {mid}."
+ ],
+ "step_sym_count_left": [
+  "Til venstre er det {left} ruter, til høyre {right}."
+ ],
+ "step_sym_far": [
+  "Prikken er {far} ruter fra linjen."
+ ],
+ "step_sym_fold": [
+  "Brett den i hodet: Hvor dekker de to halvdelene hverandre?"
+ ],
+ "step_sym_lines_hexagon": [
+  "En regulær sekskant har 6: tre gjennom motsatte hjørner og tre gjennom midten av motsatte sider."
+ ],
+ "step_sym_lines_octagon": [
+  "En regulær åttekant har 8: fire gjennom motsatte hjørner og fire gjennom midten av motsatte sider."
+ ],
+ "step_sym_lines_pentagon": [
+  "En regulær femkant har 5 – én gjennom hvert hjørne."
+ ],
+ "step_sym_lines_rectangle": [
+  "Et rektangel har 2: én loddrett og én vannrett. Diagonalene virker ikke – halvdelene dekker ikke hverandre."
+ ],
+ "step_sym_lines_square": [
+  "Et kvadrat har 4: én loddrett, én vannrett og de to diagonalene."
+ ],
+ "step_sym_lines_triangle": [
+  "En trekant med like lange sider har 3: én fra hvert hjørne til midten av siden rett overfor."
+ ],
+ "step_sym_missing": [
+  "{Left} minus {right} er {answer} ruter til."
+ ],
+ "step_sym_other_side": [
+  "Speilbildet er like langt unna på den andre siden: {line} pluss {far} er {answer}."
+ ],
+ "step_teen_back_done": [
+  "Tieren blir stående, så svaret er {diff}."
+ ],
+ "step_teen_back_ones": [
+  "Trekk fra enerne: {a_ones} minus {b} er {ones}."
+ ],
+ "step_teen_done": [
+  "Tieren blir stående, så svaret er {sum}."
+ ],
+ "step_teen_ones": [
+  "Legg sammen enerne: {big_ones} pluss {small} er {ones}."
+ ],
+ "step_ten_minus": [
+  "Ti minus {rest} er {diff}."
+ ],
+ "step_tens_add": [
+  "Først tierne: {tens_a} pluss {tens_b} er {tens}."
+ ],
+ "step_tens_ones_done": [
+  "{Tens} pluss {ones} er {sum}."
+ ],
+ "step_tm_hours": [
+  "Fra {hour} til {last_hour} er det {hour_minutes} minutter."
+ ],
+ "step_tm_join": [
+  "Legg dem sammen: {sum} minutter."
+ ],
+ "step_tm_rest": [
+  "Fra {last_hour} til {end} er det {last} minutter."
+ ],
+ "step_tm_to_hour": [
+  "Fra {start} opp til {hour} er det {first} minutter."
+ ],
+ "step_tm_within": [
+  "Fra {start} til {end} er det {answer} minutter."
+ ],
+ "step_tt_done": [
+  "{A} ganger {b} er {product}."
+ ],
+ "step_tt_double": [
+  "To ganger {n} er det dobbelte av {n}: {product}."
+ ],
+ "step_tt_double_double": [
+  "Fire ganger er det dobbelte av det dobbelte: Det dobbelte av {n} er {double}, og det dobbelte av det er {product}."
+ ],
+ "step_tt_double_four": [
+  "Åtte ganger er det dobbelte av fire ganger: Fire ganger {n} er {four}, og det dobbelte av det er {product}."
+ ],
+ "step_tt_factor_count": [
+  "Tell {table} om gangen opp til {product}: {count}."
+ ],
+ "step_tt_factor_done": [
+  "Det var {n} ganger. {Table} ganger {n} er {product}."
+ ],
+ "step_tt_five_plus_one": [
+  "Seks ganger er fem ganger og én gang til: {five} pluss {n} er {product}."
+ ],
+ "step_tt_five_plus_two": [
+  "Sju ganger er fem ganger pluss to ganger: {five} pluss {two} er {product}."
+ ],
+ "step_tt_half_ten": [
+  "Fem ganger er halvparten av ti ganger: Ti ganger {n} er {ten}, og halvparten av det er {product}."
+ ],
+ "step_tt_one": [
+  "Én ganger et tall er tallet selv: {product}."
+ ],
+ "step_tt_ten": [
+  "Ti ganger {n}: Sett en null bak. Det blir {product}."
+ ],
+ "step_tt_ten_minus": [
+  "Ni ganger er ti ganger minus én gang: Ti ganger {n} er {ten}, minus {n} blir {product}."
+ ],
+ "step_tt_ten_plus": [
+  "{Table} ganger er ti ganger pluss {rest} ganger: {ten} pluss {rest_product} er {product}."
+ ],
+ "step_tt_two_plus_one": [
+  "Tre ganger er to ganger og én gang til: {two} pluss {n} er {product}."
+ ],
+ "step_un_add": [
+  "Pluss de {rest} {small}: {m} pluss {rest} er {answer}."
+ ],
+ "step_un_divide": [
+  "{M} delt på {factor} er {answer}."
+ ],
+ "step_un_how_many": [
+  "Det er {factor} {small} på {big1}."
+ ],
+ "step_un_times": [
+  "{N} ganger {factor} er {answer}."
+ ],
+ "step_venn_add_rings": [
+  "{In_a} pluss {in_b} er {sum}. Men det er bare {in_rings} barn i ringene – {total} minus {neither}."
+ ],
+ "step_venn_in_rings": [
+  "I ringene: {a_only} pluss {both} pluss {b_only} er {in_rings}."
+ ],
+ "step_venn_only": [
+  "{In_a} minus de {both} i midten er {answer}."
+ ],
+ "step_venn_outside": [
+  "{Total} minus {in_rings} er {answer} utenfor ringene."
+ ],
+ "step_venn_ring": [
+  "Hele ringen for {item}: {a_only} pluss de {both} i midten er {answer}."
+ ],
+ "step_venn_twice": [
+  "{Sum} minus {in_rings} er {answer}: De ble telt to ganger, så de liker begge deler."
+ ],
+ "step_vo_faces": [
+  "En boks har seks flater, to av hver: Topp og bunn er {l} ganger {w}, {lw}; forside og bakside {l} ganger {h}, {lh}; endene {w} ganger {h}, {wh}."
+ ],
+ "step_vo_layer": [
+  "Ett lag i bunnen: {l} ganger {w} er {layer} kuber."
+ ],
+ "step_vo_layers": [
+  "{H} lag med {layer}: {h} ganger {layer} er {vol}."
+ ],
+ "step_vo_layers_needed": [
+  "Hvor mange lag med {layer} blir {vol}? {Vol} delt på {layer} er {answer}, så den er {answer} cm høy."
+ ],
+ "step_vo_litres": [
+  "En liter er 1000 kubikkcentimeter: {vol} delt på 1000 er {answer} liter."
+ ],
+ "step_vo_surface": [
+  "{Lw} pluss {lh} pluss {wh} er {sum}, og to av hver er {answer} kvadratcentimeter."
+ ],
+ "step_wp_calc": [
+  "{Sum} er {answer}."
+ ],
+ "step_wp_which_add": [
+  "Det kommer noe til, så det er pluss: {sum}."
+ ],
+ "step_wp_which_div": [
+  "Det deles i like store deler, så det er deling: {sum}."
+ ],
+ "step_wp_which_mult": [
+  "Like store grupper, så det er gange: {sum}."
+ ],
+ "step_wp_which_sub": [
+  "Noe forsvinner – eller vi skal finne forskjellen – så det er minus: {sum}."
+ ],
+ "step_wph_cue_add": [
+  "«{cue}» forteller at det kommer flere til – det er pluss."
+ ],
+ "step_wph_cue_div": [
+  "«{cue}» forteller at de blir delt likt – det er deling."
+ ],
+ "step_wph_cue_mult": [
+  "«{cue}» forteller at det er like store grupper – det er gange."
+ ],
+ "step_wph_cue_sub": [
+  "«{cue}» forteller at noen forsvinner – det er minus."
+ ],
+ "step_wph_numbers": [
+  "Tallene i den er {a} og {b}."
+ ],
+ "step_wph_sum_add": [
+  "Regnestykket er altså {a} pluss {b}, og det er {answer}."
+ ],
+ "step_wph_sum_div": [
+  "Regnestykket er altså {a} delt på {b}, og det er {answer}."
+ ],
+ "step_wph_sum_mult": [
+  "Regnestykket er altså {a} ganger {b}, og det er {answer}."
+ ],
+ "step_wph_sum_sub": [
+  "Regnestykket er altså {a} minus {b}, og det er {answer}."
+ ],
+ "subject": [
+  "Matematikk"
+ ],
+ "symbol_cm": [
+  "cm"
+ ],
+ "symbol_dl": [
+  "dl"
+ ],
+ "symbol_g": [
+  "g"
+ ],
+ "symbol_h": [
+  "t"
+ ],
+ "symbol_kg": [
+  "kg"
+ ],
+ "symbol_km": [
+  "km"
+ ],
+ "symbol_l": [
+  "l"
+ ],
+ "symbol_m": [
+  "m"
+ ],
+ "symbol_min": [
+  "min"
+ ],
+ "symbol_ml": [
+  "ml"
+ ],
+ "symbol_mm": [
+  "mm"
+ ],
+ "theme_fruit": [
+  "frukt"
+ ],
+ "theme_pets": [
+  "kjæledyr"
+ ],
+ "theme_sports": [
+  "sport"
+ ],
+ "thing_t1": [
+  "egg"
+ ],
+ "thing_t2": [
+  "desiliter melk"
+ ],
+ "thing_t3": [
+  "poteter"
+ ],
+ "topic_addition_facts": [
+  "hoderegning med pluss"
+ ],
+ "topic_angles": [
+  "vinkler"
+ ],
+ "topic_area_perimeter": [
+  "omkrets og areal"
+ ],
+ "topic_arrays": [
+  "prikker i rader"
+ ],
+ "topic_averages": [
+  "gjennomsnitt, median og typetall"
+ ],
+ "topic_calendar": [
+  "kalenderen"
+ ],
+ "topic_charts": [
+  "søylediagrammer"
+ ],
+ "topic_clock_reading": [
+  "å lese av klokka"
+ ],
+ "topic_clock_time": [
+  "hvor lang tid det går"
+ ],
+ "topic_column_addition": [
+  "pluss i oppstilling"
+ ],
+ "topic_column_subtraction": [
+  "minus i oppstilling"
+ ],
+ "topic_comparing": [
+  "å sammenligne tall"
+ ],
+ "topic_counting": [
+  "å telle"
+ ],
+ "topic_decimals": [
+  "desimaltall"
+ ],
+ "topic_division_facts": [
+  "deling"
+ ],
+ "topic_doubles_halves": [
+  "dobling og halvering"
+ ],
+ "topic_estimating": [
+  "overslag"
+ ],
+ "topic_fraction_ops": [
+  "brøkregning"
+ ],
+ "topic_fraction_shapes": [
+  "brøker i figurer"
+ ],
+ "topic_fractions_of_amounts": [
+  "brøkdeler av tall"
+ ],
+ "topic_linear_equations": [
+  "likninger"
+ ],
+ "topic_long_multiplication": [
+  "gange i oppstilling"
+ ],
+ "topic_missing_numbers": [
+  "tall som mangler"
+ ],
+ "topic_money": [
+  "penger og vekslepenger"
+ ],
+ "topic_negatives": [
+  "tall under null"
+ ],
+ "topic_number_bonds": [
+  "tallvenner"
+ ],
+ "topic_number_line": [
+  "tallinjen"
+ ],
+ "topic_number_patterns": [
+  "tallmønstre"
+ ],
+ "topic_odd_even": [
+  "partall og oddetall"
+ ],
+ "topic_order_of_operations": [
+  "regnerekkefølgen"
+ ],
+ "topic_ordering": [
+  "tall i rekkefølge"
+ ],
+ "topic_percent_conversions": [
+  "brøk, desimaltall og prosent"
+ ],
+ "topic_percentages": [
+  "prosent"
+ ],
+ "topic_pie_charts": [
+  "sektordiagrammer"
+ ],
+ "topic_place_value": [
+  "enere, tiere og hundrere"
+ ],
+ "topic_powers_roots": [
+  "potenser og røtter"
+ ],
+ "topic_primes": [
+  "primtall"
+ ],
+ "topic_probability": [
+  "sannsynlighet"
+ ],
+ "topic_rates": [
+  "fart og stykkpris"
+ ],
+ "topic_ratios": [
+  "forhold"
+ ],
+ "topic_rounding": [
+  "avrunding"
+ ],
+ "topic_rounding_decimals": [
+  "avrunding av desimaltall"
+ ],
+ "topic_scale": [
+  "målestokk"
+ ],
+ "topic_shapes": [
+  "figurer"
+ ],
+ "topic_short_division": [
+  "deling i oppstilling"
+ ],
+ "topic_subtraction_facts": [
+  "hoderegning med minus"
+ ],
+ "topic_symmetry": [
+  "symmetri"
+ ],
+ "topic_times_tables": [
+  "gangetabellen"
+ ],
+ "topic_units": [
+  "måleenheter"
+ ],
+ "topic_venn": [
+  "venndiagrammer"
+ ],
+ "topic_volume": [
+  "volum"
+ ],
+ "topic_word_problems": [
+  "tekstoppgaver"
+ ],
+ "unit_10": [
+  "tier"
+ ],
+ "unit_100": [
+  "hundrer"
+ ],
+ "unit_1000": [
+  "tusen"
+ ],
+ "which_fractions": [
+  "Skal vi se på brøker i figurer, finne en brøkdel av et tall eller regne med brøker – legge sammen og forkorte?"
+ ],
+ "which_minus": [
+  "Vil du trekke fra i hodet, eller vil du sette det opp i oppstilling?"
+ ],
+ "which_plus": [
+  "Vil du legge sammen i hodet, eller vil du sette det opp i oppstilling?"
+ ],
+ "word_blank": [
+  "hva"
+ ],
+ "word_close_bracket": [
+  "slutt parentes"
+ ],
+ "word_comma": [
+  "komma"
+ ],
+ "word_divided_by": [
+  "delt på"
+ ],
+ "word_equals": [
+  "er lik"
+ ],
+ "word_minus": [
+  "minus"
+ ],
+ "word_open_bracket": [
+  "parentes"
+ ],
+ "word_plus": [
+  "pluss"
+ ],
+ "word_times": [
+  "ganger"
+ ],
+ "word_x": [
+  "x"
+ ],
+ "write_answer_angle_name": [
+  "{a}°: {kind}"
+ ],
+ "write_answer_arr_count": [
+  "{answer}"
+ ],
+ "write_answer_arr_rows": [
+  "{answer}"
+ ],
+ "write_answer_arr_turn": [
+  "{answer}"
+ ],
+ "write_answer_cal_days_in_month": [
+  "{month}: {answer}"
+ ],
+ "write_answer_cal_month_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_months_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_weekday_after": [
+  "{answer}"
+ ],
+ "write_answer_chart_least": [
+  "{item}"
+ ],
+ "write_answer_chart_most": [
+  "{item}"
+ ],
+ "write_answer_clock_reading": [
+  "{time}"
+ ],
+ "write_answer_cnt_count": [
+  "{answer}"
+ ],
+ "write_answer_cnt_make_ten": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_less": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_more": [
+  "{answer}"
+ ],
+ "write_answer_dec_to_pct": [
+  "{dec} = {answer} %"
+ ],
+ "write_answer_division": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_answer_equation": [
+  "x = {answer}"
+ ],
+ "write_answer_frac_to_pct": [
+  "{frac} = {answer} %"
+ ],
+ "write_answer_fraction_compare": [
+  "{big}"
+ ],
+ "write_answer_fraction_shape": [
+  "{frac}"
+ ],
+ "write_answer_pct_to_frac": [
+  "{pct} % = {answer}"
+ ],
+ "write_answer_pie_biggest": [
+  "{answer}"
+ ],
+ "write_answer_pie_fraction": [
+  "{item}: {answer}"
+ ],
+ "write_answer_pie_missing": [
+  "{item}: {answer} %"
+ ],
+ "write_answer_pie_percent": [
+  "{item}: {answer}"
+ ],
+ "write_answer_power_signed": [
+  "−{a}{up} = {answer}"
+ ],
+ "write_answer_power_signed_bracket": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_answer_prime_no": [
+  "{n}: ikke primtall"
+ ],
+ "write_answer_prime_yes": [
+  "{n}: primtall"
+ ],
+ "write_answer_probability_bag": [
+  "P = {answer}"
+ ],
+ "write_answer_probability_dice": [
+  "P = {answer}"
+ ],
+ "write_answer_rate_distance": [
+  "{answer} km"
+ ],
+ "write_answer_rate_for_many": [
+  "{answer}"
+ ],
+ "write_answer_rate_per_one": [
+  "{answer}"
+ ],
+ "write_answer_rate_time": [
+  "{answer} h"
+ ],
+ "write_answer_ratio_scale": [
+  "{m} → {answer}"
+ ],
+ "write_answer_ratio_share": [
+  "{answer} – {other}"
+ ],
+ "write_answer_ratio_simplify": [
+  "{sa} : {sb}"
+ ],
+ "write_answer_root_cbrt": [
+  "∛{value} = {answer}"
+ ],
+ "write_answer_root_sqrt": [
+  "√{value} = {answer}"
+ ],
+ "write_answer_round_decimal_hundredth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_tenth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_whole": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_sc_back": [
+  "{answer} cm"
+ ],
+ "write_answer_sc_enlarge": [
+  "{answer} mm"
+ ],
+ "write_answer_sc_map": [
+  "{answer} {unit}"
+ ],
+ "write_answer_sc_model": [
+  "{answer} cm"
+ ],
+ "write_answer_shape_name": [
+  "{shape}"
+ ],
+ "write_answer_solid_name": [
+  "{shape}"
+ ],
+ "write_answer_sym_complete": [
+  "{answer}"
+ ],
+ "write_answer_sym_lines": [
+  "{shape}: {answer}"
+ ],
+ "write_answer_sym_mirror": [
+  "{answer}"
+ ],
+ "write_answer_venn_both": [
+  "{answer}"
+ ],
+ "write_answer_venn_neither": [
+  "{answer}"
+ ],
+ "write_answer_venn_only": [
+  "{answer}"
+ ],
+ "write_answer_venn_ring": [
+  "{item}: {answer}"
+ ],
+ "write_answer_volume_box": [
+  "{answer} cm³"
+ ],
+ "write_answer_volume_count": [
+  "{answer}"
+ ],
+ "write_answer_volume_litres": [
+  "{answer} l"
+ ],
+ "write_answer_volume_missing": [
+  "{answer} cm"
+ ],
+ "write_answer_volume_surface": [
+  "{answer} cm²"
+ ],
+ "write_answer_what_percent": [
+  "{answer} %"
+ ],
+ "write_ask_add_ones": [
+  "{big_ones} + {small} = ?"
+ ],
+ "write_ask_add_ones_ab": [
+  "{ones_a} + {ones_b} = ?"
+ ],
+ "write_ask_add_tens": [
+  "{tens_a} + {tens_b} = ?"
+ ],
+ "write_ask_an_add_known": [
+  "{a}° + {b}° = ?"
+ ],
+ "write_ask_an_left_point": [
+  "360° − {used}° = ?"
+ ],
+ "write_ask_an_left_right": [
+  "90° − {used}° = ?"
+ ],
+ "write_ask_an_left_straight": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_an_left_triangle": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_ap_area": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_ap_grid_rows": [
+  "{h} × {w} = ?"
+ ],
+ "write_ask_ap_missing_side": [
+  "{area} ÷ {w} = ?"
+ ],
+ "write_ask_ap_perimeter_double": [
+  "2 × {half} = ?"
+ ],
+ "write_ask_ap_perimeter_half": [
+  "{w} + {h} = ?"
+ ],
+ "write_ask_ap_tri_half": [
+  "{rect} ÷ 2 = ?"
+ ],
+ "write_ask_ap_tri_rect": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_arith": [
+  "{ask_expr} = ?"
+ ],
+ "write_ask_arr_share": [
+  "{total} : {cols} = ?"
+ ],
+ "write_ask_arr_times": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_ask_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = ?"
+ ],
+ "write_ask_av_range": [
+  "{big} − {small} = ?"
+ ],
+ "write_ask_av_share": [
+  "{total} ÷ {count} = ?"
+ ],
+ "write_ask_back_to_ten": [
+  "{a} − ? = 10"
+ ],
+ "write_ask_cal_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_cal_seven": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_ask_ch_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_ch_read": [
+  "{item}: ?"
+ ],
+ "write_ask_ch_read_scale": [
+  "{item}: ?  (1 strek = {scale})"
+ ],
+ "write_ask_ch_total": [
+  "I alt: ?"
+ ],
+ "write_ask_cnt_empty": [
+  "{n} + ? = 10"
+ ],
+ "write_ask_column_sum": [
+  "{Place}: {x} + {y} = ?"
+ ],
+ "write_ask_column_with_carry": [
+  "{x} + {y} + {carry_in} = ?"
+ ],
+ "write_ask_cr_minutes": [
+  "? min"
+ ],
+ "write_ask_dc_comma_back": [
+  "{si} → ?"
+ ],
+ "write_ask_dc_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_ask_dc_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_ask_dc_whole_add": [
+  "{ai} + {bi} = ?"
+ ],
+ "write_ask_dc_whole_sub": [
+  "{ai} − {bi} = ?"
+ ],
+ "write_ask_div_think_table": [
+  "? × {b} = {a}"
+ ],
+ "write_ask_double_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_double_ones": [
+  "2 × {ones} = ?"
+ ],
+ "write_ask_double_tens": [
+  "2 × {tens} = ?"
+ ],
+ "write_ask_es_calc": [
+  "{sum_r} = ?"
+ ],
+ "write_ask_es_round": [
+  "{n} ≈ ?"
+ ],
+ "write_ask_fill_to_ten": [
+  "{big} + ? = 10"
+ ],
+ "write_ask_five_times_n": [
+  "5 × {n} = ?"
+ ],
+ "write_ask_fo_add_tops": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_fo_add_tops_related": [
+  "{a2} + {b} = ?"
+ ],
+ "write_ask_fo_common_bottom": [
+  "{d1}, {d2}  →  ?"
+ ],
+ "write_ask_fo_factor": [
+  "{b} × ? = {c}"
+ ],
+ "write_ask_fo_same_parts": [
+  "{frac1} = ?/{d2}"
+ ],
+ "write_ask_fo_sub_tops": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_fo_times": [
+  "{a} × {k} = ?"
+ ],
+ "write_ask_fo_times_bottoms": [
+  "{d1} × {d2} = ?"
+ ],
+ "write_ask_fo_times_tops": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_fo_times_whole_top": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_four_times_n": [
+  "4 × {n} = ?"
+ ],
+ "write_ask_fr_share": [
+  "{amount} ÷ {den} = ?"
+ ],
+ "write_ask_fr_take": [
+  "{num} × {part} = ?"
+ ],
+ "write_ask_fs_coloured": [
+  "? fargelagt"
+ ],
+ "write_ask_fs_parts": [
+  "? deler"
+ ],
+ "write_ask_half_ones": [
+  "{ones} ÷ 2 = ?"
+ ],
+ "write_ask_half_tens": [
+  "{tens} ÷ 2 = ?"
+ ],
+ "write_ask_join_parts": [
+  "{to_ten} + {tens} = ?"
+ ],
+ "write_ask_mn_turn_add_first": [
+  "{c} − {b} = ?"
+ ],
+ "write_ask_mn_turn_add_second": [
+  "{c} − {a} = ?"
+ ],
+ "write_ask_mn_turn_mult_first": [
+  "{c} ÷ {b} = ?"
+ ],
+ "write_ask_mn_turn_mult_second": [
+  "{c} ÷ {a} = ?"
+ ],
+ "write_ask_mn_turn_sub_first": [
+  "{c} + {b} = ?"
+ ],
+ "write_ask_mn_turn_sub_second": [
+  "{a} − {c} = ?"
+ ],
+ "write_ask_mo_join": [
+  "{jumps} = ?"
+ ],
+ "write_ask_mo_jump": [
+  "{up_from} → {up_to}:  ?"
+ ],
+ "write_ask_mul2_add": [
+  "{p1} + {p2} = ?"
+ ],
+ "write_ask_mul2_ones": [
+  "{a} × {ones} = ?"
+ ],
+ "write_ask_mul2_tens": [
+  "{a} × {tens_value} = ?"
+ ],
+ "write_ask_mul_column": [
+  "{x} × {b} = ?"
+ ],
+ "write_ask_mul_with_carry": [
+  "{x} × {b} + {carry_in} = ?"
+ ],
+ "write_ask_neg_rest_down": [
+  "0 − {rest} = ?"
+ ],
+ "write_ask_neg_rest_up": [
+  "0 + {rest} = ?"
+ ],
+ "write_ask_neg_to_zero": [
+  "{a} → 0:  ?"
+ ],
+ "write_ask_nl_add": [
+  "{a} + {half} = ?"
+ ],
+ "write_ask_nl_count": [
+  "{start} + {k} × {step} = ?"
+ ],
+ "write_ask_nl_gap": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_nl_half": [
+  "{gap} ÷ 2 = ?"
+ ],
+ "write_ask_nl_step": [
+  "({end} − {start}) ÷ {jumps} = ?"
+ ],
+ "write_ask_np_fill_down": [
+  "{prev} − {step} = ?"
+ ],
+ "write_ask_np_fill_up": [
+  "{prev} + {step} = ?"
+ ],
+ "write_ask_np_step": [
+  "{a} → {b}:  ?"
+ ],
+ "write_ask_oo_brackets": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_last": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_left_to_right": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_times_first": [
+  "{part} = ?"
+ ],
+ "write_ask_pb_all": [
+  "{n} + {m} = ?"
+ ],
+ "write_ask_pb_dice_good": [
+  "?"
+ ],
+ "write_ask_pb_good": [
+  "?"
+ ],
+ "write_ask_pc_divide_hundred": [
+  "{pct} ÷ 100 = ?"
+ ],
+ "write_ask_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = ?"
+ ],
+ "write_ask_pc_five": [
+  "{ten} ÷ 2 = ?"
+ ],
+ "write_ask_pc_half": [
+  "{amount} ÷ 2 = ?"
+ ],
+ "write_ask_pc_hundredths": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_join": [
+  "{tens} + {five} = ?"
+ ],
+ "write_ask_pc_one": [
+  "{amount} ÷ 100 = ?"
+ ],
+ "write_ask_pc_part_to_hundred": [
+  "{sn} × {k} = ?"
+ ],
+ "write_ask_pc_quarter": [
+  "{half} ÷ 2 = ?"
+ ],
+ "write_ask_pc_shorten": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_ten": [
+  "{amount} ÷ 10 = ?"
+ ],
+ "write_ask_pc_three_quarters": [
+  "3 × {quarter} = ?"
+ ],
+ "write_ask_pc_times_hundred": [
+  "{dec} × 100 = ?"
+ ],
+ "write_ask_pc_times_one": [
+  "{p} × {one} = ?"
+ ],
+ "write_ask_pc_times_ten": [
+  "{k} × {ten} = ?"
+ ],
+ "write_ask_pc_to_hundred": [
+  "{d} × ? = 100"
+ ],
+ "write_ask_pc_top_too": [
+  "{n} × {k} = ?"
+ ],
+ "write_ask_pie_add_others": [
+  "{nums} → ?"
+ ],
+ "write_ask_pie_percent_of": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_ask_pie_rest": [
+  "100 % − {sum} % = ?"
+ ],
+ "write_ask_pie_take": [
+  "{frac} · {total} = ?"
+ ],
+ "write_ask_pr_found": [
+  "{n} ÷ {d} = ?"
+ ],
+ "write_ask_pw_last": [
+  "{last} × {a} = ?"
+ ],
+ "write_ask_pw_square": [
+  "{a} × {a} = ?"
+ ],
+ "write_ask_ra_common": [
+  "{a}, {b}: ÷ ?"
+ ],
+ "write_ask_ra_first_gets": [
+  "{a} × {one} = ?"
+ ],
+ "write_ask_ra_for_m": [
+  "{m} × {per} = ?"
+ ],
+ "write_ask_ra_one_part": [
+  "{total} ÷ {parts} = ?"
+ ],
+ "write_ask_ra_parts": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_ra_per_one": [
+  "{amount} ÷ {n} = ?"
+ ],
+ "write_ask_rd_look": [
+  "{n}:  sifferet på {next_place} = ?"
+ ],
+ "write_ask_rdd_down": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rdd_up": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rt_cbrt": [
+  "? × ? × ? = {value}"
+ ],
+ "write_ask_rt_distance": [
+  "{hours} · {speed} = ?"
+ ],
+ "write_ask_rt_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_ask_rt_share": [
+  "{total} : {n} = ?"
+ ],
+ "write_ask_rt_sqrt": [
+  "? × ? = {value}"
+ ],
+ "write_ask_rt_time": [
+  "{km} : {speed} = ?"
+ ],
+ "write_ask_sc_divide": [
+  "{real} : {per} = ?"
+ ],
+ "write_ask_sc_enlarge": [
+  "{mm} · {s} = ?"
+ ],
+ "write_ask_sc_model": [
+  "{cm} · {s} = ?"
+ ],
+ "write_ask_sc_times": [
+  "{cm} · {per} = ?"
+ ],
+ "write_ask_sd_digit": [
+  "{cur} ÷ {b} = ?"
+ ],
+ "write_ask_sg_value": [
+  "{a}{up} = ?"
+ ],
+ "write_ask_sh_count_corners": [
+  "?"
+ ],
+ "write_ask_sh_count_sides": [
+  "?"
+ ],
+ "write_ask_sh_faces": [
+  "?"
+ ],
+ "write_ask_split_rest": [
+  "{b} = {first} + ?"
+ ],
+ "write_ask_sub_column": [
+  "{Place}: {x} − {y} = ?"
+ ],
+ "write_ask_sub_column_borrowed": [
+  "{x10} − {y} = ?"
+ ],
+ "write_ask_sub_down_to_ten": [
+  "{mid} − {part} = ?"
+ ],
+ "write_ask_sub_ones": [
+  "{mid} − {ones_b} = ?"
+ ],
+ "write_ask_sub_rest": [
+  "{down} − {rest} = ?"
+ ],
+ "write_ask_sub_tens": [
+  "{a} − {tens_b} = ?"
+ ],
+ "write_ask_sym_far": [
+  "{line} − {x} = ?"
+ ],
+ "write_ask_sym_missing": [
+  "{left} − {right} = ?"
+ ],
+ "write_ask_teen_back_ones": [
+  "{a_ones} − {b} = ?"
+ ],
+ "write_ask_ten_minus": [
+  "10 − {rest} = ?"
+ ],
+ "write_ask_ten_plus": [
+  "10 + {rest} = ?"
+ ],
+ "write_ask_ten_times_n": [
+  "10 × {n} = ?"
+ ],
+ "write_ask_ten_to_whole": [
+  "{next_ten} → {whole} = ?"
+ ],
+ "write_ask_tens_to_whole": [
+  "{part} + ? = {whole}"
+ ],
+ "write_ask_tm_hours": [
+  "{hour} → {last_hour}:  ? min"
+ ],
+ "write_ask_tm_join": [
+  "{parts} = ? min"
+ ],
+ "write_ask_tm_rest": [
+  "{last_hour} → {end}:  ? min"
+ ],
+ "write_ask_tm_to_hour": [
+  "{start} → {hour}:  ? min"
+ ],
+ "write_ask_tm_within": [
+  "{start} → {end}:  ? min"
+ ],
+ "write_ask_to_next_ten": [
+  "{part} → {next_ten} = ?"
+ ],
+ "write_ask_two_times_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_un_add": [
+  "{m} + {rest} = ?"
+ ],
+ "write_ask_un_divide": [
+  "{m} ÷ {factor} = ?"
+ ],
+ "write_ask_un_how_many": [
+  "1 {big} = ? {small}"
+ ],
+ "write_ask_un_times": [
+  "{n} × {factor} = ?"
+ ],
+ "write_ask_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = ?"
+ ],
+ "write_ask_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_ask_venn_outside": [
+  "{total} − {in_rings} = ?"
+ ],
+ "write_ask_venn_ring": [
+  "{a_only} + {both} = ?"
+ ],
+ "write_ask_venn_twice": [
+  "{sum} − {in_rings} = ?"
+ ],
+ "write_ask_vo_layer": [
+  "{l} × {w} = ?"
+ ],
+ "write_ask_vo_layers": [
+  "{h} × {layer} = ?"
+ ],
+ "write_ask_vo_layers_needed": [
+  "{vol} ÷ {layer} = ?"
+ ],
+ "write_ask_vo_litres": [
+  "{vol} ÷ 1000 = ?"
+ ],
+ "write_ask_vo_surface": [
+  "2 · {sum} = ?"
+ ],
+ "write_ask_what_is_left": [
+  "{small} − {fill} = ?"
+ ],
+ "write_ask_wp_calc": [
+  "{sum} = ?"
+ ],
+ "write_ask_wph_sum_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_wph_sum_div": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_ask_wph_sum_mult": [
+  "{a} × {b} = ?"
+ ],
+ "write_ask_wph_sum_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_angle_name": [
+  "{a}° ?"
+ ],
+ "write_q_angle_point": [
+  "360° − {a}° − {b}° = ?"
+ ],
+ "write_q_angle_right": [
+  "90° − {a}° = ?"
+ ],
+ "write_q_angle_straight": [
+  "180° − {a}° = ?"
+ ],
+ "write_q_angle_triangle": [
+  "180° − {a}° − {b}° = ?"
+ ],
+ "write_q_area": [
+  "Areal = ?"
+ ],
+ "write_q_area_grid": [
+  "Hvor mange ruter?"
+ ],
+ "write_q_area_missing_side": [
+  "{w} × ? = {area}"
+ ],
+ "write_q_area_triangle": [
+  "Areal = ?"
+ ],
+ "write_q_arr_count": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_q_arr_rows": [
+  "{total} : {cols} = ?"
+ ],
+ "write_q_arr_turn": [
+  "{cols} · {rows} = ?"
+ ],
+ "write_q_av_mean": [
+  "{nums}"
+ ],
+ "write_q_av_median": [
+  "{nums}"
+ ],
+ "write_q_av_mode": [
+  "{nums}"
+ ],
+ "write_q_av_range": [
+  "{nums}"
+ ],
+ "write_q_bond_part": [
+  "{whole} = {part} + ?"
+ ],
+ "write_q_bond_whole": [
+  "? = {part} + {other}"
+ ],
+ "write_q_cal_days_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_q_cal_days_in_month": [
+  "{month}: ?"
+ ],
+ "write_q_cal_month_after": [
+  "{month} → ?"
+ ],
+ "write_q_cal_months_after": [
+  "{month} + {n} → ?"
+ ],
+ "write_q_cal_weekday_after": [
+  "{day} + {n} → ?"
+ ],
+ "write_q_cal_weeks": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_q_chart_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_chart_least": [
+  "Hva valgte færrest?"
+ ],
+ "write_q_chart_most": [
+  "Hva valgte flest?"
+ ],
+ "write_q_chart_read": [
+  "Hvor mange valgte {item}?"
+ ],
+ "write_q_chart_total": [
+  "Hvor mange i alt?"
+ ],
+ "write_q_clock_reading": [
+  "Hva er klokka?"
+ ],
+ "write_q_cmp_biggest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cmp_smallest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cnt_count": [
+  "?"
+ ],
+ "write_q_cnt_make_ten": [
+  "{n} + ? = 10"
+ ],
+ "write_q_cnt_one_less": [
+  "{n} − 1 = ?"
+ ],
+ "write_q_cnt_one_more": [
+  "{n} + 1 = ?"
+ ],
+ "write_q_column_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_column_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_dec_to_pct": [
+  "{dec} = ? %"
+ ],
+ "write_q_decimals_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_decimals_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_q_decimals_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_decimals_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_q_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_double": [
+  "2 × {n} = ?"
+ ],
+ "write_q_equation": [
+  "{eq}"
+ ],
+ "write_q_estimate": [
+  "{sum} ≈ ?"
+ ],
+ "write_q_frac_to_dec": [
+  "{frac} = ?"
+ ],
+ "write_q_frac_to_pct": [
+  "{frac} = ? %"
+ ],
+ "write_q_fraction_add": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_any": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_related": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_compare": [
+  "{frac1}  ?  {frac2}"
+ ],
+ "write_q_fraction_equivalent": [
+  "{frac} = ?/{c}"
+ ],
+ "write_q_fraction_of": [
+  "{frac} av {amount} = ?"
+ ],
+ "write_q_fraction_shape": [
+  "Hvor mye er fargelagt?"
+ ],
+ "write_q_fraction_simplify": [
+  "{frac} = ?"
+ ],
+ "write_q_fraction_sub": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_sub_any": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_times": [
+  "{frac1} × {frac2} = ?"
+ ],
+ "write_q_fraction_times_whole": [
+  "{frac1} × {n2} = ?"
+ ],
+ "write_q_half": [
+  "{n} ÷ 2 = ?"
+ ],
+ "write_q_long_multiplication": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_missing_add_first": [
+  "? + {b} = {c}"
+ ],
+ "write_q_missing_add_second": [
+  "{a} + ? = {c}"
+ ],
+ "write_q_missing_mult_first": [
+  "? × {b} = {c}"
+ ],
+ "write_q_missing_mult_second": [
+  "{a} × ? = {c}"
+ ],
+ "write_q_missing_sub_first": [
+  "? − {b} = {c}"
+ ],
+ "write_q_missing_sub_second": [
+  "{a} − ? = {c}"
+ ],
+ "write_q_money_change": [
+  "{paid} − {price} = ?"
+ ],
+ "write_q_neg_sum": [
+  "{sum} = ?"
+ ],
+ "write_q_neg_temp_fall": [
+  "{a}° − {d}° = ?"
+ ],
+ "write_q_neg_temp_rise": [
+  "{a}° + {d}° = ?"
+ ],
+ "write_q_number_line_arrow": [
+  "{start} → {end}:  ?"
+ ],
+ "write_q_number_line_halfway": [
+  "{a} … ? … {b}"
+ ],
+ "write_q_odd_even": [
+  "{n}"
+ ],
+ "write_q_ord_biggest_first": [
+  "{nums}"
+ ],
+ "write_q_ord_smallest_first": [
+  "{nums}"
+ ],
+ "write_q_order_of_operations": [
+  "{expr} = ?"
+ ],
+ "write_q_pattern": [
+  "{seq}"
+ ],
+ "write_q_pct_to_dec": [
+  "{pct} % = ?"
+ ],
+ "write_q_pct_to_frac": [
+  "{pct} % = ?"
+ ],
+ "write_q_percent_of": [
+  "{p} % av {amount} = ?"
+ ],
+ "write_q_perimeter": [
+  "Omkrets = ?"
+ ],
+ "write_q_pie_biggest": [
+  "?"
+ ],
+ "write_q_pie_fraction": [
+  "{frac} · {total} = ?"
+ ],
+ "write_q_pie_missing": [
+  "100 % − … = ?"
+ ],
+ "write_q_pie_percent": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_q_power_cube": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_n": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_signed": [
+  "−{a}{up} = ?"
+ ],
+ "write_q_power_signed_bracket": [
+  "(−{a}){up} = ?"
+ ],
+ "write_q_power_square": [
+  "{a}{up} = ?"
+ ],
+ "write_q_prime_no": [
+  "{n}"
+ ],
+ "write_q_prime_yes": [
+  "{n}"
+ ],
+ "write_q_probability_bag": [
+  "P = ?"
+ ],
+ "write_q_probability_dice": [
+  "P = ?"
+ ],
+ "write_q_pv_build": [
+  "{parts} = ?"
+ ],
+ "write_q_rate_distance": [
+  "{speed} km/t · {hours} t = ?"
+ ],
+ "write_q_rate_for_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_q_rate_per_one": [
+  "{total} : {n} = ?"
+ ],
+ "write_q_rate_time": [
+  "{km} km : {speed} km/t = ?"
+ ],
+ "write_q_ratio_scale": [
+  "{n} → {amount}    {m} → ?"
+ ],
+ "write_q_ratio_share": [
+  "{total} → {a} : {b}"
+ ],
+ "write_q_ratio_simplify": [
+  "{a} : {b} = ?"
+ ],
+ "write_q_root_cbrt": [
+  "∛{value} = ?"
+ ],
+ "write_q_root_sqrt": [
+  "√{value} = ?"
+ ],
+ "write_q_round_decimal_hundredth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_tenth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_whole": [
+  "{x} ≈ ?"
+ ],
+ "write_q_rounding": [
+  "{n} ≈ ?"
+ ],
+ "write_q_sc_back": [
+  "{real} {unit} → ? cm"
+ ],
+ "write_q_sc_enlarge": [
+  "{mm} mm · {s} = ?"
+ ],
+ "write_q_sc_map": [
+  "1 : {s} · {cm} cm = ? {unit}"
+ ],
+ "write_q_sc_model": [
+  "{cm} cm · {s} = ?"
+ ],
+ "write_q_shape_corners": [
+  "{shape}: ?"
+ ],
+ "write_q_shape_name": [
+  "?"
+ ],
+ "write_q_shape_sides": [
+  "{shape}: ?"
+ ],
+ "write_q_short_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_solid_faces": [
+  "{shape}: ?"
+ ],
+ "write_q_solid_name": [
+  "?"
+ ],
+ "write_q_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_sym_complete": [
+  "?"
+ ],
+ "write_q_sym_lines": [
+  "{shape}: ?"
+ ],
+ "write_q_sym_mirror": [
+  "{line} | {x} → ?"
+ ],
+ "write_q_time_between": [
+  "{start} → {end}"
+ ],
+ "write_q_times": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_times_factor": [
+  "{table} × ? = {product}"
+ ],
+ "write_q_units_to_big": [
+  "{m} {small} = ? {big}"
+ ],
+ "write_q_units_to_small": [
+  "{n} {big} = ? {small}"
+ ],
+ "write_q_units_two": [
+  "{n} {big} {rest} {small} = ? {small}"
+ ],
+ "write_q_venn_both": [
+  "{total} · {in_a} · {in_b} · {neither}"
+ ],
+ "write_q_venn_neither": [
+  "{total} − ?"
+ ],
+ "write_q_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_q_venn_ring": [
+  "{item}: ?"
+ ],
+ "write_q_volume_box": [
+  "{l} × {w} × {h} = ?"
+ ],
+ "write_q_volume_count": [
+  "?"
+ ],
+ "write_q_volume_litres": [
+  "{l} · {w} · {h} cm³ = ? l"
+ ],
+ "write_q_volume_missing": [
+  "{l} × {w} × ? = {vol}"
+ ],
+ "write_q_volume_surface": [
+  "2 · ({l}·{w} + {l}·{h} + {w}·{h}) = ?"
+ ],
+ "write_q_what_percent": [
+  "{part} / {whole} = ? %"
+ ],
+ "write_q_word_problem_homework": [
+  "Fortellingen din"
+ ],
+ "write_step_an_add_known": [
+  "{a}° + {b}° = {used}°"
+ ],
+ "write_step_an_is_acute": [
+  "{a}° < 90°: spiss"
+ ],
+ "write_step_an_is_obtuse": [
+  "90° < {a}° < 180°: stump"
+ ],
+ "write_step_an_is_reflex": [
+  "{a}° > 180°: konkav"
+ ],
+ "write_step_an_is_right": [
+  "90°: rett"
+ ],
+ "write_step_an_is_straight": [
+  "180°: rett linje"
+ ],
+ "write_step_an_left_point": [
+  "360° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_right": [
+  "90° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_straight": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_triangle": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_ap_area": [
+  "{w} × {h} = {answer} {sq_unit}"
+ ],
+ "write_step_ap_grid_rows": [
+  "{h} × {w} = {answer}"
+ ],
+ "write_step_ap_missing_side": [
+  "{area} ÷ {w} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_double": [
+  "2 × {half} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_half": [
+  "{w} + {h} = {half}"
+ ],
+ "write_step_ap_tri_half": [
+  "{rect} ÷ 2 = {answer} {sq_unit}"
+ ],
+ "write_step_ap_tri_rect": [
+  "{w} × {h} = {rect} {sq_unit}"
+ ],
+ "write_step_arr_one_row": [
+  "{cols}"
+ ],
+ "write_step_arr_same": [
+  "{cols} · {rows} = {answer}"
+ ],
+ "write_step_arr_share": [
+  "{total} : {cols} = {answer}"
+ ],
+ "write_step_arr_times": [
+  "{rows} · {cols} = {answer}"
+ ],
+ "write_step_av_ends": [
+  "{small} … {big}"
+ ],
+ "write_step_av_middle": [
+  "median = {answer}"
+ ],
+ "write_step_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = {answer}"
+ ],
+ "write_step_av_most": [
+  "typetall = {answer}"
+ ],
+ "write_step_av_range": [
+  "{big} − {small} = {answer}"
+ ],
+ "write_step_av_share": [
+  "{total} ÷ {count} = {answer}"
+ ],
+ "write_step_av_sort": [
+  "{sorted}"
+ ],
+ "write_step_av_sum": [
+  "{nums} → {total}"
+ ],
+ "write_step_back_to_ten": [
+  "{a} − {first} = 10"
+ ],
+ "write_step_bond_count_down": [
+  "{whole} → {count}"
+ ],
+ "write_step_bond_count_up": [
+  "{part} → {count}"
+ ],
+ "write_step_bond_done": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_join": [
+  "{to_ten} + {tens} = {other}"
+ ],
+ "write_step_bond_ten_to_whole": [
+  "{next_ten} → {whole}: {tens}"
+ ],
+ "write_step_bond_tens": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_to_next_ten": [
+  "{part} → {next_ten}: {to_ten}"
+ ],
+ "write_step_bond_whole": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_cal_between": [
+  "{b} − {a} = {answer}"
+ ],
+ "write_step_cal_count_days": [
+  "{day} + {n} → {answer}"
+ ],
+ "write_step_cal_count_months": [
+  "{month} + {n} → {answer}"
+ ],
+ "write_step_cal_day_is": [
+  "{answer}"
+ ],
+ "write_step_cal_days_are": [
+  "{month}: {answer}"
+ ],
+ "write_step_cal_knuckles": [
+  "31 · 30 · 28"
+ ],
+ "write_step_cal_next_month": [
+  "{month} → {answer}"
+ ],
+ "write_step_cal_rest": [
+  "{w} uker + {r}"
+ ],
+ "write_step_cal_seven": [
+  "{days} ÷ 7 = {w}"
+ ],
+ "write_step_ch_difference": [
+  "{a} − {b} = {answer}"
+ ],
+ "write_step_ch_least": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_most": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_read": [
+  "{item}: {answer}"
+ ],
+ "write_step_ch_read_all": [
+  "{nums}"
+ ],
+ "write_step_ch_read_scale": [
+  "{lines} × {scale} = {answer}"
+ ],
+ "write_step_ch_read_two": [
+  "{a}, {b}"
+ ],
+ "write_step_ch_total": [
+  "I alt: {answer}"
+ ],
+ "write_step_cmp_done_biggest": [
+  "{answer}"
+ ],
+ "write_step_cmp_done_smallest": [
+  "{answer}"
+ ],
+ "write_step_cnt_empty": [
+  "{n} + {answer} = 10"
+ ],
+ "write_step_cnt_last": [
+  "{answer}"
+ ],
+ "write_step_cnt_one_less": [
+  "{n} − 1 = {answer}"
+ ],
+ "write_step_cnt_one_more": [
+  "{n} + 1 = {answer}"
+ ],
+ "write_step_column": [
+  "{Place}: {x} + {y} = {col}"
+ ],
+ "write_step_column_carry_in": [
+  "{Place}: {x} + {y} + {carry_in} = {col}"
+ ],
+ "write_step_column_done": [
+  "{a} + {b} = {sum}"
+ ],
+ "write_step_count_back": [
+  "{a} → {count}"
+ ],
+ "write_step_count_on": [
+  "{big} → {count}"
+ ],
+ "write_step_cr_minutes_any": [
+  "{m} min"
+ ],
+ "write_step_cr_minutes_fives": [
+  "{mark} · 5 = {m} min"
+ ],
+ "write_step_cr_say": [
+  "{time}"
+ ],
+ "write_step_dc_comma_back": [
+  "{si} → {answer}"
+ ],
+ "write_step_dc_divide": [
+  "{a} ÷ {f} = {answer}"
+ ],
+ "write_step_dc_line_up": [
+  "{a_w}  {b_w}"
+ ],
+ "write_step_dc_times": [
+  "{a} × {f} = {answer}"
+ ],
+ "write_step_dc_whole_add": [
+  "{ai} + {bi} = {si}"
+ ],
+ "write_step_dc_whole_sub": [
+  "{ai} − {bi} = {si}"
+ ],
+ "write_step_div_check": [
+  "{q} · {b} = {a},  så  {a} : {b} = {q}"
+ ],
+ "write_step_div_think_table": [
+  "? × {b} = {a}  →  {q}"
+ ],
+ "write_step_double_join": [
+  "{dt} + {do} = {answer}"
+ ],
+ "write_step_double_ones": [
+  "2 × {ones} = {do}"
+ ],
+ "write_step_double_plus_itself": [
+  "2 × {n} = {n} + {n} = {answer}"
+ ],
+ "write_step_double_tens": [
+  "2 × {tens} = {dt}"
+ ],
+ "write_step_eq_add": [
+  "+ {n}:   {eq_after}"
+ ],
+ "write_step_eq_check": [
+  "x = {x}:   {eq}  ✓"
+ ],
+ "write_step_eq_divide": [
+  "÷ {n}:   {eq_after}"
+ ],
+ "write_step_eq_move_x": [
+  "− {n}x:   {eq_after}"
+ ],
+ "write_step_eq_subtract": [
+  "− {n}:   {eq_after}"
+ ],
+ "write_step_es_calc": [
+  "{sum_r} = {answer}"
+ ],
+ "write_step_es_round": [
+  "{n} ≈ {r}"
+ ],
+ "write_step_fo_add_tops": [
+  "{a} + {b} = {top}"
+ ],
+ "write_step_fo_add_tops_related": [
+  "{frac1b} + {frac2} = {result}"
+ ],
+ "write_step_fo_both_into": [
+  "{frac1} = {frac1b}    {frac2} = {frac2b}"
+ ],
+ "write_step_fo_common": [
+  "{n} og {d}: begge : {g}"
+ ],
+ "write_step_fo_common_bottom": [
+  "{d1}, {d2}  →  {d}"
+ ],
+ "write_step_fo_compare_tops": [
+  "{frac1b}  ,  {frac2b}  →  {big}"
+ ],
+ "write_step_fo_divide": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_factor": [
+  "{b} × {k} = {c}"
+ ],
+ "write_step_fo_result": [
+  "{result}"
+ ],
+ "write_step_fo_same_parts": [
+  "{frac1} = {frac1b}"
+ ],
+ "write_step_fo_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_sub_tops": [
+  "{a} − {b} = {top}"
+ ],
+ "write_step_fo_times": [
+  "{a} × {k} = {answer}"
+ ],
+ "write_step_fo_times_bottoms": [
+  "{d1} × {d2} = {bottom}  →  {result}"
+ ],
+ "write_step_fo_times_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_times_tops": [
+  "{n1} × {n2} = {top}"
+ ],
+ "write_step_fo_times_whole_top": [
+  "{n1} × {n2} = {top}  →  {result}"
+ ],
+ "write_step_fr_share": [
+  "{amount} ÷ {den} = {part}"
+ ],
+ "write_step_fr_take": [
+  "{num} × {part} = {answer}"
+ ],
+ "write_step_fs_coloured": [
+  "{k}/{n}"
+ ],
+ "write_step_fs_parts": [
+  "{n} like store deler"
+ ],
+ "write_step_fs_same_as": [
+  "{frac} = {simple}"
+ ],
+ "write_step_fs_say": [
+  "{frac}"
+ ],
+ "write_step_half_join": [
+  "{ht} + {ho} = {answer}"
+ ],
+ "write_step_half_ones": [
+  "{ones} ÷ 2 = {ho}"
+ ],
+ "write_step_half_tens": [
+  "{tens} ÷ 2 = {ht}"
+ ],
+ "write_step_half_what_doubled": [
+  "{n} ÷ 2 = {answer},  {answer} + {answer} = {n}"
+ ],
+ "write_step_make_ten_done": [
+  "10 + {rest} = {sum}"
+ ],
+ "write_step_make_ten_fill": [
+  "{big} + {fill} = 10"
+ ],
+ "write_step_make_ten_split": [
+  "{small} = {fill} + {rest}"
+ ],
+ "write_step_mn_check_add": [
+  "{a} + {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_mult": [
+  "{a} × {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_sub": [
+  "{a} − {b} = {c}  ✓"
+ ],
+ "write_step_mn_turn_add_first": [
+  "{c} − {b} = {answer}"
+ ],
+ "write_step_mn_turn_add_second": [
+  "{c} − {a} = {answer}"
+ ],
+ "write_step_mn_turn_mult_first": [
+  "{c} ÷ {b} = {answer}"
+ ],
+ "write_step_mn_turn_mult_second": [
+  "{c} ÷ {a} = {answer}"
+ ],
+ "write_step_mn_turn_sub_first": [
+  "{c} + {b} = {answer}"
+ ],
+ "write_step_mn_turn_sub_second": [
+  "{a} − {c} = {answer}"
+ ],
+ "write_step_mo_join": [
+  "{sum}"
+ ],
+ "write_step_mo_jump": [
+  "{up_from} → {up_to}:  {jump}"
+ ],
+ "write_step_mul2_add": [
+  "{p1} + {p2} = {answer}"
+ ],
+ "write_step_mul2_ones": [
+  "{a} × {ones} = {p1}"
+ ],
+ "write_step_mul2_tens": [
+  "{a} × {tens_value} = {p2}"
+ ],
+ "write_step_mul_column": [
+  "{x} × {b} = {col}"
+ ],
+ "write_step_mul_column_carry_in": [
+  "{x} × {b} + {carry_in} = {col}"
+ ],
+ "write_step_mul_done": [
+  "{a} × {b} = {product_all}"
+ ],
+ "write_step_neg_rest_down": [
+  "0 − {rest} = {answer}"
+ ],
+ "write_step_neg_rest_up": [
+  "0 + {rest} = {answer}"
+ ],
+ "write_step_neg_to_zero_down": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_neg_to_zero_up": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_nl_add": [
+  "{a} + {half} = {answer}"
+ ],
+ "write_step_nl_count": [
+  "{start} + {k} × {step} = {answer}"
+ ],
+ "write_step_nl_gap": [
+  "{b} − {a} = {gap}"
+ ],
+ "write_step_nl_half": [
+  "{gap} ÷ 2 = {half}"
+ ],
+ "write_step_nl_step": [
+  "({end} − {start}) ÷ {jumps} = {step}"
+ ],
+ "write_step_np_fill_down": [
+  "{prev} − {step} = {answer}"
+ ],
+ "write_step_np_fill_up": [
+  "{prev} + {step} = {answer}"
+ ],
+ "write_step_np_step_down": [
+  "{a} − {step} = {b}"
+ ],
+ "write_step_np_step_up": [
+  "{a} + {step} = {b}"
+ ],
+ "write_step_oe_look": [
+  "{n}  →  {last}"
+ ],
+ "write_step_ones_add": [
+  "{ones_a} + {ones_b} = {ones}"
+ ],
+ "write_step_oo_brackets": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_last": [
+  "{part} = {value}"
+ ],
+ "write_step_oo_left_to_right": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_times_first": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_ord_done_biggest_first": [
+  "{sorted}"
+ ],
+ "write_step_ord_done_smallest_first": [
+  "{sorted}"
+ ],
+ "write_step_pb_all": [
+  "{n} + {m} = {total}"
+ ],
+ "write_step_pb_chance": [
+  "P = {frac}"
+ ],
+ "write_step_pb_dice_all": [
+  "6"
+ ],
+ "write_step_pb_dice_good": [
+  "{good}"
+ ],
+ "write_step_pb_good": [
+  "{n}"
+ ],
+ "write_step_pb_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_pc_as_fraction": [
+  "{part} / {whole} = {frac}"
+ ],
+ "write_step_pc_divide_hundred": [
+  "{pct} ÷ 100 = {dec}"
+ ],
+ "write_step_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = {answer} %"
+ ],
+ "write_step_pc_five": [
+  "5 % = {ten} ÷ 2 = {five}"
+ ],
+ "write_step_pc_half": [
+  "50 % = {amount} ÷ 2 = {half}"
+ ],
+ "write_step_pc_hundredths": [
+  "{pct100} = {dec}"
+ ],
+ "write_step_pc_join": [
+  "{tens} + {five} = {answer}"
+ ],
+ "write_step_pc_one": [
+  "1 % = {amount} ÷ 100 = {one}"
+ ],
+ "write_step_pc_part_to_hundred": [
+  "{simple} = {answer}/100 = {answer} %"
+ ],
+ "write_step_pc_per_hundred": [
+  "{pct} % = {pct100}"
+ ],
+ "write_step_pc_quarter": [
+  "25 % = {half} ÷ 2 = {quarter}"
+ ],
+ "write_step_pc_shorten": [
+  "{pct100} = {simple}"
+ ],
+ "write_step_pc_simplest": [
+  "{frac} = {simple}"
+ ],
+ "write_step_pc_ten": [
+  "10 % = {amount} ÷ 10 = {ten}"
+ ],
+ "write_step_pc_three_quarters": [
+  "75 % = 3 × {quarter} = {answer}"
+ ],
+ "write_step_pc_times_hundred": [
+  "{dec} × 100 = {pct} %"
+ ],
+ "write_step_pc_times_one": [
+  "{p} % = {p} × {one} = {answer}"
+ ],
+ "write_step_pc_times_ten": [
+  "{p} % = {k} × {ten} = {tens}"
+ ],
+ "write_step_pc_to_hundred": [
+  "{d} × {k} = 100"
+ ],
+ "write_step_pc_top_too": [
+  "{n} × {k} = {pct}  →  {pct} %"
+ ],
+ "write_step_pie_add_others": [
+  "{nums} → {sum} %"
+ ],
+ "write_step_pie_biggest": [
+  "{item}"
+ ],
+ "write_step_pie_hundred": [
+  "100 % = {total}"
+ ],
+ "write_step_pie_percent_of": [
+  "{pc} % · {total} = {answer}"
+ ],
+ "write_step_pie_rest": [
+  "100 % − {sum} % = {answer} %"
+ ],
+ "write_step_pie_share": [
+  "{total} : □ = {part}"
+ ],
+ "write_step_pie_take": [
+  "{frac} · {total} = {answer}"
+ ],
+ "write_step_pie_whole": [
+  "{total}"
+ ],
+ "write_step_pr_found": [
+  "{n} = {d} × {q}"
+ ],
+ "write_step_pr_none_go": [
+  "{tried} ✗"
+ ],
+ "write_step_pr_small_prime": [
+  "{n} = 1 × {n}"
+ ],
+ "write_step_pw_chain": [
+  "{times}"
+ ],
+ "write_step_pw_last": [
+  "{a}{up} = {last} × {a} = {answer}"
+ ],
+ "write_step_pw_square": [
+  "{a}{up} = {a} × {a} = {answer}"
+ ],
+ "write_step_ra_common": [
+  "{a}, {b}: ÷ {g}"
+ ],
+ "write_step_ra_divide": [
+  "{a} : {b} = {sa} : {sb}"
+ ],
+ "write_step_ra_first_gets": [
+  "{a} × {one} = {answer}"
+ ],
+ "write_step_ra_for_m": [
+  "{m} × {per} = {answer}"
+ ],
+ "write_step_ra_one_part": [
+  "{total} ÷ {parts} = {one}"
+ ],
+ "write_step_ra_parts": [
+  "{a} + {b} = {parts}"
+ ],
+ "write_step_ra_per_one": [
+  "{amount} ÷ {n} = {per}"
+ ],
+ "write_step_rd_between": [
+  "{low} < {n} < {high}"
+ ],
+ "write_step_rd_down": [
+  "{digit} < 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rd_keep_hundredth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_tenth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_whole": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_look": [
+  "{n}:  sifferet på {next_place} = {digit}"
+ ],
+ "write_step_rd_up": [
+  "{digit} ≥ 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rdd_down": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rdd_up": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rt_cbrt": [
+  "{answer} × {answer} × {answer} = {value}"
+ ],
+ "write_step_rt_distance": [
+  "{hours} · {speed} = {answer} km"
+ ],
+ "write_step_rt_each_hour": [
+  "1 t → {speed} km"
+ ],
+ "write_step_rt_many": [
+  "{n} · {one} = {answer}"
+ ],
+ "write_step_rt_share": [
+  "{total} : {n} = {answer}"
+ ],
+ "write_step_rt_sqrt": [
+  "{answer} × {answer} = {value}"
+ ],
+ "write_step_rt_time": [
+  "{km} : {speed} = {answer} h"
+ ],
+ "write_step_sc_divide": [
+  "{real} : {per} = {answer} cm"
+ ],
+ "write_step_sc_enlarge": [
+  "{mm} · {s} = {answer} mm"
+ ],
+ "write_step_sc_model": [
+  "{cm} · {s} = {answer} cm"
+ ],
+ "write_step_sc_one_cm": [
+  "1 cm → {per} {unit}"
+ ],
+ "write_step_sc_times": [
+  "{cm} · {per} = {answer} {unit}"
+ ],
+ "write_step_sd_carry": [
+  "{rest} → {next_cur}"
+ ],
+ "write_step_sd_digit": [
+  "{cur} = {q} × {b} + {rest}"
+ ],
+ "write_step_sd_digit_even": [
+  "{cur} = {q} × {b}"
+ ],
+ "write_step_sd_done": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_sd_too_small": [
+  "{digit} < {b}  →  {cur_next}"
+ ],
+ "write_step_sg_even": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_no_bracket": [
+  "−{a}{up} = −({a}{up}) = {answer}"
+ ],
+ "write_step_sg_odd": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_value": [
+  "{a}{up} = {value}"
+ ],
+ "write_step_sh_count_corners": [
+  "{n}"
+ ],
+ "write_step_sh_count_sides": [
+  "{n}"
+ ],
+ "write_step_sh_faces": [
+  "{faces}"
+ ],
+ "write_step_sh_is": [
+  "{shape}"
+ ],
+ "write_step_sh_round": [
+  "0"
+ ],
+ "write_step_sh_solid_is": [
+  "{shape}"
+ ],
+ "write_step_split_rest": [
+  "{b} = {first} + {rest}"
+ ],
+ "write_step_sub_borrow": [
+  "{Place}: {x} − {y} går ikke.  Lån 1 tier:  {next_top} → {next_new},  {x} → {x10}"
+ ],
+ "write_step_sub_column": [
+  "{Place}: {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_after_borrow": [
+  "{Place}: {was} → {x},  {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_borrowed": [
+  "{x10} − {y} = {col}"
+ ],
+ "write_step_sub_done": [
+  "{a} − {b} = {diff}"
+ ],
+ "write_step_sub_down_to_ten": [
+  "{mid} − {part} = {down}"
+ ],
+ "write_step_sub_ones": [
+  "{mid} − {ones_b} = {diff}"
+ ],
+ "write_step_sub_rest": [
+  "{down} − {rest} = {diff}"
+ ],
+ "write_step_sub_tens": [
+  "{a} − {tens_b} = {mid}"
+ ],
+ "write_step_sym_count_left": [
+  "{left} | {right}"
+ ],
+ "write_step_sym_far": [
+  "{line} − {x} = {far}"
+ ],
+ "write_step_sym_missing": [
+  "{left} − {right} = {answer}"
+ ],
+ "write_step_sym_other_side": [
+  "{line} + {far} = {answer}"
+ ],
+ "write_step_teen_back_done": [
+  "= {diff}"
+ ],
+ "write_step_teen_back_ones": [
+  "{a_ones} − {b} = {ones}"
+ ],
+ "write_step_teen_done": [
+  "= {sum}"
+ ],
+ "write_step_teen_ones": [
+  "{big_ones} + {small} = {ones}"
+ ],
+ "write_step_ten_minus": [
+  "10 − {rest} = {diff}"
+ ],
+ "write_step_tens_add": [
+  "{tens_a} + {tens_b} = {tens}"
+ ],
+ "write_step_tens_ones_done": [
+  "{tens} + {ones} = {sum}"
+ ],
+ "write_step_tm_hours": [
+  "{hour} → {last_hour}:  {hour_minutes} min"
+ ],
+ "write_step_tm_join": [
+  "{sum} min"
+ ],
+ "write_step_tm_rest": [
+  "{last_hour} → {end}:  {last} min"
+ ],
+ "write_step_tm_to_hour": [
+  "{start} → {hour}:  {first} min"
+ ],
+ "write_step_tm_within": [
+  "{start} → {end}:  {answer} min"
+ ],
+ "write_step_tt_done": [
+  "{a} × {b} = {product}"
+ ],
+ "write_step_tt_double": [
+  "2 × {n} = {n} + {n} = {product}"
+ ],
+ "write_step_tt_double_double": [
+  "2 × {n} = {double},  2 × {double} = {product}"
+ ],
+ "write_step_tt_double_four": [
+  "4 × {n} = {four},  2 × {four} = {product}"
+ ],
+ "write_step_tt_factor_count": [
+  "{count}"
+ ],
+ "write_step_tt_factor_done": [
+  "{table} × {n} = {product}"
+ ],
+ "write_step_tt_five_plus_one": [
+  "5 × {n} + {n} = {five} + {n} = {product}"
+ ],
+ "write_step_tt_five_plus_two": [
+  "5 × {n} + 2 × {n} = {five} + {two} = {product}"
+ ],
+ "write_step_tt_one": [
+  "1 × {n} = {product}"
+ ],
+ "write_step_tt_ten": [
+  "10 × {n} = {product}"
+ ],
+ "write_step_tt_ten_minus": [
+  "10 × {n} − {n} = {ten} − {n} = {product}"
+ ],
+ "write_step_tt_ten_plus": [
+  "10 × {n} + {rest} × {n} = {ten} + {rest_product} = {product}"
+ ],
+ "write_step_tt_two_plus_one": [
+  "2 × {n} + {n} = {two} + {n} = {product}"
+ ],
+ "write_step_un_add": [
+  "{m} + {rest} = {answer}"
+ ],
+ "write_step_un_divide": [
+  "{m} ÷ {factor} = {answer}"
+ ],
+ "write_step_un_how_many": [
+  "1 {big} = {factor} {small}"
+ ],
+ "write_step_un_times": [
+  "{n} × {factor} = {answer}"
+ ],
+ "write_step_venn_add_rings": [
+  "{in_a} + {in_b} = {sum} | {total} − {neither} = {in_rings}"
+ ],
+ "write_step_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = {in_rings}"
+ ],
+ "write_step_venn_only": [
+  "{in_a} − {both} = {answer}"
+ ],
+ "write_step_venn_outside": [
+  "{total} − {in_rings} = {answer}"
+ ],
+ "write_step_venn_ring": [
+  "{a_only} + {both} = {answer}"
+ ],
+ "write_step_venn_twice": [
+  "{sum} − {in_rings} = {answer}"
+ ],
+ "write_step_vo_faces": [
+  "{lw} + {lh} + {wh}"
+ ],
+ "write_step_vo_layer": [
+  "{l} × {w} = {layer}"
+ ],
+ "write_step_vo_layers": [
+  "{h} × {layer} = {vol}"
+ ],
+ "write_step_vo_layers_needed": [
+  "{vol} ÷ {layer} = {answer}"
+ ],
+ "write_step_vo_litres": [
+  "{vol} cm³ = {answer} l"
+ ],
+ "write_step_vo_surface": [
+  "2 · {sum} = {answer} cm²"
+ ],
+ "write_step_wp_calc": [
+  "{sum} = {answer}"
+ ],
+ "write_step_wp_which_add": [
+  "{sum}"
+ ],
+ "write_step_wp_which_div": [
+  "{sum}"
+ ],
+ "write_step_wp_which_mult": [
+  "{sum}"
+ ],
+ "write_step_wp_which_sub": [
+  "{sum}"
+ ],
+ "write_step_wph_cue_add": [
+  "\"{cue}\" → +"
+ ],
+ "write_step_wph_cue_div": [
+  "\"{cue}\" → ÷"
+ ],
+ "write_step_wph_cue_mult": [
+  "\"{cue}\" → ×"
+ ],
+ "write_step_wph_cue_sub": [
+  "\"{cue}\" → −"
+ ],
+ "write_step_wph_numbers": [
+  "{a}, {b}"
+ ],
+ "write_step_wph_sum_add": [
+  "{a} + {b} = {answer}"
+ ],
+ "write_step_wph_sum_div": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_wph_sum_mult": [
+  "{a} × {b} = {answer}"
+ ],
+ "write_step_wph_sum_sub": [
+  "{a} − {b} = {answer}"
+ ]
+}

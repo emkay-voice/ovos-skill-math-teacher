@@ -1,0 +1,6422 @@
+{
+ "a_shape_circle": [
+  "een cirkel"
+ ],
+ "a_shape_cone": [
+  "een kegel"
+ ],
+ "a_shape_cube": [
+  "een kubus"
+ ],
+ "a_shape_cuboid": [
+  "een balk"
+ ],
+ "a_shape_cylinder": [
+  "een cilinder"
+ ],
+ "a_shape_hexagon": [
+  "een zeshoek"
+ ],
+ "a_shape_octagon": [
+  "een achthoek"
+ ],
+ "a_shape_pentagon": [
+  "een vijfhoek"
+ ],
+ "a_shape_prism": [
+  "een driezijdig prisma"
+ ],
+ "a_shape_pyramid": [
+  "een piramide"
+ ],
+ "a_shape_rectangle": [
+  "een rechthoek"
+ ],
+ "a_shape_sphere": [
+  "een bol"
+ ],
+ "a_shape_square": [
+  "een vierkant"
+ ],
+ "a_shape_triangle": [
+  "een driehoek"
+ ],
+ "activity_count_things": [
+  "Tel samen dingen in huis: lepels in de la, schoenen in de gang, traptreden op weg naar boven."
+ ],
+ "activity_explain_steps": [
+  "Laat uw kind elke stap van een vergelijking hardop uitleggen – waarom die stap, en wat die doet."
+ ],
+ "activity_more_fewer": [
+  "Leg twee stapeltjes neer – welke heeft er meer, welke minder, en hoeveel meer?"
+ ],
+ "activity_shop": [
+  "Speel winkeltje met echte munten: laat uw kind betalen en wisselgeld teruggeven."
+ ],
+ "answer_angle_name": [
+  "Een hoek van {a} graden is {kind}."
+ ],
+ "answer_angle_point": [
+  "De ontbrekende hoek is {answer} graden."
+ ],
+ "answer_angle_right": [
+  "De ontbrekende hoek is {answer} graden."
+ ],
+ "answer_angle_straight": [
+  "De ontbrekende hoek is {answer} graden."
+ ],
+ "answer_angle_triangle": [
+  "De ontbrekende hoek is {answer} graden."
+ ],
+ "answer_arr_count": [
+  "{Answer} stippen."
+ ],
+ "answer_arr_rows": [
+  "{Answer} rijen."
+ ],
+ "answer_arr_turn": [
+  "Nog steeds {answer}."
+ ],
+ "answer_cal_days_in_month": [
+  "{Month} heeft {answer} dagen."
+ ],
+ "answer_cal_month_after": [
+  "{Answer}."
+ ],
+ "answer_cal_months_after": [
+  "{Answer}."
+ ],
+ "answer_cal_weekday_after": [
+  "Het is {answer}."
+ ],
+ "answer_chart_least": [
+  "De minste kinderen kozen {item}."
+ ],
+ "answer_chart_most": [
+  "De meeste kinderen kozen {item}."
+ ],
+ "answer_clock_reading": [
+  "Het is {time}."
+ ],
+ "answer_cnt_count": [
+  "Het zijn er {answer}."
+ ],
+ "answer_cnt_make_ten": [
+  "Nog {answer}."
+ ],
+ "answer_cnt_one_less": [
+  "{Answer}."
+ ],
+ "answer_cnt_one_more": [
+  "{Answer}."
+ ],
+ "answer_dec_to_pct": [
+  "{Dec} is {answer} procent."
+ ],
+ "answer_division": [
+  "{A} gedeeld door {b} is {answer}."
+ ],
+ "answer_equation": [
+  "x is {answer}.",
+  "Dus x is {answer}."
+ ],
+ "answer_frac_to_pct": [
+  "{Frac} is {answer} procent."
+ ],
+ "answer_fraction_compare": [
+  "{Big} is de grootste."
+ ],
+ "answer_fraction_shape": [
+  "{Frac} is gekleurd."
+ ],
+ "answer_odd_even": [
+  "{N} is {kind}."
+ ],
+ "answer_pct_to_frac": [
+  "{Pct} procent is {answer}."
+ ],
+ "answer_pie_biggest": [
+  "{Item}."
+ ],
+ "answer_pie_fraction": [
+  "{Answer} kinderen kozen {item}."
+ ],
+ "answer_pie_missing": [
+  "{Item} is {answer} procent."
+ ],
+ "answer_pie_percent": [
+  "{Answer} kinderen kozen {item}."
+ ],
+ "answer_power_signed": [
+  "{Answer}."
+ ],
+ "answer_power_signed_bracket": [
+  "{Answer}."
+ ],
+ "answer_prime_no": [
+  "Nee – {n} is geen priemgetal."
+ ],
+ "answer_prime_yes": [
+  "Ja – {n} is een priemgetal."
+ ],
+ "answer_probability_bag": [
+  "De kans is {answer}."
+ ],
+ "answer_probability_dice": [
+  "De kans is {answer}."
+ ],
+ "answer_rate_distance": [
+  "{Answer} kilometer."
+ ],
+ "answer_rate_for_many": [
+  "Ze kosten {answer}."
+ ],
+ "answer_rate_per_one": [
+  "Eén kost {answer}."
+ ],
+ "answer_rate_time": [
+  "{Answer} uur."
+ ],
+ "answer_ratio_scale": [
+  "{Answer} {thing} voor {m} personen."
+ ],
+ "answer_ratio_share": [
+  "Emma krijgt {answer}, en Noah {other}."
+ ],
+ "answer_ratio_simplify": [
+  "{A} staat tot {b} is {sa} staat tot {sb}."
+ ],
+ "answer_root_cbrt": [
+  "De derdemachtswortel van {value} is {answer}."
+ ],
+ "answer_root_sqrt": [
+  "De wortel van {value} is {answer}."
+ ],
+ "answer_round_decimal_hundredth": [
+  "{X} afgerond is {answer}."
+ ],
+ "answer_round_decimal_tenth": [
+  "{X} afgerond is {answer}."
+ ],
+ "answer_round_decimal_whole": [
+  "{X} afgerond is {answer}."
+ ],
+ "answer_sc_back": [
+  "{Answer} centimeter op de kaart."
+ ],
+ "answer_sc_enlarge": [
+  "{Answer} millimeter."
+ ],
+ "answer_sc_map": [
+  "{Answer} {unit}."
+ ],
+ "answer_sc_model": [
+  "{Answer} centimeter."
+ ],
+ "answer_shape_name": [
+  "Het is {a_shape}."
+ ],
+ "answer_solid_name": [
+  "Het is {a_shape}."
+ ],
+ "answer_sym_complete": [
+  "Nog {answer} hokjes."
+ ],
+ "answer_sym_lines": [
+  "{A_shape} heeft {answer} symmetrieassen."
+ ],
+ "answer_sym_mirror": [
+  "Het spiegelbeeld staat bij {answer}."
+ ],
+ "answer_venn_both": [
+  "{Answer} vinden allebei leuk."
+ ],
+ "answer_venn_neither": [
+  "{Answer} vinden geen van beide leuk."
+ ],
+ "answer_venn_only": [
+  "{Answer} vinden alleen {item} leuk."
+ ],
+ "answer_venn_ring": [
+  "{Answer} kinderen vinden {item} leuk."
+ ],
+ "answer_volume_box": [
+  "De inhoud is {answer} kubieke centimeter."
+ ],
+ "answer_volume_count": [
+  "{Answer} kleine kubusjes."
+ ],
+ "answer_volume_litres": [
+  "Er past {answer} liter in."
+ ],
+ "answer_volume_missing": [
+  "Hij is {answer} cm hoog."
+ ],
+ "answer_volume_surface": [
+  "{Answer} vierkante centimeter."
+ ],
+ "answer_what_percent": [
+  "{Part} is {answer} procent van {whole}."
+ ],
+ "answer_word_problem_homework": [
+  "Het antwoord is {answer}. Kijk of het bij het verhaal past!"
+ ],
+ "ask_add_ones": [
+  "Begin met de eenheden: wat is {big_ones} plus {small}?"
+ ],
+ "ask_add_ones_ab": [
+  "En {ones_a} plus {ones_b}?"
+ ],
+ "ask_add_tens": [
+  "Begin met de tientallen: wat is {tens_a} plus {tens_b}?"
+ ],
+ "ask_an_add_known": [
+  "Eerst de twee die we weten. Wat is {a} plus {b}?"
+ ],
+ "ask_an_left_point": [
+  "Helemaal rond is 360 graden. Wat is 360 min {used}?"
+ ],
+ "ask_an_left_right": [
+  "Een rechte hoek is 90 graden. Wat is 90 min {used}?"
+ ],
+ "ask_an_left_straight": [
+  "Een gestrekte hoek is 180 graden. Wat is 180 min {used}?"
+ ],
+ "ask_an_left_triangle": [
+  "De hoeken van een driehoek zijn samen 180 graden. Wat is 180 min {used}?"
+ ],
+ "ask_ap_area": [
+  "Lengte keer breedte. Wat is {w} keer {h}?"
+ ],
+ "ask_ap_grid_rows": [
+  "Er zijn {h} rijen met elk {w} hokjes. Hoeveel is dat?"
+ ],
+ "ask_ap_missing_side": [
+  "{W} keer wat is {area}? Wat is {area} gedeeld door {w}?"
+ ],
+ "ask_ap_perimeter_double": [
+  "Er zijn er van elk twee. Wat is twee keer {half}?"
+ ],
+ "ask_ap_perimeter_half": [
+  "Eerst één lange en één korte zijde. Wat is {w} plus {h}?"
+ ],
+ "ask_ap_tri_half": [
+  "De driehoek is de helft van de rechthoek. Wat is de helft van {rect}?"
+ ],
+ "ask_ap_tri_rect": [
+  "Eerst de rechthoek eromheen. Wat is {w} keer {h}?"
+ ],
+ "ask_arith": [
+  "Wat is {ask_expr}?"
+ ],
+ "ask_arr_share": [
+  "Hoe vaak past {cols} in {total}?"
+ ],
+ "ask_arr_times": [
+  "Wat is {rows} keer {cols}?"
+ ],
+ "ask_av_middle": [
+  "Op volgorde zijn het {sorted}. Welke staat in het midden?"
+ ],
+ "ask_av_middle_two": [
+  "Er staan er twee in het midden, {lo} en {hi}. Wat ligt precies daartussen?"
+ ],
+ "ask_av_most": [
+  "Op volgorde zijn het {sorted}. Welk getal komt het vaakst voor?"
+ ],
+ "ask_av_range": [
+  "Wat is {big} min {small}?"
+ ],
+ "ask_av_share": [
+  "Het zijn {count} getallen. Wat is {total} gedeeld door {count}?"
+ ],
+ "ask_av_sum": [
+  "Tel ze eerst allemaal bij elkaar op. Wat krijg je?"
+ ],
+ "ask_back_to_ten": [
+  "Hoeveel halen we van {a} af om op tien te komen?"
+ ],
+ "ask_cal_between": [
+  "Wat is {b} min {a}?"
+ ],
+ "ask_cal_seven": [
+  "Een week heeft 7 dagen. Hoe vaak past 7 in {days}?"
+ ],
+ "ask_ch_difference": [
+  "{Item} is {a} en {item2} is {b}. Wat is {a} min {b}?"
+ ],
+ "ask_ch_read": [
+  "Ga vanaf de bovenkant van de staaf van {item} recht opzij. Bij welk getal kom je uit?"
+ ],
+ "ask_ch_read_scale": [
+  "Elke lijn telt voor {scale}. Hoeveel kozen er {item}?"
+ ],
+ "ask_ch_total": [
+  "De staven zijn {nums}. Hoeveel is dat samen?"
+ ],
+ "ask_cnt_empty": [
+  "Hoeveel vakjes zijn leeg?"
+ ],
+ "ask_column_sum": [
+  "Bij {place}: wat is {x} plus {y}?"
+ ],
+ "ask_column_with_carry": [
+  "Wat is {x} plus {y}, plus de {carry_in} die we onthouden hadden?"
+ ],
+ "ask_cr_minutes": [
+  "Hoeveel minuten wijst de grote wijzer aan? Elk getal is vijf minuten."
+ ],
+ "ask_dc_comma_back": [
+  "Zet de komma nu terug, {places} plaatsen van rechts. Wat krijg je?"
+ ],
+ "ask_dc_divide": [
+  "Gedeeld door {f}: de komma schuift {moves} plaatsen naar links. Wat krijg je?"
+ ],
+ "ask_dc_times": [
+  "Keer {f}: de komma schuift {moves} plaatsen naar rechts. Wat krijg je?"
+ ],
+ "ask_dc_whole_add": [
+  "Zonder de komma: wat is {ai} plus {bi}?"
+ ],
+ "ask_dc_whole_sub": [
+  "Zonder de komma: wat is {ai} min {bi}?"
+ ],
+ "ask_div_think_table": [
+  "Denk aan de tafel van {b}: wat keer {b} is {a}?"
+ ],
+ "ask_double_n": [
+  "Wat is het dubbele van {n}?"
+ ],
+ "ask_double_ones": [
+  "En het dubbele van {ones}?"
+ ],
+ "ask_double_tens": [
+  "Begin met de tientallen: wat is het dubbele van {tens}?"
+ ],
+ "ask_es_calc": [
+  "Nu met de ronde getallen: wat is {sum_r}?"
+ ],
+ "ask_es_round": [
+  "Wat is {n} afgerond op {to}?"
+ ],
+ "ask_fill_to_ten": [
+  "Laten we eerst tot tien aanvullen. Hoeveel heeft {big} nog nodig?"
+ ],
+ "ask_five_times_n": [
+  "Wat is vijf keer {n}?"
+ ],
+ "ask_fo_add_tops": [
+  "De noemers zijn gelijk. Wat is {a} plus {b}?"
+ ],
+ "ask_fo_add_tops_related": [
+  "Nu zijn de noemers gelijk. Wat is {a2} plus {b}?"
+ ],
+ "ask_fo_common_bottom": [
+  "Eerst even grote stukjes. Wat is het kleinste getal waar zowel {d1} als {d2} in passen?"
+ ],
+ "ask_fo_factor": [
+  "Met wat vermenigvuldigen we {b} om {c} te krijgen?"
+ ],
+ "ask_fo_same_parts": [
+  "Eerst even grote stukjes: {frac1} is hoeveel van de {d2}?"
+ ],
+ "ask_fo_sub_tops": [
+  "De noemers zijn gelijk. Wat is {a} min {b}?"
+ ],
+ "ask_fo_times": [
+  "De teller gaat ook keer {k}. Wat is {a} keer {k}?"
+ ],
+ "ask_fo_times_bottoms": [
+  "Noemer keer noemer. Wat is {d1} keer {d2}?"
+ ],
+ "ask_fo_times_tops": [
+  "Teller keer teller. Wat is {n1} keer {n2}?"
+ ],
+ "ask_fo_times_whole_top": [
+  "Alleen de teller gaat keer. Wat is {n1} keer {n2}?"
+ ],
+ "ask_four_times_n": [
+  "Wat is vier keer {n}?"
+ ],
+ "ask_fr_share": [
+  "Wat is {amount} verdeeld in {den} gelijke delen?"
+ ],
+ "ask_fr_take": [
+  "We willen {num} delen. Dus wat is {num} keer {part}?"
+ ],
+ "ask_fs_coloured": [
+  "En hoeveel van de delen zijn gekleurd?"
+ ],
+ "ask_fs_parts": [
+  "In hoeveel gelijke delen is de figuur verdeeld?"
+ ],
+ "ask_half_ones": [
+  "En de helft van {ones}?"
+ ],
+ "ask_half_tens": [
+  "Begin met de tientallen: wat is de helft van {tens}?"
+ ],
+ "ask_join_parts": [
+  "Wat is {to_ten} plus {tens}?"
+ ],
+ "ask_mn_turn_add_first": [
+  "Draai het om: wat is {c} min {b}?"
+ ],
+ "ask_mn_turn_add_second": [
+  "Draai het om: wat is {c} min {a}?"
+ ],
+ "ask_mn_turn_mult_first": [
+  "Hoeveel keer {b} is {c}?"
+ ],
+ "ask_mn_turn_mult_second": [
+  "Hoeveel keer {a} is {c}?"
+ ],
+ "ask_mn_turn_sub_first": [
+  "We haalden er {b} af en kregen {c}. Dus wat is {c} plus {b}?"
+ ],
+ "ask_mn_turn_sub_second": [
+  "Hoe ver is het van {a} terug naar {c}? Wat is {a} min {c}?"
+ ],
+ "ask_mo_join": [
+  "Tel nu de sprongen op: wat is {jumps}?"
+ ],
+ "ask_mo_jump": [
+  "Hoeveel is het van {up_from} naar {up_to}?"
+ ],
+ "ask_mul2_add": [
+  "Als laatste tellen we de twee regels op. Wat is {p1} plus {p2}?"
+ ],
+ "ask_mul2_ones": [
+  "Eerst keer de eenheden. Wat is {a} keer {ones}?"
+ ],
+ "ask_mul2_tens": [
+  "Nu de tientallen: de {tens} is eigenlijk {tens_value}. Wat is {a} keer {tens_value}?"
+ ],
+ "ask_mul_column": [
+  "Bij {place}: wat is {x} keer {b}?"
+ ],
+ "ask_mul_with_carry": [
+  "Bij {place}: {x} keer {b} – en vergeet de {carry_in} niet die we onthouden hadden. Wat krijg je?"
+ ],
+ "ask_neg_rest_down": [
+  "We moeten nog {rest} omlaag vanaf nul. Waar komen we uit?"
+ ],
+ "ask_neg_rest_up": [
+  "We moeten nog {rest} omhoog vanaf nul. Waar komen we uit?"
+ ],
+ "ask_neg_to_zero": [
+  "Hoe ver is het van {a} naar nul?"
+ ],
+ "ask_nl_add": [
+  "Dus wat is {a} plus {half}?"
+ ],
+ "ask_nl_count": [
+  "Tel {k} sprongen van {step} vanaf {start}. Waar staat de pijl?"
+ ],
+ "ask_nl_gap": [
+  "Hoe ver is het van {a} naar {b}?"
+ ],
+ "ask_nl_half": [
+  "Wat is de helft van {gap}?"
+ ],
+ "ask_nl_step": [
+  "Van {start} naar {end} in {jumps} sprongen – hoe groot is elke sprong?"
+ ],
+ "ask_np_fill_down": [
+  "Dus wat is {prev} min {step}?"
+ ],
+ "ask_np_fill_up": [
+  "Dus wat is {prev} plus {step}?"
+ ],
+ "ask_np_step": [
+  "Hoeveel is het van {a} naar {b}?"
+ ],
+ "ask_oo_brackets": [
+  "Eerst de haakjes: wat is {part}?"
+ ],
+ "ask_oo_last": [
+  "Als allerlaatste: wat is {part}?"
+ ],
+ "ask_oo_left_to_right": [
+  "Plus en min van links naar rechts: wat is {part}?"
+ ],
+ "ask_oo_times_first": [
+  "Keer en delen gaan voor: wat is {part}?"
+ ],
+ "ask_pb_all": [
+  "Hoeveel ballen zijn er in totaal, {n} plus {m}?"
+ ],
+ "ask_pb_dice_good": [
+  "Welke getallen zijn goed – hoeveel zijn dat er?"
+ ],
+ "ask_pb_good": [
+  "Hoeveel {colour} ballen zijn er?"
+ ],
+ "ask_pc_divide_hundred": [
+  "Procent is honderdsten. Wat is {pct} gedeeld door 100?"
+ ],
+ "ask_pc_divide_times_hundred": [
+  "Wat is {part} gedeeld door {whole}, keer 100?"
+ ],
+ "ask_pc_five": [
+  "5 procent is de helft van 10 procent. Wat is de helft van {ten}?"
+ ],
+ "ask_pc_half": [
+  "50 procent is de helft. Wat is de helft van {amount}?"
+ ],
+ "ask_pc_hundredths": [
+  "{N} keer {k} is {pct} honderdsten. Hoe schrijf je dat als kommagetal?"
+ ],
+ "ask_pc_join": [
+  "Voeg ze samen: wat is {tens} plus {five}?"
+ ],
+ "ask_pc_one": [
+  "Begin met 1 procent: wat is {amount} gedeeld door 100?"
+ ],
+ "ask_pc_part_to_hundred": [
+  "Maak de noemer 100: {sd} keer {k} is 100. Wat is {sn} keer {k}?"
+ ],
+ "ask_pc_quarter": [
+  "25 procent is de helft van de helft. Wat is de helft van {half}?"
+ ],
+ "ask_pc_shorten": [
+  "{Pct} van de 100 – allebei kun je delen door {g}. Hoe ziet het er vereenvoudigd uit?"
+ ],
+ "ask_pc_ten": [
+  "Begin met 10 procent: wat is {amount} gedeeld door 10?"
+ ],
+ "ask_pc_three_quarters": [
+  "75 procent is driekwart. Wat is 3 keer {quarter}?"
+ ],
+ "ask_pc_times_hundred": [
+  "Keer 100 – de komma schuift twee plaatsen op. Wat is {dec} keer 100?"
+ ],
+ "ask_pc_times_one": [
+  "{P} procent is {p} keer 1 procent. Wat is {p} keer {one}?"
+ ],
+ "ask_pc_times_ten": [
+  "{P} procent is {k} keer 10 procent. Wat is {k} keer {ten}?"
+ ],
+ "ask_pc_to_hundred": [
+  "Procent is per honderd. Met wat vermenigvuldigen we {d} om 100 te krijgen?"
+ ],
+ "ask_pc_top_too": [
+  "De teller gaat ook keer {k}. Wat is {n} keer {k}?"
+ ],
+ "ask_pie_add_others": [
+  "Tel de andere stukken op: {nums}. Hoeveel is dat samen?"
+ ],
+ "ask_pie_percent_of": [
+  "Wat is {pc} procent van {total}?"
+ ],
+ "ask_pie_rest": [
+  "De hele cirkel is 100 procent. Wat is 100 min {sum}?"
+ ],
+ "ask_pie_share": [
+  "De cirkel is alle {total} kinderen samen. Hoeveel is één deel, als je ze verdeelt in zoveel delen als de noemer zegt?"
+ ],
+ "ask_pie_take": [
+  "Eén deel is {part}. Hoeveel kinderen zijn {frac}?"
+ ],
+ "ask_pr_found": [
+  "Probeer te delen door {d}: wat is {n} gedeeld door {d}?"
+ ],
+ "ask_pv_which_digit": [
+  "Welk cijfer komt bij {place} te staan voor {part}?"
+ ],
+ "ask_pw_last": [
+  "Nog één keer: wat is {last} keer {a}?"
+ ],
+ "ask_pw_square": [
+  "{A} in het kwadraat is {a} keer {a}. Hoeveel is dat?"
+ ],
+ "ask_ra_common": [
+  "Welk getal past zowel in {a} als in {b}?"
+ ],
+ "ask_ra_first_gets": [
+  "Emma krijgt {a} delen. Wat is {a} keer {one}?"
+ ],
+ "ask_ra_for_m": [
+  "Voor {m} personen: wat is {m} keer {per}?"
+ ],
+ "ask_ra_one_part": [
+  "Hoeveel is één deel: {total} gedeeld door {parts}?"
+ ],
+ "ask_ra_parts": [
+  "Hoeveel delen zijn er in totaal, {a} plus {b}?"
+ ],
+ "ask_ra_per_one": [
+  "Eerst voor één persoon. Wat is {amount} gedeeld door {n}?"
+ ],
+ "ask_rd_look": [
+  "Welk cijfer staat bij {next_place}?"
+ ],
+ "ask_rdd_down": [
+  "{Next} is kleiner dan 5, dus we ronden naar beneden af. Wat krijgen we?"
+ ],
+ "ask_rdd_up": [
+  "{Next} is 5 of meer, dus we ronden naar boven af. Wat krijgen we?"
+ ],
+ "ask_rt_cbrt": [
+  "Welk getal, drie keer met zichzelf vermenigvuldigd, geeft {value}?"
+ ],
+ "ask_rt_distance": [
+  "Wat is {hours} keer {speed}?"
+ ],
+ "ask_rt_many": [
+  "Wat is {n} keer {one}?"
+ ],
+ "ask_rt_share": [
+  "Wat is {total} gedeeld door {n}?"
+ ],
+ "ask_rt_sqrt": [
+  "Welk getal keer zichzelf geeft {value}?"
+ ],
+ "ask_rt_time": [
+  "Hoe vaak past {speed} in {km}?"
+ ],
+ "ask_sc_divide": [
+  "Hoe vaak past {per} in {real}?"
+ ],
+ "ask_sc_enlarge": [
+  "Wat is {mm} keer {s}?"
+ ],
+ "ask_sc_model": [
+  "Wat is {cm} keer {s}?"
+ ],
+ "ask_sc_times": [
+  "Wat is {cm} keer {per}?"
+ ],
+ "ask_sd_digit": [
+  "Hoe vaak past {b} in {cur}?"
+ ],
+ "ask_sg_value": [
+  "Eerst zonder de min: wat is {a} tot de macht {nth}?"
+ ],
+ "ask_sh_count_corners": [
+  "Tel de hoeken. Hoeveel zijn het er?"
+ ],
+ "ask_sh_count_sides": [
+  "Tel de zijden. Hoeveel zijn het er?"
+ ],
+ "ask_sh_faces": [
+  "Tel de vlakken – de platte kanten, ook die aan de achterkant. Hoeveel?"
+ ],
+ "ask_split_rest": [
+  "We hebben al {first} van de {b} gehad. Hoeveel nog?"
+ ],
+ "ask_sub_column": [
+  "Bij {place}: wat is {x} min {y}?"
+ ],
+ "ask_sub_column_borrowed": [
+  "Wat is nu {x10} min {y}?"
+ ],
+ "ask_sub_down_to_ten": [
+  "Eerst terug naar het hele tiental: wat is {mid} min {part}?"
+ ],
+ "ask_sub_ones": [
+  "En {mid} min {ones_b}?"
+ ],
+ "ask_sub_rest": [
+  "En dan nog {rest}: wat is {down} min {rest}?"
+ ],
+ "ask_sub_tens": [
+  "Begin met de tientallen: wat is {a} min {tens_b}?"
+ ],
+ "ask_sym_far": [
+  "Hoeveel hokjes staat de stip van de lijn af?"
+ ],
+ "ask_sym_missing": [
+  "Wat is {left} min {right}?"
+ ],
+ "ask_teen_back_ones": [
+  "Haal het van de eenheden af: wat is {a_ones} min {b}?"
+ ],
+ "ask_ten_minus": [
+  "Wat is tien min {rest}?"
+ ],
+ "ask_ten_plus": [
+  "Wat is tien plus {rest}?"
+ ],
+ "ask_ten_times_n": [
+  "Wat is tien keer {n}?"
+ ],
+ "ask_ten_to_whole": [
+  "En van {next_ten} naar {whole}?"
+ ],
+ "ask_tens_to_whole": [
+  "Wat tel je bij {part} op om {whole} te krijgen?"
+ ],
+ "ask_tm_hours": [
+  "Dan de hele uren: hoeveel minuten van {hour} tot {last_hour}?"
+ ],
+ "ask_tm_join": [
+  "Hoeveel minuten is {parts} samen?"
+ ],
+ "ask_tm_rest": [
+  "En de rest: hoeveel minuten van {last_hour} tot {end}?"
+ ],
+ "ask_tm_to_hour": [
+  "Eerst naar het hele uur: hoeveel minuten van {start} tot {hour}?"
+ ],
+ "ask_tm_within": [
+  "Hoeveel minuten is het van {start} tot {end}?"
+ ],
+ "ask_to_next_ten": [
+  "Hoe ver is het van {part} naar {next_ten}?"
+ ],
+ "ask_two_times_n": [
+  "Wat is twee keer {n}?"
+ ],
+ "ask_un_add": [
+  "En nu de {rest} {small}: wat is {m} plus {rest}?"
+ ],
+ "ask_un_divide": [
+  "Dus wat is {m} gedeeld door {factor}?"
+ ],
+ "ask_un_how_many": [
+  "Hoeveel {small} gaan er in {big1}?"
+ ],
+ "ask_un_times": [
+  "Dus wat is {n} keer {factor}?"
+ ],
+ "ask_venn_in_rings": [
+  "Wat is {a_only} plus {both} plus {b_only}?"
+ ],
+ "ask_venn_only": [
+  "Wat is {in_a} min {both}?"
+ ],
+ "ask_venn_outside": [
+  "Wat is {total} min {in_rings}?"
+ ],
+ "ask_venn_ring": [
+  "Wat is {a_only} plus {both}?"
+ ],
+ "ask_venn_twice": [
+  "Wat is {sum} min {in_rings}?"
+ ],
+ "ask_vo_layer": [
+  "Eerst één laag op de bodem. Wat is {l} keer {w}?"
+ ],
+ "ask_vo_layers": [
+  "Er zijn {h} lagen. Wat is {h} keer {layer}?"
+ ],
+ "ask_vo_layers_needed": [
+  "Hoeveel lagen van {layer} maken {vol}? Wat is {vol} gedeeld door {layer}?"
+ ],
+ "ask_vo_litres": [
+  "Een liter is 1000 kubieke centimeter. Wat is {vol} gedeeld door 1000?"
+ ],
+ "ask_vo_surface": [
+  "{Lw} plus {lh} plus {wh} is {sum}. Wat is twee keer {sum}?"
+ ],
+ "ask_what_is_left": [
+  "Als we {fill} van {small} afhalen, hoeveel blijven er dan over?"
+ ],
+ "ask_wp_calc": [
+  "Dus wat is {sum}?"
+ ],
+ "ask_wph_sum_add": [
+  "De som is dus {a} plus {b}. Hoeveel is dat?"
+ ],
+ "ask_wph_sum_div": [
+  "De som is dus {a} gedeeld door {b}. Hoeveel is dat?"
+ ],
+ "ask_wph_sum_mult": [
+  "De som is dus {a} keer {b}. Hoeveel is dat?"
+ ],
+ "ask_wph_sum_sub": [
+  "De som is dus {a} min {b}. Hoeveel is dat?"
+ ],
+ "choice_acute": [
+  "scherp"
+ ],
+ "choice_apples": [
+  "appels"
+ ],
+ "choice_april": [
+  "april"
+ ],
+ "choice_august": [
+  "augustus"
+ ],
+ "choice_bananas": [
+  "bananen"
+ ],
+ "choice_cats": [
+  "katten"
+ ],
+ "choice_circle": [
+  "cirkel"
+ ],
+ "choice_cone": [
+  "kegel"
+ ],
+ "choice_cube": [
+  "kubus"
+ ],
+ "choice_cuboid": [
+  "balk"
+ ],
+ "choice_cylinder": [
+  "cilinder"
+ ],
+ "choice_dancing": [
+  "dansen"
+ ],
+ "choice_december": [
+  "december"
+ ],
+ "choice_dogs": [
+  "honden"
+ ],
+ "choice_even": [
+  "even"
+ ],
+ "choice_february": [
+  "februari"
+ ],
+ "choice_fish": [
+  "vissen"
+ ],
+ "choice_football": [
+  "voetbal"
+ ],
+ "choice_friday": [
+  "vrijdag"
+ ],
+ "choice_hamsters": [
+  "hamsters"
+ ],
+ "choice_handball": [
+  "handbal"
+ ],
+ "choice_hexagon": [
+  "zeshoek"
+ ],
+ "choice_january": [
+  "januari"
+ ],
+ "choice_july": [
+  "juli"
+ ],
+ "choice_june": [
+  "juni"
+ ],
+ "choice_march": [
+  "maart"
+ ],
+ "choice_may": [
+  "mei"
+ ],
+ "choice_monday": [
+  "maandag"
+ ],
+ "choice_no": [
+  "nee"
+ ],
+ "choice_november": [
+  "november"
+ ],
+ "choice_obtuse": [
+  "stomp"
+ ],
+ "choice_octagon": [
+  "achthoek"
+ ],
+ "choice_october": [
+  "oktober"
+ ],
+ "choice_odd": [
+  "oneven"
+ ],
+ "choice_oranges": [
+  "sinaasappels"
+ ],
+ "choice_pears": [
+  "peren"
+ ],
+ "choice_pentagon": [
+  "vijfhoek"
+ ],
+ "choice_plums": [
+  "pruimen"
+ ],
+ "choice_prism": [
+  "driezijdig prisma"
+ ],
+ "choice_pyramid": [
+  "piramide"
+ ],
+ "choice_rabbits": [
+  "konijnen"
+ ],
+ "choice_rectangle": [
+  "rechthoek"
+ ],
+ "choice_reflex": [
+  "inspringend"
+ ],
+ "choice_riding": [
+  "paardrijden"
+ ],
+ "choice_right": [
+  "recht"
+ ],
+ "choice_saturday": [
+  "zaterdag"
+ ],
+ "choice_september": [
+  "september"
+ ],
+ "choice_sphere": [
+  "bol"
+ ],
+ "choice_square": [
+  "vierkant"
+ ],
+ "choice_straight": [
+  "gestrekt"
+ ],
+ "choice_sunday": [
+  "zondag"
+ ],
+ "choice_swimming": [
+  "zwemmen"
+ ],
+ "choice_thursday": [
+  "donderdag"
+ ],
+ "choice_triangle": [
+  "driehoek"
+ ],
+ "choice_tuesday": [
+  "dinsdag"
+ ],
+ "choice_wednesday": [
+  "woensdag"
+ ],
+ "choice_yes": [
+  "ja"
+ ],
+ "clock_half_counts_next": [
+  "1"
+ ],
+ "clock_one": [
+  "één"
+ ],
+ "clock_say_15": [
+  "kwart over {h}"
+ ],
+ "clock_say_30": [
+  "half {h}"
+ ],
+ "clock_say_45": [
+  "kwart voor {next}"
+ ],
+ "clock_say_past": [
+  "{m} over {h}"
+ ],
+ "clock_say_to": [
+  "{to} voor {next}"
+ ],
+ "clock_say_whole": [
+  "{h} uur"
+ ],
+ "clock_whole": [
+  "{h} uur"
+ ],
+ "clock_zero": [
+  "nul"
+ ],
+ "colour1_blue": [
+  "blauw"
+ ],
+ "colour1_green": [
+  "groen"
+ ],
+ "colour1_red": [
+  "rood"
+ ],
+ "colour1_yellow": [
+  "geel"
+ ],
+ "colour_blue": [
+  "blauwe"
+ ],
+ "colour_green": [
+  "groene"
+ ],
+ "colour_red": [
+  "rode"
+ ],
+ "colour_yellow": [
+  "gele"
+ ],
+ "concept_acute": [
+  "Een scherpe hoek is kleiner dan 90 graden – scherper dan de hoek van een boek."
+ ],
+ "concept_angle": [
+  "Een hoek zegt hoe ver het ene been gedraaid is ten opzichte van het andere, gemeten in graden. Een rechte hoek is 90 graden, een gestrekte hoek 180."
+ ],
+ "concept_area": [
+  "De oppervlakte is de ruimte binnen een figuur – hoeveel hokjes erin passen. De oppervlakte van een rechthoek is lengte keer breedte, in vierkante centimeters of vierkante meters."
+ ],
+ "concept_bar_chart": [
+  "Een staafdiagram laat met staven zien hoeveel er van elk ding is. Je leest het af door vanaf de bovenkant van een staaf recht opzij naar de getallen te gaan – en kijk eerst hoeveel één lijn telt."
+ ],
+ "concept_borrow": [
+  "Als het bovenste cijfer kleiner is dan het cijfer eronder, leen je een tiental van de kolom ernaast: dat cijfer wordt één minder, en dit cijfer krijgt er tien bij."
+ ],
+ "concept_brackets": [
+  "Haakjes zeggen: reken dit eerst uit. Bij (3 + 4) × 2 komt 3 + 4 eerst."
+ ],
+ "concept_carry": [
+  "Als een kolom samen 10 of meer is, schrijf je de eenheden op en onthoud je het tiental – een klein 1'tje boven de volgende kolom – en dat tel je daar erbij."
+ ],
+ "concept_common_denominator": [
+  "Een gemeenschappelijke noemer is een noemer die beide breuken kunnen krijgen – een getal waar beide noemers in passen. Dan zijn de stukjes even groot, en kun je ze optellen."
+ ],
+ "concept_decimal": [
+  "Een kommagetal heeft een komma – de cijfers erachter zijn tienden, honderdsten en duizendsten. 3,5 is drie en vijf tienden."
+ ],
+ "concept_denominator": [
+  "De noemer is het getal onder de streep van een breuk. Hij zegt in hoeveel gelijke delen het geheel verdeeld is – bij drie vierde is dat de 4."
+ ],
+ "concept_difference": [
+  "Het verschil is wat je krijgt als je het ene getal van het andere afhaalt – hoe ver ze uit elkaar liggen. Het verschil tussen 12 en 7 is 5."
+ ],
+ "concept_equation": [
+  "Een vergelijking zegt dat twee dingen gelijk zijn, met een onbekende erin – zoals 3x + 5 = 20. Om hem op te lossen zoek je welk getal x is, door aan beide kanten hetzelfde te doen."
+ ],
+ "concept_estimate": [
+  "Schatten is ongeveer uitrekenen – rond de getallen eerst af en reken het dan uit je hoofd uit. Zo zie je of een antwoord ongeveer klopt."
+ ],
+ "concept_even_odd": [
+  "Even getallen kun je in twee gelijke groepjes verdelen – ze eindigen op 0, 2, 4, 6 of 8. Oneven getallen eindigen op 1, 3, 5, 7 of 9."
+ ],
+ "concept_factor": [
+  "De factoren zijn de getallen die je met elkaar vermenigvuldigt. Bij 6 keer 7 zijn 6 en 7 de factoren."
+ ],
+ "concept_fraction": [
+  "Een breuk is een deel van een geheel, geschreven als het ene getal boven het andere: de noemer onder de streep zegt in hoeveel gelijke delen het geheel verdeeld is, de teller erboven hoeveel we er hebben."
+ ],
+ "concept_mean": [
+  "Het gemiddelde is alle getallen bij elkaar opgeteld en dan gedeeld door hoeveel het er zijn."
+ ],
+ "concept_median": [
+  "De mediaan is het middelste getal als je de getallen op volgorde zet. Staan er twee in het midden, dan is het precies daartussen."
+ ],
+ "concept_mode": [
+  "De modus is het getal dat het vaakst voorkomt."
+ ],
+ "concept_negative": [
+  "Negatieve getallen zijn kleiner dan nul en schrijf je met een min ervoor: min 3 is drie onder nul – zoals de temperatuur op een koude dag."
+ ],
+ "concept_number_line": [
+  "Een getallenlijn is een lijn met de getallen op volgorde, de kleinste links. Naar rechts springen is erbij doen, naar links springen is eraf halen."
+ ],
+ "concept_numerator": [
+  "De teller is het getal boven de streep van een breuk. Hij zegt hoeveel delen we hebben – bij drie vierde is dat de 3."
+ ],
+ "concept_obtuse": [
+  "Een stompe hoek is groter dan 90 graden maar kleiner dan 180 – wijder dan de hoek van een boek."
+ ],
+ "concept_order_of_operations": [
+  "De volgorde van bewerkingen: eerst haakjes, dan keer en delen, dan plus en min van links naar rechts."
+ ],
+ "concept_percent": [
+  "Procent betekent van de honderd. 25 procent is 25 van elke 100 – hetzelfde als een kwart."
+ ],
+ "concept_perimeter": [
+  "De omtrek is de weg helemaal rond de rand van een figuur – tel alle zijden bij elkaar op."
+ ],
+ "concept_pie_chart": [
+  "Een cirkeldiagram is een cirkel die in stukken is verdeeld, net als een taart. De hele cirkel is alles – 100 procent – en elk stuk laat zien hoe groot een deel is."
+ ],
+ "concept_place_value": [
+  "Waar een cijfer staat, zegt hoeveel het waard is: eenheden, tientallen, honderdtallen, duizendtallen. In 352 is de 3 drie honderdtallen, de 5 vijf tientallen en de 2 twee eenheden."
+ ],
+ "concept_power": [
+  "Een macht is een getal dat een aantal keer met zichzelf wordt vermenigvuldigd. 2 tot de macht 3 is 2 keer 2 keer 2, en dat is 8 – het kleine getal bovenaan zegt hoe vaak."
+ ],
+ "concept_prime": [
+  "Een priemgetal kun je alleen delen door 1 en door zichzelf – zoals 2, 3, 5, 7, 11 en 13. 1 is geen priemgetal."
+ ],
+ "concept_product": [
+  "Het product is wat je krijgt als je vermenigvuldigt. 6 keer 7 is 42 – 42 is het product."
+ ],
+ "concept_quotient": [
+  "Het quotiënt is wat je krijgt als je deelt. 20 gedeeld door 4 is 5 – 5 is het quotiënt."
+ ],
+ "concept_range": [
+  "Het bereik is het grootste getal min het kleinste – hoe ver de getallen uit elkaar liggen."
+ ],
+ "concept_remainder": [
+  "De rest is wat er overblijft als een deling niet precies uitkomt. 17 gedeeld door 5 is 3, en er blijven 2 over – 2 is de rest."
+ ],
+ "concept_right_angle": [
+  "Een rechte hoek is precies 90 graden – zoals de hoek van een boek. Je tekent hem met een klein vierkantje."
+ ],
+ "concept_rounding": [
+  "Afronden is een getal makkelijker maken: op tientallen, honderdtallen of duizendtallen. Kijk naar het cijfer erna – 5 of meer rond je naar boven af, minder naar beneden."
+ ],
+ "concept_scale": [
+  "Een schaal zegt hoeveel kleiner of groter een tekening is dan in het echt. 1 op 100 betekent dat 1 centimeter op papier 100 centimeter – één meter – in het echt is."
+ ],
+ "concept_simplify": [
+  "Om een breuk te vereenvoudigen deel je de teller en de noemer door hetzelfde getal. De breuk blijft even groot – alleen de stukjes worden groter: zes achtste is drie vierde."
+ ],
+ "concept_square_number": [
+  "Een kwadraat is een getal keer zichzelf: 7 keer 7 is 49, dus 49 is een kwadraatgetal. 1, 4, 9, 16 en 25 zijn de eerste."
+ ],
+ "concept_square_root": [
+  "De wortel vraagt: welk getal keer zichzelf geeft dit? De wortel van 49 is 7, want 7 keer 7 is 49."
+ ],
+ "concept_sum": [
+  "De som is wat je krijgt als je optelt. 8 plus 5 is 13 – 13 is de som."
+ ],
+ "concept_symmetry": [
+  "Een figuur is symmetrisch als je hem langs een lijn kunt vouwen zodat de twee helften precies op elkaar passen. Die lijn is de symmetrieas – een vierkant heeft er 4, een rechthoek 2."
+ ],
+ "concept_unknown": [
+  "De onbekende is het getal dat we nog niet weten, vaak geschreven als x. Bij x + 7 = 12 is x gelijk aan 5."
+ ],
+ "concept_venn_diagram": [
+  "Een venndiagram laat groepen zien als ringen. Waar de ringen over elkaar heen liggen, staan de dingen die bij allebei de groepen horen; buiten de ringen staan die bij geen van beide horen."
+ ],
+ "decimals_as_number": [
+  "1"
+ ],
+ "den_word_10": [
+  "tiende"
+ ],
+ "den_word_100": [
+  "honderdste"
+ ],
+ "den_word_11": [
+  "elfde"
+ ],
+ "den_word_12": [
+  "twaalfde"
+ ],
+ "den_word_15": [
+  "vijftiende"
+ ],
+ "den_word_16": [
+  "zestiende"
+ ],
+ "den_word_2": [
+  "half"
+ ],
+ "den_word_20": [
+  "twintigste"
+ ],
+ "den_word_24": [
+  "vierentwintigste"
+ ],
+ "den_word_25": [
+  "vijfentwintigste"
+ ],
+ "den_word_3": [
+  "derde"
+ ],
+ "den_word_4": [
+  "vierde"
+ ],
+ "den_word_5": [
+  "vijfde"
+ ],
+ "den_word_50": [
+  "vijftigste"
+ ],
+ "den_word_6": [
+  "zesde"
+ ],
+ "den_word_7": [
+  "zevende"
+ ],
+ "den_word_8": [
+  "achtste"
+ ],
+ "den_word_9": [
+  "negende"
+ ],
+ "den_words_10": [
+  "tiende"
+ ],
+ "den_words_100": [
+  "honderdste"
+ ],
+ "den_words_11": [
+  "elfde"
+ ],
+ "den_words_12": [
+  "twaalfde"
+ ],
+ "den_words_15": [
+  "vijftiende"
+ ],
+ "den_words_16": [
+  "zestiende"
+ ],
+ "den_words_2": [
+  "halven"
+ ],
+ "den_words_20": [
+  "twintigste"
+ ],
+ "den_words_24": [
+  "vierentwintigste"
+ ],
+ "den_words_25": [
+  "vijfentwintigste"
+ ],
+ "den_words_3": [
+  "derde"
+ ],
+ "den_words_4": [
+  "vierde"
+ ],
+ "den_words_5": [
+  "vijfde"
+ ],
+ "den_words_50": [
+  "vijftigste"
+ ],
+ "den_words_6": [
+  "zesde"
+ ],
+ "den_words_7": [
+  "zevende"
+ ],
+ "den_words_8": [
+  "achtste"
+ ],
+ "den_words_9": [
+  "negende"
+ ],
+ "event_even": [
+  "een even getal"
+ ],
+ "event_odd": [
+  "een oneven getal"
+ ],
+ "event_one_or_two": [
+  "een één of een twee"
+ ],
+ "event_over_four": [
+  "meer dan vier"
+ ],
+ "event_six": [
+  "een zes"
+ ],
+ "event_three": [
+  "een drie"
+ ],
+ "event_under_three": [
+  "minder dan drie"
+ ],
+ "frac_1_10": [
+  "één tiende"
+ ],
+ "frac_1_2": [
+  "een half"
+ ],
+ "frac_1_3": [
+  "één derde"
+ ],
+ "frac_1_4": [
+  "een kwart"
+ ],
+ "frac_1_5": [
+  "één vijfde"
+ ],
+ "frac_1_6": [
+  "één zesde"
+ ],
+ "frac_1_8": [
+  "één achtste"
+ ],
+ "frac_2_10": [
+  "twee tiende"
+ ],
+ "frac_2_3": [
+  "twee derde"
+ ],
+ "frac_2_4": [
+  "twee vierde"
+ ],
+ "frac_2_5": [
+  "twee vijfde"
+ ],
+ "frac_2_6": [
+  "twee zesde"
+ ],
+ "frac_2_8": [
+  "twee achtste"
+ ],
+ "frac_3_10": [
+  "drie tiende"
+ ],
+ "frac_3_4": [
+  "driekwart"
+ ],
+ "frac_3_5": [
+  "drie vijfde"
+ ],
+ "frac_3_6": [
+  "drie zesde"
+ ],
+ "frac_3_8": [
+  "drie achtste"
+ ],
+ "frac_4_10": [
+  "vier tiende"
+ ],
+ "frac_4_5": [
+  "vier vijfde"
+ ],
+ "frac_4_6": [
+  "vier zesde"
+ ],
+ "frac_4_8": [
+  "vier achtste"
+ ],
+ "frac_5_10": [
+  "vijf tiende"
+ ],
+ "frac_5_6": [
+  "vijf zesde"
+ ],
+ "frac_5_8": [
+  "vijf achtste"
+ ],
+ "frac_6_10": [
+  "zes tiende"
+ ],
+ "frac_6_8": [
+  "zes achtste"
+ ],
+ "frac_7_10": [
+  "zeven tiende"
+ ],
+ "frac_7_8": [
+  "zeven achtste"
+ ],
+ "frac_8_10": [
+  "acht tiende"
+ ],
+ "frac_9_10": [
+  "negen tiende"
+ ],
+ "frac_one": [
+  "één"
+ ],
+ "frac_over": [
+  "gedeeld door"
+ ],
+ "hint_an_name": [
+  "Is hij kleiner dan 90, precies 90, of groter?"
+ ],
+ "hint_an_point": [
+  "Helemaal rond is 360 graden."
+ ],
+ "hint_an_right": [
+  "Samen maken ze een rechte hoek – 90 graden."
+ ],
+ "hint_an_straight": [
+  "Samen maken ze een rechte lijn – 180 graden."
+ ],
+ "hint_an_triangle": [
+  "De drie hoeken van een driehoek zijn samen 180 graden."
+ ],
+ "hint_ap_area": [
+  "Hoeveel hokjes van één {unit} zouden erin passen? Aantal rijen keer hoeveel er in een rij staan."
+ ],
+ "hint_ap_grid": [
+  "Tel één rij, en dan hoeveel rijen er zijn."
+ ],
+ "hint_ap_missing_side": [
+  "De oppervlakte is de ene zijde keer de andere – dus deel."
+ ],
+ "hint_ap_perimeter": [
+  "Ga helemaal rond: {w}, {h}, {w} en {h}."
+ ],
+ "hint_ap_triangle": [
+  "Basis keer hoogte, en dan de helft."
+ ],
+ "hint_arr_count": [
+  "Tel één rij, en tel dan de rijen."
+ ],
+ "hint_arr_rows": [
+  "Tel met sprongen van {cols} tot je bij {total} bent."
+ ],
+ "hint_arr_turn": [
+  "Zijn er stippen weggegaan toen het gedraaid werd?"
+ ],
+ "hint_av_mean": [
+  "Tel ze allemaal bij elkaar op, en deel dan door hoeveel het er zijn."
+ ],
+ "hint_av_median": [
+  "Zet ze eerst op volgorde, en zoek dan de middelste."
+ ],
+ "hint_av_mode": [
+  "Welk getal hoor je meer dan één keer?"
+ ],
+ "hint_av_range": [
+  "Zoek de grootste en de kleinste, en haal de ene van de andere af."
+ ],
+ "hint_back_to_ten": [
+  "Ga eerst terug naar tien, en haal dan de rest eraf."
+ ],
+ "hint_bond_part": [
+  "Begin bij {part} en tel door tot {whole}."
+ ],
+ "hint_bond_whole": [
+  "Doe de twee delen bij elkaar."
+ ],
+ "hint_cal_between": [
+  "Haal de eerste dag van de laatste af."
+ ],
+ "hint_cal_knuckles": [
+  "Gebruik je knokkels: januari op de eerste knokkel."
+ ],
+ "hint_cal_months": [
+  "Zeg de maanden op volgorde vanaf {month}."
+ ],
+ "hint_cal_seven": [
+  "Gebruik de tafel van 7."
+ ],
+ "hint_cal_week": [
+  "Begin met morgen als één."
+ ],
+ "hint_ch_difference": [
+  "Lees beide staven af, en haal de kleine van de grote af."
+ ],
+ "hint_ch_least": [
+  "Welke staaf is het laagst?"
+ ],
+ "hint_ch_most": [
+  "Welke staaf is het hoogst?"
+ ],
+ "hint_ch_read": [
+  "Zet je vinger op de bovenkant van de staaf van {item} en schuif hem opzij naar de getallen."
+ ],
+ "hint_ch_total": [
+  "Lees elke staaf af en tel ze allemaal op."
+ ],
+ "hint_cmp": [
+  "Tel eerst de cijfers. Evenveel? Kijk dan van links af."
+ ],
+ "hint_cnt_back": [
+  "Zeg {n}, en tel één terug."
+ ],
+ "hint_cnt_frame": [
+  "Tel de lege vakjes."
+ ],
+ "hint_cnt_on": [
+  "Zeg {n}, en tel één verder."
+ ],
+ "hint_cnt_touch": [
+  "Wijs elke stip aan en tel hem één keer."
+ ],
+ "hint_column_carry": [
+  "Denk eraan: als een kolom tien of meer is, schrijf je de eenheden op en onthoud je het tiental."
+ ],
+ "hint_column_start": [
+  "Begin met de eenheden: {x} plus {y}."
+ ],
+ "hint_count_back": [
+  "Begin bij {a} en tel terug."
+ ],
+ "hint_count_on": [
+  "Begin bij het grootste getal, {big}, en tel door."
+ ],
+ "hint_cr": [
+  "De kleine wijzer wijst het uur aan. Waar staat de grote wijzer – elk getal is vijf minuten."
+ ],
+ "hint_dc_line_up": [
+  "Zet de komma's onder elkaar – geef beide getallen evenveel cijfers achter de komma."
+ ],
+ "hint_dc_move": [
+  "Keer 10 maakt het groter, gedeeld door 10 kleiner. Hoeveel nullen heeft {f}?"
+ ],
+ "hint_div_count": [
+  "Tel met sprongen van {b} tot {a}: {count}."
+ ],
+ "hint_div_table": [
+  "Denk aan de tafel van {b}. Welke som komt uit op {a}?"
+ ],
+ "hint_double": [
+  "Het dubbele is het getal plus zichzelf."
+ ],
+ "hint_eq_goal": [
+  "Het doel is x alleen te krijgen. Doe aan beide kanten hetzelfde."
+ ],
+ "hint_es": [
+  "Rond eerst beide getallen af – dan is het makkelijk uit je hoofd."
+ ],
+ "hint_fo_any": [
+  "Maak de stukjes eerst even groot: zoek een getal waar beide noemers in passen."
+ ],
+ "hint_fo_compare": [
+  "Maak de stukjes eerst even groot, en vergelijk dan de tellers."
+ ],
+ "hint_fo_equivalent": [
+  "Met wat vermenigvuldigen we de noemer? Doe hetzelfde met de teller."
+ ],
+ "hint_fo_related": [
+  "{D1} past in {d2}: maak van {frac1} eerst delen van {d2}."
+ ],
+ "hint_fo_same": [
+  "De stukjes zijn even groot – tel alleen de tellers op."
+ ],
+ "hint_fo_simplify": [
+  "Welk getal past zowel in {n} als in {d}?"
+ ],
+ "hint_fo_times": [
+  "Teller keer teller, noemer keer noemer – een heel getal heeft 1 als noemer."
+ ],
+ "hint_fr": [
+  "Verdeel eerst {amount} in {den} gelijke delen."
+ ],
+ "hint_fs": [
+  "Tel eerst alle gelijke delen – en dan de gekleurde."
+ ],
+ "hint_half": [
+  "Welk getal plus zichzelf is {n}?"
+ ],
+ "hint_make_ten_fill": [
+  "Vul eerst aan tot tien. Hoeveel heeft {big} nodig?"
+ ],
+ "hint_mn_add": [
+  "Plus en min maken elkaar ongedaan – gebruik min om het ontbrekende deel te vinden."
+ ],
+ "hint_mn_mult": [
+  "Welk getal uit de tafel van {known} geeft {c}?"
+ ],
+ "hint_mn_sub": [
+  "Denk aan de getallenlijn: hoe ver liggen de getallen uit elkaar?"
+ ],
+ "hint_mo": [
+  "Tel op vanaf {price}, zoals een winkelier – eerst tot {first}."
+ ],
+ "hint_mul": [
+  "Begin met de eenheden: wat is het cijfer van de eenheden keer {b}? Vergeet niet te onthouden."
+ ],
+ "hint_mul2": [
+  "Twee regels: {a} keer {ones}, en {a} keer {tens_value}. Tel ze daarna op."
+ ],
+ "hint_neg": [
+  "Denk aan een thermometer. Ga eerst naar nul, en dan de rest van de weg."
+ ],
+ "hint_nl_arrow": [
+  "Hoe groot is één sprong? De afstand gedeeld door {jumps}."
+ ],
+ "hint_nl_half": [
+  "Zoek eerst de afstand, en dan de helft daarvan."
+ ],
+ "hint_np_step": [
+  "Hoeveel is het van {a} naar {b}? Elke stap is even groot."
+ ],
+ "hint_oe": [
+  "Kijk alleen naar het laatste cijfer. Kun je het eerlijk over twee verdelen?"
+ ],
+ "hint_oo": [
+  "Eerst haakjes, dan keer en delen, dan plus en min."
+ ],
+ "hint_ord_biggest_first": [
+  "De grootste is {first}. Welke komt daarna?"
+ ],
+ "hint_ord_smallest_first": [
+  "De kleinste is {first}. Welke komt daarna?"
+ ],
+ "hint_pb": [
+  "De goede boven de streep, allemaal samen eronder."
+ ],
+ "hint_pc": [
+  "Procent betekent van de honderd."
+ ],
+ "hint_pc_what": [
+  "Schrijf het als een breuk, {part} gedeeld door {whole}, en maak de noemer 100."
+ ],
+ "hint_pie_biggest": [
+  "Zoek het grootste stuk."
+ ],
+ "hint_pie_fraction": [
+  "Zoek eerst één deel: deel door de noemer."
+ ],
+ "hint_pie_missing": [
+  "Alle stukken samen zijn 100 procent."
+ ],
+ "hint_pie_percent": [
+  "Zoek eerst één procent, of tien procent."
+ ],
+ "hint_pr": [
+  "Past 2, 3, 5 of 7 in {n}?"
+ ],
+ "hint_pv_build": [
+  "Schrijf de grootste eerst, en zet elk cijfer op zijn eigen plek."
+ ],
+ "hint_pv_digit": [
+  "Tel de plaatsen van rechts – de eenheden staan achteraan."
+ ],
+ "hint_pv_value": [
+  "Zoek op welke plaats de {digit} staat. Tel van rechts: eenheden, tientallen, honderdtallen."
+ ],
+ "hint_pw": [
+  "Vermenigvuldig {a} met zichzelf – {n} keer {a} in totaal."
+ ],
+ "hint_ra_scale": [
+  "Hoeveel is het voor één persoon?"
+ ],
+ "hint_ra_share": [
+  "Tel eerst de delen op, en zoek dan hoeveel één deel is."
+ ],
+ "hint_ra_simplify": [
+  "Net als bij een breuk: welk getal past in allebei?"
+ ],
+ "hint_rd": [
+  "Kijk naar het cijfer direct na het laatste cijfer dat je houdt."
+ ],
+ "hint_rd_between": [
+  "{N} ligt tussen {low} en {high}. Waar ligt het het dichtst bij?"
+ ],
+ "hint_rd_rule": [
+  "Kijk naar het cijfer bij {next_place}: vijf of meer rond je naar boven af."
+ ],
+ "hint_rt_cbrt": [
+  "Probeer 2, 3, 4 …: welk getal keer zichzelf keer zichzelf is {value}?"
+ ],
+ "hint_rt_hour": [
+  "Hoe ver komt hij in één uur? En dan in {hours}?"
+ ],
+ "hint_rt_how_many": [
+  "Hoeveel uur van {speed} kilometer is samen {km}?"
+ ],
+ "hint_rt_one": [
+  "Wat kost er één?"
+ ],
+ "hint_rt_sqrt": [
+  "Denk aan de tafels: welk getal keer zichzelf is {value}?"
+ ],
+ "hint_sc_back": [
+  "1 centimeter op de kaart is {per} {unit}. Hoeveel daarvan maken {real}?"
+ ],
+ "hint_sc_enlarge": [
+  "{S} op 1: de tekening is {s} keer zo groot als de mier."
+ ],
+ "hint_sc_model": [
+  "1 op {s}: het echte ding is {s} keer zo groot."
+ ],
+ "hint_sc_one_cm": [
+  "Zoek eerst uit hoe ver 1 centimeter op de kaart is, in {unit}."
+ ],
+ "hint_sd": [
+  "Begin links: hoe vaak past {b} in het eerste cijfer?"
+ ],
+ "hint_sd_table": [
+  "Gebruik de tafel van {b}: {table} …"
+ ],
+ "hint_sg_bracket": [
+  "Kijk naar de haakjes: staat de min erbinnen?"
+ ],
+ "hint_sh_corners": [
+  "Een hoek is waar twee zijden elkaar raken."
+ ],
+ "hint_sh_faces": [
+  "Vergeet de vlakken niet die je niet ziet – de stippellijnen zitten aan de achterkant."
+ ],
+ "hint_sh_sides": [
+  "Tel de zijden. Zijn ze allemaal even lang?"
+ ],
+ "hint_sh_solid": [
+  "Kijk naar de vlakken: zijn ze plat of gebogen?"
+ ],
+ "hint_sub_borrow": [
+  "Is het bovenste cijfer te klein, leen dan een tiental van de kolom ernaast."
+ ],
+ "hint_sub_start": [
+  "Begin met de eenheden: {x} min {y}."
+ ],
+ "hint_sub_tens": [
+  "Haal eerst de tientallen eraf, en dan de eenheden."
+ ],
+ "hint_sym_complete": [
+  "Elk hokje links heeft een maatje rechts nodig."
+ ],
+ "hint_sym_far": [
+  "Tel eerst hoe ver de stip van de lijn af staat."
+ ],
+ "hint_sym_fold": [
+  "Probeer hem te vouwen: van boven naar beneden, van links naar rechts en van hoek tot hoek."
+ ],
+ "hint_teen_back_ones": [
+  "Kijk naar de eenheden. Laat het tiental met rust."
+ ],
+ "hint_teen_ones": [
+  "Kijk naar de eenheden. Laat het tiental met rust."
+ ],
+ "hint_tens_add": [
+  "Doe de tientallen apart en de eenheden apart."
+ ],
+ "hint_tm": [
+  "Ga eerst naar het volgende hele uur."
+ ],
+ "hint_tt_factor": [
+  "Tel met sprongen van {table} tot je bij {product} bent."
+ ],
+ "hint_tt_turn": [
+  "Je kunt het omdraaien: {b} keer {a} is hetzelfde."
+ ],
+ "hint_un": [
+  "Hoeveel {small} gaan er in {big1}?"
+ ],
+ "hint_venn_middle": [
+  "Vergeet het midden niet – die vinden {item} ook leuk."
+ ],
+ "hint_venn_only": [
+  "Haal die in het midden eraf."
+ ],
+ "hint_venn_outside": [
+  "Zoek hoeveel er in de ringen zitten, en haal die van de klas af."
+ ],
+ "hint_venn_twice": [
+  "Tel de twee ringen op – die in allebei worden dan twee keer geteld."
+ ],
+ "hint_vo": [
+  "Eerst één laag: lengte keer breedte. Dan keer de hoogte."
+ ],
+ "hint_wp_add": [
+  "Wordt het meer? Dan is het plus."
+ ],
+ "hint_wp_div": [
+  "Wordt het eerlijk verdeeld? Dan is het delen."
+ ],
+ "hint_wp_mult": [
+  "Gelijke groepjes? Dan is het keer."
+ ],
+ "hint_wp_sub": [
+  "Wordt het minder, of willen we het verschil weten? Dan is het min."
+ ],
+ "intro_addition_facts": [
+  "Nu gaan we uit ons hoofd optellen. De som blijft op één regel, en we gebruiken slimme trucjes – zoals eerst aanvullen tot tien, of eerst de tientallen en dan de eenheden."
+ ],
+ "intro_angles": [
+  "Een hoek zegt hoe ver het ene been gedraaid is ten opzichte van het andere, gemeten in graden. Een rechte hoek is 90 graden – zoals de hoek van een boek. Kleiner is scherp, groter is stomp, een gestrekte hoek is 180, en helemaal rond is 360. De drie hoeken van een driehoek zijn samen altijd 180."
+ ],
+ "intro_area_perimeter": [
+  "De omtrek is de weg helemaal rond de rand – tel alle zijden op. De oppervlakte is de ruimte binnenin: hoeveel hokjes erin passen. Bij een rechthoek is dat lengte keer breedte. Een driehoek is de helft van de rechthoek eromheen."
+ ],
+ "intro_arrays": [
+  "Stippen in rijen zijn een plaatje van keer: tel één rij, en tel dan de rijen. Drie rijen van vier is drie keer vier."
+ ],
+ "intro_averages": [
+  "Het gemiddelde: tel ze allemaal op en deel door hoeveel het er zijn. De mediaan: zet ze op volgorde en neem de middelste. De modus: die het vaakst voorkomt. Het bereik: de grootste min de kleinste."
+ ],
+ "intro_calendar": [
+  "Een week heeft zeven dagen, een jaar twaalf maanden. Tel verder op de kalender – en je knokkels vertellen welke maanden 31 dagen hebben: een maand op een knokkel heeft er 31, een maand in een kuiltje 30, of februari met 28."
+ ],
+ "intro_charts": [
+  "Een staafdiagram laat zien hoeveel er van elk ding is. Om het af te lezen ga je vanaf de bovenkant van de staaf recht opzij naar de getallen aan de zijkant. Kijk eerst hoeveel één lijn telt – dat is niet altijd één."
+ ],
+ "intro_clock_reading": [
+  "De kleine wijzer wijst het uur aan, de grote wijzer de minuten. Elk getal op de klok is vijf minuten voor de grote wijzer: bij de 3 is het kwart over, bij de 6 is het half, bij de 9 is het kwart voor."
+ ],
+ "intro_clock_time": [
+  "Om uit te rekenen hoe lang iets duurt, ga je eerst naar het volgende hele uur, dan de hele uren, dan de rest – en tel je de minuten op. Denk eraan: een uur heeft 60 minuten."
+ ],
+ "intro_column_addition": [
+  "Nu gaan we cijferen, onder elkaar, zoals je het in je schrift schrijft: de getallen onder elkaar, eenheden onder eenheden, tientallen onder tientallen. We beginnen altijd bij de eenheden, en als een kolom tien of meer is, onthouden we het tiental en zetten het bij de volgende kolom."
+ ],
+ "intro_column_subtraction": [
+  "Nu gaan we cijferend aftrekken, onder elkaar: het grootste getal bovenaan, eenheden onder eenheden. We beginnen bij de eenheden. Is het bovenste cijfer te klein, dan lenen we een tiental van de kolom ernaast: streep dat cijfer door, schrijf er één minder boven, en zet een klein 1'tje voor het cijfer dat leende."
+ ],
+ "intro_comparing": [
+  "Om te zien welk getal groter is, tel je eerst de cijfers – meer cijfers is groter. Evenveel cijfers? Vergelijk dan van links af, plaats voor plaats."
+ ],
+ "intro_counting": [
+  "Raak er bij het tellen elk één keer aan. Het laatste getal dat je zegt, is hoeveel het er zijn."
+ ],
+ "intro_decimals": [
+  "Kommagetallen hebben een komma: de cijfers erachter zijn tienden, honderdsten, duizendsten. Bij optellen en aftrekken zet je de komma's onder elkaar – dan gaat het net als met hele getallen. Keer 10 schuift elk cijfer één plaats naar links."
+ ],
+ "intro_division_facts": [
+  "Delen is de tafel achterstevoren: 56 gedeeld door 8 vraagt hoeveel achten er in 56 gaan."
+ ],
+ "intro_doubles_halves": [
+  "Het dubbele is het getal plus zichzelf. De helft is het eerlijk over twee verdelen."
+ ],
+ "intro_estimating": [
+  "Een schatting is een snel antwoord bij benadering. We ronden de getallen af zodat je er makkelijk mee rekent, en rekenen met de ronde getallen. Zo kun je goed controleren of een antwoord kan kloppen."
+ ],
+ "intro_fraction_ops": [
+  "De noemer zegt in hoeveel delen het geheel verdeeld is, de teller hoeveel we er hebben. Om andere stukjes te krijgen, vermenigvuldig je teller en noemer met hetzelfde getal. Om op te tellen moeten de stukjes even groot zijn – dezelfde noemer, gelijknamig – en dan tellen we de tellers op."
+ ],
+ "intro_fraction_shapes": [
+  "Een breuk zegt hoeveel we van iets hebben. Het getal onder de streep, de noemer, zegt in hoeveel gelijke delen het geheel verdeeld is; het getal boven de streep, de teller, zegt hoeveel we ervan hebben."
+ ],
+ "intro_fractions_of_amounts": [
+  "Om een breuk van een getal te vinden, verdelen we het eerst in gelijke delen – de noemer zegt hoeveel. Dan nemen we zoveel delen als de teller zegt."
+ ],
+ "intro_linear_equations": [
+  "Een vergelijking is net een weegschaal: beide kanten wegen evenveel. We mogen alles doen wat we willen, als we het maar aan beide kanten doen – tot x alleen staat."
+ ],
+ "intro_long_multiplication": [
+  "Nu gaan we cijferend vermenigvuldigen, onder elkaar, zoals je het opschrijft. We beginnen bij de eenheden: elk cijfer keer het kleine getal. Het cijfer van de eenheden schrijven we op, de tientallen onthouden we – klein boven de volgende kolom – en tellen we bij de volgende op."
+ ],
+ "intro_missing_numbers": [
+  "Als er een getal ontbreekt, draaien we de som om: een ontbrekend deel van een plussom vind je met min, en een ontbrekende factor met delen. Daarna controleren we door het terug te zetten."
+ ],
+ "intro_money": [
+  "Als je betaalt, telt de winkelier op vanaf de prijs tot wat je betaald hebt – eerst tot een heel tiental, dan tot een heel honderdtal. Zo vinden we het wisselgeld."
+ ],
+ "intro_negatives": [
+  "Onder nul gaan de getallen gewoon door: min één, min twee – net als een thermometer in de winter. We gaan altijd eerst naar nul, en dan de rest van de weg."
+ ],
+ "intro_number_bonds": [
+  "Splitsingen zijn twee getallen die samen een geheel maken – zoals 7 en 3, die samen 10 zijn. Als je ze uit je hoofd kent, worden optellen en aftrekken veel makkelijker."
+ ],
+ "intro_number_line": [
+  "Op een getallenlijn staan de getallen op een rij met even grote sprongen. Zoek eerst hoeveel één sprong waard is, en tel dan de sprongen."
+ ],
+ "intro_number_patterns": [
+  "In een getallenrij wordt elk getal met dezelfde stap groter of kleiner. Vind de stap, en je kunt elk ontbrekend getal vinden."
+ ],
+ "intro_odd_even": [
+  "Even getallen kun je eerlijk over twee verdelen. Alleen het laatste cijfer telt: 0, 2, 4, 6 en 8 zijn even – 1, 3, 5, 7 en 9 zijn oneven."
+ ],
+ "intro_order_of_operations": [
+  "Als er meer dan één teken staat, is er een volgorde: eerst haakjes, dan keer en delen, dan plus en min van links naar rechts."
+ ],
+ "intro_ordering": [
+  "Nu zetten we getallen op volgorde. Zoek eerst de kleinste, dan de volgende, en zo verder – net als twee getallen tegelijk vergelijken."
+ ],
+ "intro_percent_conversions": [
+  "Een breuk, een kommagetal en een percentage kunnen evenveel zijn. Procent betekent per honderd – maak de noemer 100, en de teller is het percentage. Als kommagetal zijn het honderdsten: twee cijfers achter de komma."
+ ],
+ "intro_percentages": [
+  "Procent betekent van de honderd. 50 procent is de helft, 10 procent is een tiende – en met die twee kun je bijna elk percentage vinden."
+ ],
+ "intro_pie_charts": [
+  "Een cirkeldiagram is een cirkel die in stukken is verdeeld, net als een taart. De hele cirkel is iedereen – alles samen, honderd procent – en elk stuk is een deel daarvan."
+ ],
+ "intro_place_value": [
+  "Een getal bestaat uit cijfers, en de plaats van elk cijfer zegt hoeveel het waard is. Lees de plaatsen van rechts: eerst de eenheden, dan de tientallen, dan de honderdtallen. Elke plaats is tien keer zoveel waard als de plaats rechts ervan."
+ ],
+ "intro_powers_roots": [
+  "Het kleine getal bovenaan zegt hoe vaak het getal met zichzelf wordt vermenigvuldigd. 7 in het kwadraat is 7 keer 7. 2 tot de macht 3 is 2 keer 2 keer 2. Een wortel vraagt het andersom: welk getal keer zichzelf geeft dit?"
+ ],
+ "intro_primes": [
+  "Een priemgetal kun je alleen delen door 1 en door zichzelf – zoals 2, 3, 5, 7 en 11. Om het te controleren, probeer je te delen door 2, 3, 5, 7 … maar alleen tot de deler keer zichzelf groter is dan het getal."
+ ],
+ "intro_probability": [
+  "Kans is hoe waarschijnlijk het is dat iets gebeurt. Je schrijft het als een breuk: hoeveel manieren er zijn waarop het kan gebeuren boven de streep, hoeveel manieren er in totaal zijn eronder."
+ ],
+ "intro_rates": [
+  "Bij een snelheid of prijs per stuk gaat het om hoeveel voor één – één uur, één stuk. Zoek eerst die ene, en vermenigvuldig of deel dan."
+ ],
+ "intro_ratios": [
+  "Een verhouding zegt hoeveel delen ieder krijgt – 2 staat tot 3 betekent twee delen voor elke drie. Je vereenvoudigt hem net als een breuk. Om te verdelen in een verhouding tel je de delen op, zoek je hoeveel één deel waard is, en neem je zoveel delen als ieder krijgt."
+ ],
+ "intro_rounding": [
+  "Afronden betekent het dichtstbijzijnde hele tiental, honderdtal of duizendtal vinden. We zoeken de twee waar het tussen ligt, en kijken naar het cijfer direct erna: vijf of meer gaat omhoog, minder gaat omlaag."
+ ],
+ "intro_rounding_decimals": [
+  "Om een kommagetal af te ronden, zoek je het laatste cijfer dat je houdt en kijk je naar het cijfer direct erna: 5 of meer rond je naar boven af, bij minder laat je het zoals het is."
+ ],
+ "intro_scale": [
+  "Een schaal zegt hoeveel kleiner – of groter – een tekening is dan in het echt. 1 op 1000 betekent dat 1 centimeter op papier 1000 centimeter in het echt is."
+ ],
+ "intro_shapes": [
+  "Platte figuren hebben zijden – de rechte lijnen – en hoeken, waar twee zijden elkaar raken. Een driehoek heeft drie zijden, een vierkant vier even lange. Ruimtefiguren zijn figuren die je kunt vasthouden: ze hebben vlakken – de platte kanten – ribben en hoekpunten."
+ ],
+ "intro_short_division": [
+  "Nu gaan we cijferend delen. We beginnen links: hoe vaak past de deler in het eerste cijfer? Wat overblijft, schrijven we klein voor het volgende cijfer, en dat gaat mee."
+ ],
+ "intro_subtraction_facts": [
+  "Nu gaan we uit ons hoofd aftrekken. De som blijft op één regel, en we gebruiken trucjes – zoals terugtellen, of eerst terug naar tien."
+ ],
+ "intro_symmetry": [
+  "Een figuur is symmetrisch als je hem langs een lijn kunt vouwen en de twee helften precies op elkaar passen. De vouwlijn is de symmetrieas – net een spiegel."
+ ],
+ "intro_times_tables": [
+  "Keer betekent zoveel keer: 3 keer 4 is drie groepjes van vier. We leren elke tafel vanuit de tafels die we al kennen – verdubbelen, de helft van tien keer, en zo verder."
+ ],
+ "intro_units": [
+  "Om eenheden om te rekenen, zoek je uit hoeveel kleine eenheden er in één grote gaan. Ga je naar de kleinere eenheid, dan wordt het getal groter – dus doen we keer. Ga je naar de grotere eenheid, dan delen we."
+ ],
+ "intro_venn": [
+  "Een venndiagram heeft twee ringen die over elkaar heen liggen. Het midden hoort bij allebei de ringen – tel het één keer. Iedereen buiten de ringen hoort bij geen van beide."
+ ],
+ "intro_volume": [
+  "Inhoud is hoeveel ruimte iets inneemt – hoeveel kleine kubusjes erin passen. Eerst één laag: lengte keer breedte kubusjes op de bodem. Dan zoveel lagen als het hoog is. Een doos van 10 bij 10 bij 10 centimeter heeft een inhoud van één liter."
+ ],
+ "intro_word_problems": [
+  "Bij een verhaaltjessom vertelt het verhaal welke som we moeten maken. Wordt het meer? Plus. Minder? Min. Gelijke groepjes? Keer. Eerlijk verdelen? Delen. Eerst de som, dan het antwoord."
+ ],
+ "label_hundred_thousands": [
+  "HD"
+ ],
+ "label_hundreds": [
+  "H"
+ ],
+ "label_ones": [
+  "E"
+ ],
+ "label_ten_thousands": [
+  "TD"
+ ],
+ "label_tens": [
+  "T"
+ ],
+ "label_thousands": [
+  "D"
+ ],
+ "measure_cm": [
+  "centimeter"
+ ],
+ "measure_dl": [
+  "deciliter"
+ ],
+ "measure_g": [
+  "gram"
+ ],
+ "measure_h": [
+  "uur"
+ ],
+ "measure_kg": [
+  "kilogram"
+ ],
+ "measure_km": [
+  "kilometer"
+ ],
+ "measure_l": [
+  "liter"
+ ],
+ "measure_m": [
+  "meter"
+ ],
+ "measure_min": [
+  "minuten"
+ ],
+ "measure_ml": [
+  "milliliter"
+ ],
+ "measure_mm": [
+  "millimeter"
+ ],
+ "measure_one_cm": [
+  "een centimeter"
+ ],
+ "measure_one_dl": [
+  "een deciliter"
+ ],
+ "measure_one_g": [
+  "een gram"
+ ],
+ "measure_one_h": [
+  "een uur"
+ ],
+ "measure_one_kg": [
+  "een kilogram"
+ ],
+ "measure_one_km": [
+  "een kilometer"
+ ],
+ "measure_one_l": [
+  "een liter"
+ ],
+ "measure_one_m": [
+  "een meter"
+ ],
+ "measure_one_min": [
+  "een minuut"
+ ],
+ "measure_one_ml": [
+  "een milliliter"
+ ],
+ "measure_one_mm": [
+  "een millimeter"
+ ],
+ "mistake_acute_is_small": [
+  "Een stompe hoek is groter dan 90. Deze is kleiner – scherp."
+ ],
+ "mistake_added": [
+  "Het lijkt erop dat je de getallen hebt opgeteld."
+ ],
+ "mistake_added_as_is": [
+  "We kunnen {big} en {small} niet zomaar optellen – reken de {big} eerst om naar {small}."
+ ],
+ "mistake_added_digits": [
+  "Let op – we tellen de cijfers niet bij elkaar op, we zetten elk cijfer op zijn eigen plaats."
+ ],
+ "mistake_added_instead": [
+  "Je hebt opgeteld – maar het ontbrekende getal is kleiner. Probeer min."
+ ],
+ "mistake_added_not_multiplied": [
+  "Je hebt opgeteld – maar teller en noemer worden met hetzelfde getal vermenigvuldigd."
+ ],
+ "mistake_added_not_took": [
+  "Je hebt ze opgeteld – maar 'hoeveel meer' is een minsom."
+ ],
+ "mistake_added_one": [
+  "Het dubbele is het getal plus zichzelf, niet plus één."
+ ],
+ "mistake_added_the_bottoms": [
+  "Let op – de noemers tel je niet op. De stukjes blijven even groot."
+ ],
+ "mistake_added_the_sides": [
+  "De zijden tel je niet op – inhoud is lengte keer breedte keer hoogte."
+ ],
+ "mistake_added_the_small_number": [
+  "Het kleine getal tel je niet op – het zegt hoe vaak je vermenigvuldigt."
+ ],
+ "mistake_answered_the_percent": [
+  "Dat is het percentage zelf – ik wil {p} procent van {amount}."
+ ],
+ "mistake_area_not_perimeter": [
+  "Dat is de oppervlakte – de ruimte binnenin. De omtrek is de weg rond de rand."
+ ],
+ "mistake_arr_added": [
+  "Dat is optellen – het zijn {rows} rijen van elk {cols}, dus het is keer."
+ ],
+ "mistake_arr_took_away": [
+  "Je hebt één rij weggehaald – hoeveel rijen van {cols} maken samen {total}?"
+ ],
+ "mistake_bigger_bottom_smaller_parts": [
+  "Let op – een grotere noemer betekent kleinere stukjes. Maak ze eerst even groot."
+ ],
+ "mistake_cal_both_days": [
+  "Dan heb je beide dagen geteld – de eerste dag telt niet mee."
+ ],
+ "mistake_cal_counted_back": [
+  "Dat is terug – tel vooruit."
+ ],
+ "mistake_cal_counted_today": [
+  "Vandaag telt niet mee – begin met morgen als één."
+ ],
+ "mistake_cnt_counted_full": [
+  "Dat zijn de volle vakjes – tel de lege."
+ ],
+ "mistake_cnt_missed": [
+  "Bijna – je hebt er één overgeslagen. Tel nog eens langzaam."
+ ],
+ "mistake_cnt_twice": [
+  "Bijna – je hebt er één twee keer geteld. Raak ze elk één keer aan."
+ ],
+ "mistake_comma_wrong_way": [
+  "De komma is de verkeerde kant op geschoven – keer maakt het getal groter, gedeeld door maakt het kleiner."
+ ],
+ "mistake_commas_not_lined_up": [
+  "Ik denk dat de komma's niet onder elkaar stonden. Geef beide getallen eerst evenveel cijfers achter de komma."
+ ],
+ "mistake_counted_a_ten_too_many": [
+  "Dichtbij – kijk de tientallen nog eens na."
+ ],
+ "mistake_counted_corners": [
+  "Dat zijn de hoekpunten – de vlakken zijn de platte kanten."
+ ],
+ "mistake_counted_edges": [
+  "Dat zijn de ribben – de vlakken zijn de platte kanten."
+ ],
+ "mistake_counted_from_left": [
+  "Denk eraan de plaatsen van rechts te tellen."
+ ],
+ "mistake_counted_in_ones": [
+  "Je telde steeds één verder – maar deze rij springt met {step}."
+ ],
+ "mistake_counted_like_hundreds": [
+  "Let op – een uur heeft 60 minuten, niet 100."
+ ],
+ "mistake_counted_ones": [
+  "Je telde elke sprong als één – maar elke sprong is hier {step}."
+ ],
+ "mistake_counted_start": [
+  "Let op dat je het getal waar je begint niet meetelt."
+ ],
+ "mistake_counted_the_edge": [
+  "Je ging langs de rand – de oppervlakte is alle hokjes binnenin."
+ ],
+ "mistake_counted_the_lines": [
+  "Je hebt de lijnen geteld – maar elke lijn telt voor {scale}."
+ ],
+ "mistake_counted_the_white": [
+  "Je hebt de witte delen geteld – welke delen zijn gekleurd?"
+ ],
+ "mistake_did_not_sort": [
+  "Zet ze eerst op volgorde – zoek dan het midden."
+ ],
+ "mistake_digit_not_value": [
+  "Dat is het cijfer – maar hoeveel is het waard op zijn plaats?"
+ ],
+ "mistake_divided_by_one_part": [
+  "Je hebt gedeeld door de delen van Emma – tel eerst alle delen op."
+ ],
+ "mistake_divided_by_three": [
+  "Dat is {value} gedeeld door 3. De derdemachtswortel keer zichzelf keer zichzelf moet {value} geven."
+ ],
+ "mistake_divided_by_top": [
+  "Verdeel eerst in {den} delen, en neem er dan {num}."
+ ],
+ "mistake_doubled_instead": [
+  "Dat is het dubbele – ik vroeg de helft."
+ ],
+ "mistake_even_is_not_prime": [
+  "{N} is even, dus 2 past erin – het is geen priemgetal. Alleen 2 zelf is een even priemgetal."
+ ],
+ "mistake_exact_not_estimate": [
+  "Dat is het precieze antwoord – goed gedaan! Maar bij schatten reken je met ronde getallen: rond eerst af."
+ ],
+ "mistake_extra_ten": [
+  "Let op de tientallen: als de eenheden tot tien zijn aangevuld, is er één tiental minder te gaan."
+ ],
+ "mistake_forgot_carry": [
+  "Ik denk dat je bent vergeten wat je moest onthouden."
+ ],
+ "mistake_forgot_carry_mul": [
+  "Dichtbij! Maar ik denk dat je vergeten bent op te tellen wat je onthouden had."
+ ],
+ "mistake_forgot_divide": [
+  "Je bent halverwege! Nu nog delen."
+ ],
+ "mistake_forgot_first_jump": [
+  "Bijna – denk aan het eerste kleine sprongetje."
+ ],
+ "mistake_forgot_rest": [
+  "Dichtbij – maar ik denk dat je vergeten bent wat er overbleef. Dat gaat mee naar het volgende cijfer."
+ ],
+ "mistake_forgot_the_half": [
+  "Dat is de hele rechthoek – de driehoek is maar de helft ervan."
+ ],
+ "mistake_forgot_the_rest": [
+  "Bijna – denk ook aan de {rest} {small}."
+ ],
+ "mistake_forgot_the_top": [
+  "Dat is één deel – we hebben er {num} nodig."
+ ],
+ "mistake_forgot_the_zero": [
+  "Dichtbij – maar de regel van de tientallen heeft zijn 0 nodig: het is {a} keer {tens_value}, niet {a} keer {tens}."
+ ],
+ "mistake_forgot_to_pay_back": [
+  "Bijna! Denk eraan dat de kolom ernaast er één heeft uitgeleend."
+ ],
+ "mistake_forgot_to_share": [
+  "Dat is alles bij elkaar opgeteld – deel het nu door {count}."
+ ],
+ "mistake_gave_half_the_gap": [
+  "Dat is de helft van de afstand – tel dat nu op vanaf {a}."
+ ],
+ "mistake_gave_the_biggest": [
+  "Dat is de grootste – het bereik is de grootste min de kleinste."
+ ],
+ "mistake_gave_the_gap": [
+  "Dat is de hele afstand – we willen het midden."
+ ],
+ "mistake_gave_the_total": [
+  "Dat is het hele getal – ik vraag naar het getal dat ontbreekt."
+ ],
+ "mistake_good_over_bad": [
+  "Onder de streep komen ze allemaal – niet alleen de andere."
+ ],
+ "mistake_half_the_wrong_hour": [
+  "Bijna! De kleine wijzer is voorbij de {h}, op weg naar de {next_h}."
+ ],
+ "mistake_halved_instead": [
+  "Dat is de helft – ik vroeg het dubbele."
+ ],
+ "mistake_halved_not_root": [
+  "Dat is de helft van {value}. De wortel keer zichzelf moet {value} geven."
+ ],
+ "mistake_hands_swapped": [
+  "Je hebt de wijzers verwisseld – de kleine is het uur, de grote de minuten."
+ ],
+ "mistake_kept_the_bottom": [
+  "Als je breuken vermenigvuldigt, gaan de noemers ook keer elkaar."
+ ],
+ "mistake_kept_the_top": [
+  "Als de stukjes kleiner worden, hebben we er meer nodig – doe de teller ook keer."
+ ],
+ "mistake_left_to_right": [
+  "Dat krijg je als je gewoon van links naar rechts rekent – maar keer en delen gaan voor."
+ ],
+ "mistake_most_and_least": [
+  "Dat is de andere kant van het diagram – kijk nog eens naar de staven."
+ ],
+ "mistake_moved_x_wrong": [
+  "Als x naar de andere kant gaat, haal je het eraf – je telt het niet op."
+ ],
+ "mistake_multiplied": [
+  "Dat is keer – hier gaan we delen."
+ ],
+ "mistake_multiplied_instead": [
+  "Keer maakt het groter – deze keer gaan we delen."
+ ],
+ "mistake_multiplied_the_bottom_too": [
+  "Bij keer een heel getal gaat alleen de teller keer."
+ ],
+ "mistake_neighbour_fact": [
+  "Dat is het antwoord van de som ernaast in de tafel."
+ ],
+ "mistake_not_all_the_way": [
+  "Tot nu toe goed – maar je kunt hem nog verder vereenvoudigen."
+ ],
+ "mistake_obtuse_is_big": [
+  "Scherp is kleiner dan 90 – deze is groter dan 90."
+ ],
+ "mistake_obtuse_under_180": [
+  "Inspringend is groter dan 180 – deze is kleiner."
+ ],
+ "mistake_odd_is_not_always_prime": [
+  "Let op – niet elk oneven getal is een priemgetal. {N} kun je delen door {d}."
+ ],
+ "mistake_one_layer_only": [
+  "Dat is één laag – hoeveel lagen zijn er?"
+ ],
+ "mistake_one_part_only": [
+  "Dat is één deel – hoeveel delen zijn er?"
+ ],
+ "mistake_one_place_only": [
+  "Dichtbij – de komma schuift twee plaatsen op, niet één."
+ ],
+ "mistake_only_ten_percent": [
+  "Dat is 10 procent – doe het nu {k} keer."
+ ],
+ "mistake_only_two_sides": [
+  "Dat zijn maar twee van de zijden – er zijn er vier."
+ ],
+ "mistake_other_one": [
+  "Dat is de andere – luister of ik naar de grootste of de kleinste vroeg."
+ ],
+ "mistake_part_to_part": [
+  "Onder de streep komen alle delen, niet alleen de witte."
+ ],
+ "mistake_perimeter_not_area": [
+  "Dat is de omtrek – de weg rondom. De oppervlakte is de ruimte binnenin: keer."
+ ],
+ "mistake_pie_added_others": [
+  "Dat zijn de andere stukken samen – hoeveel is er over van de 100 procent?"
+ ],
+ "mistake_pie_one_part": [
+  "Dat is één deel – neem zoveel delen als de teller zegt."
+ ],
+ "mistake_pie_percent_is_not_count": [
+  "Dat is het percentage – hoeveel kinderen van de {total} zijn dat?"
+ ],
+ "mistake_pie_smallest": [
+  "Dat is het kleinste stuk – zoek het grootste."
+ ],
+ "mistake_prime_said_no": [
+  "Probeer het maar: past er iets anders dan 1 en {n} in {n}?"
+ ],
+ "mistake_ratio_one_part": [
+  "Dat is één deel – Emma krijgt {a} delen."
+ ],
+ "mistake_recipe_added": [
+  "Meer mensen betekent niet dat je er hetzelfde bij optelt – zoek uit wat één persoon nodig heeft, en vermenigvuldig dan."
+ ],
+ "mistake_rectangle_not_square": [
+  "Twee zijden zijn langer dan de andere – dus het is een rechthoek."
+ ],
+ "mistake_reflex_over_180": [
+  "Stomp houdt op bij 180 – deze gaat verder rond."
+ ],
+ "mistake_right_is_90": [
+  "Dat zou bij een rechte hoek zijn, 90 graden. Hier is het {whole}."
+ ],
+ "mistake_round_is_360": [
+  "Alleen helemaal rond is 360 graden. Hier is het {whole}."
+ ],
+ "mistake_rounded_the_wrong_way": [
+  "Kijk nog eens naar het volgende cijfer: 5 of meer gaat omhoog, minder gaat omlaag."
+ ],
+ "mistake_rounded_to_ten": [
+  "Dat is afgerond op tientallen – ik vroeg afgerond op {to}."
+ ],
+ "mistake_rounded_wrong_way": [
+  "Dichtbij – maar kijk nog eens naar het cijfer bij {next_place}: vijf of meer gaat omhoog, minder gaat omlaag."
+ ],
+ "mistake_rt_added": [
+  "Dat is optellen – het is steeds hetzelfde aantal, dus het is keer."
+ ],
+ "mistake_rt_multiplied": [
+  "De rit is korter dan dat – deel, niet vermenigvuldigen."
+ ],
+ "mistake_rt_took_away": [
+  "Dat is eraf halen – verdeel de prijs over ze."
+ ],
+ "mistake_said_the_part": [
+  "Dat is het deel – hoeveel procent van het geheel is het?"
+ ],
+ "mistake_said_the_price": [
+  "Dat is de prijs – hoeveel krijg je terug?"
+ ],
+ "mistake_same_number": [
+  "Als de eenheid kleiner wordt, wordt het getal groter."
+ ],
+ "mistake_sc_added": [
+  "Schaal betekent keer – niet plus."
+ ],
+ "mistake_sc_divided": [
+  "{S} op 1 maakt het groter – vermenigvuldig."
+ ],
+ "mistake_sc_forgot_units": [
+  "Dat is in centimeters – reken het om naar {unit}."
+ ],
+ "mistake_sc_multiplied": [
+  "De kaart is kleiner dan in het echt – deel, niet vermenigvuldigen."
+ ],
+ "mistake_sg_wrong_sign": [
+  "Kijk naar het teken – staat de min tussen de haakjes?"
+ ],
+ "mistake_sign_error": [
+  "Kijk naar het teken – plus of min?"
+ ],
+ "mistake_sign_wrong": [
+  "Bijna – maar aan welke kant van nul komen we uit?"
+ ],
+ "mistake_smaller_from_bigger": [
+  "Let op – in elke kolom is het het bovenste cijfer min het onderste. Is het bovenste kleiner, dan lenen we."
+ ],
+ "mistake_square_is_special": [
+  "Bijna – maar alle vier de zijden zijn even lang, dus het is een vierkant."
+ ],
+ "mistake_straight_is_180": [
+  "Dat zou bij een rechte lijn zijn, 180 graden. Hier is het {whole}."
+ ],
+ "mistake_subtracted": [
+  "Het lijkt erop dat je eraf hebt gehaald. Hier doen we het bij elkaar."
+ ],
+ "mistake_subtracted_instead": [
+  "Probeer plus: het getal waar we iets van afhaalden moet het grootste zijn."
+ ],
+ "mistake_sym_added_line": [
+  "Tel de afstand vanaf de lijn, niet vanaf de rand."
+ ],
+ "mistake_sym_corner_lines": [
+  "Vouw een rechthoek van hoek tot hoek – de helften passen niet op elkaar, dus de diagonalen tellen niet."
+ ],
+ "mistake_sym_counted_line": [
+  "Bijna – begin met tellen bij de lijn zelf."
+ ],
+ "mistake_sym_diagonals": [
+  "Vergeet de diagonalen niet – een vierkant kun je ook van hoek tot hoek vouwen."
+ ],
+ "mistake_sym_forgot_coloured": [
+  "Een paar zijn rechts al gekleurd – haal die eraf."
+ ],
+ "mistake_the_rest": [
+  "Dat is wat er overblijft – ik vroeg naar de {p} procent."
+ ],
+ "mistake_the_top_is_not_percent": [
+  "De teller is niet het percentage – maak eerst de noemer 100."
+ ],
+ "mistake_times_the_small_number": [
+  "Dat is {a} keer {n} – maar het kleine getal zegt hoeveel keer {a} je met elkaar vermenigvuldigt."
+ ],
+ "mistake_took_away_not_divided": [
+  "De oppervlakte is niet de ene zijde plus de andere – het is keer, dus we delen."
+ ],
+ "mistake_took_the_middle": [
+  "Dat is de middelste – de mediaan. Het gemiddelde is alles bij elkaar opgeteld en dan gedeeld."
+ ],
+ "mistake_top_after_comma": [
+  "Niet helemaal – maak er eerst honderdsten van."
+ ],
+ "mistake_upside_down": [
+  "Hij staat op zijn kop – de gekleurde delen komen boven de streep, alle delen eronder."
+ ],
+ "mistake_value_not_digit": [
+  "Ik vraag naar het cijfer zelf, niet naar hoeveel het waard is."
+ ],
+ "mistake_venn_added_rings": [
+  "Zo tel je het midden twee keer – hoeveel kinderen zitten er in de ringen?"
+ ],
+ "mistake_venn_answered_rings": [
+  "Dat zijn die in de ringen – hoeveel zitten er buiten?"
+ ],
+ "mistake_venn_counted_middle": [
+  "Daar zit het midden ook bij – haal die eraf."
+ ],
+ "mistake_venn_forgot_middle": [
+  "Bijna – die in het midden vinden {item} ook leuk."
+ ],
+ "mistake_vo_gave_volume": [
+  "Dat is hoeveel erin past – het papier zit op de vlakken aan de buitenkant."
+ ],
+ "mistake_vo_half_faces": [
+  "Bijna – dat zijn drie vlakken. Er zijn er van elk twee."
+ ],
+ "mistake_wrong_direction": [
+  "Let op – kijk of de getallen groter of kleiner worden."
+ ],
+ "mistake_wrong_factor": [
+  "Kijk nog eens hoeveel {small} er in {big1} gaan."
+ ],
+ "mistake_wrong_inverse": [
+  "Denk eraan het omgekeerde te doen: waar plus staat, haal je het aan beide kanten eraf."
+ ],
+ "mistake_wrong_operation": [
+  "Kijk nog eens naar het verhaal – wat gebeurt er: meer, minder, groepjes, of verdelen?"
+ ],
+ "mistake_wrong_place": [
+  "Dichtbij – kijk op welke plaats het staat."
+ ],
+ "mistake_wrong_way": [
+  "Naar een grotere eenheid wordt het getal kleiner – deel."
+ ],
+ "mistake_wrote_whole_column": [
+  "Er komt maar één cijfer in elke kolom – de rest onthoud je."
+ ],
+ "name_n1": [
+  "Lotte"
+ ],
+ "name_n2": [
+  "Daan"
+ ],
+ "name_n3": [
+  "Sanne"
+ ],
+ "name_n4": [
+  "Sem"
+ ],
+ "name_n5": [
+  "Fenna"
+ ],
+ "name_n6": [
+  "Bram"
+ ],
+ "nth_n10": [
+  "tien"
+ ],
+ "nth_n2": [
+  "twee"
+ ],
+ "nth_n3": [
+  "drie"
+ ],
+ "nth_n4": [
+  "vier"
+ ],
+ "nth_n5": [
+  "vijf"
+ ],
+ "nth_n6": [
+  "zes"
+ ],
+ "nth_n7": [
+  "zeven"
+ ],
+ "nth_n8": [
+  "acht"
+ ],
+ "nth_n9": [
+  "negen"
+ ],
+ "pattern_counted_start": [
+  "Je telt vaak het eerste getal mee. Begin met tellen bij het volgende."
+ ],
+ "pattern_forgot_carry": [
+  "Ik merk dat het onthouden steeds wegglipt. Zullen we dat de volgende keer apart oefenen?"
+ ],
+ "pattern_neighbour_fact": [
+  "Je zit bij de tafels vaak één stapje ernaast. Een tafel hardop opzeggen helpt om hem te onthouden."
+ ],
+ "pattern_rounded_wrong_way": [
+  "Ik merk dat omhoog en omlaag door elkaar gaan. De volgende keer oefenen we de regel van vijf."
+ ],
+ "place_hundred_thousands": [
+  "de honderdduizendtallen"
+ ],
+ "place_hundreds": [
+  "de honderdtallen"
+ ],
+ "place_ones": [
+  "de eenheden"
+ ],
+ "place_ten_thousands": [
+  "de tienduizendtallen"
+ ],
+ "place_tens": [
+  "de tientallen"
+ ],
+ "place_thousands": [
+  "de duizendtallen"
+ ],
+ "q_addition": [
+  "Wat is {a} plus {b}?",
+  "{A} plus {b} – hoeveel is dat?",
+  "Hoeveel is {a} plus {b}?"
+ ],
+ "q_angle_name": [
+  "Een hoek van {a} graden – wat voor hoek is dat?"
+ ],
+ "q_angle_point": [
+  "Rond een punt liggen drie hoeken. Twee ervan zijn {a} en {b} graden. Hoe groot is de derde?"
+ ],
+ "q_angle_right": [
+  "Een rechte hoek is in tweeën gedeeld. Het ene deel is {a} graden. Hoe groot is het andere?"
+ ],
+ "q_angle_straight": [
+  "Op een rechte lijn is één hoek {a} graden. Hoe groot is de hoek ernaast?"
+ ],
+ "q_angle_triangle": [
+  "In een driehoek zijn twee hoeken {a} en {b} graden. Hoe groot is de derde?"
+ ],
+ "q_area": [
+  "Een rechthoek is {w} {unit} lang en {h} {unit} breed. Wat is de oppervlakte?"
+ ],
+ "q_area_grid": [
+  "Hoeveel hokjes zitten er in de figuur?"
+ ],
+ "q_area_missing_side": [
+  "Een rechthoek heeft een oppervlakte van {area} {sq_unit}. Eén zijde is {w} {unit}. Hoe lang is de andere?"
+ ],
+ "q_area_triangle": [
+  "Een driehoek heeft een basis van {w} {unit} en een hoogte van {h} {unit}. Wat is de oppervlakte?"
+ ],
+ "q_arr_count": [
+  "Er zijn {rows} rijen met elk {cols} stippen. Hoeveel stippen zijn er in totaal?"
+ ],
+ "q_arr_rows": [
+  "{Total} stippen staan in rijen van {cols}. Hoeveel rijen zijn er?"
+ ],
+ "q_arr_turn": [
+  "{Rows} rijen van {cols} stippen zijn samen {answer}. Nu worden de stippen gedraaid: {cols} rijen van {rows}. Hoeveel stippen zijn er nu?"
+ ],
+ "q_av_mean": [
+  "Wat is het gemiddelde van {nums}?"
+ ],
+ "q_av_median": [
+  "Wat is de mediaan van {nums}?"
+ ],
+ "q_av_mode": [
+  "Wat is de modus van {nums} – het getal dat het vaakst voorkomt?"
+ ],
+ "q_av_range": [
+  "Wat is het bereik van {nums}?"
+ ],
+ "q_bond_part": [
+  "{Whole} is {part} plus hoeveel?",
+  "Wat tel je bij {part} op om {whole} te krijgen?"
+ ],
+ "q_bond_whole": [
+  "Hoeveel zijn {part} en {other} samen?",
+  "Wat is {part} plus {other}?"
+ ],
+ "q_cal_days_between": [
+  "Hoeveel dagen is het van {a} {month} tot {b} {month}?"
+ ],
+ "q_cal_days_in_month": [
+  "Hoeveel dagen heeft {month}?"
+ ],
+ "q_cal_month_after": [
+  "Welke maand komt na {month}?"
+ ],
+ "q_cal_months_after": [
+  "Welke maand is het {n} maanden na {month}?"
+ ],
+ "q_cal_weekday_after": [
+  "Als het vandaag {day} is, welke dag is het dan over {n} dagen?"
+ ],
+ "q_cal_weeks": [
+  "Hoeveel hele weken zijn {days} dagen?"
+ ],
+ "q_chart_difference": [
+  "Het diagram laat de lievelings{theme} van de kinderen zien. Hoeveel kinderen meer kozen {item} dan {item2}?"
+ ],
+ "q_chart_least": [
+  "Het diagram laat de lievelings{theme} van de kinderen zien. Wat kozen de minste kinderen?"
+ ],
+ "q_chart_most": [
+  "Het diagram laat de lievelings{theme} van de kinderen zien. Wat kozen de meeste kinderen?"
+ ],
+ "q_chart_read": [
+  "Het diagram laat de lievelings{theme} van de kinderen zien. Hoeveel kozen er {item}?"
+ ],
+ "q_chart_total": [
+  "Het diagram laat de lievelings{theme} van de kinderen zien. Hoeveel kinderen zijn er in totaal?"
+ ],
+ "q_clock_reading": [
+  "Hoe laat is het op de klok?",
+  "Kijk naar de klok. Hoe laat is het?"
+ ],
+ "q_cmp_biggest": [
+  "Welke is groter: {a} of {b}?"
+ ],
+ "q_cmp_smallest": [
+  "Welke is kleiner: {a} of {b}?"
+ ],
+ "q_cnt_count": [
+  "Hoeveel {colour} stippen zijn er?"
+ ],
+ "q_cnt_make_ten": [
+  "Er staan {n} stippen in het tienveld. Hoeveel moeten er nog bij om tien te maken?"
+ ],
+ "q_cnt_one_less": [
+  "Er zijn {n} {colour} stippen. Er gaat er één weg. Hoeveel blijven er over?"
+ ],
+ "q_cnt_one_more": [
+  "Er zijn {n} {colour} stippen. Er komt er één bij. Hoeveel zijn het er nu?"
+ ],
+ "q_column_addition": [
+  "Zet het onder elkaar: {a} plus {b}.",
+  "Onder elkaar: wat is {a} plus {b}?"
+ ],
+ "q_column_subtraction": [
+  "Zet het onder elkaar: {a} min {b}.",
+  "Onder elkaar: wat is {a} min {b}?"
+ ],
+ "q_dec_to_pct": [
+  "Hoeveel procent is {dec}?"
+ ],
+ "q_decimals_add": [
+  "Wat is {a} plus {b}?"
+ ],
+ "q_decimals_divide": [
+  "Wat is {a} gedeeld door {f}?"
+ ],
+ "q_decimals_sub": [
+  "Wat is {a} min {b}?"
+ ],
+ "q_decimals_times": [
+  "Wat is {a} keer {f}?"
+ ],
+ "q_division": [
+  "Wat is {a} gedeeld door {b}?",
+  "Hoe vaak past {b} in {a}?"
+ ],
+ "q_double": [
+  "Wat is het dubbele van {n}?",
+  "Het dubbele van {n} – hoeveel is dat?"
+ ],
+ "q_equation": [
+  "Los de vergelijking {eq} op. Wat is x?",
+  "Hier is een vergelijking: {eq}. Wat is x?"
+ ],
+ "q_estimate": [
+  "Hoeveel is {sum} ongeveer? Maak een schatting.",
+  "Maak een schatting: hoeveel is {sum} ongeveer?"
+ ],
+ "q_frac_to_dec": [
+  "Wat is {frac} als kommagetal?"
+ ],
+ "q_frac_to_pct": [
+  "Hoeveel procent is {frac}?"
+ ],
+ "q_fraction_add": [
+  "Wat is {frac1} plus {frac2}?"
+ ],
+ "q_fraction_add_any": [
+  "Wat is {frac1} plus {frac2}?"
+ ],
+ "q_fraction_add_related": [
+  "Wat is {frac1} plus {frac2}?"
+ ],
+ "q_fraction_compare": [
+  "Welke is groter, {frac1} of {frac2}?"
+ ],
+ "q_fraction_equivalent": [
+  "{Frac} is hetzelfde als hoeveel delen van {c}? Wat komt er in de teller?"
+ ],
+ "q_fraction_of": [
+  "Wat is {frac} van {amount}?"
+ ],
+ "q_fraction_shape": [
+  "Welk deel van de figuur is gekleurd?",
+  "Kijk naar de figuur. Welke breuk ervan is gekleurd?"
+ ],
+ "q_fraction_simplify": [
+  "Vereenvoudig {frac} zo ver als het kan."
+ ],
+ "q_fraction_sub": [
+  "Wat is {frac1} min {frac2}?"
+ ],
+ "q_fraction_sub_any": [
+  "Wat is {frac1} min {frac2}?"
+ ],
+ "q_fraction_times": [
+  "Wat is {frac1} keer {frac2}?"
+ ],
+ "q_fraction_times_whole": [
+  "Wat is {frac1} keer {n2}?"
+ ],
+ "q_half": [
+  "Wat is de helft van {n}?",
+  "De helft van {n} – hoeveel is dat?"
+ ],
+ "q_long_multiplication": [
+  "Wat is {a} keer {b}? Laten we het onder elkaar zetten.",
+  "Zet het onder elkaar: {a} keer {b}."
+ ],
+ "q_missing_add_first": [
+  "Wat plus {b} is {c}?"
+ ],
+ "q_missing_add_second": [
+  "{A} plus wat is {c}?"
+ ],
+ "q_missing_mult_first": [
+  "Wat keer {b} is {c}?"
+ ],
+ "q_missing_mult_second": [
+  "{A} keer wat is {c}?"
+ ],
+ "q_missing_sub_first": [
+  "Wat min {b} is {c}?"
+ ],
+ "q_missing_sub_second": [
+  "{A} min wat is {c}?"
+ ],
+ "q_money_change": [
+  "Een stripboek kost {price} euro en je betaalt met {paid}. Hoeveel wisselgeld krijg je?",
+  "Een ijsje kost {price} euro. Je betaalt met {paid} euro. Hoeveel krijg je terug?"
+ ],
+ "q_neg_sum": [
+  "Wat is {sum}?"
+ ],
+ "q_neg_temp_fall": [
+  "Het is {a} graden. De temperatuur daalt {d} graden. Hoe warm is het nu?"
+ ],
+ "q_neg_temp_rise": [
+  "Het is {a} graden. De temperatuur stijgt {d} graden. Hoe warm is het nu?"
+ ],
+ "q_number_line_arrow": [
+  "De getallenlijn gaat van {start} tot {end} in {jumps} even grote sprongen. De pijl staat bij streepje {k}. Welk getal is dat?"
+ ],
+ "q_number_line_halfway": [
+  "Welk getal ligt precies in het midden tussen {a} en {b}?"
+ ],
+ "q_odd_even": [
+  "Is {n} even of oneven?"
+ ],
+ "q_ord_biggest_first": [
+  "Zet deze op volgorde, de grootste eerst: {nums}."
+ ],
+ "q_ord_smallest_first": [
+  "Zet deze op volgorde, de kleinste eerst: {nums}."
+ ],
+ "q_order_of_operations": [
+  "Wat is {expr}?"
+ ],
+ "q_pattern": [
+  "Wat ontbreekt er: {seq}?",
+  "Welk getal ontbreekt hier: {seq}?"
+ ],
+ "q_pct_to_dec": [
+  "Wat is {pct} procent als kommagetal?"
+ ],
+ "q_pct_to_frac": [
+  "Wat is {pct} procent als breuk, zo eenvoudig mogelijk?"
+ ],
+ "q_percent_of": [
+  "Wat is {p} procent van {amount}?"
+ ],
+ "q_perimeter": [
+  "Een rechthoek is {w} {unit} lang en {h} {unit} breed. Wat is de omtrek?"
+ ],
+ "q_pie_biggest": [
+  "Het cirkeldiagram laat de lievelings{theme} van de kinderen zien. Wat kozen de meeste kinderen?"
+ ],
+ "q_pie_fraction": [
+  "{Total} kinderen kozen hun lievelings{theme}. {Frac} van de cirkel is {item}. Hoeveel kozen er {item}?"
+ ],
+ "q_pie_missing": [
+  "In het cirkeldiagram van lievelings{theme} is het getal bij het stuk van {item} weg. Hoeveel procent is het?"
+ ],
+ "q_pie_percent": [
+  "{Total} kinderen kozen hun lievelings{theme}, en {pc} procent koos {item}. Hoeveel kinderen zijn dat?"
+ ],
+ "q_power_cube": [
+  "Wat is {a} tot de derde macht?"
+ ],
+ "q_power_n": [
+  "Wat is {a} tot de macht {nth}?"
+ ],
+ "q_power_signed": [
+  "Wat is min {a} tot de macht {nth} – zonder haakjes?"
+ ],
+ "q_power_signed_bracket": [
+  "Wat is min {a}, tussen haakjes, tot de macht {nth}?"
+ ],
+ "q_power_square": [
+  "Wat is {a} in het kwadraat?"
+ ],
+ "q_prime_no": [
+  "Is {n} een priemgetal?"
+ ],
+ "q_prime_yes": [
+  "Is {n} een priemgetal?"
+ ],
+ "q_probability_bag": [
+  "In een zak zitten {n} {colour} ballen en {m} {other} ballen. Je pakt er één zonder te kijken. Hoe groot is de kans dat hij {colour1} is?"
+ ],
+ "q_probability_dice": [
+  "Je gooit met een dobbelsteen. Hoe groot is de kans dat je {event} gooit?"
+ ],
+ "q_pv_build": [
+  "Welk getal is {parts}?",
+  "Zet ze samen: {parts}. Welk getal is dat?"
+ ],
+ "q_pv_digit": [
+  "Welk cijfer staat bij {place} in {number}?"
+ ],
+ "q_pv_value": [
+  "Hoeveel is de {digit} in {number} waard?",
+  "In {number}: hoeveel is de {digit} waard?"
+ ],
+ "q_rate_distance": [
+  "Een auto rijdt {speed} kilometer per uur. Hoe ver komt hij in {hours} uur?"
+ ],
+ "q_rate_for_many": [
+  "Eén broodje kost {one}. Wat kosten {n} broodjes?"
+ ],
+ "q_rate_per_one": [
+  "{N} broodjes kosten samen {total}. Wat kost één broodje?"
+ ],
+ "q_rate_time": [
+  "Een fietstocht is {km} kilometer, en je fietst {speed} kilometer per uur. Hoeveel uur duurt het?"
+ ],
+ "q_ratio_scale": [
+  "Een recept voor {n} personen gebruikt {amount} {thing}. Hoeveel is dat voor {m} personen?"
+ ],
+ "q_ratio_share": [
+  "{Total} snoepjes worden verdeeld tussen Emma en Noah in de verhouding {a} staat tot {b}. Hoeveel krijgt Emma?"
+ ],
+ "q_ratio_simplify": [
+  "Vereenvoudig de verhouding {a} staat tot {b} zo ver als het kan."
+ ],
+ "q_root_cbrt": [
+  "Wat is de derdemachtswortel van {value}?"
+ ],
+ "q_root_sqrt": [
+  "Wat is de wortel van {value}?"
+ ],
+ "q_round_decimal_hundredth": [
+  "Rond {x} af op twee cijfers achter de komma."
+ ],
+ "q_round_decimal_tenth": [
+  "Rond {x} af op één cijfer achter de komma."
+ ],
+ "q_round_decimal_whole": [
+  "Rond {x} af op een heel getal."
+ ],
+ "q_rounding": [
+  "Wat is {n} afgerond op {to}?",
+  "Rond {n} af op {to}."
+ ],
+ "q_sc_back": [
+  "Op een kaart met schaal 1 op {s}: hoeveel centimeter is {real} {unit} in het echt?"
+ ],
+ "q_sc_enlarge": [
+  "Een mier is {mm} millimeter lang. Hij is getekend op schaal {s} op 1. Hoe lang is de tekening, in millimeter?"
+ ],
+ "q_sc_map": [
+  "Op een kaart met schaal 1 op {s} is een weg {cm} centimeter lang. Hoe lang is hij in het echt, in {unit}?"
+ ],
+ "q_sc_model": [
+  "Een modelauto is gemaakt op schaal 1 op {s}. Het model is {cm} centimeter lang. Hoe lang is de echte auto, in centimeter?"
+ ],
+ "q_shape_corners": [
+  "Hoeveel hoeken heeft {a_shape}?"
+ ],
+ "q_shape_name": [
+  "Hoe heet deze figuur?"
+ ],
+ "q_shape_sides": [
+  "Hoeveel zijden heeft {a_shape}?"
+ ],
+ "q_short_division": [
+  "Wat is {a} gedeeld door {b}? Laten we het onder elkaar zetten.",
+  "Zet het onder elkaar: {a} gedeeld door {b}."
+ ],
+ "q_solid_faces": [
+  "Hoeveel vlakken heeft {a_shape}?"
+ ],
+ "q_solid_name": [
+  "Hoe heet deze ruimtefiguur?"
+ ],
+ "q_subtraction": [
+  "Wat is {a} min {b}?",
+  "{A} eraf {b} – hoeveel blijft er over?",
+  "Hoeveel is {a} min {b}?"
+ ],
+ "q_sym_complete": [
+  "De helft van de figuur is links van de spiegellijn getekend. Hoeveel hokjes moet je rechts nog kleuren om hem symmetrisch te maken?"
+ ],
+ "q_sym_lines": [
+  "Hoeveel symmetrieassen heeft {a_shape}?"
+ ],
+ "q_sym_mirror": [
+  "De spiegellijn staat bij {line}. Een stip staat bij {x}. Waar staat zijn spiegelbeeld?"
+ ],
+ "q_time_between": [
+  "De film begint om {start} en is om {end} afgelopen. Hoeveel minuten duurt hij?",
+  "Van {start} tot {end} – hoeveel minuten is dat?"
+ ],
+ "q_times": [
+  "Wat is {a} keer {b}?",
+  "{A} keer {b}?",
+  "Hoeveel is {a} keer {b}?"
+ ],
+ "q_times_factor": [
+  "{Table} keer wat is {product}?",
+  "Hoe vaak past {table} in {product}?"
+ ],
+ "q_units_to_big": [
+  "Hoeveel {big} is {m} {small}?"
+ ],
+ "q_units_to_small": [
+  "Hoeveel {small} is {n} {big}?"
+ ],
+ "q_units_two": [
+  "Hoeveel {small} is {n} {big} en {rest} {small}?"
+ ],
+ "q_venn_both": [
+  "In een klas van {total} vinden {in_a} kinderen {item} leuk, {in_b} vinden {item2} leuk, en {neither} vinden geen van beide leuk. Hoeveel vinden allebei leuk?"
+ ],
+ "q_venn_neither": [
+  "Er zitten {total} kinderen in de klas. {A_only} vinden alleen {item} leuk, {both} vinden allebei leuk, en {b_only} vinden alleen {item2} leuk. Hoeveel vinden geen van beide leuk?"
+ ],
+ "q_venn_only": [
+  "{In_a} kinderen vinden {item} leuk, en {both} van hen vinden {item2} ook leuk. Hoeveel vinden alleen {item} leuk?"
+ ],
+ "q_venn_ring": [
+  "Het diagram laat zien wat kinderen leuk vinden: {a_only} vinden alleen {item} leuk, {both} vinden allebei leuk, en {b_only} vinden alleen {item2} leuk. Hoeveel kinderen vinden {item} leuk?"
+ ],
+ "q_volume_box": [
+  "Een doos is {l} cm lang, {w} cm breed en {h} cm hoog. Wat is de inhoud?"
+ ],
+ "q_volume_count": [
+  "Van hoeveel kleine kubusjes is de doos gemaakt?"
+ ],
+ "q_volume_litres": [
+  "Een bak is {l} cm lang, {w} cm breed en {h} cm hoog. Hoeveel liter past erin?"
+ ],
+ "q_volume_missing": [
+  "Er past {vol} kubieke centimeter in een doos. Hij is {l} cm lang en {w} cm breed. Hoe hoog is hij?"
+ ],
+ "q_volume_surface": [
+  "Een doos is {l} bij {w} bij {h} centimeter. Hoeveel vierkante centimeter papier heb je nodig om hem helemaal in te pakken?"
+ ],
+ "q_what_percent": [
+  "Hoeveel procent is {part} van {whole}?"
+ ],
+ "q_word_problem_homework": [
+  "Laten we de som in jouw verhaal zoeken."
+ ],
+ "q_wp_add_1": [
+  "{Kid} heeft {a} knikkers en krijgt er {b} bij. Hoeveel knikkers heeft {kid} nu?"
+ ],
+ "q_wp_add_2": [
+  "Er zijn {a} kinderen op het schoolplein. Er komen er {b} bij. Hoeveel kinderen zijn er nu?"
+ ],
+ "q_wp_add_3": [
+  "{Kid} las gisteren {a} bladzijden en vandaag {b} bladzijden. Hoeveel bladzijden is dat samen?"
+ ],
+ "q_wp_div_1": [
+  "{Kid} verdeelt {a} snoepjes eerlijk over {b} vrienden. Hoeveel krijgt elke vriend?"
+ ],
+ "q_wp_div_2": [
+  "{A} kinderen maken teams van {b}. Hoeveel teams zijn dat?"
+ ],
+ "q_wp_div_3": [
+  "{A} eieren gaan in doosjes van {b}. Hoeveel doosjes hebben we nodig?"
+ ],
+ "q_wp_mult_1": [
+  "Er zijn {a} zakken met elk {b} appels. Hoeveel appels zijn dat?"
+ ],
+ "q_wp_mult_2": [
+  "{Kid} koopt {a} pakjes kaarten met elk {b} kaarten. Hoeveel kaarten zijn dat?"
+ ],
+ "q_wp_mult_3": [
+  "In een zaal staan {a} rijen met elk {b} stoelen. Hoeveel stoelen zijn er?"
+ ],
+ "q_wp_sub_1": [
+  "{Kid} heeft {a} snoepjes en eet er {b} op. Hoeveel zijn er nog over?"
+ ],
+ "q_wp_sub_2": [
+  "Er zitten {a} vogels op het dak. Er vliegen er {b} weg. Hoeveel zitten er nog?"
+ ],
+ "q_wp_sub_3": [
+  "{Kid} heeft {a} stickers. Een vriendje heeft er {b}. Hoeveel meer heeft {kid}?"
+ ],
+ "sign_decimal": [
+  ","
+ ],
+ "sign_divide": [
+  ":"
+ ],
+ "sign_time": [
+  ":"
+ ],
+ "square_cm": [
+  "vierkante centimeter"
+ ],
+ "square_m": [
+  "vierkante meter"
+ ],
+ "step_an_add_known": [
+  "Eerst de twee die we weten: {a} plus {b} is {used} graden."
+ ],
+ "step_an_is_acute": [
+  "{A} graden is kleiner dan 90, dus het is een scherpe hoek."
+ ],
+ "step_an_is_obtuse": [
+  "{A} graden is groter dan 90 maar kleiner dan 180, dus het is een stompe hoek."
+ ],
+ "step_an_is_reflex": [
+  "{A} graden is groter dan 180, dus het is een inspringende hoek."
+ ],
+ "step_an_is_right": [
+  "Precies 90 graden is een rechte hoek – die tekenen we met een klein vierkantje."
+ ],
+ "step_an_is_straight": [
+  "180 graden is een gestrekte hoek – de benen vormen een rechte lijn."
+ ],
+ "step_an_left_point": [
+  "Helemaal rond is 360 graden, dus 360 min {used} is {answer} graden."
+ ],
+ "step_an_left_right": [
+  "Een rechte hoek is 90 graden, dus 90 min {used} is {answer} graden."
+ ],
+ "step_an_left_straight": [
+  "Een rechte lijn is 180 graden, dus 180 min {used} is {answer} graden."
+ ],
+ "step_an_left_triangle": [
+  "De hoeken van een driehoek zijn samen 180 graden, dus 180 min {used} is {answer} graden."
+ ],
+ "step_ap_area": [
+  "Lengte keer breedte: {w} keer {h} is {answer} {sq_unit}."
+ ],
+ "step_ap_grid_rows": [
+  "Er zijn {h} rijen met elk {w} hokjes: {h} keer {w} is {answer} hokjes."
+ ],
+ "step_ap_missing_side": [
+  "{W} keer wat is {area}? {Area} gedeeld door {w} is {answer}, dus de zijde is {answer} {unit}."
+ ],
+ "step_ap_perimeter_double": [
+  "Er zijn er van elk twee, dus twee keer {half} is {answer} {unit}."
+ ],
+ "step_ap_perimeter_half": [
+  "Eén lange en één korte zijde: {w} plus {h} is {half}."
+ ],
+ "step_ap_tri_half": [
+  "De driehoek is de helft daarvan: de helft van {rect} is {answer} {sq_unit}."
+ ],
+ "step_ap_tri_rect": [
+  "De rechthoek eromheen is {w} keer {h}, en dat is {rect} {sq_unit}."
+ ],
+ "step_arr_one_row": [
+  "Eén rij heeft {cols} stippen."
+ ],
+ "step_arr_same": [
+  "Dus {cols} keer {rows} is ook {answer}."
+ ],
+ "step_arr_share": [
+  "{Total} gedeeld door {cols} is {answer} rijen."
+ ],
+ "step_arr_times": [
+  "{Rows} rijen van {cols} is {rows} keer {cols}: {answer}."
+ ],
+ "step_arr_turned": [
+  "Door het te draaien komen er geen stippen bij en gaan er geen weg."
+ ],
+ "step_av_ends": [
+  "De grootste is {big}, de kleinste {small}."
+ ],
+ "step_av_middle": [
+  "De middelste is nummer {place}: {answer}."
+ ],
+ "step_av_middle_two": [
+  "Bij een even aantal staan er twee in het midden, {lo} en {hi}. De mediaan ligt precies daartussen: {answer}."
+ ],
+ "step_av_most": [
+  "{Answer} komt {times} keer voor – vaker dan elk ander getal."
+ ],
+ "step_av_range": [
+  "{Big} min {small} is {answer}."
+ ],
+ "step_av_share": [
+  "Het zijn {count} getallen, dus {total} gedeeld door {count} is {answer}."
+ ],
+ "step_av_sort": [
+  "Op volgorde: {sorted}."
+ ],
+ "step_av_sum": [
+  "Allemaal samen: {total}."
+ ],
+ "step_back_to_ten": [
+  "Eerst terug naar tien: {a} min {first} is tien."
+ ],
+ "step_bond_count_down": [
+  "Terugtellen gaat sneller: begin bij {whole} en tel {part} terug: {count}."
+ ],
+ "step_bond_count_up": [
+  "Tel door van {part} tot {whole}: {count}."
+ ],
+ "step_bond_done": [
+  "{Part} plus {other} is {whole}."
+ ],
+ "step_bond_join": [
+  "{To_ten} plus {tens} is {other}."
+ ],
+ "step_bond_ten_to_whole": [
+  "Van {next_ten} naar {whole} is {tens}."
+ ],
+ "step_bond_tens": [
+  "{Part} is een heel aantal tientallen, dus dat is makkelijk: {part} plus {other} is {whole}."
+ ],
+ "step_bond_to_next_ten": [
+  "Van {part} naar {next_ten} is {to_ten}."
+ ],
+ "step_bond_whole": [
+  "{Part} en {other} zijn samen {whole}."
+ ],
+ "step_cal_between": [
+  "{B} min {a} is {answer} dagen."
+ ],
+ "step_cal_count_days": [
+  "Tel {n} dagen verder vanaf {day}: {answer}."
+ ],
+ "step_cal_count_months": [
+  "Vanaf {month} {n} maanden verder is {answer}."
+ ],
+ "step_cal_day_is": [
+  "Het is {answer}."
+ ],
+ "step_cal_days_are": [
+  "{Month} heeft {answer} dagen."
+ ],
+ "step_cal_knuckles": [
+  "Tel op je knokkels: een knokkel is 31, een kuiltje is 30 – februari heeft 28."
+ ],
+ "step_cal_next_month": [
+  "Na {month} komt {answer}."
+ ],
+ "step_cal_rest": [
+  "En {r} dagen over."
+ ],
+ "step_cal_seven": [
+  "Een week is 7 dagen: {days} gedeeld door 7 is {w}."
+ ],
+ "step_cal_week_round": [
+  "Zeven dagen is een hele week – weer terug bij {day}. Dan nog {rest} dagen: {answer}."
+ ],
+ "step_ch_difference": [
+  "{A} min {b} is {answer}, dus {answer} kinderen meer kozen {item}."
+ ],
+ "step_ch_least": [
+  "De laagste staaf is {item} – maar {value} kinderen."
+ ],
+ "step_ch_most": [
+  "De hoogste staaf is {item} – {value} kinderen."
+ ],
+ "step_ch_read": [
+  "We gaan vanaf de bovenkant van de staaf van {item} recht opzij: hij komt tot {answer}."
+ ],
+ "step_ch_read_all": [
+  "De staven zijn {nums}."
+ ],
+ "step_ch_read_scale": [
+  "Elke lijn telt voor {scale}. De staaf van {item} komt tot {lines} lijnen, dus dat is {answer}."
+ ],
+ "step_ch_read_two": [
+  "{Item} komt tot {a}, en {item2} komt tot {b}."
+ ],
+ "step_ch_total": [
+  "Samen zijn dat {answer} kinderen."
+ ],
+ "step_cmp_done_biggest": [
+  "Dus {answer} is de grootste."
+ ],
+ "step_cmp_done_smallest": [
+  "Dus {answer} is de kleinste."
+ ],
+ "step_cmp_more_digits": [
+  "{Big} heeft meer cijfers dan {small}, dus het is groter."
+ ],
+ "step_cmp_place": [
+  "Evenveel cijfers. Bij {place} heeft {big} een {x} en {small} een {y}, dus {big} is groter."
+ ],
+ "step_cnt_empty": [
+  "Tel de lege vakjes: met {answer} erbij is het tien."
+ ],
+ "step_cnt_last": [
+  "Het laatste getal dat je zei is {answer} – het zijn er {answer}."
+ ],
+ "step_cnt_one_less": [
+  "{N} en één minder is {answer}."
+ ],
+ "step_cnt_one_more": [
+  "{N} en één meer is {answer}."
+ ],
+ "step_cnt_touch": [
+  "Raak elke stip één keer aan terwijl je telt: één, twee, drie …"
+ ],
+ "step_column": [
+  "Bij {place}: {x} plus {y} is {col}."
+ ],
+ "step_column_carry_in": [
+  "Bij {place}: {x} plus {y} plus de {carry_in} die we onthouden hadden is {col}."
+ ],
+ "step_column_done": [
+  "{A} plus {b} is {sum}."
+ ],
+ "step_column_final_carry": [
+  "Als laatste komt wat we onthouden hadden ervoor."
+ ],
+ "step_column_write_carry": [
+  "Schrijf {write} op en onthoud {carry_out}."
+ ],
+ "step_count_back": [
+  "Begin bij {a} en tel {b} terug: {count}."
+ ],
+ "step_count_on": [
+  "Begin bij {big} en tel {small} door: {count}."
+ ],
+ "step_cr_hour_after": [
+  "De kleine wijzer is net voorbij de {h}."
+ ],
+ "step_cr_hour_between": [
+  "De kleine wijzer staat tussen de {h} en de {next_h} – hij is nog niet bij de {next_h}, dus het uur is nog steeds {h}."
+ ],
+ "step_cr_hour_on": [
+  "De kleine wijzer staat op de {h}."
+ ],
+ "step_cr_minutes_any": [
+  "De grote wijzer staat {m} kleine streepjes voorbij de twaalf: {m} minuten."
+ ],
+ "step_cr_minutes_fives": [
+  "De grote wijzer staat op de {mark}. Elk getal is vijf minuten: {mark} keer 5 is {m} minuten."
+ ],
+ "step_cr_say": [
+  "Dus het is {time}."
+ ],
+ "step_dc_comma_back": [
+  "De komma gaat terug, {places} plaatsen van rechts: {answer}."
+ ],
+ "step_dc_divide": [
+  "Gedeeld door {f} schuift elk cijfer {moves} plaatsen naar rechts – de komma schuift {moves} naar links: {answer}."
+ ],
+ "step_dc_line_up": [
+  "Zet de komma's onder elkaar: beide getallen krijgen {places} cijfers achter de komma."
+ ],
+ "step_dc_times": [
+  "Keer {f} schuift elk cijfer {moves} plaatsen naar links – de komma schuift {moves} naar rechts: {answer}."
+ ],
+ "step_dc_whole_add": [
+  "Zonder de komma is het {ai} plus {bi}, en dat is {si}."
+ ],
+ "step_dc_whole_sub": [
+  "Zonder de komma is het {ai} min {bi}, en dat is {si}."
+ ],
+ "step_div_check": [
+  "Controle: {q} keer {b} is {a}. Dus {a} gedeeld door {b} is {q}."
+ ],
+ "step_div_think_table": [
+  "Denk aan de tafel van {b}: wat keer {b} is {a}? Dat is {q}."
+ ],
+ "step_double_join": [
+  "{Dt} plus {do} is {answer}."
+ ],
+ "step_double_ones": [
+  "Verdubbel de eenheden: het dubbele van {ones} is {do}."
+ ],
+ "step_double_plus_itself": [
+  "Het dubbele van {n} is {n} plus {n}: {answer}."
+ ],
+ "step_double_tens": [
+  "Verdubbel de tientallen: het dubbele van {tens} is {dt}."
+ ],
+ "step_eq_add": [
+  "Tel aan beide kanten {n} op: {eq_after}."
+ ],
+ "step_eq_check": [
+  "Controleer het: vul x is {x} weer in, en de linkerkant geeft {left}, precies zoals het moet."
+ ],
+ "step_eq_divide": [
+  "Deel beide kanten door {n}: {eq_after}."
+ ],
+ "step_eq_move_x": [
+  "Haal aan beide kanten {n} x eraf. Dan staat er {eq_after}."
+ ],
+ "step_eq_subtract": [
+  "Haal aan beide kanten {n} eraf: {eq_after}."
+ ],
+ "step_es_calc": [
+  "Nu met de ronde getallen: {sum_r} is {answer}."
+ ],
+ "step_es_round": [
+  "{N} afgerond op {to} is {r}."
+ ],
+ "step_fo_add_tops": [
+  "De noemers zijn gelijk, dus we tellen de tellers op: {a} plus {b} is {top}."
+ ],
+ "step_fo_add_tops_related": [
+  "Nu zijn de noemers gelijk: {a2} plus {b} is {top}."
+ ],
+ "step_fo_both_into": [
+  "Dus {frac1} is {frac1b}, en {frac2} is {frac2b}."
+ ],
+ "step_fo_common": [
+  "Zowel {n} als {d} kun je delen door {g}."
+ ],
+ "step_fo_common_bottom": [
+  "Eerst even grote stukjes: het kleinste getal waar zowel {d1} als {d2} in passen is {d}."
+ ],
+ "step_fo_compare_tops": [
+  "Nu zijn de stukjes even groot: {a} stukjes tegen {b} stukjes – dus {big} is groter."
+ ],
+ "step_fo_divide": [
+  "{N} gedeeld door {g} is {sn}, en {d} gedeeld door {g} is {sd}: {frac} is {answer}."
+ ],
+ "step_fo_factor": [
+  "{B} keer {k} is {c}, dus de stukjes worden {k} keer zo klein."
+ ],
+ "step_fo_result": [
+  "De noemer blijft {d}: {result}."
+ ],
+ "step_fo_same_parts": [
+  "Eerst even grote stukjes: {d1} keer {k} is {d2}, dus {frac1} is {frac1b}."
+ ],
+ "step_fo_shorten": [
+  "En {frac} kun je vereenvoudigen tot {answer}."
+ ],
+ "step_fo_sub_tops": [
+  "De noemers zijn gelijk, dus we trekken de tellers af: {a} min {b} is {top}."
+ ],
+ "step_fo_times": [
+  "Dus de teller gaat ook keer {k}: {a} keer {k} is {answer}."
+ ],
+ "step_fo_times_bottoms": [
+  "Noemer keer noemer: {d1} keer {d2} is {bottom}. Dat is {result}."
+ ],
+ "step_fo_times_shorten": [
+  "En {frac} is {answer}."
+ ],
+ "step_fo_times_tops": [
+  "Teller keer teller: {n1} keer {n2} is {top}."
+ ],
+ "step_fo_times_whole_top": [
+  "Alleen de teller gaat keer: {n1} keer {n2} is {top}, dus het is {result}."
+ ],
+ "step_fr_share": [
+  "Verdeel {amount} in {den} gelijke delen: elk deel is {part}."
+ ],
+ "step_fr_take": [
+  "We willen {num} delen: {num} keer {part} is {answer}."
+ ],
+ "step_fs_coloured": [
+  "Daarvan zijn er {k} gekleurd. Dat is het getal boven de streep, de teller."
+ ],
+ "step_fs_parts": [
+  "De figuur is verdeeld in {n} gelijke delen. Dat is het getal onder de streep, de noemer."
+ ],
+ "step_fs_same_as": [
+  "Dat is hetzelfde als {simple} – evenveel, alleen anders verdeeld."
+ ],
+ "step_fs_say": [
+  "Dus {frac} van de figuur is gekleurd."
+ ],
+ "step_half_join": [
+  "{Ht} plus {ho} is {answer}."
+ ],
+ "step_half_ones": [
+  "De helft van de eenheden: de helft van {ones} is {ho}."
+ ],
+ "step_half_tens": [
+  "De helft van de tientallen: de helft van {tens} is {ht}."
+ ],
+ "step_half_what_doubled": [
+  "De helft van {n}: welk getal plus zichzelf is {n}? Dat is {answer}."
+ ],
+ "step_make_ten_done": [
+  "Tien plus {rest} is {sum}."
+ ],
+ "step_make_ten_fill": [
+  "{Big} heeft er nog {fill} nodig om tien te maken."
+ ],
+ "step_make_ten_split": [
+  "Dus we splitsen {small} in {fill} en {rest}. Dan blijft {rest} over."
+ ],
+ "step_mn_check_add": [
+  "Controle: {a} plus {b} is {c}."
+ ],
+ "step_mn_check_mult": [
+  "Controle: {a} keer {b} is {c}."
+ ],
+ "step_mn_check_sub": [
+  "Controle: {a} min {b} is {c}."
+ ],
+ "step_mn_turn_add_first": [
+  "Draai het om: {c} min {b} is {answer}."
+ ],
+ "step_mn_turn_add_second": [
+  "Draai het om: {c} min {a} is {answer}."
+ ],
+ "step_mn_turn_mult_first": [
+  "{C} gedeeld door {b} is {answer}."
+ ],
+ "step_mn_turn_mult_second": [
+  "{C} gedeeld door {a} is {answer}."
+ ],
+ "step_mn_turn_sub_first": [
+  "We haalden er {b} af en kregen {c}, dus we begonnen met {c} plus {b}, en dat is {answer}."
+ ],
+ "step_mn_turn_sub_second": [
+  "Van {a} terug naar {c} is {a} min {c}, en dat is {answer}."
+ ],
+ "step_mo_join": [
+  "Tel de sprongen op: {sum}."
+ ],
+ "step_mo_jump": [
+  "Van {up_from} naar {up_to} is {jump}."
+ ],
+ "step_mul2_add": [
+  "Als laatste tellen we de twee regels op: {p1} plus {p2} is {answer}."
+ ],
+ "step_mul2_ones": [
+  "Eerst keer de eenheden: {a} keer {ones} is {p1}. Dat is de eerste regel."
+ ],
+ "step_mul2_tens": [
+  "Dan de tientallen: de {tens} is eigenlijk {tens_value}, dus we schrijven eerst een 0 en dan {a} keer {tens}, en dat is {q}: {p2}."
+ ],
+ "step_mul_column": [
+  "Bij {place}: {x} keer {b} is {col}."
+ ],
+ "step_mul_column_carry_in": [
+  "Bij {place}: {x} keer {b} is {product}, plus de {carry_in} die we onthouden hadden is {col}."
+ ],
+ "step_mul_done": [
+  "{A} keer {b} is {product_all}."
+ ],
+ "step_mul_last": [
+  "Dat was het laatste cijfer, dus we schrijven {col} helemaal op."
+ ],
+ "step_mul_write_carry": [
+  "We schrijven {write} op en onthouden {carry_out} – klein geschreven boven {next_place}."
+ ],
+ "step_neg_rest_down": [
+  "Er blijft {rest} over, omlaag onder nul: {answer}."
+ ],
+ "step_neg_rest_up": [
+  "Er blijft {rest} over, omhoog vanaf nul: {answer}."
+ ],
+ "step_neg_to_zero_down": [
+  "Van {a} omlaag naar nul is {first}."
+ ],
+ "step_neg_to_zero_up": [
+  "Van {a} omhoog naar nul is {first}."
+ ],
+ "step_nl_add": [
+  "{A} plus {half} is {answer} – precies in het midden."
+ ],
+ "step_nl_count": [
+  "{K} sprongen van {step} vanaf {start}: de pijl staat op {answer}."
+ ],
+ "step_nl_gap": [
+  "Van {a} naar {b} is {gap}."
+ ],
+ "step_nl_half": [
+  "De helft van {gap} is {half}."
+ ],
+ "step_nl_step": [
+  "Van {start} naar {end} in {jumps} sprongen: elke sprong is {step}."
+ ],
+ "step_np_fill_down": [
+  "{Prev} min {step} is {answer}."
+ ],
+ "step_np_fill_up": [
+  "{Prev} plus {step} is {answer}."
+ ],
+ "step_np_step_down": [
+  "Van {a} naar {b} is {step} minder. Elk getal wordt {step} kleiner."
+ ],
+ "step_np_step_up": [
+  "Van {a} naar {b} is {step} meer. Elk getal wordt {step} groter."
+ ],
+ "step_oe_done": [
+  "{Last} is {kind}, dus {n} is {kind}."
+ ],
+ "step_oe_look": [
+  "Alleen het laatste cijfer telt: het is een {last}."
+ ],
+ "step_ones_add": [
+  "Dan de eenheden: {ones_a} plus {ones_b} is {ones}."
+ ],
+ "step_oo_brackets": [
+  "Eerst de haakjes: {part} is {value}. Dan blijft {now} over."
+ ],
+ "step_oo_last": [
+  "Als allerlaatste: {part} is {value}."
+ ],
+ "step_oo_left_to_right": [
+  "Plus en min van links naar rechts: {part} is {value}. Dan blijft {now} over."
+ ],
+ "step_oo_times_first": [
+  "Keer en delen gaan voor plus en min: {part} is {value}. Dan blijft {now} over."
+ ],
+ "step_ord_done_biggest_first": [
+  "De grootste eerst: {sorted}."
+ ],
+ "step_ord_done_smallest_first": [
+  "De kleinste eerst: {sorted}."
+ ],
+ "step_pb_all": [
+  "In totaal zijn het {n} plus {m}, dat is {total} ballen."
+ ],
+ "step_pb_chance": [
+  "Dus de kans is {frac}: de goede boven de streep, allemaal samen eronder."
+ ],
+ "step_pb_dice_all": [
+  "Een dobbelsteen heeft 6 kanten."
+ ],
+ "step_pb_dice_good": [
+  "De goede zijn {good} – dat zijn er {n}."
+ ],
+ "step_pb_good": [
+  "De goede: er zijn {n} {colour} ballen."
+ ],
+ "step_pb_shorten": [
+  "{Frac} is hetzelfde als {answer}."
+ ],
+ "step_pc_as_fraction": [
+  "{Part} van {whole} is de breuk {frac}."
+ ],
+ "step_pc_divide_hundred": [
+  "Procent is honderdsten: {pct} gedeeld door 100 is {dec}."
+ ],
+ "step_pc_divide_times_hundred": [
+  "{Part} gedeeld door {whole}, keer 100, is {answer} procent."
+ ],
+ "step_pc_five": [
+  "5 procent is de helft van 10 procent: de helft van {ten} is {five}."
+ ],
+ "step_pc_half": [
+  "50 procent is de helft: de helft van {amount} is {half}."
+ ],
+ "step_pc_hundredths": [
+  "{Pct} honderdsten is {dec}."
+ ],
+ "step_pc_join": [
+  "Samen: {tens} plus {five} is {answer}."
+ ],
+ "step_pc_one": [
+  "1 procent is een honderdste: {amount} gedeeld door 100 is {one}."
+ ],
+ "step_pc_part_to_hundred": [
+  "Maak de noemer 100: {sd} keer {k} is 100, en {sn} keer {k} is {answer}. Dus {answer} procent."
+ ],
+ "step_pc_per_hundred": [
+  "{Pct} procent is {pct} van de 100."
+ ],
+ "step_pc_quarter": [
+  "25 procent is de helft van de helft: de helft van {half} is {quarter}."
+ ],
+ "step_pc_shorten": [
+  "Allebei kun je delen door {g}: dat is {simple}."
+ ],
+ "step_pc_simplest": [
+  "Vereenvoudigd is dat {simple}."
+ ],
+ "step_pc_ten": [
+  "10 procent is een tiende: {amount} gedeeld door 10 is {ten}."
+ ],
+ "step_pc_three_quarters": [
+  "75 procent is driekwart: 3 keer {quarter} is {answer}."
+ ],
+ "step_pc_times_hundred": [
+  "Keer 100 – de komma schuift twee plaatsen op: {dec} is {pct} procent."
+ ],
+ "step_pc_times_one": [
+  "{P} procent is {p} keer 1 procent: {p} keer {one} is {answer}."
+ ],
+ "step_pc_times_ten": [
+  "{P} procent is {k} keer 10 procent: {k} keer {ten} is {tens}."
+ ],
+ "step_pc_to_hundred": [
+  "Procent is per honderd: {d} keer {k} is 100."
+ ],
+ "step_pc_top_too": [
+  "De teller ook: {n} keer {k} is {pct} – dus het is {pct} van de 100, {pct} procent."
+ ],
+ "step_pie_add_others": [
+  "Tel de andere stukken op: {nums} is samen {sum} procent."
+ ],
+ "step_pie_biggest": [
+  "Het grootste stuk is {item}."
+ ],
+ "step_pie_hundred": [
+  "De hele cirkel is honderd procent – alle {total} kinderen."
+ ],
+ "step_pie_look": [
+  "Het grootste stuk zijn de meeste kinderen."
+ ],
+ "step_pie_percent_of": [
+  "{Pc} procent van {total} is {answer}."
+ ],
+ "step_pie_rest": [
+  "Het geheel is 100 procent: 100 min {sum} is {answer} procent."
+ ],
+ "step_pie_share": [
+  "Verdeel {total} over de delen: {part} in elk deel."
+ ],
+ "step_pie_take": [
+  "{Frac} is zoveel delen als de teller zegt: {answer} kinderen."
+ ],
+ "step_pie_whole": [
+  "De hele cirkel is alle {total} kinderen."
+ ],
+ "step_pr_found": [
+  "{D} past in {n}: {d} keer {q} is {n}. Dus {n} is geen priemgetal."
+ ],
+ "step_pr_none_go": [
+  "We proberen {tried}. Geen ervan past in {n} – en we kunnen stoppen bij {limit}, want {limit} keer {limit} is meer dan {n}."
+ ],
+ "step_pr_small_prime": [
+  "{N} kun je alleen delen door 1 en door zichzelf."
+ ],
+ "step_pv_build_done": [
+  "Dus het getal is {number}."
+ ],
+ "step_pv_name_places": [
+  "Lees de plaatsen van rechts: eerst de eenheden, dan de tientallen, dan de honderdtallen, en zo verder."
+ ],
+ "step_pv_part": [
+  "{Part} is een {digit} bij {place}."
+ ],
+ "step_pv_place": [
+  "De {digit} staat bij {place}."
+ ],
+ "step_pv_value": [
+  "Dus hij is {value} waard."
+ ],
+ "step_pv_zero": [
+  "Waar niets staat, schrijven we een nul, zodat de andere cijfers op hun plaats blijven."
+ ],
+ "step_pw_chain": [
+  "We vermenigvuldigen steeds weer met {a}: {chain} …"
+ ],
+ "step_pw_last": [
+  "… en nog één keer: {last} keer {a} is {answer}."
+ ],
+ "step_pw_square": [
+  "{A} in het kwadraat is {a} keer {a}, en dat is {answer}."
+ ],
+ "step_ra_common": [
+  "Zowel {a} als {b} kun je delen door {g}."
+ ],
+ "step_ra_divide": [
+  "{A} gedeeld door {g} is {sa}, en {b} gedeeld door {g} is {sb}: de verhouding is {sa} staat tot {sb}."
+ ],
+ "step_ra_first_gets": [
+  "Emma krijgt {a} delen: {a} keer {one} is {answer}. Noah krijgt de andere {other}."
+ ],
+ "step_ra_for_m": [
+  "Voor {m} personen: {m} keer {per} is {answer} {thing}."
+ ],
+ "step_ra_one_part": [
+  "Eén deel is {total} gedeeld door {parts}, en dat is {one}."
+ ],
+ "step_ra_parts": [
+  "{A} delen en {b} delen is samen {parts} delen."
+ ],
+ "step_ra_per_one": [
+  "Voor één persoon: {amount} gedeeld door {n} is {per}."
+ ],
+ "step_rd_between": [
+  "{N} ligt tussen {low} en {high}."
+ ],
+ "step_rd_down": [
+  "{Digit} is kleiner dan vijf, dus we ronden naar beneden af op {answer}."
+ ],
+ "step_rd_keep_hundredth": [
+  "We houden twee decimalen, en kijken naar de derde: {next}."
+ ],
+ "step_rd_keep_tenth": [
+  "We houden één decimaal, en kijken naar de tweede: {next}."
+ ],
+ "step_rd_keep_whole": [
+  "We houden het hele getal, en kijken naar het eerste cijfer achter de komma: {next}."
+ ],
+ "step_rd_look": [
+  "Kijk naar {next_place}: het cijfer is {digit}."
+ ],
+ "step_rd_up": [
+  "{Digit} is vijf of meer, dus we ronden naar boven af op {answer}."
+ ],
+ "step_rdd_down": [
+  "{Next} is kleiner dan 5, dus het blijft zo: {answer}."
+ ],
+ "step_rdd_up": [
+  "{Next} is 5 of meer, dus we ronden naar boven af: {answer}."
+ ],
+ "step_rt_cbrt": [
+  "{Answer} keer {answer} keer {answer} is {value}, dus de derdemachtswortel van {value} is {answer}."
+ ],
+ "step_rt_distance": [
+  "{Hours} uur van {speed} is {hours} keer {speed}: {answer} kilometer."
+ ],
+ "step_rt_each_hour": [
+  "Elk uur gaat hij {speed} kilometer."
+ ],
+ "step_rt_many": [
+  "{N} keer {one} is {answer}."
+ ],
+ "step_rt_share": [
+  "Verdeel {total} over {n}: {answer} per stuk."
+ ],
+ "step_rt_sqrt": [
+  "{Answer} keer {answer} is {value}, dus de wortel van {value} is {answer}."
+ ],
+ "step_rt_time": [
+  "Hoe vaak past {speed} in {km}? {Answer} keer – dus {answer} uur."
+ ],
+ "step_sc_divide": [
+  "{Real} gedeeld door {per} is {answer} centimeter op de kaart."
+ ],
+ "step_sc_enlarge": [
+  "De tekening is {s} keer zo groot: {mm} keer {s} is {answer} millimeter."
+ ],
+ "step_sc_model": [
+  "In het echt is het {s} keer zo groot: {cm} keer {s} is {answer} centimeter."
+ ],
+ "step_sc_one_cm": [
+  "1 centimeter op de kaart is {s} centimeter in het echt – dat is {per} {unit}."
+ ],
+ "step_sc_times": [
+  "{Cm} keer {per} is {answer} {unit}."
+ ],
+ "step_sd_carry": [
+  "Wat overblijft schrijven we klein voor het volgende cijfer, dus nu is het {next_cur}."
+ ],
+ "step_sd_digit": [
+  "{B} past {q} keer in {cur} – {q} keer {b} is {used}, en er blijft {rest} over."
+ ],
+ "step_sd_digit_even": [
+  "{B} past {q} keer in {cur} – {q} keer {b} is {used}, er blijft niets over."
+ ],
+ "step_sd_done": [
+  "{A} gedeeld door {b} is {answer}."
+ ],
+ "step_sd_too_small": [
+  "{B} past niet in {digit}, dus we nemen {digit} samen met het volgende cijfer: {cur_next}."
+ ],
+ "step_sg_even": [
+  "Met de haakjes gaat de min ook keer: min keer min is plus, dus het is {answer}."
+ ],
+ "step_sg_no_bracket": [
+  "Zonder haakjes gaat alleen {a} tot de macht {nth}, en de min komt erna: {answer}."
+ ],
+ "step_sg_odd": [
+  "Met de haakjes wordt de min {n} keer vermenigvuldigd: een oneven aantal minnen geeft min, dus het is {answer}."
+ ],
+ "step_sg_value": [
+  "{A} tot de macht {nth} is {value}."
+ ],
+ "step_sh_count_corners": [
+  "{A_shape} heeft {n} hoeken – evenveel als zijden."
+ ],
+ "step_sh_count_sides": [
+  "Hij heeft {n} zijden."
+ ],
+ "step_sh_count_sides_ask": [
+  "{A_shape} heeft {n} zijden."
+ ],
+ "step_sh_faces": [
+  "{A_shape} heeft {faces} vlakken."
+ ],
+ "step_sh_is": [
+  "Het is {a_shape}."
+ ],
+ "step_sh_round": [
+  "Hij is helemaal rond – geen zijden en geen hoeken."
+ ],
+ "step_sh_solid_is": [
+  "Het is {a_shape}."
+ ],
+ "step_split_rest": [
+  "{B} is {first} en {rest}, dus er moet nog {rest} af."
+ ],
+ "step_sub_borrow": [
+  "Bij {place}: {x} min {y} gaat niet. We lenen een tiental van {next_place}: {next_top} wordt {next_new}, en {x} wordt {x10}."
+ ],
+ "step_sub_column": [
+  "Bij {place}: {x} min {y} is {col}."
+ ],
+ "step_sub_column_after_borrow": [
+  "Bij {place}: we hebben er één uitgeleend, dus {was} is nu {x}. {x} min {y} is {col}."
+ ],
+ "step_sub_column_borrowed": [
+  "{X10} min {y} is {col}."
+ ],
+ "step_sub_done": [
+  "{A} min {b} is {diff}."
+ ],
+ "step_sub_down_to_ten": [
+  "Dan terug naar het hele tiental: {mid} min {part} is {down}."
+ ],
+ "step_sub_ones": [
+  "Dan de eenheden: {mid} min {ones_b} is {diff}."
+ ],
+ "step_sub_rest": [
+  "En nog {rest}: {down} min {rest} is {diff}."
+ ],
+ "step_sub_tens": [
+  "Eerst de tientallen: {a} min {tens_b} is {mid}."
+ ],
+ "step_sym_count_left": [
+  "Links zijn er {left} hokjes, rechts {right}."
+ ],
+ "step_sym_far": [
+  "De stip staat {far} hokjes van de lijn."
+ ],
+ "step_sym_fold": [
+  "Vouw hem in je hoofd: waar passen de twee helften precies op elkaar?"
+ ],
+ "step_sym_lines_hexagon": [
+  "Een regelmatige zeshoek heeft er 6: drie door tegenover elkaar liggende hoeken en drie door het midden van tegenover elkaar liggende zijden."
+ ],
+ "step_sym_lines_octagon": [
+  "Een regelmatige achthoek heeft er 8: vier door tegenover elkaar liggende hoeken en vier door het midden van tegenover elkaar liggende zijden."
+ ],
+ "step_sym_lines_pentagon": [
+  "Een regelmatige vijfhoek heeft er 5 – één door elke hoek."
+ ],
+ "step_sym_lines_rectangle": [
+  "Een rechthoek heeft er 2: één van boven naar beneden en één van links naar rechts. De diagonalen werken niet – de helften passen niet op elkaar."
+ ],
+ "step_sym_lines_square": [
+  "Een vierkant heeft er 4: één van boven naar beneden, één van links naar rechts, en de twee diagonalen."
+ ],
+ "step_sym_lines_triangle": [
+  "Een driehoek met gelijke zijden heeft er 3: van elke hoek één naar het midden van de zijde ertegenover."
+ ],
+ "step_sym_missing": [
+  "{Left} min {right} is nog {answer} hokjes."
+ ],
+ "step_sym_other_side": [
+  "Het spiegelbeeld staat even ver aan de andere kant: {line} plus {far} is {answer}."
+ ],
+ "step_teen_back_done": [
+  "Het tiental blijft, dus het antwoord is {diff}."
+ ],
+ "step_teen_back_ones": [
+  "Haal het van de eenheden af: {a_ones} min {b} is {ones}."
+ ],
+ "step_teen_done": [
+  "Het tiental blijft, dus het antwoord is {sum}."
+ ],
+ "step_teen_ones": [
+  "Tel de eenheden op: {big_ones} plus {small} is {ones}."
+ ],
+ "step_ten_minus": [
+  "Tien min {rest} is {diff}."
+ ],
+ "step_tens_add": [
+  "Eerst de tientallen: {tens_a} plus {tens_b} is {tens}."
+ ],
+ "step_tens_ones_done": [
+  "{Tens} plus {ones} is {sum}."
+ ],
+ "step_tm_hours": [
+  "Van {hour} tot {last_hour} is {hour_minutes} minuten."
+ ],
+ "step_tm_join": [
+  "Tel ze op: {sum} minuten."
+ ],
+ "step_tm_rest": [
+  "Van {last_hour} tot {end} is {last} minuten."
+ ],
+ "step_tm_to_hour": [
+  "Van {start} tot {hour} is {first} minuten."
+ ],
+ "step_tm_within": [
+  "Van {start} tot {end} is {answer} minuten."
+ ],
+ "step_tt_done": [
+  "{A} keer {b} is {product}."
+ ],
+ "step_tt_double": [
+  "Twee keer {n} is het dubbele van {n}: {product}."
+ ],
+ "step_tt_double_double": [
+  "Vier keer is het dubbele, en dan nog eens het dubbele: het dubbele van {n} is {double}, en het dubbele daarvan is {product}."
+ ],
+ "step_tt_double_four": [
+  "Acht keer is het dubbele van vier keer: vier keer {n} is {four}, en het dubbele daarvan is {product}."
+ ],
+ "step_tt_factor_count": [
+  "Tel met sprongen van {table} tot {product}: {count}."
+ ],
+ "step_tt_factor_done": [
+  "Dat is {n} keer. {table} keer {n} is {product}."
+ ],
+ "step_tt_five_plus_one": [
+  "Zes keer is vijf keer en dan nog één keer: {five} plus {n} is {product}."
+ ],
+ "step_tt_five_plus_two": [
+  "Zeven keer is vijf keer plus twee keer: {five} plus {two} is {product}."
+ ],
+ "step_tt_half_ten": [
+  "Vijf keer is de helft van tien keer: tien keer {n} is {ten}, en de helft daarvan is {product}."
+ ],
+ "step_tt_one": [
+  "Eén keer een getal is het getal zelf: {product}."
+ ],
+ "step_tt_ten": [
+  "Tien keer {n}: zet er een nul achter. Dat is {product}."
+ ],
+ "step_tt_ten_minus": [
+  "Negen keer is tien keer min één keer: tien keer {n} is {ten}, haal er {n} af en je krijgt {product}."
+ ],
+ "step_tt_ten_plus": [
+  "{Table} keer is tien keer plus {rest} keer: {ten} plus {rest_product} is {product}."
+ ],
+ "step_tt_two_plus_one": [
+  "Drie keer is twee keer en dan nog één keer: {two} plus {n} is {product}."
+ ],
+ "step_un_add": [
+  "Plus de {rest} {small}: {m} plus {rest} is {answer}."
+ ],
+ "step_un_divide": [
+  "{M} gedeeld door {factor} is {answer}."
+ ],
+ "step_un_how_many": [
+  "Er gaan {factor} {small} in {big1}."
+ ],
+ "step_un_times": [
+  "{N} keer {factor} is {answer}."
+ ],
+ "step_venn_add_rings": [
+  "{In_a} plus {in_b} is {sum}. Maar er zitten maar {in_rings} kinderen in de ringen – {total} min {neither}."
+ ],
+ "step_venn_in_rings": [
+  "In de ringen: {a_only} plus {both} plus {b_only} is {in_rings}."
+ ],
+ "step_venn_only": [
+  "{In_a} min de {both} in het midden is {answer}."
+ ],
+ "step_venn_outside": [
+  "{Total} min {in_rings} is {answer} buiten de ringen."
+ ],
+ "step_venn_ring": [
+  "De hele ring van {item}: {a_only} plus de {both} in het midden is {answer}."
+ ],
+ "step_venn_twice": [
+  "{Sum} min {in_rings} is {answer}: die zijn twee keer geteld, dus die vinden allebei leuk."
+ ],
+ "step_vo_faces": [
+  "Een doos heeft zes vlakken, van elk twee: boven- en onderkant zijn {l} keer {w}, {lw}; voor- en achterkant {l} keer {h}, {lh}; de zijkanten {w} keer {h}, {wh}."
+ ],
+ "step_vo_layer": [
+  "Eén laag op de bodem: {l} keer {w} is {layer} kubusjes."
+ ],
+ "step_vo_layers": [
+  "{H} lagen van {layer}: {h} keer {layer} is {vol}."
+ ],
+ "step_vo_layers_needed": [
+  "Hoeveel lagen van {layer} maken {vol}? {Vol} gedeeld door {layer} is {answer}, dus hij is {answer} cm hoog."
+ ],
+ "step_vo_litres": [
+  "Een liter is 1000 kubieke centimeter: {vol} gedeeld door 1000 is {answer} liter."
+ ],
+ "step_vo_surface": [
+  "{Lw} plus {lh} plus {wh} is {sum}, en van elk twee is {answer} vierkante centimeter."
+ ],
+ "step_wp_calc": [
+  "{Sum} is {answer}."
+ ],
+ "step_wp_which_add": [
+  "Er komt iets bij, dus het is plus: {sum}."
+ ],
+ "step_wp_which_div": [
+  "Het wordt in gelijke delen verdeeld, dus het is delen: {sum}."
+ ],
+ "step_wp_which_mult": [
+  "Gelijke groepjes, dus het is keer: {sum}."
+ ],
+ "step_wp_which_sub": [
+  "Er gaat iets weg – of we willen het verschil weten – dus het is min: {sum}."
+ ],
+ "step_wph_cue_add": [
+  "\"{cue}\" vertelt ons dat er meer bij komen – dat is plus."
+ ],
+ "step_wph_cue_div": [
+  "\"{cue}\" vertelt ons dat ze eerlijk verdeeld worden – dat is delen."
+ ],
+ "step_wph_cue_mult": [
+  "\"{cue}\" vertelt ons dat er gelijke groepjes zijn – dat is keer."
+ ],
+ "step_wph_cue_sub": [
+  "\"{cue}\" vertelt ons dat er een paar weggaan – dat is min."
+ ],
+ "step_wph_numbers": [
+  "De getallen erin zijn {a} en {b}."
+ ],
+ "step_wph_sum_add": [
+  "De som is dus {a} plus {b}, en dat is {answer}."
+ ],
+ "step_wph_sum_div": [
+  "De som is dus {a} gedeeld door {b}, en dat is {answer}."
+ ],
+ "step_wph_sum_mult": [
+  "De som is dus {a} keer {b}, en dat is {answer}."
+ ],
+ "step_wph_sum_sub": [
+  "De som is dus {a} min {b}, en dat is {answer}."
+ ],
+ "subject": [
+  "Rekenen"
+ ],
+ "symbol_cm": [
+  "cm"
+ ],
+ "symbol_dl": [
+  "dl"
+ ],
+ "symbol_g": [
+  "g"
+ ],
+ "symbol_h": [
+  "u"
+ ],
+ "symbol_kg": [
+  "kg"
+ ],
+ "symbol_km": [
+  "km"
+ ],
+ "symbol_l": [
+  "l"
+ ],
+ "symbol_m": [
+  "m"
+ ],
+ "symbol_min": [
+  "min"
+ ],
+ "symbol_ml": [
+  "ml"
+ ],
+ "symbol_mm": [
+  "mm"
+ ],
+ "theme_fruit": [
+  "fruit"
+ ],
+ "theme_pets": [
+  "huisdier"
+ ],
+ "theme_sports": [
+  "sport"
+ ],
+ "thing_t1": [
+  "eieren"
+ ],
+ "thing_t2": [
+  "deciliter melk"
+ ],
+ "thing_t3": [
+  "aardappels"
+ ],
+ "topic_addition_facts": [
+  "optellen uit je hoofd"
+ ],
+ "topic_angles": [
+  "hoeken"
+ ],
+ "topic_area_perimeter": [
+  "omtrek en oppervlakte"
+ ],
+ "topic_arrays": [
+  "stippen in rijen"
+ ],
+ "topic_averages": [
+  "gemiddelden"
+ ],
+ "topic_calendar": [
+  "de kalender"
+ ],
+ "topic_charts": [
+  "staafdiagrammen"
+ ],
+ "topic_clock_reading": [
+  "klokkijken"
+ ],
+ "topic_clock_time": [
+  "hoe lang iets duurt"
+ ],
+ "topic_column_addition": [
+  "cijferend optellen"
+ ],
+ "topic_column_subtraction": [
+  "cijferend aftrekken"
+ ],
+ "topic_comparing": [
+  "getallen vergelijken"
+ ],
+ "topic_counting": [
+  "tellen"
+ ],
+ "topic_decimals": [
+  "kommagetallen"
+ ],
+ "topic_division_facts": [
+  "delen"
+ ],
+ "topic_doubles_halves": [
+  "verdubbelen en halveren"
+ ],
+ "topic_estimating": [
+  "schatten"
+ ],
+ "topic_fraction_ops": [
+  "rekenen met breuken"
+ ],
+ "topic_fraction_shapes": [
+  "breuken in figuren"
+ ],
+ "topic_fractions_of_amounts": [
+  "breuken van getallen"
+ ],
+ "topic_linear_equations": [
+  "vergelijkingen"
+ ],
+ "topic_long_multiplication": [
+  "cijferend vermenigvuldigen"
+ ],
+ "topic_missing_numbers": [
+  "ontbrekende getallen"
+ ],
+ "topic_money": [
+  "geld en wisselgeld"
+ ],
+ "topic_negatives": [
+  "getallen onder nul"
+ ],
+ "topic_number_bonds": [
+  "splitsen"
+ ],
+ "topic_number_line": [
+  "de getallenlijn"
+ ],
+ "topic_number_patterns": [
+  "getallenrijen"
+ ],
+ "topic_odd_even": [
+  "even en oneven"
+ ],
+ "topic_order_of_operations": [
+  "de volgorde van bewerkingen"
+ ],
+ "topic_ordering": [
+  "getallen ordenen"
+ ],
+ "topic_percent_conversions": [
+  "breuken, kommagetallen en procenten"
+ ],
+ "topic_percentages": [
+  "procenten"
+ ],
+ "topic_pie_charts": [
+  "cirkeldiagrammen"
+ ],
+ "topic_place_value": [
+  "eenheden, tientallen en honderdtallen"
+ ],
+ "topic_powers_roots": [
+  "machten en wortels"
+ ],
+ "topic_primes": [
+  "priemgetallen"
+ ],
+ "topic_probability": [
+  "kans"
+ ],
+ "topic_rates": [
+  "snelheid en prijs per stuk"
+ ],
+ "topic_ratios": [
+  "verhoudingen"
+ ],
+ "topic_rounding": [
+  "afronden"
+ ],
+ "topic_rounding_decimals": [
+  "kommagetallen afronden"
+ ],
+ "topic_scale": [
+  "schaal"
+ ],
+ "topic_shapes": [
+  "figuren"
+ ],
+ "topic_short_division": [
+  "cijferend delen"
+ ],
+ "topic_subtraction_facts": [
+  "aftrekken uit je hoofd"
+ ],
+ "topic_symmetry": [
+  "symmetrie"
+ ],
+ "topic_times_tables": [
+  "de tafels"
+ ],
+ "topic_units": [
+  "maten en eenheden"
+ ],
+ "topic_venn": [
+  "venndiagrammen"
+ ],
+ "topic_volume": [
+  "inhoud"
+ ],
+ "topic_word_problems": [
+  "verhaaltjessommen"
+ ],
+ "unit_10": [
+  "tientallen"
+ ],
+ "unit_100": [
+  "honderdtallen"
+ ],
+ "unit_1000": [
+  "duizendtallen"
+ ],
+ "which_fractions": [
+  "Zullen we kijken naar breuken in figuren, een breuk van een getal uitrekenen, of rekenen met breuken – optellen en vereenvoudigen?"
+ ],
+ "which_minus": [
+  "Wil je uit je hoofd aftrekken, of onder elkaar?"
+ ],
+ "which_plus": [
+  "Wil je uit je hoofd optellen, of onder elkaar?"
+ ],
+ "word_blank": [
+  "wat"
+ ],
+ "word_close_bracket": [
+  "haakje sluiten"
+ ],
+ "word_comma": [
+  "komma"
+ ],
+ "word_divided_by": [
+  "gedeeld door"
+ ],
+ "word_equals": [
+  "is"
+ ],
+ "word_minus": [
+  "min"
+ ],
+ "word_open_bracket": [
+  "haakje openen"
+ ],
+ "word_plus": [
+  "plus"
+ ],
+ "word_times": [
+  "keer"
+ ],
+ "word_x": [
+  "x"
+ ],
+ "write_answer_angle_name": [
+  "{a}°: {kind}"
+ ],
+ "write_answer_arr_count": [
+  "{answer}"
+ ],
+ "write_answer_arr_rows": [
+  "{answer}"
+ ],
+ "write_answer_arr_turn": [
+  "{answer}"
+ ],
+ "write_answer_cal_days_in_month": [
+  "{month}: {answer}"
+ ],
+ "write_answer_cal_month_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_months_after": [
+  "{answer}"
+ ],
+ "write_answer_cal_weekday_after": [
+  "{answer}"
+ ],
+ "write_answer_chart_least": [
+  "{item}"
+ ],
+ "write_answer_chart_most": [
+  "{item}"
+ ],
+ "write_answer_clock_reading": [
+  "{time}"
+ ],
+ "write_answer_cnt_count": [
+  "{answer}"
+ ],
+ "write_answer_cnt_make_ten": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_less": [
+  "{answer}"
+ ],
+ "write_answer_cnt_one_more": [
+  "{answer}"
+ ],
+ "write_answer_dec_to_pct": [
+  "{dec} = {answer} %"
+ ],
+ "write_answer_division": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_answer_equation": [
+  "x = {answer}"
+ ],
+ "write_answer_frac_to_pct": [
+  "{frac} = {answer} %"
+ ],
+ "write_answer_fraction_compare": [
+  "{big}"
+ ],
+ "write_answer_fraction_shape": [
+  "{frac}"
+ ],
+ "write_answer_pct_to_frac": [
+  "{pct} % = {answer}"
+ ],
+ "write_answer_pie_biggest": [
+  "{answer}"
+ ],
+ "write_answer_pie_fraction": [
+  "{item}: {answer}"
+ ],
+ "write_answer_pie_missing": [
+  "{item}: {answer} %"
+ ],
+ "write_answer_pie_percent": [
+  "{item}: {answer}"
+ ],
+ "write_answer_power_signed": [
+  "−{a}{up} = {answer}"
+ ],
+ "write_answer_power_signed_bracket": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_answer_prime_no": [
+  "{n}: geen priemgetal"
+ ],
+ "write_answer_prime_yes": [
+  "{n}: priemgetal"
+ ],
+ "write_answer_probability_bag": [
+  "P = {answer}"
+ ],
+ "write_answer_probability_dice": [
+  "P = {answer}"
+ ],
+ "write_answer_rate_distance": [
+  "{answer} km"
+ ],
+ "write_answer_rate_for_many": [
+  "{answer}"
+ ],
+ "write_answer_rate_per_one": [
+  "{answer}"
+ ],
+ "write_answer_rate_time": [
+  "{answer} h"
+ ],
+ "write_answer_ratio_scale": [
+  "{m} → {answer}"
+ ],
+ "write_answer_ratio_share": [
+  "{answer} – {other}"
+ ],
+ "write_answer_ratio_simplify": [
+  "{sa} : {sb}"
+ ],
+ "write_answer_root_cbrt": [
+  "∛{value} = {answer}"
+ ],
+ "write_answer_root_sqrt": [
+  "√{value} = {answer}"
+ ],
+ "write_answer_round_decimal_hundredth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_tenth": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_round_decimal_whole": [
+  "{x} ≈ {answer}"
+ ],
+ "write_answer_sc_back": [
+  "{answer} cm"
+ ],
+ "write_answer_sc_enlarge": [
+  "{answer} mm"
+ ],
+ "write_answer_sc_map": [
+  "{answer} {unit}"
+ ],
+ "write_answer_sc_model": [
+  "{answer} cm"
+ ],
+ "write_answer_shape_name": [
+  "{shape}"
+ ],
+ "write_answer_solid_name": [
+  "{shape}"
+ ],
+ "write_answer_sym_complete": [
+  "{answer}"
+ ],
+ "write_answer_sym_lines": [
+  "{shape}: {answer}"
+ ],
+ "write_answer_sym_mirror": [
+  "{answer}"
+ ],
+ "write_answer_venn_both": [
+  "{answer}"
+ ],
+ "write_answer_venn_neither": [
+  "{answer}"
+ ],
+ "write_answer_venn_only": [
+  "{answer}"
+ ],
+ "write_answer_venn_ring": [
+  "{item}: {answer}"
+ ],
+ "write_answer_volume_box": [
+  "{answer} cm³"
+ ],
+ "write_answer_volume_count": [
+  "{answer}"
+ ],
+ "write_answer_volume_litres": [
+  "{answer} l"
+ ],
+ "write_answer_volume_missing": [
+  "{answer} cm"
+ ],
+ "write_answer_volume_surface": [
+  "{answer} cm²"
+ ],
+ "write_answer_what_percent": [
+  "{answer} %"
+ ],
+ "write_ask_add_ones": [
+  "{big_ones} + {small} = ?"
+ ],
+ "write_ask_add_ones_ab": [
+  "{ones_a} + {ones_b} = ?"
+ ],
+ "write_ask_add_tens": [
+  "{tens_a} + {tens_b} = ?"
+ ],
+ "write_ask_an_add_known": [
+  "{a}° + {b}° = ?"
+ ],
+ "write_ask_an_left_point": [
+  "360° − {used}° = ?"
+ ],
+ "write_ask_an_left_right": [
+  "90° − {used}° = ?"
+ ],
+ "write_ask_an_left_straight": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_an_left_triangle": [
+  "180° − {used}° = ?"
+ ],
+ "write_ask_ap_area": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_ap_grid_rows": [
+  "{h} × {w} = ?"
+ ],
+ "write_ask_ap_missing_side": [
+  "{area} ÷ {w} = ?"
+ ],
+ "write_ask_ap_perimeter_double": [
+  "2 × {half} = ?"
+ ],
+ "write_ask_ap_perimeter_half": [
+  "{w} + {h} = ?"
+ ],
+ "write_ask_ap_tri_half": [
+  "{rect} ÷ 2 = ?"
+ ],
+ "write_ask_ap_tri_rect": [
+  "{w} × {h} = ?"
+ ],
+ "write_ask_arith": [
+  "{ask_expr} = ?"
+ ],
+ "write_ask_arr_share": [
+  "{total} : {cols} = ?"
+ ],
+ "write_ask_arr_times": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_ask_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = ?"
+ ],
+ "write_ask_av_range": [
+  "{big} − {small} = ?"
+ ],
+ "write_ask_av_share": [
+  "{total} ÷ {count} = ?"
+ ],
+ "write_ask_back_to_ten": [
+  "{a} − ? = 10"
+ ],
+ "write_ask_cal_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_cal_seven": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_ask_ch_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_ch_read": [
+  "{item}: ?"
+ ],
+ "write_ask_ch_read_scale": [
+  "{item}: ?  (1 lijn = {scale})"
+ ],
+ "write_ask_ch_total": [
+  "Totaal: ?"
+ ],
+ "write_ask_cnt_empty": [
+  "{n} + ? = 10"
+ ],
+ "write_ask_column_sum": [
+  "{Place}: {x} + {y} = ?"
+ ],
+ "write_ask_column_with_carry": [
+  "{x} + {y} + {carry_in} = ?"
+ ],
+ "write_ask_cr_minutes": [
+  "? min"
+ ],
+ "write_ask_dc_comma_back": [
+  "{si} → ?"
+ ],
+ "write_ask_dc_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_ask_dc_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_ask_dc_whole_add": [
+  "{ai} + {bi} = ?"
+ ],
+ "write_ask_dc_whole_sub": [
+  "{ai} − {bi} = ?"
+ ],
+ "write_ask_div_think_table": [
+  "? × {b} = {a}"
+ ],
+ "write_ask_double_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_double_ones": [
+  "2 × {ones} = ?"
+ ],
+ "write_ask_double_tens": [
+  "2 × {tens} = ?"
+ ],
+ "write_ask_es_calc": [
+  "{sum_r} = ?"
+ ],
+ "write_ask_es_round": [
+  "{n} ≈ ?"
+ ],
+ "write_ask_fill_to_ten": [
+  "{big} + ? = 10"
+ ],
+ "write_ask_five_times_n": [
+  "5 × {n} = ?"
+ ],
+ "write_ask_fo_add_tops": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_fo_add_tops_related": [
+  "{a2} + {b} = ?"
+ ],
+ "write_ask_fo_common_bottom": [
+  "{d1}, {d2}  →  ?"
+ ],
+ "write_ask_fo_factor": [
+  "{b} × ? = {c}"
+ ],
+ "write_ask_fo_same_parts": [
+  "{frac1} = ?/{d2}"
+ ],
+ "write_ask_fo_sub_tops": [
+  "{a} − {b} = ?"
+ ],
+ "write_ask_fo_times": [
+  "{a} × {k} = ?"
+ ],
+ "write_ask_fo_times_bottoms": [
+  "{d1} × {d2} = ?"
+ ],
+ "write_ask_fo_times_tops": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_fo_times_whole_top": [
+  "{n1} × {n2} = ?"
+ ],
+ "write_ask_four_times_n": [
+  "4 × {n} = ?"
+ ],
+ "write_ask_fr_share": [
+  "{amount} ÷ {den} = ?"
+ ],
+ "write_ask_fr_take": [
+  "{num} × {part} = ?"
+ ],
+ "write_ask_fs_coloured": [
+  "? gekleurd"
+ ],
+ "write_ask_fs_parts": [
+  "? delen"
+ ],
+ "write_ask_half_ones": [
+  "{ones} ÷ 2 = ?"
+ ],
+ "write_ask_half_tens": [
+  "{tens} ÷ 2 = ?"
+ ],
+ "write_ask_join_parts": [
+  "{to_ten} + {tens} = ?"
+ ],
+ "write_ask_mn_turn_add_first": [
+  "{c} − {b} = ?"
+ ],
+ "write_ask_mn_turn_add_second": [
+  "{c} − {a} = ?"
+ ],
+ "write_ask_mn_turn_mult_first": [
+  "{c} ÷ {b} = ?"
+ ],
+ "write_ask_mn_turn_mult_second": [
+  "{c} ÷ {a} = ?"
+ ],
+ "write_ask_mn_turn_sub_first": [
+  "{c} + {b} = ?"
+ ],
+ "write_ask_mn_turn_sub_second": [
+  "{a} − {c} = ?"
+ ],
+ "write_ask_mo_join": [
+  "{jumps} = ?"
+ ],
+ "write_ask_mo_jump": [
+  "{up_from} → {up_to}:  ?"
+ ],
+ "write_ask_mul2_add": [
+  "{p1} + {p2} = ?"
+ ],
+ "write_ask_mul2_ones": [
+  "{a} × {ones} = ?"
+ ],
+ "write_ask_mul2_tens": [
+  "{a} × {tens_value} = ?"
+ ],
+ "write_ask_mul_column": [
+  "{x} × {b} = ?"
+ ],
+ "write_ask_mul_with_carry": [
+  "{x} × {b} + {carry_in} = ?"
+ ],
+ "write_ask_neg_rest_down": [
+  "0 − {rest} = ?"
+ ],
+ "write_ask_neg_rest_up": [
+  "0 + {rest} = ?"
+ ],
+ "write_ask_neg_to_zero": [
+  "{a} → 0:  ?"
+ ],
+ "write_ask_nl_add": [
+  "{a} + {half} = ?"
+ ],
+ "write_ask_nl_count": [
+  "{start} + {k} × {step} = ?"
+ ],
+ "write_ask_nl_gap": [
+  "{b} − {a} = ?"
+ ],
+ "write_ask_nl_half": [
+  "{gap} ÷ 2 = ?"
+ ],
+ "write_ask_nl_step": [
+  "({end} − {start}) ÷ {jumps} = ?"
+ ],
+ "write_ask_np_fill_down": [
+  "{prev} − {step} = ?"
+ ],
+ "write_ask_np_fill_up": [
+  "{prev} + {step} = ?"
+ ],
+ "write_ask_np_step": [
+  "{a} → {b}:  ?"
+ ],
+ "write_ask_oo_brackets": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_last": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_left_to_right": [
+  "{part} = ?"
+ ],
+ "write_ask_oo_times_first": [
+  "{part} = ?"
+ ],
+ "write_ask_pb_all": [
+  "{n} + {m} = ?"
+ ],
+ "write_ask_pb_dice_good": [
+  "?"
+ ],
+ "write_ask_pb_good": [
+  "?"
+ ],
+ "write_ask_pc_divide_hundred": [
+  "{pct} ÷ 100 = ?"
+ ],
+ "write_ask_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = ?"
+ ],
+ "write_ask_pc_five": [
+  "{ten} ÷ 2 = ?"
+ ],
+ "write_ask_pc_half": [
+  "{amount} ÷ 2 = ?"
+ ],
+ "write_ask_pc_hundredths": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_join": [
+  "{tens} + {five} = ?"
+ ],
+ "write_ask_pc_one": [
+  "{amount} ÷ 100 = ?"
+ ],
+ "write_ask_pc_part_to_hundred": [
+  "{sn} × {k} = ?"
+ ],
+ "write_ask_pc_quarter": [
+  "{half} ÷ 2 = ?"
+ ],
+ "write_ask_pc_shorten": [
+  "{pct100} = ?"
+ ],
+ "write_ask_pc_ten": [
+  "{amount} ÷ 10 = ?"
+ ],
+ "write_ask_pc_three_quarters": [
+  "3 × {quarter} = ?"
+ ],
+ "write_ask_pc_times_hundred": [
+  "{dec} × 100 = ?"
+ ],
+ "write_ask_pc_times_one": [
+  "{p} × {one} = ?"
+ ],
+ "write_ask_pc_times_ten": [
+  "{k} × {ten} = ?"
+ ],
+ "write_ask_pc_to_hundred": [
+  "{d} × ? = 100"
+ ],
+ "write_ask_pc_top_too": [
+  "{n} × {k} = ?"
+ ],
+ "write_ask_pie_add_others": [
+  "{nums} → ?"
+ ],
+ "write_ask_pie_percent_of": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_ask_pie_rest": [
+  "100 % − {sum} % = ?"
+ ],
+ "write_ask_pie_take": [
+  "{frac} · {total} = ?"
+ ],
+ "write_ask_pr_found": [
+  "{n} ÷ {d} = ?"
+ ],
+ "write_ask_pw_last": [
+  "{last} × {a} = ?"
+ ],
+ "write_ask_pw_square": [
+  "{a} × {a} = ?"
+ ],
+ "write_ask_ra_common": [
+  "{a}, {b}: ÷ ?"
+ ],
+ "write_ask_ra_first_gets": [
+  "{a} × {one} = ?"
+ ],
+ "write_ask_ra_for_m": [
+  "{m} × {per} = ?"
+ ],
+ "write_ask_ra_one_part": [
+  "{total} ÷ {parts} = ?"
+ ],
+ "write_ask_ra_parts": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_ra_per_one": [
+  "{amount} ÷ {n} = ?"
+ ],
+ "write_ask_rd_look": [
+  "{n}:  cijfer bij {next_place} = ?"
+ ],
+ "write_ask_rdd_down": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rdd_up": [
+  "{x} ≈ ?"
+ ],
+ "write_ask_rt_cbrt": [
+  "? × ? × ? = {value}"
+ ],
+ "write_ask_rt_distance": [
+  "{hours} · {speed} = ?"
+ ],
+ "write_ask_rt_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_ask_rt_share": [
+  "{total} : {n} = ?"
+ ],
+ "write_ask_rt_sqrt": [
+  "? × ? = {value}"
+ ],
+ "write_ask_rt_time": [
+  "{km} : {speed} = ?"
+ ],
+ "write_ask_sc_divide": [
+  "{real} : {per} = ?"
+ ],
+ "write_ask_sc_enlarge": [
+  "{mm} · {s} = ?"
+ ],
+ "write_ask_sc_model": [
+  "{cm} · {s} = ?"
+ ],
+ "write_ask_sc_times": [
+  "{cm} · {per} = ?"
+ ],
+ "write_ask_sd_digit": [
+  "{cur} ÷ {b} = ?"
+ ],
+ "write_ask_sg_value": [
+  "{a}{up} = ?"
+ ],
+ "write_ask_sh_count_corners": [
+  "?"
+ ],
+ "write_ask_sh_count_sides": [
+  "?"
+ ],
+ "write_ask_sh_faces": [
+  "?"
+ ],
+ "write_ask_split_rest": [
+  "{b} = {first} + ?"
+ ],
+ "write_ask_sub_column": [
+  "{Place}: {x} − {y} = ?"
+ ],
+ "write_ask_sub_column_borrowed": [
+  "{x10} − {y} = ?"
+ ],
+ "write_ask_sub_down_to_ten": [
+  "{mid} − {part} = ?"
+ ],
+ "write_ask_sub_ones": [
+  "{mid} − {ones_b} = ?"
+ ],
+ "write_ask_sub_rest": [
+  "{down} − {rest} = ?"
+ ],
+ "write_ask_sub_tens": [
+  "{a} − {tens_b} = ?"
+ ],
+ "write_ask_sym_far": [
+  "{line} − {x} = ?"
+ ],
+ "write_ask_sym_missing": [
+  "{left} − {right} = ?"
+ ],
+ "write_ask_teen_back_ones": [
+  "{a_ones} − {b} = ?"
+ ],
+ "write_ask_ten_minus": [
+  "10 − {rest} = ?"
+ ],
+ "write_ask_ten_plus": [
+  "10 + {rest} = ?"
+ ],
+ "write_ask_ten_times_n": [
+  "10 × {n} = ?"
+ ],
+ "write_ask_ten_to_whole": [
+  "{next_ten} → {whole} = ?"
+ ],
+ "write_ask_tens_to_whole": [
+  "{part} + ? = {whole}"
+ ],
+ "write_ask_tm_hours": [
+  "{hour} → {last_hour}:  ? min"
+ ],
+ "write_ask_tm_join": [
+  "{parts} = ? min"
+ ],
+ "write_ask_tm_rest": [
+  "{last_hour} → {end}:  ? min"
+ ],
+ "write_ask_tm_to_hour": [
+  "{start} → {hour}:  ? min"
+ ],
+ "write_ask_tm_within": [
+  "{start} → {end}:  ? min"
+ ],
+ "write_ask_to_next_ten": [
+  "{part} → {next_ten} = ?"
+ ],
+ "write_ask_two_times_n": [
+  "2 × {n} = ?"
+ ],
+ "write_ask_un_add": [
+  "{m} + {rest} = ?"
+ ],
+ "write_ask_un_divide": [
+  "{m} ÷ {factor} = ?"
+ ],
+ "write_ask_un_how_many": [
+  "1 {big} = ? {small}"
+ ],
+ "write_ask_un_times": [
+  "{n} × {factor} = ?"
+ ],
+ "write_ask_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = ?"
+ ],
+ "write_ask_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_ask_venn_outside": [
+  "{total} − {in_rings} = ?"
+ ],
+ "write_ask_venn_ring": [
+  "{a_only} + {both} = ?"
+ ],
+ "write_ask_venn_twice": [
+  "{sum} − {in_rings} = ?"
+ ],
+ "write_ask_vo_layer": [
+  "{l} × {w} = ?"
+ ],
+ "write_ask_vo_layers": [
+  "{h} × {layer} = ?"
+ ],
+ "write_ask_vo_layers_needed": [
+  "{vol} ÷ {layer} = ?"
+ ],
+ "write_ask_vo_litres": [
+  "{vol} ÷ 1000 = ?"
+ ],
+ "write_ask_vo_surface": [
+  "2 · {sum} = ?"
+ ],
+ "write_ask_what_is_left": [
+  "{small} − {fill} = ?"
+ ],
+ "write_ask_wp_calc": [
+  "{sum} = ?"
+ ],
+ "write_ask_wph_sum_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_ask_wph_sum_div": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_ask_wph_sum_mult": [
+  "{a} × {b} = ?"
+ ],
+ "write_ask_wph_sum_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_angle_name": [
+  "{a}° ?"
+ ],
+ "write_q_angle_point": [
+  "360° − {a}° − {b}° = ?"
+ ],
+ "write_q_angle_right": [
+  "90° − {a}° = ?"
+ ],
+ "write_q_angle_straight": [
+  "180° − {a}° = ?"
+ ],
+ "write_q_angle_triangle": [
+  "180° − {a}° − {b}° = ?"
+ ],
+ "write_q_area": [
+  "Oppervlakte = ?"
+ ],
+ "write_q_area_grid": [
+  "Hoeveel hokjes?"
+ ],
+ "write_q_area_missing_side": [
+  "{w} × ? = {area}"
+ ],
+ "write_q_area_triangle": [
+  "Oppervlakte = ?"
+ ],
+ "write_q_arr_count": [
+  "{rows} · {cols} = ?"
+ ],
+ "write_q_arr_rows": [
+  "{total} : {cols} = ?"
+ ],
+ "write_q_arr_turn": [
+  "{cols} · {rows} = ?"
+ ],
+ "write_q_av_mean": [
+  "{nums}"
+ ],
+ "write_q_av_median": [
+  "{nums}"
+ ],
+ "write_q_av_mode": [
+  "{nums}"
+ ],
+ "write_q_av_range": [
+  "{nums}"
+ ],
+ "write_q_bond_part": [
+  "{whole} = {part} + ?"
+ ],
+ "write_q_bond_whole": [
+  "? = {part} + {other}"
+ ],
+ "write_q_cal_days_between": [
+  "{b} − {a} = ?"
+ ],
+ "write_q_cal_days_in_month": [
+  "{month}: ?"
+ ],
+ "write_q_cal_month_after": [
+  "{month} → ?"
+ ],
+ "write_q_cal_months_after": [
+  "{month} + {n} → ?"
+ ],
+ "write_q_cal_weekday_after": [
+  "{day} + {n} → ?"
+ ],
+ "write_q_cal_weeks": [
+  "{days} ÷ 7 = ?"
+ ],
+ "write_q_chart_difference": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_chart_least": [
+  "Wat kozen de minsten?"
+ ],
+ "write_q_chart_most": [
+  "Wat kozen de meesten?"
+ ],
+ "write_q_chart_read": [
+  "Hoeveel kozen {item}?"
+ ],
+ "write_q_chart_total": [
+  "Hoeveel in totaal?"
+ ],
+ "write_q_clock_reading": [
+  "Hoe laat is het?"
+ ],
+ "write_q_cmp_biggest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cmp_smallest": [
+  "{a}  ○  {b}"
+ ],
+ "write_q_cnt_count": [
+  "?"
+ ],
+ "write_q_cnt_make_ten": [
+  "{n} + ? = 10"
+ ],
+ "write_q_cnt_one_less": [
+  "{n} − 1 = ?"
+ ],
+ "write_q_cnt_one_more": [
+  "{n} + 1 = ?"
+ ],
+ "write_q_column_addition": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_column_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_dec_to_pct": [
+  "{dec} = ? %"
+ ],
+ "write_q_decimals_add": [
+  "{a} + {b} = ?"
+ ],
+ "write_q_decimals_divide": [
+  "{a} ÷ {f} = ?"
+ ],
+ "write_q_decimals_sub": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_decimals_times": [
+  "{a} × {f} = ?"
+ ],
+ "write_q_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_double": [
+  "2 × {n} = ?"
+ ],
+ "write_q_equation": [
+  "{eq}"
+ ],
+ "write_q_estimate": [
+  "{sum} ≈ ?"
+ ],
+ "write_q_frac_to_dec": [
+  "{frac} = ?"
+ ],
+ "write_q_frac_to_pct": [
+  "{frac} = ? %"
+ ],
+ "write_q_fraction_add": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_any": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_add_related": [
+  "{frac1} + {frac2} = ?"
+ ],
+ "write_q_fraction_compare": [
+  "{frac1}  ?  {frac2}"
+ ],
+ "write_q_fraction_equivalent": [
+  "{frac} = ?/{c}"
+ ],
+ "write_q_fraction_of": [
+  "{frac} van {amount} = ?"
+ ],
+ "write_q_fraction_shape": [
+  "Hoeveel is gekleurd?"
+ ],
+ "write_q_fraction_simplify": [
+  "{frac} = ?"
+ ],
+ "write_q_fraction_sub": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_sub_any": [
+  "{frac1} − {frac2} = ?"
+ ],
+ "write_q_fraction_times": [
+  "{frac1} × {frac2} = ?"
+ ],
+ "write_q_fraction_times_whole": [
+  "{frac1} × {n2} = ?"
+ ],
+ "write_q_half": [
+  "{n} ÷ 2 = ?"
+ ],
+ "write_q_long_multiplication": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_missing_add_first": [
+  "? + {b} = {c}"
+ ],
+ "write_q_missing_add_second": [
+  "{a} + ? = {c}"
+ ],
+ "write_q_missing_mult_first": [
+  "? × {b} = {c}"
+ ],
+ "write_q_missing_mult_second": [
+  "{a} × ? = {c}"
+ ],
+ "write_q_missing_sub_first": [
+  "? − {b} = {c}"
+ ],
+ "write_q_missing_sub_second": [
+  "{a} − ? = {c}"
+ ],
+ "write_q_money_change": [
+  "{paid} − {price} = ?"
+ ],
+ "write_q_neg_sum": [
+  "{sum} = ?"
+ ],
+ "write_q_neg_temp_fall": [
+  "{a}° − {d}° = ?"
+ ],
+ "write_q_neg_temp_rise": [
+  "{a}° + {d}° = ?"
+ ],
+ "write_q_number_line_arrow": [
+  "{start} → {end}:  ?"
+ ],
+ "write_q_number_line_halfway": [
+  "{a} … ? … {b}"
+ ],
+ "write_q_odd_even": [
+  "{n}"
+ ],
+ "write_q_ord_biggest_first": [
+  "{nums}"
+ ],
+ "write_q_ord_smallest_first": [
+  "{nums}"
+ ],
+ "write_q_order_of_operations": [
+  "{expr} = ?"
+ ],
+ "write_q_pattern": [
+  "{seq}"
+ ],
+ "write_q_pct_to_dec": [
+  "{pct} % = ?"
+ ],
+ "write_q_pct_to_frac": [
+  "{pct} % = ?"
+ ],
+ "write_q_percent_of": [
+  "{p} % van {amount} = ?"
+ ],
+ "write_q_perimeter": [
+  "Omtrek = ?"
+ ],
+ "write_q_pie_biggest": [
+  "?"
+ ],
+ "write_q_pie_fraction": [
+  "{frac} · {total} = ?"
+ ],
+ "write_q_pie_missing": [
+  "100 % − … = ?"
+ ],
+ "write_q_pie_percent": [
+  "{pc} % · {total} = ?"
+ ],
+ "write_q_power_cube": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_n": [
+  "{a}{up} = ?"
+ ],
+ "write_q_power_signed": [
+  "−{a}{up} = ?"
+ ],
+ "write_q_power_signed_bracket": [
+  "(−{a}){up} = ?"
+ ],
+ "write_q_power_square": [
+  "{a}{up} = ?"
+ ],
+ "write_q_prime_no": [
+  "{n}"
+ ],
+ "write_q_prime_yes": [
+  "{n}"
+ ],
+ "write_q_probability_bag": [
+  "P = ?"
+ ],
+ "write_q_probability_dice": [
+  "P = ?"
+ ],
+ "write_q_pv_build": [
+  "{parts} = ?"
+ ],
+ "write_q_rate_distance": [
+  "{speed} km/u · {hours} u = ?"
+ ],
+ "write_q_rate_for_many": [
+  "{n} · {one} = ?"
+ ],
+ "write_q_rate_per_one": [
+  "{total} : {n} = ?"
+ ],
+ "write_q_rate_time": [
+  "{km} km : {speed} km/u = ?"
+ ],
+ "write_q_ratio_scale": [
+  "{n} → {amount}    {m} → ?"
+ ],
+ "write_q_ratio_share": [
+  "{total} → {a} : {b}"
+ ],
+ "write_q_ratio_simplify": [
+  "{a} : {b} = ?"
+ ],
+ "write_q_root_cbrt": [
+  "∛{value} = ?"
+ ],
+ "write_q_root_sqrt": [
+  "√{value} = ?"
+ ],
+ "write_q_round_decimal_hundredth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_tenth": [
+  "{x} ≈ ?"
+ ],
+ "write_q_round_decimal_whole": [
+  "{x} ≈ ?"
+ ],
+ "write_q_rounding": [
+  "{n} ≈ ?"
+ ],
+ "write_q_sc_back": [
+  "{real} {unit} → ? cm"
+ ],
+ "write_q_sc_enlarge": [
+  "{mm} mm · {s} = ?"
+ ],
+ "write_q_sc_map": [
+  "1 : {s} · {cm} cm = ? {unit}"
+ ],
+ "write_q_sc_model": [
+  "{cm} cm · {s} = ?"
+ ],
+ "write_q_shape_corners": [
+  "{shape}: ?"
+ ],
+ "write_q_shape_name": [
+  "?"
+ ],
+ "write_q_shape_sides": [
+  "{shape}: ?"
+ ],
+ "write_q_short_division": [
+  "{a} ÷ {b} = ?"
+ ],
+ "write_q_solid_faces": [
+  "{shape}: ?"
+ ],
+ "write_q_solid_name": [
+  "?"
+ ],
+ "write_q_subtraction": [
+  "{a} − {b} = ?"
+ ],
+ "write_q_sym_complete": [
+  "?"
+ ],
+ "write_q_sym_lines": [
+  "{shape}: ?"
+ ],
+ "write_q_sym_mirror": [
+  "{line} | {x} → ?"
+ ],
+ "write_q_time_between": [
+  "{start} → {end}"
+ ],
+ "write_q_times": [
+  "{a} × {b} = ?"
+ ],
+ "write_q_times_factor": [
+  "{table} × ? = {product}"
+ ],
+ "write_q_units_to_big": [
+  "{m} {small} = ? {big}"
+ ],
+ "write_q_units_to_small": [
+  "{n} {big} = ? {small}"
+ ],
+ "write_q_units_two": [
+  "{n} {big} {rest} {small} = ? {small}"
+ ],
+ "write_q_venn_both": [
+  "{total} · {in_a} · {in_b} · {neither}"
+ ],
+ "write_q_venn_neither": [
+  "{total} − ?"
+ ],
+ "write_q_venn_only": [
+  "{in_a} − {both} = ?"
+ ],
+ "write_q_venn_ring": [
+  "{item}: ?"
+ ],
+ "write_q_volume_box": [
+  "{l} × {w} × {h} = ?"
+ ],
+ "write_q_volume_count": [
+  "?"
+ ],
+ "write_q_volume_litres": [
+  "{l} × {w} × {h} cm³ = ? l"
+ ],
+ "write_q_volume_missing": [
+  "{l} × {w} × ? = {vol}"
+ ],
+ "write_q_volume_surface": [
+  "2 · ({l}·{w} + {l}·{h} + {w}·{h}) = ?"
+ ],
+ "write_q_what_percent": [
+  "{part} / {whole} = ? %"
+ ],
+ "write_q_word_problem_homework": [
+  "Jouw verhaal"
+ ],
+ "write_step_an_add_known": [
+  "{a}° + {b}° = {used}°"
+ ],
+ "write_step_an_is_acute": [
+  "{a}° < 90°: scherp"
+ ],
+ "write_step_an_is_obtuse": [
+  "90° < {a}° < 180°: stomp"
+ ],
+ "write_step_an_is_reflex": [
+  "{a}° > 180°: inspringend"
+ ],
+ "write_step_an_is_right": [
+  "90°: recht"
+ ],
+ "write_step_an_is_straight": [
+  "180°: gestrekt"
+ ],
+ "write_step_an_left_point": [
+  "360° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_right": [
+  "90° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_straight": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_an_left_triangle": [
+  "180° − {used}° = {answer}°"
+ ],
+ "write_step_ap_area": [
+  "{w} × {h} = {answer} {sq_unit}"
+ ],
+ "write_step_ap_grid_rows": [
+  "{h} × {w} = {answer}"
+ ],
+ "write_step_ap_missing_side": [
+  "{area} ÷ {w} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_double": [
+  "2 × {half} = {answer} {unit}"
+ ],
+ "write_step_ap_perimeter_half": [
+  "{w} + {h} = {half}"
+ ],
+ "write_step_ap_tri_half": [
+  "{rect} ÷ 2 = {answer} {sq_unit}"
+ ],
+ "write_step_ap_tri_rect": [
+  "{w} × {h} = {rect} {sq_unit}"
+ ],
+ "write_step_arr_one_row": [
+  "{cols}"
+ ],
+ "write_step_arr_same": [
+  "{cols} · {rows} = {answer}"
+ ],
+ "write_step_arr_share": [
+  "{total} : {cols} = {answer}"
+ ],
+ "write_step_arr_times": [
+  "{rows} · {cols} = {answer}"
+ ],
+ "write_step_av_ends": [
+  "{small} … {big}"
+ ],
+ "write_step_av_middle": [
+  "mediaan = {answer}"
+ ],
+ "write_step_av_middle_two": [
+  "({lo} + {hi}) ÷ 2 = {answer}"
+ ],
+ "write_step_av_most": [
+  "modus = {answer}"
+ ],
+ "write_step_av_range": [
+  "{big} − {small} = {answer}"
+ ],
+ "write_step_av_share": [
+  "{total} ÷ {count} = {answer}"
+ ],
+ "write_step_av_sort": [
+  "{sorted}"
+ ],
+ "write_step_av_sum": [
+  "{nums} → {total}"
+ ],
+ "write_step_back_to_ten": [
+  "{a} − {first} = 10"
+ ],
+ "write_step_bond_count_down": [
+  "{whole} → {count}"
+ ],
+ "write_step_bond_count_up": [
+  "{part} → {count}"
+ ],
+ "write_step_bond_done": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_join": [
+  "{to_ten} + {tens} = {other}"
+ ],
+ "write_step_bond_ten_to_whole": [
+  "{next_ten} → {whole}: {tens}"
+ ],
+ "write_step_bond_tens": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_bond_to_next_ten": [
+  "{part} → {next_ten}: {to_ten}"
+ ],
+ "write_step_bond_whole": [
+  "{part} + {other} = {whole}"
+ ],
+ "write_step_cal_between": [
+  "{b} − {a} = {answer}"
+ ],
+ "write_step_cal_count_days": [
+  "{day} + {n} → {answer}"
+ ],
+ "write_step_cal_count_months": [
+  "{month} + {n} → {answer}"
+ ],
+ "write_step_cal_day_is": [
+  "{answer}"
+ ],
+ "write_step_cal_days_are": [
+  "{month}: {answer}"
+ ],
+ "write_step_cal_knuckles": [
+  "31 · 30 · 28"
+ ],
+ "write_step_cal_next_month": [
+  "{month} → {answer}"
+ ],
+ "write_step_cal_rest": [
+  "{w} weken + {r}"
+ ],
+ "write_step_cal_seven": [
+  "{days} ÷ 7 = {w}"
+ ],
+ "write_step_ch_difference": [
+  "{a} − {b} = {answer}"
+ ],
+ "write_step_ch_least": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_most": [
+  "{item}: {value}"
+ ],
+ "write_step_ch_read": [
+  "{item}: {answer}"
+ ],
+ "write_step_ch_read_all": [
+  "{nums}"
+ ],
+ "write_step_ch_read_scale": [
+  "{lines} × {scale} = {answer}"
+ ],
+ "write_step_ch_read_two": [
+  "{a}, {b}"
+ ],
+ "write_step_ch_total": [
+  "Totaal: {answer}"
+ ],
+ "write_step_cmp_done_biggest": [
+  "{answer}"
+ ],
+ "write_step_cmp_done_smallest": [
+  "{answer}"
+ ],
+ "write_step_cnt_empty": [
+  "{n} + {answer} = 10"
+ ],
+ "write_step_cnt_last": [
+  "{answer}"
+ ],
+ "write_step_cnt_one_less": [
+  "{n} − 1 = {answer}"
+ ],
+ "write_step_cnt_one_more": [
+  "{n} + 1 = {answer}"
+ ],
+ "write_step_column": [
+  "{Place}: {x} + {y} = {col}"
+ ],
+ "write_step_column_carry_in": [
+  "{Place}: {x} + {y} + {carry_in} = {col}"
+ ],
+ "write_step_column_done": [
+  "{a} + {b} = {sum}"
+ ],
+ "write_step_count_back": [
+  "{a} → {count}"
+ ],
+ "write_step_count_on": [
+  "{big} → {count}"
+ ],
+ "write_step_cr_minutes_any": [
+  "{m} min"
+ ],
+ "write_step_cr_minutes_fives": [
+  "{mark} × 5 = {m} min"
+ ],
+ "write_step_cr_say": [
+  "{time}"
+ ],
+ "write_step_dc_comma_back": [
+  "{si} → {answer}"
+ ],
+ "write_step_dc_divide": [
+  "{a} ÷ {f} = {answer}"
+ ],
+ "write_step_dc_line_up": [
+  "{a_w}  {b_w}"
+ ],
+ "write_step_dc_times": [
+  "{a} × {f} = {answer}"
+ ],
+ "write_step_dc_whole_add": [
+  "{ai} + {bi} = {si}"
+ ],
+ "write_step_dc_whole_sub": [
+  "{ai} − {bi} = {si}"
+ ],
+ "write_step_div_check": [
+  "{q} × {b} = {a},  dus  {a} : {b} = {q}"
+ ],
+ "write_step_div_think_table": [
+  "? × {b} = {a}  →  {q}"
+ ],
+ "write_step_double_join": [
+  "{dt} + {do} = {answer}"
+ ],
+ "write_step_double_ones": [
+  "2 × {ones} = {do}"
+ ],
+ "write_step_double_plus_itself": [
+  "2 × {n} = {n} + {n} = {answer}"
+ ],
+ "write_step_double_tens": [
+  "2 × {tens} = {dt}"
+ ],
+ "write_step_eq_add": [
+  "+ {n}:   {eq_after}"
+ ],
+ "write_step_eq_check": [
+  "x = {x}:   {eq}  ✓"
+ ],
+ "write_step_eq_divide": [
+  "÷ {n}:   {eq_after}"
+ ],
+ "write_step_eq_move_x": [
+  "− {n}x:   {eq_after}"
+ ],
+ "write_step_eq_subtract": [
+  "− {n}:   {eq_after}"
+ ],
+ "write_step_es_calc": [
+  "{sum_r} = {answer}"
+ ],
+ "write_step_es_round": [
+  "{n} ≈ {r}"
+ ],
+ "write_step_fo_add_tops": [
+  "{a} + {b} = {top}"
+ ],
+ "write_step_fo_add_tops_related": [
+  "{frac1b} + {frac2} = {result}"
+ ],
+ "write_step_fo_both_into": [
+  "{frac1} = {frac1b}    {frac2} = {frac2b}"
+ ],
+ "write_step_fo_common": [
+  "{n} en {d}: allebei : {g}"
+ ],
+ "write_step_fo_common_bottom": [
+  "{d1}, {d2}  →  {d}"
+ ],
+ "write_step_fo_compare_tops": [
+  "{frac1b}  ,  {frac2b}  →  {big}"
+ ],
+ "write_step_fo_divide": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_factor": [
+  "{b} × {k} = {c}"
+ ],
+ "write_step_fo_result": [
+  "{result}"
+ ],
+ "write_step_fo_same_parts": [
+  "{frac1} = {frac1b}"
+ ],
+ "write_step_fo_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_sub_tops": [
+  "{a} − {b} = {top}"
+ ],
+ "write_step_fo_times": [
+  "{a} × {k} = {answer}"
+ ],
+ "write_step_fo_times_bottoms": [
+  "{d1} × {d2} = {bottom}  →  {result}"
+ ],
+ "write_step_fo_times_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_fo_times_tops": [
+  "{n1} × {n2} = {top}"
+ ],
+ "write_step_fo_times_whole_top": [
+  "{n1} × {n2} = {top}  →  {result}"
+ ],
+ "write_step_fr_share": [
+  "{amount} ÷ {den} = {part}"
+ ],
+ "write_step_fr_take": [
+  "{num} × {part} = {answer}"
+ ],
+ "write_step_fs_coloured": [
+  "{k}/{n}"
+ ],
+ "write_step_fs_parts": [
+  "{n} gelijke delen"
+ ],
+ "write_step_fs_same_as": [
+  "{frac} = {simple}"
+ ],
+ "write_step_fs_say": [
+  "{frac}"
+ ],
+ "write_step_half_join": [
+  "{ht} + {ho} = {answer}"
+ ],
+ "write_step_half_ones": [
+  "{ones} ÷ 2 = {ho}"
+ ],
+ "write_step_half_tens": [
+  "{tens} ÷ 2 = {ht}"
+ ],
+ "write_step_half_what_doubled": [
+  "{n} ÷ 2 = {answer},  {answer} + {answer} = {n}"
+ ],
+ "write_step_make_ten_done": [
+  "10 + {rest} = {sum}"
+ ],
+ "write_step_make_ten_fill": [
+  "{big} + {fill} = 10"
+ ],
+ "write_step_make_ten_split": [
+  "{small} = {fill} + {rest}"
+ ],
+ "write_step_mn_check_add": [
+  "{a} + {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_mult": [
+  "{a} × {b} = {c}  ✓"
+ ],
+ "write_step_mn_check_sub": [
+  "{a} − {b} = {c}  ✓"
+ ],
+ "write_step_mn_turn_add_first": [
+  "{c} − {b} = {answer}"
+ ],
+ "write_step_mn_turn_add_second": [
+  "{c} − {a} = {answer}"
+ ],
+ "write_step_mn_turn_mult_first": [
+  "{c} ÷ {b} = {answer}"
+ ],
+ "write_step_mn_turn_mult_second": [
+  "{c} ÷ {a} = {answer}"
+ ],
+ "write_step_mn_turn_sub_first": [
+  "{c} + {b} = {answer}"
+ ],
+ "write_step_mn_turn_sub_second": [
+  "{a} − {c} = {answer}"
+ ],
+ "write_step_mo_join": [
+  "{sum}"
+ ],
+ "write_step_mo_jump": [
+  "{up_from} → {up_to}:  {jump}"
+ ],
+ "write_step_mul2_add": [
+  "{p1} + {p2} = {answer}"
+ ],
+ "write_step_mul2_ones": [
+  "{a} × {ones} = {p1}"
+ ],
+ "write_step_mul2_tens": [
+  "{a} × {tens_value} = {p2}"
+ ],
+ "write_step_mul_column": [
+  "{x} × {b} = {col}"
+ ],
+ "write_step_mul_column_carry_in": [
+  "{x} × {b} + {carry_in} = {col}"
+ ],
+ "write_step_mul_done": [
+  "{a} × {b} = {product_all}"
+ ],
+ "write_step_neg_rest_down": [
+  "0 − {rest} = {answer}"
+ ],
+ "write_step_neg_rest_up": [
+  "0 + {rest} = {answer}"
+ ],
+ "write_step_neg_to_zero_down": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_neg_to_zero_up": [
+  "{a} → 0:  {first}"
+ ],
+ "write_step_nl_add": [
+  "{a} + {half} = {answer}"
+ ],
+ "write_step_nl_count": [
+  "{start} + {k} × {step} = {answer}"
+ ],
+ "write_step_nl_gap": [
+  "{b} − {a} = {gap}"
+ ],
+ "write_step_nl_half": [
+  "{gap} ÷ 2 = {half}"
+ ],
+ "write_step_nl_step": [
+  "({end} − {start}) ÷ {jumps} = {step}"
+ ],
+ "write_step_np_fill_down": [
+  "{prev} − {step} = {answer}"
+ ],
+ "write_step_np_fill_up": [
+  "{prev} + {step} = {answer}"
+ ],
+ "write_step_np_step_down": [
+  "{a} − {step} = {b}"
+ ],
+ "write_step_np_step_up": [
+  "{a} + {step} = {b}"
+ ],
+ "write_step_oe_look": [
+  "{n}  →  {last}"
+ ],
+ "write_step_ones_add": [
+  "{ones_a} + {ones_b} = {ones}"
+ ],
+ "write_step_oo_brackets": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_last": [
+  "{part} = {value}"
+ ],
+ "write_step_oo_left_to_right": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_oo_times_first": [
+  "{part} = {value}   →   {now}"
+ ],
+ "write_step_ord_done_biggest_first": [
+  "{sorted}"
+ ],
+ "write_step_ord_done_smallest_first": [
+  "{sorted}"
+ ],
+ "write_step_pb_all": [
+  "{n} + {m} = {total}"
+ ],
+ "write_step_pb_chance": [
+  "P = {frac}"
+ ],
+ "write_step_pb_dice_all": [
+  "6"
+ ],
+ "write_step_pb_dice_good": [
+  "{good}"
+ ],
+ "write_step_pb_good": [
+  "{n}"
+ ],
+ "write_step_pb_shorten": [
+  "{frac} = {answer}"
+ ],
+ "write_step_pc_as_fraction": [
+  "{part} / {whole} = {frac}"
+ ],
+ "write_step_pc_divide_hundred": [
+  "{pct} ÷ 100 = {dec}"
+ ],
+ "write_step_pc_divide_times_hundred": [
+  "{part} ÷ {whole} × 100 = {answer} %"
+ ],
+ "write_step_pc_five": [
+  "5 % = {ten} ÷ 2 = {five}"
+ ],
+ "write_step_pc_half": [
+  "50 % = {amount} ÷ 2 = {half}"
+ ],
+ "write_step_pc_hundredths": [
+  "{pct100} = {dec}"
+ ],
+ "write_step_pc_join": [
+  "{tens} + {five} = {answer}"
+ ],
+ "write_step_pc_one": [
+  "1 % = {amount} ÷ 100 = {one}"
+ ],
+ "write_step_pc_part_to_hundred": [
+  "{simple} = {answer}/100 = {answer} %"
+ ],
+ "write_step_pc_per_hundred": [
+  "{pct} % = {pct100}"
+ ],
+ "write_step_pc_quarter": [
+  "25 % = {half} ÷ 2 = {quarter}"
+ ],
+ "write_step_pc_shorten": [
+  "{pct100} = {simple}"
+ ],
+ "write_step_pc_simplest": [
+  "{frac} = {simple}"
+ ],
+ "write_step_pc_ten": [
+  "10 % = {amount} ÷ 10 = {ten}"
+ ],
+ "write_step_pc_three_quarters": [
+  "75 % = 3 × {quarter} = {answer}"
+ ],
+ "write_step_pc_times_hundred": [
+  "{dec} × 100 = {pct} %"
+ ],
+ "write_step_pc_times_one": [
+  "{p} % = {p} × {one} = {answer}"
+ ],
+ "write_step_pc_times_ten": [
+  "{p} % = {k} × {ten} = {tens}"
+ ],
+ "write_step_pc_to_hundred": [
+  "{d} × {k} = 100"
+ ],
+ "write_step_pc_top_too": [
+  "{n} × {k} = {pct}  →  {pct} %"
+ ],
+ "write_step_pie_add_others": [
+  "{nums} → {sum} %"
+ ],
+ "write_step_pie_biggest": [
+  "{item}"
+ ],
+ "write_step_pie_hundred": [
+  "100 % = {total}"
+ ],
+ "write_step_pie_percent_of": [
+  "{pc} % · {total} = {answer}"
+ ],
+ "write_step_pie_rest": [
+  "100 % − {sum} % = {answer} %"
+ ],
+ "write_step_pie_share": [
+  "{total} : □ = {part}"
+ ],
+ "write_step_pie_take": [
+  "{frac} · {total} = {answer}"
+ ],
+ "write_step_pie_whole": [
+  "{total}"
+ ],
+ "write_step_pr_found": [
+  "{n} = {d} × {q}"
+ ],
+ "write_step_pr_none_go": [
+  "{tried} ✗"
+ ],
+ "write_step_pr_small_prime": [
+  "{n} = 1 × {n}"
+ ],
+ "write_step_pw_chain": [
+  "{times}"
+ ],
+ "write_step_pw_last": [
+  "{a}{up} = {last} × {a} = {answer}"
+ ],
+ "write_step_pw_square": [
+  "{a}{up} = {a} × {a} = {answer}"
+ ],
+ "write_step_ra_common": [
+  "{a}, {b}: ÷ {g}"
+ ],
+ "write_step_ra_divide": [
+  "{a} : {b} = {sa} : {sb}"
+ ],
+ "write_step_ra_first_gets": [
+  "{a} × {one} = {answer}"
+ ],
+ "write_step_ra_for_m": [
+  "{m} × {per} = {answer}"
+ ],
+ "write_step_ra_one_part": [
+  "{total} ÷ {parts} = {one}"
+ ],
+ "write_step_ra_parts": [
+  "{a} + {b} = {parts}"
+ ],
+ "write_step_ra_per_one": [
+  "{amount} ÷ {n} = {per}"
+ ],
+ "write_step_rd_between": [
+  "{low} < {n} < {high}"
+ ],
+ "write_step_rd_down": [
+  "{digit} < 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rd_keep_hundredth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_tenth": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_keep_whole": [
+  "{x}  →  {next}"
+ ],
+ "write_step_rd_look": [
+  "{n}:  cijfer bij {next_place} = {digit}"
+ ],
+ "write_step_rd_up": [
+  "{digit} ≥ 5  →  {n} ≈ {answer}"
+ ],
+ "write_step_rdd_down": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rdd_up": [
+  "{x} ≈ {answer}"
+ ],
+ "write_step_rt_cbrt": [
+  "{answer} × {answer} × {answer} = {value}"
+ ],
+ "write_step_rt_distance": [
+  "{hours} · {speed} = {answer} km"
+ ],
+ "write_step_rt_each_hour": [
+  "1 u → {speed} km"
+ ],
+ "write_step_rt_many": [
+  "{n} · {one} = {answer}"
+ ],
+ "write_step_rt_share": [
+  "{total} : {n} = {answer}"
+ ],
+ "write_step_rt_sqrt": [
+  "{answer} × {answer} = {value}"
+ ],
+ "write_step_rt_time": [
+  "{km} : {speed} = {answer} h"
+ ],
+ "write_step_sc_divide": [
+  "{real} : {per} = {answer} cm"
+ ],
+ "write_step_sc_enlarge": [
+  "{mm} · {s} = {answer} mm"
+ ],
+ "write_step_sc_model": [
+  "{cm} · {s} = {answer} cm"
+ ],
+ "write_step_sc_one_cm": [
+  "1 cm → {per} {unit}"
+ ],
+ "write_step_sc_times": [
+  "{cm} · {per} = {answer} {unit}"
+ ],
+ "write_step_sd_carry": [
+  "{rest} → {next_cur}"
+ ],
+ "write_step_sd_digit": [
+  "{cur} = {q} × {b} + {rest}"
+ ],
+ "write_step_sd_digit_even": [
+  "{cur} = {q} × {b}"
+ ],
+ "write_step_sd_done": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_sd_too_small": [
+  "{digit} < {b}  →  {cur_next}"
+ ],
+ "write_step_sg_even": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_no_bracket": [
+  "−{a}{up} = −({a}{up}) = {answer}"
+ ],
+ "write_step_sg_odd": [
+  "(−{a}){up} = {answer}"
+ ],
+ "write_step_sg_value": [
+  "{a}{up} = {value}"
+ ],
+ "write_step_sh_count_corners": [
+  "{n}"
+ ],
+ "write_step_sh_count_sides": [
+  "{n}"
+ ],
+ "write_step_sh_faces": [
+  "{faces}"
+ ],
+ "write_step_sh_is": [
+  "{shape}"
+ ],
+ "write_step_sh_round": [
+  "0"
+ ],
+ "write_step_sh_solid_is": [
+  "{shape}"
+ ],
+ "write_step_split_rest": [
+  "{b} = {first} + {rest}"
+ ],
+ "write_step_sub_borrow": [
+  "Bij {place}: {x} − {y} gaat niet.  Leen 1 tiental:  {next_top} → {next_new},  {x} → {x10}"
+ ],
+ "write_step_sub_column": [
+  "{Place}: {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_after_borrow": [
+  "{Place}: {was} → {x},  {x} − {y} = {col}"
+ ],
+ "write_step_sub_column_borrowed": [
+  "{x10} − {y} = {col}"
+ ],
+ "write_step_sub_done": [
+  "{a} − {b} = {diff}"
+ ],
+ "write_step_sub_down_to_ten": [
+  "{mid} − {part} = {down}"
+ ],
+ "write_step_sub_ones": [
+  "{mid} − {ones_b} = {diff}"
+ ],
+ "write_step_sub_rest": [
+  "{down} − {rest} = {diff}"
+ ],
+ "write_step_sub_tens": [
+  "{a} − {tens_b} = {mid}"
+ ],
+ "write_step_sym_count_left": [
+  "{left} | {right}"
+ ],
+ "write_step_sym_far": [
+  "{line} − {x} = {far}"
+ ],
+ "write_step_sym_missing": [
+  "{left} − {right} = {answer}"
+ ],
+ "write_step_sym_other_side": [
+  "{line} + {far} = {answer}"
+ ],
+ "write_step_teen_back_done": [
+  "= {diff}"
+ ],
+ "write_step_teen_back_ones": [
+  "{a_ones} − {b} = {ones}"
+ ],
+ "write_step_teen_done": [
+  "= {sum}"
+ ],
+ "write_step_teen_ones": [
+  "{big_ones} + {small} = {ones}"
+ ],
+ "write_step_ten_minus": [
+  "10 − {rest} = {diff}"
+ ],
+ "write_step_tens_add": [
+  "{tens_a} + {tens_b} = {tens}"
+ ],
+ "write_step_tens_ones_done": [
+  "{tens} + {ones} = {sum}"
+ ],
+ "write_step_tm_hours": [
+  "{hour} → {last_hour}:  {hour_minutes} min"
+ ],
+ "write_step_tm_join": [
+  "{sum} min"
+ ],
+ "write_step_tm_rest": [
+  "{last_hour} → {end}:  {last} min"
+ ],
+ "write_step_tm_to_hour": [
+  "{start} → {hour}:  {first} min"
+ ],
+ "write_step_tm_within": [
+  "{start} → {end}:  {answer} min"
+ ],
+ "write_step_tt_done": [
+  "{a} × {b} = {product}"
+ ],
+ "write_step_tt_double": [
+  "2 × {n} = {n} + {n} = {product}"
+ ],
+ "write_step_tt_double_double": [
+  "2 × {n} = {double},  2 × {double} = {product}"
+ ],
+ "write_step_tt_double_four": [
+  "4 × {n} = {four},  2 × {four} = {product}"
+ ],
+ "write_step_tt_factor_count": [
+  "{count}"
+ ],
+ "write_step_tt_factor_done": [
+  "{table} × {n} = {product}"
+ ],
+ "write_step_tt_five_plus_one": [
+  "5 × {n} + {n} = {five} + {n} = {product}"
+ ],
+ "write_step_tt_five_plus_two": [
+  "5 × {n} + 2 × {n} = {five} + {two} = {product}"
+ ],
+ "write_step_tt_one": [
+  "1 × {n} = {product}"
+ ],
+ "write_step_tt_ten": [
+  "10 × {n} = {product}"
+ ],
+ "write_step_tt_ten_minus": [
+  "10 × {n} − {n} = {ten} − {n} = {product}"
+ ],
+ "write_step_tt_ten_plus": [
+  "10 × {n} + {rest} × {n} = {ten} + {rest_product} = {product}"
+ ],
+ "write_step_tt_two_plus_one": [
+  "2 × {n} + {n} = {two} + {n} = {product}"
+ ],
+ "write_step_un_add": [
+  "{m} + {rest} = {answer}"
+ ],
+ "write_step_un_divide": [
+  "{m} ÷ {factor} = {answer}"
+ ],
+ "write_step_un_how_many": [
+  "1 {big} = {factor} {small}"
+ ],
+ "write_step_un_times": [
+  "{n} × {factor} = {answer}"
+ ],
+ "write_step_venn_add_rings": [
+  "{in_a} + {in_b} = {sum} | {total} − {neither} = {in_rings}"
+ ],
+ "write_step_venn_in_rings": [
+  "{a_only} + {both} + {b_only} = {in_rings}"
+ ],
+ "write_step_venn_only": [
+  "{in_a} − {both} = {answer}"
+ ],
+ "write_step_venn_outside": [
+  "{total} − {in_rings} = {answer}"
+ ],
+ "write_step_venn_ring": [
+  "{a_only} + {both} = {answer}"
+ ],
+ "write_step_venn_twice": [
+  "{sum} − {in_rings} = {answer}"
+ ],
+ "write_step_vo_faces": [
+  "{lw} + {lh} + {wh}"
+ ],
+ "write_step_vo_layer": [
+  "{l} × {w} = {layer}"
+ ],
+ "write_step_vo_layers": [
+  "{h} × {layer} = {vol}"
+ ],
+ "write_step_vo_layers_needed": [
+  "{vol} ÷ {layer} = {answer}"
+ ],
+ "write_step_vo_litres": [
+  "{vol} cm³ = {answer} l"
+ ],
+ "write_step_vo_surface": [
+  "2 · {sum} = {answer} cm²"
+ ],
+ "write_step_wp_calc": [
+  "{sum} = {answer}"
+ ],
+ "write_step_wp_which_add": [
+  "{sum}"
+ ],
+ "write_step_wp_which_div": [
+  "{sum}"
+ ],
+ "write_step_wp_which_mult": [
+  "{sum}"
+ ],
+ "write_step_wp_which_sub": [
+  "{sum}"
+ ],
+ "write_step_wph_cue_add": [
+  "\"{cue}\" → +"
+ ],
+ "write_step_wph_cue_div": [
+  "\"{cue}\" → ÷"
+ ],
+ "write_step_wph_cue_mult": [
+  "\"{cue}\" → ×"
+ ],
+ "write_step_wph_cue_sub": [
+  "\"{cue}\" → −"
+ ],
+ "write_step_wph_numbers": [
+  "{a}, {b}"
+ ],
+ "write_step_wph_sum_add": [
+  "{a} + {b} = {answer}"
+ ],
+ "write_step_wph_sum_div": [
+  "{a} ÷ {b} = {answer}"
+ ],
+ "write_step_wph_sum_mult": [
+  "{a} × {b} = {answer}"
+ ],
+ "write_step_wph_sum_sub": [
+  "{a} − {b} = {answer}"
+ ]
+}

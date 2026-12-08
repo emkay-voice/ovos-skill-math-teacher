@@ -1,1 +1,0 @@
-Maintenant, on pose la soustraction en colonnes : le plus grand nombre en haut, les unités sous les unités. On commence par les unités. Si le chiffre du haut est trop petit, on emprunte une dizaine à la colonne d'à côté : on barre son chiffre, on écrit un de moins au-dessus, et on met un petit 1 devant le chiffre qui a emprunté.
