@@ -1,0 +1,12 @@
+- id: months_in_order
+  grade: g1
+  params: {forms: [month_after]}
+- id: days_of_the_week
+  grade: g2
+  params: {forms: [weekday_after, month_after]}
+- id: days_in_months
+  grade: g3
+  params: {forms: [days_in_month, weekday_after, weeks]}
+- id: counting_days
+  grade: g4
+  params: {forms: [days_between, weeks, weekday_after]}

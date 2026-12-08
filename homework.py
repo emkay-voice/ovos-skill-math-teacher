@@ -171,6 +171,19 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
     if _has(text, "hw_prime", phrases) and "primes" in engines and ints:
         n = max(ints)
         return _done(engines, "primes", engines["primes"].for_values(n), lambda p: n <= p["max"])
+    if "calendar" in engines and _has(text, "hw_how_many_days", phrases):
+        from .engines.calendar import MONTHS
+        low = f" {(text or '').lower()} "
+        for i, m in enumerate(MONTHS):
+            if any(re.search(rf"(?<!\w){re.escape(p.lower())}(?!\w)", low) for p in phrases(f"choice_{m}") or []):
+                return _done(engines, "calendar", engines["calendar"].days_in_month(i),
+                             lambda q: "days_in_month" in q["forms"])
+    floats = [n for n in nums if isinstance(n, float)]
+    if _has(text, "hw_round", phrases) and floats and "rounding_decimals" in engines:
+        x = floats[0]
+        to = "whole" if _has(text, "hw_whole_number", phrases) else \
+            "hundredth" if re.search(r"(?<!\w)(to|two|2) (decimaler|decimals|decimal places)", (text or "").lower()) else "tenth"
+        return _done(engines, "rounding_decimals", engines["rounding_decimals"].for_values(x, to), lambda q: to in q["to"])
     if _has(text, "hw_round", phrases) and "rounding" in engines and len(ints) >= 2 and ints[-1] in (10, 100, 1000):
         n, to = ints[0], ints[-1]
         if n > to and n % to:

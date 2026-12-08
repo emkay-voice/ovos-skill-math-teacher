@@ -6,7 +6,7 @@
 > You're really good at fractions of shapes and odd and even.  
 > Money and change could do with a bit more practice.  
 > Time to go over column addition, times tables and money and change again soon.  
-> Of the twenty five goals for grade 3, you've reached three.  
+> Of the twenty six goals for grade 3, you've reached three.  
 
 ![The overview on the screen](boards/progress.svg)
 

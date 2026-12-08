@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape", "box"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape", "box", "calendar"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division", "mul2") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -939,6 +939,76 @@ def box_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+CAL_DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+CAL_WEEK = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+CAL_MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+              "november", "december"]
+
+
+def calendar_svg(board: dict, labels: dict = None, width: int = 960, height: int = 600) -> str:
+    """A calendar page – a month as a grid of weeks, the twelve months, or the
+    seven days of a week – with the days asked about lit up."""
+    labels = labels or {}
+    name = lambda key: labels.get(f"choice_{key}") or key
+    d = board["drawing"]
+    mark = set(d.get("mark") or [])
+    states = d.get("states")
+    if states is not None:                            # the answer lit up only once it is worked out
+        ask, at = board.get("ask_step"), board.get("step", -1)
+        idx = ask - 1 if ask is not None else at
+        reveal = states[idx].get("reveal") if 0 <= idx < len(states) else idx >= len(states)
+        if not reveal:
+            mark = set()
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    cell = lambda x, y, w, h, text, lit, size=26: out.extend([
+        f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{plain.AMBER if lit else plain.BACKGROUND}" '
+        f'fill-opacity="{0.9 if lit else 1}" stroke="{plain.LINE}" stroke-width="2"/>',
+        f'<text x="{x + w / 2}" y="{y + h / 2 + size / 3}" {TEXT_FONT} font-size="{size}" font-weight="bold" '
+        f'fill="{plain.BACKGROUND if lit else plain.TEXT}" text-anchor="middle">{escape(str(text))}</text>'])
+    show = d.get("show")
+    if show == "months":
+        for i, m in enumerate(CAL_MONTHS):
+            r, c = divmod(i, 3)
+            cell(40 + c * 200, 60 + r * 118, 188, 104, name(m)[:10], i in mark, 28)
+            if i == d.get("from"):
+                out.append(f'<circle cx="{40 + c * 200 + 14}" cy="{60 + r * 118 + 14}" r="8" fill="{plain.ACCENT}"/>')
+    elif show == "week":
+        for i, wd in enumerate(CAL_WEEK):
+            y = 50 + i * 70
+            cell(60, y, 520, 60, name(wd), i in mark, 30)
+            if i == d.get("day"):
+                out.append(f'<circle cx="40" cy="{y + 30}" r="10" fill="{plain.ACCENT}"/>')
+    else:
+        m = d["month"]
+        out.append(f'<text x="320" y="70" {TEXT_FONT} font-size="36" font-weight="bold" fill="{plain.TEXT}" '
+                   f'text-anchor="middle">{escape(name(CAL_MONTHS[m]))}</text>')
+        for i, wd in enumerate(CAL_WEEK):
+            out.append(f'<text x="{60 + i * 76 + 33}" y="112" {TEXT_FONT} font-size="20" fill="{plain.DIM}" '
+                       f'text-anchor="middle">{escape(name(wd)[:2])}</text>')
+        start = d.get("start", 0)
+        for day in range(1, CAL_DAYS[m] + 1):
+            pos = start + day - 1
+            r, c = divmod(pos, 7)
+            lit = day in mark or (len(mark) == 2 and min(mark) < day < max(mark))
+            out.append(f'<rect x="{60 + c * 76}" y="{126 + r * 74}" width="66" height="64" rx="8" '
+                       f'fill="{plain.AMBER if day in mark else plain.ACCENT if lit else plain.BACKGROUND}" '
+                       f'fill-opacity="{0.9 if day in mark else 0.35 if lit else 1}" stroke="{plain.LINE}" stroke-width="2"/>')
+            out.append(f'<text x="{60 + c * 76 + 33}" y="{126 + r * 74 + 42}" {TEXT_FONT} font-size="26" font-weight="bold" '
+                       f'fill="{plain.TEXT}" text-anchor="middle">{day}</text>')
+    current = board.get("current") or ((board.get("lines") or [""])[-1])
+    tone = plain.AMBER if board.get("asking") else plain.ACCENT
+    y = 240
+    for part in wrap(current or "", 14)[:6]:
+        out.append(f'<text x="{800}" y="{y}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{tone}" '
+                   f'text-anchor="middle">{escape(part)}</text>')
+        y += 42
+    out.append("</svg>")
+    return "".join(out)
+
+
 def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
     """847 : 7 = 121 written as by hand: the answer digit by digit after the
     equals sign, what is left over small in front of the next digit, the
@@ -1069,6 +1139,8 @@ def draw(board: dict, labels: dict = None) -> str:
         return division_svg(board)
     if kind == "angle":
         return angle_svg(board)
+    if kind == "calendar":
+        return calendar_svg(board, labels)
     if kind == "box":
         return box_svg(board)
     if kind == "shape":
@@ -1082,3 +1154,10 @@ def draw(board: dict, labels: dict = None) -> str:
     if kind == "bar_chart":
         return bar_chart_svg(board, labels)
     return columns_svg(board, labels)
+
+
+def label_choices():
+    """The choice_* names the board writes in the child's language (under the bars
+    of a chart, on a calendar page): the skill gives their words as labels."""
+    from .engines.charts import ITEMS
+    return list(ITEMS) + CAL_WEEK + CAL_MONTHS

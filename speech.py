@@ -144,8 +144,11 @@ class MathSpeech:
             return written(value, divide=self.line("sign_divide"))
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")
-        if isinstance(value, str) and field in ("kind", "answer", "item", "item2", "shape"):
-            return self.line(f"choice_{value}")
+        if isinstance(value, str) and field in ("kind", "answer", "item", "item2", "shape", "month", "day"):
+            try:
+                return self.line(f"choice_{value}")
+            except KeyError:                     # already words, e.g. a date in a report
+                return value
         if field == "thing":
             return self.line(f"thing_{value}")
         if field == "sq_unit":                   # "cm" -> "cm²"
@@ -194,8 +197,11 @@ class MathSpeech:
                 said = [self.number(v) for v in value]
                 return ", ".join(said[:-1]) + f' {self.line("word_and")} ' + said[-1]
             return self.expression(value)
-        if isinstance(value, str) and field in ("kind", "answer", "item", "item2", "shape"):
-            return self.line(f"choice_{value}")
+        if isinstance(value, str) and field in ("kind", "answer", "item", "item2", "shape", "month", "day"):
+            try:
+                return self.line(f"choice_{value}")
+            except KeyError:                     # already words, e.g. a date in a report
+                return value
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")
         if field in CLOCK_FIELDS and isinstance(value, str):

@@ -1,0 +1,9 @@
+- id: to_whole_numbers
+  grade: g5
+  params: {to: [whole], places: 1}
+- id: to_one_decimal
+  grade: g6
+  params: {to: [whole, tenth], places: 2}
+- id: to_two_decimals
+  grade: g7
+  params: {to: [whole, tenth, hundredth], places: 3}

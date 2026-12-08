@@ -36,6 +36,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | Goal | Practised on |
 |---|---|
 | shapes and their sides | shapes (flat shapes and sides) |
+| months in order | the calendar (months in order) |
 | comparing and ordering | comparing numbers (within 20), comparing numbers (within 100), putting numbers in order (three within 20), putting numbers in order (three within 100) |
 | counting in steps | number patterns (twos fives tens) |
 | odd and even | odd and even (within 20), odd and even (within 100) |
@@ -59,6 +60,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | Goal | Practised on |
 |---|---|
 | corners and solids | shapes (sides and corners), shapes (solids) |
+| days of the week | the calendar (days of the week) |
 | comparing to 1000 | comparing numbers (within 1000), putting numbers in order (four within 1000), odd and even (within 1000) |
 | patterns | number patterns (back and forth), number patterns (threes and fours) |
 | hundreds tens ones | ones, tens and hundreds (hundreds) |
@@ -87,6 +89,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | Goal | Practised on |
 |---|---|
 | faces of solids | shapes (faces of solids) |
+| days in months and weeks | the calendar (days in months) |
 | rounding to ten | rounding (two digits to ten), rounding (three digits to ten) |
 | comparing to 10000 | comparing numbers (within 10000), putting numbers in order (four within 10000), odd and even (big numbers) |
 | big steps | number patterns (big steps) |
@@ -144,6 +147,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | charts counting by fives | bar charts (read fives) |
 | chance with dice | probability (dice) |
 | counting cubes | volume (count cubes) |
+| counting days on the calendar | the calendar (counting days) |
 | area of rectangles | perimeter and area (area of rectangles) |
 | angles on a line | angles (on a line) |
 
@@ -179,6 +183,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | recipes for more | ratios (recipes) |
 | chance as a fraction | probability (small bags) |
 | volume of boxes | volume (boxes) |
+| rounding decimals to whole | rounding decimals (to whole numbers) |
 | area missing side | perimeter and area (missing side) |
 
 ## Grade 6
@@ -204,6 +209,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | chance big bags | probability (big bags) |
 | volume missing side | volume (missing side) |
 | dividing by two digits | division set out (two digit divisor) |
+| rounding to one decimal | rounding decimals (to one decimal) |
 | times three by two digits | multiplication set out (three by two digits) |
 | angles all | angles (all together) |
 | area of triangles | perimeter and area (triangles) |
@@ -222,6 +228,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | ratios all | ratios (all ratios) |
 | volume and litres | volume (litres) |
 | dividing by two digits bigger | division set out (two digit divisor four digits) |
+| rounding to two decimals | rounding decimals (to two decimals) |
 
 ## Grade 8
 

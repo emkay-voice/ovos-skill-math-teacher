@@ -69,7 +69,7 @@ T = teacher(tempfile.mkdtemp())
 R = T.renderer
 LABELS = {p: R.line(f"label_{p}") for p in ("ones", "tens", "hundreds", "thousands", "ten_thousands",
                                               "hundred_thousands")}
-LABELS.update({f"choice_{i}": R.line(f"choice_{i}") for i in ITEMS})
+LABELS.update({f"choice_{i}": R.line(f"choice_{i}") for i in drawing.label_choices()})
 
 
 def line(key, data=None):
@@ -334,6 +334,8 @@ def write(path, text):
 def build_markdown():
     if os.path.isdir(PICS):
         shutil.rmtree(PICS)
+
+    shutil.rmtree(join(GUIDE, "topics"), ignore_errors=True)     # topics get new numbers when one is added
     os.makedirs(join(GUIDE, "topics"), exist_ok=True)
     pages = []
     for n, e in enumerate(ENGINES, 1):

@@ -101,6 +101,8 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Probability | The chance of drawing a red ball from a bag, of rolling a six or an even number – as a fraction, good ones over all of them; the bag and the die drawn | 4 – 8 |
 | Shapes | Names of flat shapes and solids, their sides, corners and faces – drawn as on paper, hidden edges dashed | 0 – 5 |
 | Volume | Counting the cubes of a box, length × width × height in layers, the missing side, and litres – the box drawn in perspective | 4 – 8 |
+| Rounding decimals | 3,47 to the nearest whole number, to one decimal, to two – look at the digit just after the last one kept | 5 – 8 |
+| The calendar | The months in order, days of the week, how many days a month has (the knuckles), whole weeks, days between two dates – on a calendar page | 1 – 5 |
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |
 | Division set out | 847 : 7 from the left, digit by digit – what is left over written small in front of the next digit; when the first digit is too small, two are taken; then a two-digit divisor (864 : 12) with its table as a hint | 3 – 6 |
 | Decimal numbers | 3,5 + 1,75 – line the commas up, work as with whole numbers, put the comma back; times and divide by 10, 100, 1000 – the comma moves. Said the Danish way, "nul komma femogtyve" | 4 – 6 |

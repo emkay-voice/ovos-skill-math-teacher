@@ -37,6 +37,8 @@ k:
 g1:
   - goal: shapes_and_their_sides
     practise: [shapes/flat_shapes_and_sides]
+  - goal: months_in_order
+    practise: [calendar/months_in_order]
   - goal: comparing_and_ordering
     practise: [comparing/within_20, comparing/within_100, ordering/three_within_20, ordering/three_within_100]
   - goal: counting_in_steps
@@ -74,6 +76,8 @@ g1:
 g2:
   - goal: corners_and_solids
     practise: [shapes/sides_and_corners, shapes/solids]
+  - goal: days_of_the_week
+    practise: [calendar/days_of_the_week]
   - goal: comparing_to_1000
     practise: [comparing/within_1000, ordering/four_within_1000, odd_even/within_1000]
   - goal: patterns
@@ -122,6 +126,8 @@ g2:
 g3:
   - goal: faces_of_solids
     practise: [shapes/faces_of_solids]
+  - goal: days_in_months_and_weeks
+    practise: [calendar/days_in_months]
   - goal: rounding_to_ten
     practise: [rounding/two_digits_to_ten, rounding/three_digits_to_ten]
   - goal: comparing_to_10000
@@ -227,6 +233,8 @@ g4:
     practise: [probability/dice]
   - goal: counting_cubes
     practise: [volume/count_cubes]
+  - goal: counting_days_on_the_calendar
+    practise: [calendar/counting_days]
   - goal: area_of_rectangles
     practise: [area_perimeter/area_of_rectangles]
   - goal: angles_on_a_line
@@ -288,6 +296,8 @@ g5:
     practise: [probability/small_bags]
   - goal: volume_of_boxes
     practise: [volume/boxes]
+  - goal: rounding_decimals_to_whole
+    practise: [rounding_decimals/to_whole_numbers]
   - goal: area_missing_side
     practise: [area_perimeter/missing_side]
 g6:
@@ -329,6 +339,8 @@ g6:
     practise: [volume/missing_side]
   - goal: dividing_by_two_digits
     practise: [short_division/two_digit_divisor]
+  - goal: rounding_to_one_decimal
+    practise: [rounding_decimals/to_one_decimal]
   - goal: times_three_by_two_digits
     practise: [long_multiplication/three_by_two_digits]
   - goal: angles_all
@@ -357,6 +369,8 @@ g7:
     practise: [volume/litres]
   - goal: dividing_by_two_digits_bigger
     practise: [short_division/two_digit_divisor_four_digits]
+  - goal: rounding_to_two_decimals
+    practise: [rounding_decimals/to_two_decimals]
 g8:
   - goal: equations_negatives
     practise: [linear_equations/two_step_negatives, linear_equations/both_sides]

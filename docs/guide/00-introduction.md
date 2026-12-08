@@ -9,7 +9,7 @@ This guide is written for the people who know how children learn maths, so it tr
 ## What it is
 
 - **A patient tutor for one child at a time** (or a small quiz for two or more), from pre-school to grade 9.
-- **43 topics** – from place value, number bonds and the clock, through written methods, fractions, decimals and percent, to angles, area, powers and equations – each with levels from easy to hard.
+- **45 topics** – from place value, number bonds and the clock, through written methods, fractions, decimals and percent, to angles, area, powers and equations – each with levels from easy to hard.
 - **Spoken, and written as on paper.** Everything the teacher says is also written on the screen, the way it is written in a book or on a blackboard: sums set out in columns with the carry above, fractions stacked, a real clock face, a number line, angles with their arcs, shapes drawn to scale.
 - **Three phases in every lesson**: *I show you – we do one together – you try.* When doing one together, the steps become small questions, so the child does the thinking.
 - **Adaptive**: it starts each child at their grade, moves up when four of the last five are right without help, down after two wrong in a row, and brings mastered levels back after 1, 3, 7 and 21 days.

@@ -8,6 +8,7 @@ from .column_addition import ColumnAddition
 from .comparing import Comparing, Ordering
 from .angles import Angles
 from .area_perimeter import AreaPerimeter
+from .calendar import Calendar
 from .charts import Charts
 from .averages import Averages
 from .clock_reading import ClockReading
@@ -38,6 +39,7 @@ from .place_value import PlaceValue
 from .probability import Probability
 from .ratios import Ratios
 from .rounding import Rounding
+from .rounding_decimals import RoundingDecimals
 from .shapes import Shapes
 from .short_division import ShortDivision
 from .subtraction_facts import SubtractionFacts
@@ -51,5 +53,5 @@ def all_engines():
     return [PlaceValue(), Comparing(), Ordering(), NumberPatterns(), NumberLine(), OddEven(), Rounding(), Estimating(),
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
-            WordProblems(), Money(), ClockReading(), ClockTime(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), Units(), Negatives(),
+            WordProblems(), Money(), ClockReading(), ClockTime(), Calendar(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), RoundingDecimals(), Units(), Negatives(),
             OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Probability(), Charts(), Averages(), Primes(), PowersRoots(), Shapes(), Angles(), AreaPerimeter(), Volume(), LinearEquations()]

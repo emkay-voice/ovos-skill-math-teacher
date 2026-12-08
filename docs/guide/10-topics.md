@@ -1,6 +1,6 @@
 # Topics
 
-The teacher has **43 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
+The teacher has **45 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
 
 | # | Topic | Grades | Levels |
 |---|---|---|---|
@@ -27,23 +27,25 @@ The teacher has **43 topics**. Each one is a page with its levels, a worked exam
 | 21 | [Money and change](topics/21-money.md) | grade 1 – grade 5 | 6 |
 | 22 | [Telling the time](topics/22-clock-reading.md) | grade 1 – grade 3 | 5 |
 | 23 | [How long things take](topics/23-clock-time.md) | grade 2 – grade 5 | 5 |
-| 24 | [Fractions of shapes](topics/24-fraction-shapes.md) | grade 1 – grade 4 | 5 |
-| 25 | [Fractions of amounts](topics/25-fractions-of-amounts.md) | grade 1 – grade 6 | 6 |
-| 26 | [Working with fractions](topics/26-fraction-ops.md) | grade 4 – grade 6 | 8 |
-| 27 | [Decimal numbers](topics/27-decimals.md) | grade 4 – grade 6 | 6 |
-| 28 | [Units of measurement](topics/28-units.md) | grade 2 – grade 6 | 6 |
-| 29 | [Numbers below zero](topics/29-negatives.md) | grade 4 – grade 7 | 4 |
-| 30 | [The order of operations](topics/30-order-of-operations.md) | grade 4 – grade 7 | 5 |
-| 31 | [Percentages](topics/31-percentages.md) | grade 5 – grade 8 | 6 |
-| 32 | [Fractions, decimals and percent](topics/32-percent-conversions.md) | grade 5 – grade 8 | 5 |
-| 33 | [Ratios](topics/33-ratios.md) | grade 5 – grade 8 | 4 |
-| 34 | [Probability](topics/34-probability.md) | grade 4 – grade 8 | 3 |
-| 35 | [Bar charts](topics/35-charts.md) | grade 2 – grade 6 | 5 |
-| 36 | [Averages](topics/36-averages.md) | grade 4 – grade 8 | 5 |
-| 37 | [Prime numbers](topics/37-primes.md) | grade 5 – grade 8 | 4 |
-| 38 | [Powers and roots](topics/38-powers-roots.md) | grade 5 – grade 9 | 4 |
-| 39 | [Shapes](topics/39-shapes.md) | kindergarten – grade 5 | 5 |
-| 40 | [Angles](topics/40-angles.md) | grade 3 – grade 7 | 6 |
-| 41 | [Perimeter and area](topics/41-area-perimeter.md) | grade 3 – grade 7 | 5 |
-| 42 | [Volume](topics/42-volume.md) | grade 4 – grade 8 | 4 |
-| 43 | [Equations](topics/43-linear-equations.md) | grade 6 – grade 9 | 6 |
+| 24 | [The calendar](topics/24-calendar.md) | grade 1 – grade 5 | 4 |
+| 25 | [Fractions of shapes](topics/25-fraction-shapes.md) | grade 1 – grade 4 | 5 |
+| 26 | [Fractions of amounts](topics/26-fractions-of-amounts.md) | grade 1 – grade 6 | 6 |
+| 27 | [Working with fractions](topics/27-fraction-ops.md) | grade 4 – grade 6 | 8 |
+| 28 | [Decimal numbers](topics/28-decimals.md) | grade 4 – grade 6 | 6 |
+| 29 | [Rounding decimals](topics/29-rounding-decimals.md) | grade 5 – grade 8 | 3 |
+| 30 | [Units of measurement](topics/30-units.md) | grade 2 – grade 6 | 6 |
+| 31 | [Numbers below zero](topics/31-negatives.md) | grade 4 – grade 7 | 4 |
+| 32 | [The order of operations](topics/32-order-of-operations.md) | grade 4 – grade 7 | 5 |
+| 33 | [Percentages](topics/33-percentages.md) | grade 5 – grade 8 | 6 |
+| 34 | [Fractions, decimals and percent](topics/34-percent-conversions.md) | grade 5 – grade 8 | 5 |
+| 35 | [Ratios](topics/35-ratios.md) | grade 5 – grade 8 | 4 |
+| 36 | [Probability](topics/36-probability.md) | grade 4 – grade 8 | 3 |
+| 37 | [Bar charts](topics/37-charts.md) | grade 2 – grade 6 | 5 |
+| 38 | [Averages](topics/38-averages.md) | grade 4 – grade 8 | 5 |
+| 39 | [Prime numbers](topics/39-primes.md) | grade 5 – grade 8 | 4 |
+| 40 | [Powers and roots](topics/40-powers-roots.md) | grade 5 – grade 9 | 4 |
+| 41 | [Shapes](topics/41-shapes.md) | kindergarten – grade 5 | 5 |
+| 42 | [Angles](topics/42-angles.md) | grade 3 – grade 7 | 6 |
+| 43 | [Perimeter and area](topics/43-area-perimeter.md) | grade 3 – grade 7 | 5 |
+| 44 | [Volume](topics/44-volume.md) | grade 4 – grade 8 | 4 |
+| 45 | [Equations](topics/45-linear-equations.md) | grade 6 – grade 9 | 6 |
