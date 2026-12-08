@@ -6,6 +6,7 @@ levels in ``curriculum/levels/<id>.yaml`` and its dialogs in ``locale/``.
 from .addition_facts import AdditionFacts
 from .column_addition import ColumnAddition
 from .comparing import Comparing, Ordering
+from .counting import Counting
 from .angles import Angles
 from .area_perimeter import AreaPerimeter
 from .calendar import Calendar
@@ -49,13 +50,14 @@ from .symmetry import Symmetry
 from .subtraction_facts import SubtractionFacts
 from .times_tables import TimesTables
 from .units import Units
+from .venn import Venn
 from .volume import Volume
 from .word_problems import WordProblems
 
 
 def all_engines():
-    return [PlaceValue(), Comparing(), Ordering(), NumberPatterns(), NumberLine(), OddEven(), Rounding(), Estimating(),
+    return [Counting(), PlaceValue(), Comparing(), Ordering(), NumberPatterns(), NumberLine(), OddEven(), Rounding(), Estimating(),
             AdditionFacts(), SubtractionFacts(), NumberBonds(), DoublesHalves(), MissingNumbers(),
             ColumnAddition(), ColumnSubtraction(), Arrays(), TimesTables(), LongMultiplication(), DivisionFacts(), ShortDivision(),
             WordProblems(), Money(), ClockReading(), ClockTime(), Calendar(), FractionShapes(), FractionsOfAmounts(), FractionOps(), Decimals(), RoundingDecimals(), Units(), Scale(), Negatives(),
-            OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Probability(), Charts(), PieCharts(), Averages(), Primes(), PowersRoots(), Shapes(), Symmetry(), Angles(), AreaPerimeter(), Volume(), LinearEquations()]
+            OrderOfOperations(), Percentages(), PercentConversions(), Ratios(), Probability(), Charts(), PieCharts(), Venn(), Averages(), Primes(), PowersRoots(), Shapes(), Symmetry(), Angles(), AreaPerimeter(), Volume(), LinearEquations()]

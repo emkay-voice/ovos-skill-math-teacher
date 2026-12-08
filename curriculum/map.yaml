@@ -2,10 +2,14 @@
 # ladder – not an official curriculum. Each goal names the levels that
 # practise it; practical and oral goals give an everyday activity instead.
 p3:
+  - goal: counting_up_to_five
+    practise: [counting/up_to_five]
   - goal: counting_things
     kind: practical
     activity: activity_count_things
 p4:
+  - goal: counting_up_to_ten
+    practise: [counting/up_to_ten]
   - goal: adding_within_5
     practise: [addition_facts/within_5]
   - goal: taking_away_within_5
@@ -16,6 +20,8 @@ p4:
     kind: practical
     activity: activity_more_fewer
 k:
+  - goal: one_more_and_one_less
+    practise: [counting/one_more_one_less]
   - goal: flat_shapes
     practise: [shapes/four_flat_shapes]
   - goal: bigger_and_smaller
@@ -35,6 +41,8 @@ k:
   - goal: the_number_line_to_20
     practise: [number_line/ones_to_20]
 g1:
+  - goal: ten_frames
+    practise: [counting/ten_frames]
   - goal: rows_of_dots
     practise: [arrays/small_arrays]
   - goal: shapes_and_their_sides
@@ -76,6 +84,8 @@ g1:
   - goal: halves_and_quarters_of_shapes
     practise: [fraction_shapes/halves_and_quarters]
 g2:
+  - goal: reading_venn_diagrams
+    practise: [venn/reading_the_rings]
   - goal: arrays_for_multiplying
     practise: [arrays/rows_and_turning]
   - goal: lines_of_symmetry
@@ -130,6 +140,8 @@ g2:
   - goal: reading_charts
     practise: [charts/read_ones, charts/most_and_least]
 g3:
+  - goal: venn_diagrams_with_neither
+    practise: [venn/neither_ring]
   - goal: arrays_up_to_ten
     practise: [arrays/bigger_arrays]
   - goal: mirror_images
@@ -258,6 +270,8 @@ g4:
   - goal: angles_on_a_line
     practise: [angles/on_a_line]
 g5:
+  - goal: venn_diagrams_in_both
+    practise: [venn/in_both]
   - goal: map_scale
     practise: [scale/maps_in_metres]
   - goal: pie_charts_with_percent

@@ -463,3 +463,16 @@ def test_arrays_and_scale():
     assert Arrays().count(3, 4).answer == 12 and Arrays().rows(3, 4).answer == 3 and Arrays().turn(2, 5).answer == 10
     assert Scale().map(1000, 7).answer == 70 and Scale().map(100000, 3).answer == 3
     assert Scale().back(10000, 4).answer == 4 and Scale().model(20, 5).answer == 100 and Scale().enlarge(5, 3).answer == 15
+
+
+def test_counting_and_venn():
+    from ovos_skill_math_teacher.engines.counting import Counting
+    from ovos_skill_math_teacher.engines.venn import Venn
+    c = Counting()
+    assert c.count(7, "red").answer == 7 and c.one_more(4, "blue").answer == 5 and c.one_less(4, "blue").answer == 3
+    assert c.make_ten(6, "green").answer == 4
+    v = Venn()
+    assert v.ring("football", "swimming", 5, 3, 4, 2).answer == 8
+    assert v.only("football", "swimming", 5, 3, 4, 2).answer == 5
+    assert v.both("football", "swimming", 5, 3, 4, 2).answer == 3
+    assert v.neither("football", "swimming", 5, 3, 4, 2).answer == 2

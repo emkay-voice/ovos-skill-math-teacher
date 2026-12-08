@@ -1,0 +1,9 @@
+- id: reading_the_rings
+  grade: g2
+  params: {forms: [ring, only], max: 8}
+- id: neither_ring
+  grade: g3
+  params: {forms: [ring, only, neither], max: 12}
+- id: in_both
+  grade: g5
+  params: {forms: [both, neither, only], max: 20}

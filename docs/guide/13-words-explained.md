@@ -47,3 +47,4 @@
 | symmetry | A figure is symmetric when you can fold it along a line so the two halves cover each other exactly. That line is the line of symmetry – a square has 4, a rectangle 2. | symmetry |
 | pie chart | A pie chart is a circle cut into slices. The whole circle is everything – 100 percent – and each slice shows how big a part is. | pie charts |
 | scale | A scale says how much smaller or bigger a drawing is than real life. 1 to 100 means 1 centimetre on the paper is 100 centimetres – one metre – in real life. | scale |
+| venn diagram | A Venn diagram shows groups as rings. Where the rings overlap are the things that belong to both groups; outside the rings are those in neither. | Venn diagrams |

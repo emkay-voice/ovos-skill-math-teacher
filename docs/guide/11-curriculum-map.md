@@ -6,12 +6,14 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| counting up to five | counting (up to five) |
 | counting things | *practical*: Count things at home together: spoons in the drawer, shoes in the hall, stairs on the way up. |
 
 ## Pre-school, age 4 to 5
 
 | Goal | Practised on |
 |---|---|
+| counting up to ten | counting (up to ten) |
 | adding within 5 | adding in your head (within 5) |
 | taking away within 5 | taking away in your head (within 5) |
 | bonds to 5 | number bonds (bonds to 5) |
@@ -21,6 +23,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| one more and one less | counting (one more one less) |
 | flat shapes | shapes (four flat shapes) |
 | bigger and smaller | comparing numbers (within 10) |
 | counting on | number patterns (counting on) |
@@ -35,6 +38,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| ten frames | counting (ten frames) |
 | rows of dots | dots in rows (small arrays) |
 | shapes and their sides | shapes (flat shapes and sides) |
 | months in order | the calendar (months in order) |
@@ -60,6 +64,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| reading venn diagrams | Venn diagrams (reading the rings) |
 | arrays for multiplying | dots in rows (rows and turning) |
 | lines of symmetry | symmetry (lines in shapes) |
 | corners and solids | shapes (sides and corners), shapes (solids) |
@@ -91,6 +96,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| venn diagrams with neither | Venn diagrams (neither ring) |
 | arrays up to ten | dots in rows (bigger arrays) |
 | mirror images | symmetry (mirror on squared paper) |
 | reading pie charts | pie charts (biggest slice) |
@@ -164,6 +170,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| venn diagrams in both | Venn diagrams (in both) |
 | map scale | scale (maps in metres) |
 | pie charts with percent | pie charts (percent slices) |
 | rounding to thousand | rounding (to thousand) |

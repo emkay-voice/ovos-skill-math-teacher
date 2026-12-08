@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape", "box", "calendar", "symmetry", "pie", "array", "scale"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape", "box", "calendar", "symmetry", "pie", "array", "scale", "count", "venn"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division", "mul2") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -1149,6 +1149,10 @@ def draw(board: dict, labels: dict = None) -> str:
         return pie_svg(board, labels)
     if kind == "array":
         return array_svg(board)
+    if kind == "count":
+        return count_svg(board)
+    if kind == "venn":
+        return venn_svg(board, labels)
     if kind == "scale":
         return scale_svg(board)
     if kind == "shape":
@@ -1376,6 +1380,99 @@ def scale_svg(board: dict, width: int = 960, height: int = 600) -> str:
                f'fill="{plain.AMBER if real == "?" or (reveal and d["unknown"] == "real") else plain.TEXT}" '
                f'text-anchor="middle">{escape(real)}</text>')
     _said(board, out, x=820, chars=11)
+    out.append("</svg>")
+    return "".join(out)
+
+
+def count_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """Things to count – counters in tidy rows of five, or a ten frame with its
+    empty boxes; one more comes in dashed, one less is crossed out. When it is
+    worked out, each one gets its number."""
+    d = board["drawing"]
+    reveal = _reveal(board)
+    out = _card(width, height)
+    colour = PAINT.get(d["colour"], plain.ACCENT)
+    n = d["n"]
+    if d.get("frame"):
+        cell, x0, y0 = 110, 60, 170
+        for k in range(10):
+            r, c = divmod(k, 5)
+            x, y = x0 + c * cell, y0 + r * cell
+            out.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" fill="#fff8e1" stroke="#1b2430" stroke-width="4"/>')
+            if k < n:
+                out.append(f'<circle cx="{x + cell / 2}" cy="{y + cell / 2}" r="38" fill="{colour}" stroke="#1b2430" stroke-width="3"/>')
+            elif reveal:
+                out.append(f'<circle cx="{x + cell / 2}" cy="{y + cell / 2}" r="38" fill="none" stroke="{plain.AMBER}" '
+                           f'stroke-width="6" stroke-dasharray="10 7"/>')
+    else:
+        total = n + d.get("extra", 0)
+        per_row = 5 if total <= 10 else 10
+        gap = 110 if per_row == 5 else 60
+        rows = (total + per_row - 1) // per_row
+        x0, y0 = 90, 300 - (rows - 1) * gap / 2
+        for k in range(total):
+            r, c = divmod(k, per_row)
+            x, y = x0 + c * gap, y0 + r * gap
+            rad = gap * 0.38
+            if k >= n:                                   # the one more
+                out.append(f'<circle cx="{x}" cy="{y}" r="{rad:.0f}" fill="{colour}" fill-opacity="{1 if reveal else 0.25}" '
+                           f'stroke="{plain.AMBER}" stroke-width="5" stroke-dasharray="9 6"/>')
+            else:
+                out.append(f'<circle cx="{x}" cy="{y}" r="{rad:.0f}" fill="{colour}" stroke="#1b2430" stroke-width="3"/>')
+            if n - d.get("gone", 0) <= k < n:
+                out.append(f'<path d="M {x - rad} {y - rad} L {x + rad} {y + rad} M {x + rad} {y - rad} L {x - rad} {y + rad}" '
+                           f'stroke="{plain.TEXT}" stroke-width="7" stroke-linecap="round"/>')
+            if reveal and not d.get("gone") and not d.get("extra"):
+                out.append(f'<text x="{x}" y="{y + 11}" {FONT} font-size="{30 if gap > 80 else 22}" font-weight="bold" '
+                           f'fill="#1b2430" text-anchor="middle">{k + 1}</text>')
+    _said(board, out)
+    out.append("</svg>")
+    return "".join(out)
+
+
+def venn_svg(board: dict, labels: dict = None, width: int = 960, height: int = 600) -> str:
+    """Two rings that overlap, with the number in each part, the names under
+    them and the ones in neither outside. The part asked about is "?" until it
+    is worked out."""
+    labels = labels or {}
+    d = board["drawing"]
+    reveal = _reveal(board)
+    out = _card(width, height)
+    a, b = d["items"]
+    a_only, both, b_only, neither = d["parts"]
+    ca, cb, cy, r = 250, 420, 280, 170
+    out.append(f'<rect x="40" y="60" width="630" height="460" rx="18" fill="none" stroke="{plain.DIM}" stroke-width="3"/>')
+    out.append(f'<circle cx="{ca}" cy="{cy}" r="{r}" fill="{SLICES[0]}" fill-opacity="0.3" stroke="{SLICES[0]}" stroke-width="6"/>')
+    out.append(f'<circle cx="{cb}" cy="{cy}" r="{r}" fill="{SLICES[1]}" fill-opacity="0.3" stroke="{SLICES[1]}" stroke-width="6"/>')
+    ask = d.get("ask")
+    answer = d.get("answer")
+    totals = d.get("totals") or [None, None]
+
+    def put(x, y, value, part):
+        lit = ask == part
+        text = value if value is not None else ("?" if lit else "")
+        if lit and reveal and answer is not None:
+            text = answer
+        if text == "" or text is None:
+            return
+        out.append(f'<text x="{x}" y="{y + 16}" {FONT} font-size="48" font-weight="bold" '
+                   f'fill="{plain.AMBER if lit else plain.TEXT}" text-anchor="middle">{escape(str(text))}</text>')
+    put(ca - 80, cy, a_only, "a_only")
+    put((ca + cb) / 2, cy, both, "both")
+    put(cb + 80, cy, b_only, "b_only")
+    put(620, 500, neither, "neither")
+    if ask == "in_a":
+        out.append(f'<circle cx="{ca}" cy="{cy}" r="{r + 8}" fill="none" stroke="{plain.AMBER}" stroke-width="5" stroke-dasharray="12 8"/>')
+        if reveal and answer is not None:
+            out.append(f'<text x="{ca - 120}" y="{cy - r + 30}" {FONT} font-size="34" font-weight="bold" '
+                       f'fill="{plain.AMBER}" text-anchor="middle">= {answer}</text>')
+    for x, item, total in ((ca - 40, a, totals[0]), (cb + 40, b, totals[1])):
+        name = labels.get(f"choice_{item}") or item
+        if total is not None:
+            name = f"{name}: {total}"
+        out.append(f'<text x="{x}" y="505" {TEXT_FONT} font-size="26" font-weight="bold" fill="{plain.TEXT}" '
+                   f'text-anchor="middle">{escape(name)}</text>')
+    _said(board, out, x=815, chars=11)
     out.append("</svg>")
     return "".join(out)
 

@@ -68,6 +68,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 
 | Topic | Levels | Grades |
 |---|---|---|
+| Counting | Dots to count up to 5, 10 and 20 – touch each one once – one more and one less, how many more make ten on a ten frame | pre-school – 1 |
 | Which is bigger | two numbers, from within 10 to millions – more digits wins, else compare from the left | kindergarten – 4 |
 | Numbers in order | three to five numbers, smallest or biggest first – say them in a row | 1 – 4 |
 | Number patterns | counting on, twos, fives and tens, back and forth, threes and fours, big steps – find the step, fill the gap | kindergarten – 4 |
@@ -107,6 +108,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Pie charts | The biggest slice, slices as fractions and percents of everyone, the missing percent | 3 – 7 |
 | Dots in rows | Rows of dots as the picture of times – how many in all, how many rows, the same array turned round | 1 – 3 |
 | Scale | Maps in 1 : 100 to 1 : 100 000 – from the map to real life in metres and kilometres and back, models, drawings made bigger | 4 – 6 |
+| Venn diagrams | Two rings that overlap – how many in a ring, in only one, in both, and in neither | 2 – 5 |
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |
 | Division set out | 847 : 7 from the left, digit by digit – what is left over written small in front of the next digit; when the first digit is too small, two are taken; then a two-digit divisor (864 : 12) with its table as a hint | 3 – 6 |
 | Decimal numbers | 3,5 + 1,75 – line the commas up, work as with whole numbers, put the comma back; times and divide by 10, 100, 1000 – the comma moves. Said the Danish way, "nul komma femogtyve" | 4 – 6 |
