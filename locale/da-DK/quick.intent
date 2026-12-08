@@ -1,4 +1,4 @@
-giv mig {count} {topic}
+giv mig {count} (opgaver|stykker|regnestykker) (i|med) {topic}
 hurtig træning i {topic}
 forhør mig i {topic}
 {count} hurtige {topic}
