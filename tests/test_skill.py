@@ -14,6 +14,7 @@ def skill(tmp_path, monkeypatch):
     s.initialize()
     s.said, s.answers = [], []
     s.speak = lambda text, *a, **k: s.said.append(text)
+    s.say = lambda text, *a, **k: s.said.append(text)
 
     def get_response(dialog=None, *a, **k):
         s.said.append(dialog)
