@@ -200,6 +200,13 @@ def find_by_words(text: str, lang: str, engines: dict, phrases):
             total, a, b = ints[0], ints[1], ints[2]
             return _done(engines, "ratios", e.share(total, a, b), lambda q: "share" in q["forms"])
         return _done(engines, "ratios", e.simplify(ints[0], ints[1]), lambda q: "simplify" in q["forms"])
+    if _has(text, "hw_volume", phrases) and "volume" in engines and len(ints) >= 3:
+        e = engines["volume"]
+        if _has(text, "hw_high", phrases):                   # "hvor høj er den": the height is asked
+            vol, l, w = ints[0], ints[1], ints[2]
+            return _done(engines, "volume", e.for_values("missing", vol, l, w), lambda q: "missing" in q["forms"])
+        l, w, h = ints[:3]
+        return _done(engines, "volume", e.for_values("volume", l, w, h), lambda q: "volume" in q["forms"])
     if _has(text, "hw_chance", phrases) and "probability" in engines:
         found = _chance(text, lang, ints, engines, phrases)
         if found:

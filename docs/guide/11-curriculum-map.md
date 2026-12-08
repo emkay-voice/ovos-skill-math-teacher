@@ -143,6 +143,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | kinds of angles | angles (all kinds) |
 | charts counting by fives | bar charts (read fives) |
 | chance with dice | probability (dice) |
+| counting cubes | volume (count cubes) |
 | area of rectangles | perimeter and area (area of rectangles) |
 | angles on a line | angles (on a line) |
 
@@ -177,6 +178,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | charts counting by tens | bar charts (read tens) |
 | recipes for more | ratios (recipes) |
 | chance as a fraction | probability (small bags) |
+| volume of boxes | volume (boxes) |
 | area missing side | perimeter and area (missing side) |
 
 ## Grade 6
@@ -200,6 +202,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | fraction times fraction | working with fractions (times fraction) |
 | ratios | ratios (shorten ratios), ratios (share in a ratio) |
 | chance big bags | probability (big bags) |
+| volume missing side | volume (missing side) |
 | times three by two digits | multiplication set out (three by two digits) |
 | angles all | angles (all together) |
 | area of triangles | perimeter and area (triangles) |
@@ -216,6 +219,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 | powers | powers and roots (cubes and powers) |
 | percent conversions all | fractions, decimals and percent (everything) |
 | ratios all | ratios (all ratios) |
+| volume and litres | volume (litres) |
 
 ## Grade 8
 

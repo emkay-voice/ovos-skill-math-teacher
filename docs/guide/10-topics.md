@@ -1,6 +1,6 @@
 # Topics
 
-The teacher has **42 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
+The teacher has **43 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
 
 | # | Topic | Grades | Levels |
 |---|---|---|---|
@@ -45,4 +45,5 @@ The teacher has **42 topics**. Each one is a page with its levels, a worked exam
 | 39 | [Shapes](topics/39-shapes.md) | kindergarten – grade 5 | 5 |
 | 40 | [Angles](topics/40-angles.md) | grade 3 – grade 7 | 6 |
 | 41 | [Perimeter and area](topics/41-area-perimeter.md) | grade 3 – grade 7 | 5 |
-| 42 | [Equations](topics/42-linear-equations.md) | grade 6 – grade 9 | 6 |
+| 42 | [Volume](topics/42-volume.md) | grade 4 – grade 8 | 4 |
+| 43 | [Equations](topics/43-linear-equations.md) | grade 6 – grade 9 | 6 |

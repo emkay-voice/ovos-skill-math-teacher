@@ -281,6 +281,8 @@ def _phrases(lang):
     ("da-DK", "hvor mange procent er 15 af 60", "percent_conversions", 25),
     ("da-DK", "forkort forholdet 6 til 9", "ratios", "2:3"),
     ("da-DK", "hvad er sandsynligheden for at slå en sekser", "probability", "1/6"),
+    ("da-DK", "hvad er rumfanget af en kasse der er 5 cm lang 4 cm bred og 3 cm høj", "volume", 60),
+    ("da-DK", "en kasse rummer 60 kubikcentimeter og er 5 cm lang og 4 cm bred hvor høj er den", "volume", 3),
     ("da-DK", "en pose har 3 røde og 5 blå kugler hvad er sandsynligheden for at trække en rød", "probability", "3/8"),
     ("en-US", "what is the probability of rolling an even number", "probability", "1/2"),
     ("da-DK", "del 20 i forholdet 2 til 3", "ratios", 8),

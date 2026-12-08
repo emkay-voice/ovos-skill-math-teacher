@@ -225,6 +225,8 @@ g4:
     practise: [charts/read_fives]
   - goal: chance_with_dice
     practise: [probability/dice]
+  - goal: counting_cubes
+    practise: [volume/count_cubes]
   - goal: area_of_rectangles
     practise: [area_perimeter/area_of_rectangles]
   - goal: angles_on_a_line
@@ -284,6 +286,8 @@ g5:
     practise: [ratios/recipes]
   - goal: chance_as_a_fraction
     practise: [probability/small_bags]
+  - goal: volume_of_boxes
+    practise: [volume/boxes]
   - goal: area_missing_side
     practise: [area_perimeter/missing_side]
 g6:
@@ -321,6 +325,8 @@ g6:
     practise: [ratios/shorten_ratios, ratios/share_in_a_ratio]
   - goal: chance_big_bags
     practise: [probability/big_bags]
+  - goal: volume_missing_side
+    practise: [volume/missing_side]
   - goal: times_three_by_two_digits
     practise: [long_multiplication/three_by_two_digits]
   - goal: angles_all
@@ -345,6 +351,8 @@ g7:
     practise: [percent_conversions/everything]
   - goal: ratios_all
     practise: [ratios/all_ratios]
+  - goal: volume_and_litres
+    practise: [volume/litres]
 g8:
   - goal: equations_negatives
     practise: [linear_equations/two_step_negatives, linear_equations/both_sides]

@@ -100,6 +100,7 @@ their own place, kept on the device – say "it's Sofie's turn" to switch.
 | Ratios | Shortening 6 : 9, sharing 20 in the ratio 2 : 3, a recipe for 4 made for 10 | 5 – 8 |
 | Probability | The chance of drawing a red ball from a bag, of rolling a six or an even number – as a fraction, good ones over all of them; the bag and the die drawn | 4 – 8 |
 | Shapes | Names of flat shapes and solids, their sides, corners and faces – drawn as on paper, hidden edges dashed | 0 – 5 |
+| Volume | Counting the cubes of a box, length × width × height in layers, the missing side, and litres – the box drawn in perspective | 4 – 8 |
 | Fractions of amounts | half, quarters, thirds … then three quarters, two fifths – share into parts, then take as many as the top number says | 1 – 6 |
 | Division set out | 847 : 7 from the left, digit by digit – what is left over written small in front of the next digit; when the first digit is too small, two are taken | 3 – 6 |
 | Decimal numbers | 3,5 + 1,75 – line the commas up, work as with whole numbers, put the comma back; times and divide by 10, 100, 1000 – the comma moves. Said the Danish way, "nul komma femogtyve" | 4 – 6 |

@@ -1,0 +1,12 @@
+- id: count_cubes
+  grade: g4
+  params: {forms: [count], max: 4}
+- id: boxes
+  grade: g5
+  params: {forms: [volume, count], max: 10}
+- id: missing_side
+  grade: g6
+  params: {forms: [volume, missing], max: 12}
+- id: litres
+  grade: g7
+  params: {forms: [volume, missing, litres], max: 20}

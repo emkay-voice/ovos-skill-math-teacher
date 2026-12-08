@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape", "box"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division", "mul2") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -883,6 +883,62 @@ def shape_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+def box_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """A box drawn in perspective with its length, width and height – and the
+    small cubes on its faces when they are to be counted."""
+    d = board["drawing"]
+    l, w, h = d["l"], d["w"], d["h"]
+    states = d.get("states") or []
+    ask, at = board.get("ask_step"), board.get("step", -1)
+    idx = ask - 1 if ask is not None else at
+    reveal = states[idx].get("reveal") if 0 <= idx < len(states) else idx >= len(states)
+    k = 0.5                                              # how much of the depth shows
+    s = min(380 / (l + w * k * 0.9), 330 / (h + w * k * 0.6), 60)
+    dx, dy = w * k * 0.9 * s, -w * k * 0.6 * s
+    x0, y0 = 90 + (380 - (l * s + dx)) / 2, 470
+    F = [(x0, y0), (x0 + l * s, y0), (x0 + l * s, y0 - h * s), (x0, y0 - h * s)]
+    T = [F[3], F[2], (F[2][0] + dx, F[2][1] + dy), (F[3][0] + dx, F[3][1] + dy)]
+    R = [F[1], (F[1][0] + dx, F[1][1] + dy), (F[2][0] + dx, F[2][1] + dy), F[2]]
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    for face, op in ((T, 0.45), (R, 0.3), (F, 0.22)):
+        out.append(f'<path d="M ' + " L ".join(f"{x:.1f} {y:.1f}" for x, y in face) + f' Z" fill="{plain.ACCENT}" '
+                   f'fill-opacity="{op}" stroke="{plain.TEXT}" stroke-width="5" stroke-linejoin="round"/>')
+    if d.get("cubes"):
+        g = f'stroke="{plain.DIM}" stroke-width="2"'
+        for i in range(1, l):                                  # front and top: across the length
+            x = x0 + i * s
+            out.append(f'<line x1="{x:.1f}" y1="{y0}" x2="{x:.1f}" y2="{y0 - h * s:.1f}" {g}/>')
+            out.append(f'<line x1="{x:.1f}" y1="{y0 - h * s:.1f}" x2="{x + dx:.1f}" y2="{y0 - h * s + dy:.1f}" {g}/>')
+        for j in range(1, h):                                  # front and right: the layers
+            y = y0 - j * s
+            out.append(f'<line x1="{x0:.1f}" y1="{y:.1f}" x2="{x0 + l * s:.1f}" y2="{y:.1f}" {g}/>')
+            out.append(f'<line x1="{x0 + l * s:.1f}" y1="{y:.1f}" x2="{x0 + l * s + dx:.1f}" y2="{y + dy:.1f}" {g}/>')
+        for m in range(1, w):                                  # top and right: the depth
+            fx, fy = dx * m / w, dy * m / w
+            out.append(f'<line x1="{x0 + fx:.1f}" y1="{y0 - h * s + fy:.1f}" x2="{x0 + l * s + fx:.1f}" y2="{y0 - h * s + fy:.1f}" {g}/>')
+            out.append(f'<line x1="{x0 + l * s + fx:.1f}" y1="{y0 + fy:.1f}" x2="{x0 + l * s + fx:.1f}" y2="{y0 - h * s + fy:.1f}" {g}/>')
+    else:
+        lab = lambda x, y, t, a="middle", c=plain.TEXT: out.append(
+            f'<text x="{x:.1f}" y="{y:.1f}" {TEXT_FONT} font-size="28" font-weight="bold" fill="{c}" '
+            f'text-anchor="{a}">{escape(t)}</text>')
+        lab(x0 + l * s / 2, y0 + 38, f"{l} cm")
+        hh = "?" if d.get("unknown") == "h" and not reveal else f"{h} cm"
+        lab(x0 - 12, y0 - h * s / 2 + 10, hh, "end", plain.AMBER if d.get("unknown") == "h" else plain.TEXT)
+        lab(x0 + l * s + dx / 2 + 14, y0 + dy / 2 + 10, f"{w} cm", "start")
+    current = board.get("current") or ((board.get("lines") or [""])[-1])
+    tone = plain.AMBER if board.get("asking") else plain.ACCENT
+    y = 240
+    for part in wrap(current or "", 15)[:6]:
+        out.append(f'<text x="{790}" y="{y}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{tone}" '
+                   f'text-anchor="middle">{escape(part)}</text>')
+        y += 42
+    out.append("</svg>")
+    return "".join(out)
+
+
 def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
     """847 : 7 = 121 written as by hand: the answer digit by digit after the
     equals sign, what is left over small in front of the next digit, the
@@ -1013,6 +1069,8 @@ def draw(board: dict, labels: dict = None) -> str:
         return division_svg(board)
     if kind == "angle":
         return angle_svg(board)
+    if kind == "box":
+        return box_svg(board)
     if kind == "shape":
         return shape_svg(board)
     if kind in ("bag", "dice"):
