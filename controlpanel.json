@@ -30,6 +30,19 @@
       "name": "{file}.pdf",
       "type": "application/pdf"
      }
+    },
+    {
+     "label": "teacher.staffroom",
+     "download": "ovos.teacher.math.staffroom",
+     "file": {
+      "data": "pdf",
+      "name": "{file}.pdf",
+      "type": "application/pdf"
+     }
+    },
+    {
+     "label": "teacher.calm",
+     "send": "ovos.teacher.math.calm"
     }
    ]
   },
@@ -39,6 +52,15 @@
     {
      "label": "teacher.report_all",
      "download": "ovos.teacher.math.report",
+     "file": {
+      "data": "pdf",
+      "name": "{file}.pdf",
+      "type": "application/pdf"
+     }
+    },
+    {
+     "label": "teacher.staffroom_all",
+     "download": "ovos.teacher.math.staffroom",
      "file": {
       "data": "pdf",
       "name": "{file}.pdf",
