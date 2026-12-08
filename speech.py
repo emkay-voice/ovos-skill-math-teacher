@@ -144,7 +144,7 @@ class MathSpeech:
             return written(value, divide=self.line("sign_divide"))
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")
-        if isinstance(value, str) and field in ("kind", "answer", "item", "item2"):
+        if isinstance(value, str) and field in ("kind", "answer", "item", "item2", "shape"):
             return self.line(f"choice_{value}")
         if field == "thing":
             return self.line(f"thing_{value}")
@@ -194,7 +194,7 @@ class MathSpeech:
                 said = [self.number(v) for v in value]
                 return ", ".join(said[:-1]) + f' {self.line("word_and")} ' + said[-1]
             return self.expression(value)
-        if isinstance(value, str) and field in ("kind", "answer", "item", "item2"):
+        if isinstance(value, str) and field in ("kind", "answer", "item", "item2", "shape"):
             return self.line(f"choice_{value}")
         if field in ("place", "next_place"):
             return self.line(f"place_{value}")

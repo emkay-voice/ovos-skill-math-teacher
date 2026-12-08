@@ -422,3 +422,12 @@ def test_every_word_has_its_explanation():
     for lang in ("da-DK", "en-US"):
         for name in CONCEPTS:
             assert phrases(lang, f"concept_{name}"), f"{lang}: concept_{name}"
+
+
+@pytest.mark.parametrize("lang, said, shape", [("da-DK", "det er en sekskant", "hexagon"), ("da-DK", "kvadrat", "square"),
+                                               ("en-US", "a cylinder", "cylinder"), ("da-DK", "en kegle", "cone")])
+def test_shapes_are_heard(lang, said, shape):
+    from ovos_teacher_core.engine import CHOICE, Problem
+    from ovos_skill_math_teacher.engines.shapes import FLAT, SOLID
+    p = Problem(question="shape_name", data={}, answer=shape, kind=CHOICE, choices=list(FLAT) + list(SOLID))
+    assert parse_answer(said, p, lang, lambda n: phrases(lang, n)) == shape

@@ -29,7 +29,7 @@ FOCUS = "#1f2b3a"
 def set_out(board: dict) -> bool:
     """Is it time to set the problem out? Not while it is first read out."""
     d = board.get("drawing") or {}
-    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice"):
+    if d.get("kind") in ("places", "clock", "clock1", "numberline", "fraction_shape", "angle", "bar_chart", "rect", "bag", "dice", "shape"):
         return True       # a number with its places, a clock, a number line: shown from the start
     return d.get("kind") in ("columns", "division", "mul2") and (
         board.get("step", -1) >= 0 or board.get("ask_step") is not None or board.get("solving"))
@@ -798,6 +798,91 @@ def chance_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+def shape_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """A flat shape, or a solid drawn as on paper – hidden edges dashed."""
+    d = board["drawing"]
+    shape = d["shape"]
+    cx, cy, r = 320, 320, 190
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{plain.BACKGROUND}"/>',
+           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{plain.CARD}" '
+           f'stroke="{plain.LINE}" stroke-width="3"/>']
+    fill, line = plain.ACCENT, plain.TEXT
+    style = f'fill="{fill}" fill-opacity="0.3" stroke="{line}" stroke-width="7" stroke-linejoin="round"'
+    dashed = f'fill="none" stroke="{plain.DIM}" stroke-width="4" stroke-dasharray="10 8"'
+    corners = []
+
+    def poly(points, extra=style):
+        out.append(f'<path d="M ' + " L ".join(f"{x:.1f} {y:.1f}" for x, y in points) + f' Z" {extra}/>')
+
+    regular = {"triangle": 3, "pentagon": 5, "hexagon": 6, "octagon": 8}
+    if shape in regular:
+        n = regular[shape]
+        corners = [(cx + r * math.cos(math.radians(-90 + 360 * i / n)), cy + 20 + r * math.sin(math.radians(-90 + 360 * i / n)))
+                   for i in range(n)]
+        if shape == "octagon":
+            corners = [(cx + r * math.cos(math.radians(-90 + 22.5 + 45 * i)), cy + r * math.sin(math.radians(-90 + 22.5 + 45 * i)))
+                       for i in range(8)]
+        poly(corners)
+    elif shape in ("square", "rectangle"):
+        w, h = (340, 340) if shape == "square" else (440, 260)
+        corners = [(cx - w / 2, cy - h / 2), (cx + w / 2, cy - h / 2), (cx + w / 2, cy + h / 2), (cx - w / 2, cy + h / 2)]
+        poly(corners)
+    elif shape == "circle":
+        out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" {style}/>')
+    elif shape in ("cube", "cuboid"):
+        w, h, dx, dy = (240, 240, 100, -80) if shape == "cube" else (320, 180, 110, -80)
+        x0, y0 = cx - (w + dx) / 2, cy + (h - dy) / 2
+        f = [(x0, y0), (x0 + w, y0), (x0 + w, y0 - h), (x0, y0 - h)]
+        b = [(x + dx, y + dy) for x, y in f]
+        out.append(f'<path d="M {b[0][0]} {b[0][1]} L {b[1][0]} {b[1][1]} M {b[0][0]} {b[0][1]} L {b[3][0]} {b[3][1]} '
+                   f'M {b[0][0]} {b[0][1]} L {f[0][0]} {f[0][1]}" {dashed}/>')
+        poly([f[1], b[1], b[2], f[2]])
+        poly([f[3], f[2], b[2], b[3]])
+        poly(f)
+    elif shape == "pyramid":
+        base = [(cx - 200, cy + 150), (cx + 120, cy + 150), (cx + 220, cy + 60), (cx - 100, cy + 60)]
+        top = (cx + 10, cy - 210)
+        out.append(f'<path d="M {base[0][0]} {base[0][1]} L {base[3][0]} {base[3][1]} L {base[2][0]} {base[2][1]} '
+                   f'M {base[3][0]} {base[3][1]} L {top[0]} {top[1]}" {dashed}/>')
+        poly([base[0], base[1], top])
+        poly([base[1], base[2], top])
+    elif shape == "prism":
+        a, b, c = (cx - 230, cy + 150), (cx + 30, cy + 150), (cx - 100, cy - 70)
+        dx, dy = 200, -70
+        a2, b2, c2 = [(x + dx, y + dy) for x, y in (a, b, c)]
+        out.append(f'<path d="M {a[0]} {a[1]} L {a2[0]} {a2[1]} L {b2[0]} {b2[1]} M {a2[0]} {a2[1]} L {c2[0]} {c2[1]}" {dashed}/>')
+        poly([b, b2, c2, c])
+        poly([a, b, c])
+    elif shape in ("cylinder", "cone"):
+        rx, ry = 160, 50
+        top, bottom = cy - 190, cy + 170
+        if shape == "cylinder":
+            out.append(f'<path d="M {cx - rx} {top} L {cx - rx} {bottom} A {rx} {ry} 0 0 0 {cx + rx} {bottom} '
+                       f'L {cx + rx} {top} Z" {style}/>')
+            out.append(f'<ellipse cx="{cx}" cy="{top}" rx="{rx}" ry="{ry}" {style}/>')
+            out.append(f'<path d="M {cx - rx} {bottom} A {rx} {ry} 0 0 1 {cx + rx} {bottom}" {dashed}/>')
+        else:
+            out.append(f'<path d="M {cx} {top} L {cx - rx} {bottom} A {rx} {ry} 0 0 0 {cx + rx} {bottom} Z" {style}/>')
+            out.append(f'<path d="M {cx - rx} {bottom} A {rx} {ry} 0 0 1 {cx + rx} {bottom}" {dashed}/>')
+    else:  # sphere
+        out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" {style}/>')
+        out.append(f'<path d="M {cx - r} {cy} A {r} 60 0 0 0 {cx + r} {cy}" fill="none" stroke="{line}" stroke-width="4"/>')
+        out.append(f'<path d="M {cx - r} {cy} A {r} 60 0 0 1 {cx + r} {cy}" {dashed}/>')
+    if d.get("dots"):
+        for x, y in corners:
+            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="14" fill="{plain.AMBER}"/>')
+    current = board.get("current") or ((board.get("lines") or [""])[-1])
+    tone = plain.AMBER if board.get("asking") else plain.ACCENT
+    y = 240
+    for part in wrap(current or "", 15)[:6]:
+        out.append(f'<text x="{790}" y="{y}" {TEXT_FONT} font-size="30" font-weight="bold" fill="{tone}" '
+                   f'text-anchor="middle">{escape(part)}</text>')
+        y += 42
+    out.append("</svg>")
+    return "".join(out)
+
+
 def division_svg(board: dict, width: int = 960, height: int = 600) -> str:
     """847 : 7 = 121 written as by hand: the answer digit by digit after the
     equals sign, what is left over small in front of the next digit, the
@@ -928,6 +1013,8 @@ def draw(board: dict, labels: dict = None) -> str:
         return division_svg(board)
     if kind == "angle":
         return angle_svg(board)
+    if kind == "shape":
+        return shape_svg(board)
     if kind in ("bag", "dice"):
         return chance_svg(board)
     if kind == "rect":

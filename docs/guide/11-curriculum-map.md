@@ -21,6 +21,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| flat shapes | shapes (four flat shapes) |
 | bigger and smaller | comparing numbers (within 10) |
 | counting on | number patterns (counting on) |
 | adding within 10 | adding in your head (within 10) |
@@ -34,6 +35,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| shapes and their sides | shapes (flat shapes and sides) |
 | comparing and ordering | comparing numbers (within 20), comparing numbers (within 100), putting numbers in order (three within 20), putting numbers in order (three within 100) |
 | counting in steps | number patterns (twos fives tens) |
 | odd and even | odd and even (within 20), odd and even (within 100) |
@@ -56,6 +58,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| corners and solids | shapes (sides and corners), shapes (solids) |
 | comparing to 1000 | comparing numbers (within 1000), putting numbers in order (four within 1000), odd and even (within 1000) |
 | patterns | number patterns (back and forth), number patterns (threes and fours) |
 | hundreds tens ones | ones, tens and hundreds (hundreds) |
@@ -83,6 +86,7 @@ One ladder for every country, by age – from pre-school to grade 10. Each grade
 
 | Goal | Practised on |
 |---|---|
+| faces of solids | shapes (faces of solids) |
 | rounding to ten | rounding (two digits to ten), rounding (three digits to ten) |
 | comparing to 10000 | comparing numbers (within 10000), putting numbers in order (four within 10000), odd and even (big numbers) |
 | big steps | number patterns (big steps) |

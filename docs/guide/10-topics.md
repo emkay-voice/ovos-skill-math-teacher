@@ -1,6 +1,6 @@
 # Topics
 
-The teacher has **41 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
+The teacher has **42 topics**. Each one is a page with its levels, a worked example with the boards, the mistakes it recognises and its hints.
 
 | # | Topic | Grades | Levels |
 |---|---|---|---|
@@ -42,6 +42,7 @@ The teacher has **41 topics**. Each one is a page with its levels, a worked exam
 | 36 | [Averages](topics/36-averages.md) | grade 4 – grade 8 | 5 |
 | 37 | [Prime numbers](topics/37-primes.md) | grade 5 – grade 8 | 4 |
 | 38 | [Powers and roots](topics/38-powers-roots.md) | grade 5 – grade 9 | 4 |
-| 39 | [Angles](topics/39-angles.md) | grade 3 – grade 7 | 6 |
-| 40 | [Perimeter and area](topics/40-area-perimeter.md) | grade 3 – grade 7 | 5 |
-| 41 | [Equations](topics/41-linear-equations.md) | grade 6 – grade 9 | 6 |
+| 39 | [Shapes](topics/39-shapes.md) | kindergarten – grade 5 | 5 |
+| 40 | [Angles](topics/40-angles.md) | grade 3 – grade 7 | 6 |
+| 41 | [Perimeter and area](topics/41-area-perimeter.md) | grade 3 – grade 7 | 5 |
+| 42 | [Equations](topics/42-linear-equations.md) | grade 6 – grade 9 | 6 |
