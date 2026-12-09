@@ -69,7 +69,7 @@ next column, the places' names (O, T, H – in Danish E, T, H) over the
 columns, and the column being worked on lit up.
 
 Four right out of five moves you up a level, two wrong in a row moves you down.
-Levels you have mastered come back after 1, 3, 7 and 21 days. Each child has
+Levels you have mastered come back after 1, 3, 7 and 21 days. Each learner has
 their own place, kept on the device – say "it's Sofie's turn" to switch.
 
 ## What it teaches so far
@@ -137,23 +137,25 @@ says which grade practises what. The map is our own reading of what children
 learn in each grade, on ovos-teacher-core's shared grade ladder – not an
 official curriculum.
 
-## Keeping children safe, and calm mode
+## Safe and calm
 
 Like every Emkay teacher, it is built on
 [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core), and so
-it has teacher-core's **safety layer**, which can't be turned off. If a child
+it has teacher-core's **safety layer**, which can't be turned off. If someone
 tells something serious – someone hurts them, they are afraid at home, they
 are being bullied, they want to hurt themselves – in the middle of a lesson
 too, the teacher answers calmly and kindly, never asks about it and never
-promises to keep it a secret, points to a grown-up the child feels safe with,
-gives the children's helpline of the child's country and the emergency
+promises to keep it a secret, points to a grown-up they feel safe with,
+gives the country's children's helpline and the emergency
 number, and stops. Nothing about it is kept – not even where parents can see
 the progress. The texts are not yet reviewed by people who work with
-children. See [teacher-core's docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md).
+children. A grown-up who tells something gets the same answer for now; an
+answer and a helpline for grown-ups is coming ([ovos-teacher-core#41](https://github.com/emkay-voice/ovos-teacher-core/issues/41)).
+See [teacher-core's docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md).
 
-A parent can turn on **calm mode** per learner in the control panel – short
+A grown-up in the home can turn on **calm mode** per learner in the control panel – short
 sentences, the same words each time, the plan said first, more time to answer
-– and **"I need a break"** works for every child. See
+– and **"I need a break"** works for everyone. See
 [teacher-core's docs/calm.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/calm.md).
 
 ## Settings
@@ -194,7 +196,7 @@ content is taken from there; everything here is written for this project.
 **Education**
 
 ## Tags
-#education #math #maths #teacher #kids
+#education #math #maths #teacher #family
 
 ## License
 
@@ -213,6 +215,6 @@ Say the problem as it stands in the book – "hvordan regner man 47 gange 23",
 "hvad er gennemsnittet af 4, 8 og 12", "hvor mange centimeter er 3 meter",
 "hvor lang tid er der fra 14.35 til 15.10" – or read out a word problem
 ("Peter har 12 æbler og giver 5 til Ida …"). The teacher offers to work it out
-together, so the child finds the answer, or shows how. "Hjælp mig med mine
+together, so you find the answer yourself, or shows how. "Hjælp mig med mine
 lektier" asks what the problem says, and "hvad er en nævner?" explains the word
-with an example at the child's level.
+with an example at your level.
