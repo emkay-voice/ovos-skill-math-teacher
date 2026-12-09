@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Maths teacher
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Maths teacher
 
 > **Alpha** – built and being tried out, not yet used day to day. It may
 > still change a lot.
@@ -132,7 +132,7 @@ On a device without a screen ("Write on the screen" off in the control panel) th
 | Equations | one step, two steps, with negatives, x on both sides | 6 – 9 |
 
 More are coming – see the issues. The levels are in
-[curriculum/levels](curriculum/levels), and [curriculum/map.yaml](curriculum/map.yaml)
+[curriculum/levels](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/curriculum/levels), and [curriculum/map.yaml](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/curriculum/map.yaml)
 says which grade practises what. The map is our own reading of what children
 learn in each grade, on ovos-teacher-core's shared grade ladder – not an
 official curriculum.
@@ -202,7 +202,7 @@ Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by
 
 ## A guide for teachers and parents
 
-[docs/guide](docs/guide/README.md) – every topic with its levels, a worked example and the boards as Emkay shows them, the curriculum map, homework help and more, also as a [PDF](docs/guide/emkay-maths-teacher-guide.pdf). Made from the teacher itself by `tools/make_guide.py`.
+[docs/guide](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/README.md) – every topic with its levels, a worked example and the boards as Emkay shows them, the curriculum map, homework help and more, also as a [PDF](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/emkay-maths-teacher-guide.pdf). Made from the teacher itself by `tools/make_guide.py`.
 
 ## Homework help
 
