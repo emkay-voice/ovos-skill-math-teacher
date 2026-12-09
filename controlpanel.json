@@ -2,8 +2,18 @@
  "controlpanel": 1,
  "id": "math-teacher",
  "title": "math.title",
- "group": "everyday",
- "order": 62,
+ "group": "learning",
+ "groups": [
+  {
+   "id": "learning",
+   "title": {
+    "key": "nav.group.learning",
+    "label": "Learning"
+   },
+   "order": 8,
+   "level": "everyday"
+  }
+ ],
  "icon": "controlpanel.svg",
  "bus": "ovos.teacher.math.",
  "blocks": [
