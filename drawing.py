@@ -256,7 +256,8 @@ def plain_svg(board: dict, width: int = 960, height: int = 600) -> str:
     y = pad + title_size + 10
     title = board.get("title")
     if title:
-        tsize = title_size if len(title) <= 22 else max(40, int(title_size * 22 / len(title)))
+        # as big as fits the room it has, never past it
+        tsize = max(28, min(title_size, int((width - 2 * pad - 20) / (0.62 * len(title)))))
         if FRACTION.search(title):
             y += int(tsize * 0.25)
         math_text(out, title, width / 2, y, tsize, plain.TEXT, "middle", bold=True)
