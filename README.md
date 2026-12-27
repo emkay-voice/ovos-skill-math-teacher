@@ -165,6 +165,34 @@ problems a lesson has, whether a level the learner knows starts with one done
 together, whether the working is written on the screen, and whether numbers are said as words (most voices read them better
 that way).
 
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-math-teacher.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `practice_count` | `6` | Questions or problems per lesson, 3–20 |
+| `explain` | `"normal"` | `"normal"`: a level the learner already knows starts with one done together. `"short"`: straight to practice |
+| `answer_seconds` | `60` | How long the teacher waits for an answer before asking again, 20–300 seconds |
+| `answer_questions` | `true` | Answer questions about the subject when they're asked of the assistant, before Wikipedia and others, and offer to show more |
+| `show_board` | `true` | Write on the screen while the teacher talks |
+| `demo_pause` | `2` | "Show me all the examples": the pause between them, in seconds |
+| `numbers_as_words` | `true` | Say numbers as words, which most voices read better |
+| `replace_skills` | `true` | Take over from the calculator and the maths and geometry practice skills: they are switched off while the teacher is there |
+| `learners_file` | not set | Another file for the learners and their progress than the one all the teachers share |
+
+For example, if your voice reads digits well, and you want the calculator back:
+
+```json
+{
+  "numbers_as_words": false,
+  "replace_skills": false
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep
+the rest. Changes work from the next lesson; restart OpenVoiceOS after changing `learners_file`.
+
 ## Languages
 
 The teacher speaks all 14 Emkay languages: English, Danish, German, Swedish,
