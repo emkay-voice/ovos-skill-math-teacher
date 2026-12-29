@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professeur de maths",
- "description": "Un professeur de maths patient, à la voix, du comptage aux équations : il te montre comment faire, en fait un avec toi, puis te laisse t'entraîner.",
+ "description": "Un professeur de maths patient, à la voix, du comptage aux équations : il te montre comment faire, en fait un avec toi, puis te laisse t'entraîner. Les textes n'ont pas encore été relus par des professionnels.",
  "examples": [
   "Apprends-moi les maths.",
   "Tu peux m'apprendre les pourcentages ?",

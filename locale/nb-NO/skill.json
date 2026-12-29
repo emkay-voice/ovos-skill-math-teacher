@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Mattelærer",
- "description": "En tålmodig mattelærer med stemme, fra telling til likninger: Den viser deg, regner ett eksempel sammen med deg og lar deg så øve selv.",
+ "description": "En tålmodig mattelærer med stemme, fra telling til likninger: Den viser deg, regner ett eksempel sammen med deg og lar deg så øve selv. Tekstene er ennå ikke gjennomgått av fagfolk.",
  "examples": [
   "Lær meg matte.",
   "Kan du lære meg prosent?",

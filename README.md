@@ -3,6 +3,9 @@
 > **Alpha** – built and being tried out, not yet used day to day. It may
 > still change a lot.
 
+> **Not reviewed by professionals** – none of the texts have been read through
+> by teachers or other professionals yet. Corrections are very welcome as an issue.
+
 A patient maths teacher by voice, from counting in pre-school to equations in
 grade 9. It shows you how, works one through with you, then lets you practise
 on your own – moving up and down the levels as you learn, explaining your

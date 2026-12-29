@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Profesor de matemáticas",
- "description": "Un profesor de matemáticas paciente que fala contigo, dende contar ata as ecuacións: amósache como se fai, resolve un exemplo contigo e despois déixate practicar.",
+ "description": "Un profesor de matemáticas paciente que fala contigo, dende contar ata as ecuacións: amósache como se fai, resolve un exemplo contigo e despois déixate practicar. Os textos aínda non os revisaron profesionais.",
  "examples": [
   "Ensíname matemáticas.",
   "Podes ensinarme as porcentaxes?",

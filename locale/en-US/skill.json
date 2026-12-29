@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Maths teacher",
- "description": "A patient maths teacher by voice, from counting to equations: it shows you, works one through with you, then lets you practise.",
+ "description": "A patient maths teacher by voice, from counting to equations: it shows you, works one through with you, then lets you practise. The texts have not been reviewed by professionals yet.",
  "examples": [
   "Teach me maths.",
   "Can you teach me percentages?",

@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Mathelehrer",
- "description": "Ein geduldiger Mathelehrer per Sprache, vom Zählen bis zu Gleichungen: Er zeigt es dir, rechnet eine Aufgabe mit dir zusammen und lässt dich dann selbst üben.",
+ "description": "Ein geduldiger Mathelehrer per Sprache, vom Zählen bis zu Gleichungen: Er zeigt es dir, rechnet eine Aufgabe mit dir zusammen und lässt dich dann selbst üben. Die Texte sind noch nicht von Fachleuten geprüft.",
  "examples": [
   "Bring mir Mathe bei.",
   "Kannst du mir Prozentrechnung beibringen?",

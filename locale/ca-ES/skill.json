@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professor de matemàtiques",
- "description": "Un professor de matemàtiques pacient, per veu, des de comptar fins a les equacions: t'ho ensenya, en fa un amb tu i després et deixa practicar.",
+ "description": "Un professor de matemàtiques pacient, per veu, des de comptar fins a les equacions: t'ho ensenya, en fa un amb tu i després et deixa practicar. Els textos encara no els han revisat professionals.",
  "examples": [
   "Ensenya'm matemàtiques.",
   "Em pots ensenyar els percentatges?",

@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Rekenleraar",
- "description": "Een geduldige rekenleraar met een stem, van tellen tot vergelijkingen: hij laat het je zien, rekent er samen met jou één uit en laat je daarna zelf oefenen.",
+ "description": "Een geduldige rekenleraar met een stem, van tellen tot vergelijkingen: hij laat het je zien, rekent er samen met jou één uit en laat je daarna zelf oefenen. De teksten zijn nog niet nagekeken door vakmensen.",
  "examples": [
   "Leer me rekenen.",
   "Kun je me procenten leren?",

@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Insegnante di matematica",
- "description": "Un'insegnante di matematica paziente, a voce, dal contare alle equazioni: ti mostra come si fa, fa un esercizio insieme a te, e poi ti lascia esercitare.",
+ "description": "Un'insegnante di matematica paziente, a voce, dal contare alle equazioni: ti mostra come si fa, fa un esercizio insieme a te, e poi ti lascia esercitare. I testi non sono ancora stati rivisti da professionisti.",
  "examples": [
   "Insegnami matematica.",
   "Mi insegni le percentuali?",
