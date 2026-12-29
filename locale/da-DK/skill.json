@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Matematiklærer",
- "description": "En tålmodig matematiklærer med stemmen, fra at tælle til ligninger: den viser dig, regner én med dig og lader dig så øve selv.",
+ "description": "En tålmodig matematiklærer med stemmen, fra at tælle til ligninger: den viser dig, regner én med dig og lader dig så øve selv. Teksterne er ikke gennemset af fagfolk endnu.",
  "examples": [
   "Lær mig matematik.",
   "Kan du lære mig procent?",

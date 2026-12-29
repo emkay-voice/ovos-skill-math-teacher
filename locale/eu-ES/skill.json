@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Matematika irakaslea",
- "description": "Ahotsez lan egiten duen matematika irakasle pazientea, zenbatzetik ekuazioetara: erakutsi egiten dizu, adibide bat zurekin batera egiten du, eta gero praktikatzen uzten dizu.",
+ "description": "Ahotsez lan egiten duen matematika irakasle pazientea, zenbatzetik ekuazioetara: erakutsi egiten dizu, adibide bat zurekin batera egiten du, eta gero praktikatzen uzten dizu. Testuak oraindik ez dituzte profesionalek berrikusi.",
  "examples": [
   "Irakatsi iezadazu matematika.",
   "Ehunekoak irakatsiko al didazu?",

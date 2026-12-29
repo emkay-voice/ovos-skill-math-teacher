@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professor de matemática",
- "description": "Um professor de matemática paciente, por voz, de contar até equações: ele mostra como se faz, resolve uma junto com você e depois deixa você praticar.",
+ "description": "Um professor de matemática paciente, por voz, de contar até equações: ele mostra como se faz, resolve uma junto com você e depois deixa você praticar. Os textos ainda não foram revisados por profissionais.",
  "examples": [
   "Me ensina matemática.",
   "Você pode me ensinar porcentagem?",

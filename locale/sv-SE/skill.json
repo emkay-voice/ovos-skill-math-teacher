@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Mattelärare",
- "description": "En tålmodig mattelärare som du pratar med, från att räkna till ekvationer: den visar hur man gör, räknar ett tal tillsammans med dig och låter dig sedan öva själv.",
+ "description": "En tålmodig mattelärare som du pratar med, från att räkna till ekvationer: den visar hur man gör, räknar ett tal tillsammans med dig och låter dig sedan öva själv. Texterna är ännu inte granskade av fackfolk.",
  "examples": [
   "Lär mig matte.",
   "Kan du lära mig procent?",
